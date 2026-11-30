@@ -15,7 +15,7 @@ const statuses = {
   sanctioned: '제재 발표',
 };
 
-const newsTopics = { all: '전체', incident: '사고 소식', tech: 'IT 소식' };
+const newsTopics = { incident: '사고 소식', tech: 'IT 소식' };
 const dashboardTopics = { all: '함께 보기', incident: '사건만', tech: 'IT 소식만' };
 const regions = { all: '전체', domestic: '국내', international: '해외' };
 const eventLabels = {
@@ -32,7 +32,6 @@ const states = {
   incidents: { category: 'all', query: '', sort: 'new', status: 'all', topic: 'all', limit: pageSize },
   timeline: { query: '' },
   organizations: { category: 'all', query: '' },
-  news: { query: '', status: 'all' },
 };
 const scope = { region: 'all', period: 'recent' };
 let data;
@@ -172,7 +171,7 @@ function periodText() {
 
 function renderIncidents() {
   const state = states.incidents;
-  workspace.innerHTML = `${pageHeading('h1', '사건 현황', '보안 사고와 국내 개발자가 알아둘 기술 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
+  workspace.innerHTML = `${pageHeading('h1', '사건 현황', '국내외 보안 관련 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
     <div class="filters dashboard-topics" role="group" aria-label="목록 종류">${Object.entries(dashboardTopics).map(([id, name]) =>
       `<button class="filter" type="button" data-dashboard-topic="${id}" aria-pressed="${state.topic === id}">${name}</button>`).join('')}</div>
     ${scopeFilters()}
@@ -201,19 +200,26 @@ function updateIncidents() {
       query, org.name, ...org.aliases, countryLabel(org), incident.title, incident.summary, incident.type, ...incident.exposed
     );
   }) : [];
-  const tech = topic !== 'incident' ? newsItems().filter((item) => item.topic === 'tech' &&
-    inRegion(item.country) && (scope.period === 'all' || item.published.slice(0, 10) >= coverageStart()) &&
-    matchingNews(item, query)) : [];
+  const incidentSources = new Set(data.incidents.flatMap((incident) => incident.sources.map((source) => sourceURL(source.url))));
+  const briefings = newsItems({ includeCollectedIncidents: false }).filter((item) =>
+    !incidentSources.has(sourceURL(item.url)) && inRegion(item.country) &&
+    (scope.period === 'all' || item.published.slice(0, 10) >= coverageStart()) &&
+    matchingNews(item, query));
+  const tech = topic !== 'incident' ? briefings.filter((item) => item.topic === 'tech') : [];
+  const followups = topic !== 'tech' ? briefings.filter((item) => item.topic !== 'tech' &&
+    (status === 'all' || (status === 'suspected' && item.suspected)) &&
+    (category === 'all' || item.mentions.some((id) => organizations.get(id)?.category === category))) : [];
   const rows = [
     ...incidents.map((item) => ({ item, date: caseDate(item), render: incidentRow })),
-    ...tech.map((item) => ({ item, date: item.published.slice(0, 10), render: newsRow })),
+    ...[...tech, ...followups].map((item) => ({ item, date: item.published.slice(0, 10), render: newsRow })),
   ].sort((a, b) => sort === 'old' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
   const labels = [];
   if (topic !== 'tech') labels.push('사건 ' + countLabel(incidents.length));
+  if (followups.length) labels.push('사고 소식 ' + countLabel(followups.length));
   if (topic !== 'incident') labels.push('IT 소식 ' + countLabel(tech.length));
   $('#count').textContent = labels.join(' · ');
   $('#range').textContent = scope.period === 'recent'
-    ? (topic === 'incident' ? periodText() : `${dateLabel(coverageStart())} 이후`) : '전체 기간';
+    ? (topic === 'incident' && !followups.length ? periodText() : `${dateLabel(coverageStart())} 이후`) : '전체 기간';
   $('#results').innerHTML = rows.length
     ? '<ol class="list">' + rows.slice(0, limit).map(({ item, render }) => render(item)).join('') + '</ol>' +
       (rows.length > limit ? `<button type="button" class="load-more" id="load-more">더 보기 (${rows.length - limit}건)</button>` : '')
@@ -319,39 +325,14 @@ function newsRow(item) {
   </article></li>`;
 }
 
-function newsItems() {
+function newsItems({ includeCollectedIncidents = true } = {}) {
   const bySource = new Map();
-  for (const item of [...data.briefings, ...news.items]) {
+  const collected = includeCollectedIncidents ? news.items : news.items.filter((item) => item.topic === 'tech');
+  for (const item of [...data.briefings, ...collected]) {
     const url = sourceURL(item.url);
     if (url && !bySource.has(url)) bySource.set(url, item);
   }
   return [...bySource.values()].sort(newest);
-}
-
-function currentNewsTopic() {
-  const { id } = currentRoute();
-  return id && Object.hasOwn(newsTopics, id) ? id : 'all';
-}
-
-function renderNews() {
-  const topic = currentNewsTopic();
-  workspace.innerHTML = `${pageHeading('h1', '최신 소식', '사고 후속 보도, 소프트웨어 업데이트, 클라우드 장애와 기술 이슈를 모았습니다.', '제목, 주제 또는 출처 검색', states.news.query)}
-    <nav class="filters" aria-label="소식 종류">${Object.entries(newsTopics).map(([id, label]) =>
-      `<a class="filter" href="#news${id === 'all' ? '' : '/' + id}" ${topic === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav>
-    <section class="panel" aria-label="최신 소식 목록"><div class="list-meta"><span id="count" role="status"></span>
-      ${topic !== 'tech' ? statusOptions([['suspected', '의심']], states.news.status, '소식 상태 필터') : ''}</div><div id="results"></div></section>`;
-  updateNews();
-}
-
-function updateNews() {
-  const { query, status } = states.news;
-  const topic = currentNewsTopic();
-  const items = newsItems().filter((item) =>
-    (topic === 'all' || topic === (item.topic ?? 'incident')) &&
-    (topic === 'tech' || status === 'all' || item.suspected) &&
-    matchingNews(item, query));
-  $('#count').textContent = '소식 ' + countLabel(items.length);
-  $('#results').innerHTML = items.length ? '<ol class="list">' + items.map(newsRow).join('') + '</ol>' : empty('조건에 맞는 소식이 없습니다.');
 }
 
 function organizationPage(org) {
@@ -396,8 +377,12 @@ function incidentPage(incident) {
     </article>`;
 }
 
-const listRenderers = { incidents: renderIncidents, timeline: renderTimeline, organizations: renderOrganizations, news: renderNews };
-const listUpdates = { incidents: updateIncidents, timeline: updateTimeline, organizations: updateOrganizations, news: updateNews };
+const listRenderers = { incidents: renderIncidents, timeline: renderTimeline, organizations: renderOrganizations };
+const listUpdates = { incidents: updateIncidents, timeline: updateTimeline, organizations: updateOrganizations };
+
+function dashboardHash(topic) {
+  return topic === 'all' ? '#incidents' : '#incidents/' + topic;
+}
 
 function currentRoute() {
   const [view, id] = location.hash.slice(1).split('/');
@@ -405,7 +390,17 @@ function currentRoute() {
 }
 
 function renderRoute(focus = false) {
+  const previous = currentRoute();
+  if (previous.view === 'news') {
+    const topic = Object.hasOwn(dashboardTopics, previous.id) ? previous.id : 'all';
+    history.replaceState(null, '', dashboardHash(topic));
+  }
   const { view, id } = currentRoute();
+  if (view === 'incidents' && location.hash !== '#content') {
+    const topic = Object.hasOwn(dashboardTopics, id) ? id : 'all';
+    if (states.incidents.topic !== topic) states.incidents.limit = pageSize;
+    states.incidents.topic = topic;
+  }
   const nav = { incident: 'incidents', organization: 'organizations' }[view] ?? view;
   document.querySelectorAll('[data-nav]').forEach((link) => {
     if (link.dataset.nav === nav) link.setAttribute('aria-current', 'page');
@@ -420,7 +415,7 @@ function renderRoute(focus = false) {
   else workspace.innerHTML = '<h1 class="section-title" data-page-heading tabindex="-1">페이지를 찾을 수 없습니다.</h1><p><a class="source" href="#incidents">사건 현황으로 돌아가기</a></p>';
 
   const heading = $('[data-page-heading]', workspace);
-  document.title = view === 'incidents' ? 'Hacking News | 보안 사고와 IT 소식' : heading.textContent + ' | Hacking News';
+  document.title = view === 'incidents' ? 'Hacking News | 국내외 보안 관련 소식' : heading.textContent + ' | Hacking News';
   if (focus && location.hash !== '#content') {
     window.scrollTo(0, 0);
     (view === 'incidents' ? $('#content') : heading).focus({ preventScroll: true });
@@ -435,7 +430,7 @@ async function getJSON(path) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-3'),
+    getJSON('data/incidents.json?v=edition-4'),
     getJSON('data/news.json?v=edition-3').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);
@@ -480,6 +475,7 @@ async function start() {
     if (topic) {
       states.incidents.topic = topic.dataset.dashboardTopic;
       states.incidents.limit = pageSize;
+      history.replaceState(null, '', dashboardHash(states.incidents.topic));
       workspace.querySelectorAll('[data-dashboard-topic]').forEach((item) => {
         item.setAttribute('aria-pressed', String(item === topic));
       });

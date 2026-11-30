@@ -3598,6 +3598,7 @@
     {
       "id": "pipc-nov27",
       "published": "2026-11-27",
+      "country": "KR",
       "title": "개인정보위, 유출 긴급대응 및 점검지원 체계 가동",
       "source": "개인정보보호위원회",
       "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12674",
@@ -3610,6 +3611,7 @@
     {
       "id": "president-nov27",
       "published": "2026-11-27",
+      "country": "KR",
       "title": "국가안보실, 개인정보 유출에 따른 2차 금융 피해 방지 대책 점검",
       "source": "대한민국 청와대",
       "url": "https://www.president.go.kr/actually/r90MD0XL",
@@ -3624,6 +3626,7 @@
     {
       "id": "fsc-oct14",
       "published": "2026-10-14",
+      "country": "KR",
       "title": "금융위원회, 금융권 침해사고 조사 경과 및 대응 방안 공개",
       "source": "금융위원회",
       "url": "https://www.fsc.go.kr/no010101/87927",
