@@ -180,7 +180,7 @@
       "summary": "삼성증권이 고객의 소리(VOC) 서비스에서 일부 첨부파일이 유출된 사실을 공개하고 후속 공지를 냈습니다.",
       "occurred": "2026.11.21",
       "published": "2026-11-27",
-      "extent": "최초 공지 8,241명, 후속 공지 참조",
+      "extent": "12,168명 (11월 27일 발표 기준)",
       "exposed": [
         "이름·주소·연락처",
         "계좌번호·운전면허번호 등"
@@ -188,11 +188,11 @@
       "timeline": [
         {
           "date": "2026-11-23",
-          "text": "삼성증권이 최초 유출 안내를 게시."
+          "text": "삼성증권이 고객 8,241명의 첨부파일 유출을 최초 공개."
         },
         {
           "date": "2026-11-27",
-          "text": "삼성증권이 추가 안내를 게시."
+          "text": "2차 정밀 검증에서 3,927명이 추가 확인돼 전체 유출 고객은 12,168명으로 집계."
         }
       ],
       "sources": [
@@ -203,6 +203,10 @@
         {
           "name": "삼성증권 후속 공지",
           "url": "https://www.samsungpop.com/customer/guide.do?MenuSeqNo=24947&cmd=notice_view&menuNo=020306"
+        },
+        {
+          "name": "연합인포맥스 · 삼성증권 후속 발표 인용",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447005"
         }
       ]
     },
