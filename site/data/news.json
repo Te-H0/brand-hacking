@@ -1,13 +1,125 @@
 {
-  "updatedAt": "2026-12-01T07:23:59+09:00",
+  "updatedAt": "2026-12-01T07:35:50+09:00",
   "items": [
+    {
+      "id": "711200ca4ecea6aa7e50",
+      "title": "우체국 해킹에 고객 73만명 개인정보 유출",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQN3hHbzR3NzVESDZWTkhsd1ZzTE9tYXVOU0M1Z21RWm1JaWFab1dXLVo4VGU1Tno4Y0M1MTYzcVFleHdKUzVoc0pTa1VheFVWZ2ZmSmtKdVctMzZ1N0ZaWUhjb2FSeFNQSW5OUkZJN05oSHZFSXfSAWZBVV95cUxQMk95TDlRZWFUNWNUYXNSMlpnc0U0NmpfUk1OaUVDVENmeWJqbGNFOGszMDA3LWZBZWNibEpXUHNiX2dGNTlJN2w2MWFyX29QMkZyaVRnZWlQOTVmTEdEYzR2czBYSmc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T04:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "3109d319571ecbde371c",
+      "title": "크레버스, 고객상담 위탁업체 메타엠 해킹으로 개인정보 유출…교육업계까지 피해 확산",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uTWxzc05jZTZZbTlFa0xvTXBqN2FTanNsVjNlTFlGckdEcE03NTREMjBRcVBJUHBQaDBCVEd5Tk94UkhvQzk5M0JFQU93dXlkZGVscGxSRTZvbFF1TEFKU3M3bkNfTlpDMnlWRA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T01:19:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "e092383dbf1f71b27ff3",
+      "title": "인터넷우체국 해킹… 73만명 개인정보 유출",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUx1ZldLYjJURW5Wd281OUh0Snl2alphd1ByMjBqSGVtdG53ZEFfSmsxcnF6V3pyS1dMZHQyd3AxellsaEZuNjZpV3Nhd3BkdmUyUmN3ZnBqYk93TlFzMEJZQTh5amYzU2hzVE01aXdBeWpvbDVNdFhSWlJiSTg5aXZvNA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T00:45:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "1900a1e4cc1b8bfdd99c",
+      "title": "인터넷우체국 해킹, 개인정보 유출 73만여 명으로 확대…8일간 공격 왜 몰랐나",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVUUyWTFEemw2YTJvMGVNY0p5Y0FoMG9MUzhqcnFrOWRTZEpVQms4RG41NS1xdThHRGpqbVY0MUY4T0NVVkZRXzhFNmZJX2UwVXZxVVFiZTBGM3Q5bkNOSnFKUDVnSEZ6dHB3bQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T23:39:54+09:00",
+      "suspected": false,
+      "mentions": [
+        "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "47a7eceec281efcb8bde",
+      "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qeWZ1MUtNRkFMNlZOVFd5bGJNa3JVZzNtSzg4QTJOWWUyc2pGLVdHTGwyR0Jhci14VThJUUx2dTFNMzdpd2pFbGU2UFRnWkdkV1VhSkplVWVPQ28?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T22:08:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "751dcc94a79df7c90424",
       "title": "인터넷우체국 해킹 정보 유출 73만명…피해규모 늘어",
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KQVJvOUstZFhsakdwWnd6WmhKOGd4blhrZHNKMHFCWlFBejZ4LWl1dW55anZ0YXR2X3VhOUIwTklFdFdKbFlBcjZGbVFBT0dHdDU5REtfVWJtS1FVZktyMklkZUZER2M?oc=5",
       "topic": "incident",
-      "published": "2026-11-30T21:16:00+09:00",
+      "published": "2026-11-30T21:40:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "4163919c205059b5ef28",
+      "title": "우체국 해킹 피해 73만 명 넘어…이름·전화번호·주소 유출",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QMzRKa09Jek1RYWZPcTJCUmk2NnFtNFBObmlhRXc4RmlxeDFGYk81WjVMVVhxbUlPcUpNdmNRQ3ZMRzE4MnJpbE9GX1QwVktseHBONlg1emF1VTZOSEpwVXFTaEF6QlU?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T21:39:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
+      "id": "aab64809d66a39989444",
+      "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sLTQ2amdkWl9HVlpTbVlic2NXYkg1X1RWdmYzTl9JRzFtS0FkZHJPTXBJWkJmR0NqTTRBZlF0cThvREgtZ0dOU0hGS2dqSVpmZ0lDY0Zha096Slk?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T21:37:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "korea-post"
+      ],
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
+      "id": "e844c26aa4ed7a432f7e",
+      "title": "인터넷우체국 해킹 피해 73만여 명…“개인정보 유출”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MTDRCQmdIN0ZYNVNRd1kxRVNVaDRiU1NFVlZlTnRaN3BhbTlQZzQxaWZjVHpDLVNOc0dTelBiel95T0N0R1JtUlU3MFlLaXFvUDZMX1lfRktlYWxUT2dvWUgwSWpkUQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T21:31:00+09:00",
       "suspected": false,
       "mentions": [
         "korea-post"
@@ -25,6 +137,21 @@
       "published": "2026-11-30T20:43:02+09:00",
       "suspected": false,
       "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
+      "id": "376f457b47af456b7234",
+      "title": "인터넷우체국 해킹...73만 명 이름·주소·전화번호 유출",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10TjM5dFhnc282bTdieTE5bU9nNzFlaXlyV195bkVVbVJHTENKX0I5ZEdDc2tTMzctWHVuWUx4Q29RcEZWVnhTeDlPNlE0YUNQS0JwNUg0alJzb0ZTMWNadkRmNUpWVmtQd3hEVXozOA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T20:29:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "korea-post"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -48,9 +175,9 @@
       "id": "b2e746173fe58acb9ab4",
       "title": "우체국 해킹에 73만명 정보유출…주소-전번 등 피싱 피해 우려",
       "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PUXlUSnd4R1FrZ09nQ0RWZ1BtY0pJOHIzYVN0MjlqaEc1LVliazhjNXdJU0ZUYkpQZ3VQR3U0TThSc2hGekRoY0JJLXU2Q1VUNWkzUFdxN3RTUzdrTTl6bXB6ZHRwby05eFpBS0ZiUXlsd0lacFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PUXlUSnd4R1FrZ09nQ0RWZ1BtY0pJOHIzYVN0MjlqaEc1LVliazhjNXdJU0ZUYkpQZ3VQR3U0TThSc2hGekRoY0JJLXU2Q1VUNWkzUFdxN3RTUzdrTTl6bXB6ZHRwby05eFpBS0ZiUXlsd0lacFHSAWZBVV95cUxPbE40UC04NzRUdXZQXzl1dEo4SC1jUlYtdUJmclVoZldCSHVRN1gyNUxvcHBMZ0x6bURrMVBZaU9CQUVUNU9CSTlWLWJrVVNXbkpjNjlOcE13MmdEV0Z6RW5ydlV0b1E?oc=5",
       "topic": "incident",
-      "published": "2026-11-30T20:17:00+09:00",
+      "published": "2026-11-30T20:17:57+09:00",
       "suspected": false,
       "mentions": [],
       "tags": [
@@ -116,19 +243,6 @@
       ]
     },
     {
-      "id": "4163919c205059b5ef28",
-      "title": "우체국 해킹 피해 73만 명 넘어…이름·전화번호·주소 유출",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QMzRKa09Jek1RYWZPcTJCUmk2NnFtNFBObmlhRXc4RmlxeDFGYk81WjVMVVhxbUlPcUpNdmNRQ3ZMRzE4MnJpbE9GX1QwVktseHBONlg1emF1VTZOSEpwVXFTaEF6QlU?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T19:42:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
       "id": "f0c176e9c45a94fe148f",
       "title": "[속보]우체국 개인정보 유출 73만건…이름·주소·전화번호 등",
       "source": "JTBC",
@@ -142,12 +256,12 @@
       ]
     },
     {
-      "id": "3ffeb285987623b2641e",
+      "id": "e6cbc7099bdf1e707a47",
       "title": "[속보] 우체국 개인정보 유출 총 73만건…이름·주소·전화번호 등",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQQ2MtVTdrczdaYlcyQzYxeHo4QnpKNk9pRnE1TWg3VXBQMmJ3a1hUanJYZG1sS2Jfb2dpeHh4c1V4SFVwQ0lmU3pXeUExVlpvS3F3WDVTTG5SRDQ?oc=5",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85WmhCQWlGNVJTSUxGalg5R1hQdjJCTzlucjkxVGQtN0VBWlBXVl9EajhMLWZUSnZlNlBrSWF5MXNicEhDOUxkSHpKQlVjd0plZldkR2V3?oc=5",
       "topic": "incident",
-      "published": "2026-11-30T19:23:21+09:00",
+      "published": "2026-11-30T19:26:18+09:00",
       "suspected": false,
       "mentions": [],
       "tags": [
@@ -261,6 +375,19 @@
       ]
     },
     {
+      "id": "69c0311a39678ca771f4",
+      "title": "거래소 이어 금투협도 뚫렸다…자본시장 해킹 피해 확산",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnlsVTBkVFE5SVZWVUxMOUhEbVF6T051cG8xNGJobnlPVlF4bVpsVFBKeVR1MzN0ZDh6THFZOHhvSExsUUszaEx2UVU2dHBTeEE0VDFNb24wdWtqZjJZSURXaUlXZ25tbXNEY1ZfTjF3dkN0NmEtR2lIMm1BcDlKcw?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T17:31:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
       "id": "85081d588391dd3d2614",
       "title": "거래소·금투협에 에프앤가이드도…증권 유관기관·기업 잇단 해킹(종합2보)",
       "source": "매일경제 마켓",
@@ -271,6 +398,19 @@
       "mentions": [],
       "tags": [
         "침해 사고"
+      ]
+    },
+    {
+      "id": "8d13b7ed0ade31b844c3",
+      "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
+      "source": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44eXdqX2dyeUpnYjZVNE5lUzdzUU84ODFNMVR3VkZJZ2ItV2VHbUNxY1M0YzJsR1VJcVJFeFNDUXNOUVZTY3ZwWnZ0dkdmT3RjTFlN0gFYQVVfeXFMTzJJTGo0UW5CMGFYWTlSUDEtYjVrdnJBNGxOTm1BZmV2eXI4U01LY1UtWDdDbEYzRVQyUldIYk82VHYzaDdsTzBJZjZHTnFrYUJoMVduVXNJTg?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T16:56:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -290,7 +430,7 @@
       "id": "a6b3ddb23d629b1b6574",
       "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRXBKTndvd3ZkZ1VNa3V6dkd1X0tPYUtRZGFBLTFuTnpGaUdRSEZTbnJxclRlbzFxWHM5YXlWUG12NXEyQUtSMG9YTC0yRy03dkhPaG1GUGpwR1dNM3ZBSEc4Qk42Nm11QVBjb1ktR1LSAXRBVV95cUxNVGNPSFRKeUdHMVVOMUZDQXdNcU5rTmg0WFhiRUpXZzNoTGpVclpuQmxCS0UtZkVGd2pPak5zcnJpaVQ3bS00YTVNdFc4b1A5WUlZLVVQYU13dGdmMjdOdGtwRVhqdlR6M3h3Nmw1QkNOekMwXw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UY09IVEp5R0cxVU4xRkNBd01xTmtOaDRYWGJFSldnM2hMalVyWm5CbEJLRS1mRUZ3ak9qTnNycmlpVDdtLTRhNU10VzhvUDlZSVktVVBhTXd0Z2YyN050a3BFWGp2VHozeHc2bDVCQ056QzBf0gF0QVVfeXFMTVRjT0hUSnlHRzFVTjFGQ0F3TXFOa05oNFhYYkVKV2czaExqVXJabkJsQktFLWZFRndqT2pOc3JyaWlUN20tNGE1TXRXOG9QOVlJWS1VUGFNd3RnZjI3TnRrcEVYanZUejN4dzZsNUJDTnpDMF8?oc=5",
       "topic": "incident",
       "published": "2026-11-30T16:44:41+09:00",
       "suspected": false,
@@ -373,6 +513,7 @@
       "title": "거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출",
       "source": "news.sbs.co.kr",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DVnA1Z3oyaUJoY1JMeGJTRy13UzRueGVTNWpVN0lZZ2YxdVpoVGU2TTlGZXBmczA3cE43bnBfQUI2dU8zWXB1V2N2NXpLZXlrVmU4MlJqOUpPSHNDNjNFc1ZiQUlBdw?oc=5",
+      "topic": "incident",
       "published": "2026-11-30T15:51:00+09:00",
       "suspected": false,
       "mentions": [],
@@ -417,6 +558,19 @@
       "mentions": [],
       "tags": [
         "개인정보 유출"
+      ]
+    },
+    {
+      "id": "8cc111255ba5616b6b9f",
+      "title": "금융투자협회에도 해킹 시도 확인…피해 여부 점검",
+      "source": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fOXNudHR2clh5RUdXR19GSlBQS0FNOWhKMGQ0Skw5dEJXTFdTeWtTWDI3WExFbVpsZFlEMEdSeldTTV9wQWdhOHJ0Sm96dTdYN05F0gFYQVVfeXFMTjFxTzNmQUR1UHlwNnFFTGxUQmpzQUpqODR5cjczX05lelRlNUl0bnZDSjdZQTV4NXJKZXNsb1hlaFhwVjVQMjlhT0U3UUEzZ2M3SkJsS21pNw?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T15:02:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -514,6 +668,21 @@
       ],
       "tags": [
         "침해 사고"
+      ]
+    },
+    {
+      "id": "0b6264c918d725487dd4",
+      "title": "한국거래소도 해킹 피해…개인정보 유출",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05X2VIa0FoOWI5cVM2Z0FXd01xcWFQblNTa0N3VUJhMl9sbXRtMktDTE1RTmM2NXNvTmo1SU1JQ2V5RUswZmozbFBUOA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T11:55:12+09:00",
+      "suspected": false,
+      "mentions": [
+        "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -629,6 +798,19 @@
       ]
     },
     {
+      "id": "090cb28113b6b11c7bad",
+      "title": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 전체 | 카드/한컷 | 멀티미디어",
+      "source": "대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ENkpsLVlFcXFVaXJZOGtHbDdFcWo1TzVsYUx2MTIycE5UQzFueHVNckxES1pzNkhfZjg1U3hscW9uQmQ1eWo5ajM4NnpnUU83RzlLYk5RcmNKcWNLOGJNYkQwZWZOMHFXRmRuRE5n?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T10:13:08+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "807a3a0d3a1860ea587d",
       "title": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 카드/한컷 | 멀티미디어",
       "source": "대한민국 정책브리핑",
@@ -645,7 +827,7 @@
       "id": "2a3893161629eb71ea7e",
       "title": "한국거래소 상장공시시스템서 138명 개인정보 유출",
       "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15Wml5WWRMaG9aNkpueVRpbjZ3SV82WVB5VkdZTXVpUmw2a004WllWUDVnVzRvRnhXckhESW9HTUpNb1VRMlkyYnU1ZnFDNHNQU1ZEeDVpc2VsUnBWbGs3bFktMkd0S1BIQ1R3X3ZwZmdlazd00gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02ZzAyakJhcHVQR2RDZG1FQ1cyT2FOWmtnV3R4QXlOQm15andnOXhEeGhRa2gxeDNabHJCc1hYdWdEdTJsdlM2aHpHMXVILWV5dy1DbmJwby1GWS1qcnBlbFgybDNfbDk3NFRKQ3VRVnRMUzJR0gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
       "topic": "incident",
       "published": "2026-11-30T09:50:02+09:00",
       "suspected": false,
@@ -717,6 +899,19 @@
       ]
     },
     {
+      "id": "8fc1c3edbab231749cc6",
+      "title": "우정사업본부, 해킹 공격에 최소 11만명 개인정보 유출",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oc1V6MEdtTS03ai1VQ2ZzM2lqa0wyb1hLdXFwYVJHQlg4Uy1yZEtrTGxzQnJwNzN4RHR5djJtQXRBU3FacmlucXZYNW8zUE13QXJ1OE9aSFRjTWpHdUFnVUhDaTZtNE5KalBVeWJZMkI?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T08:54:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "6a30ab27ad9fec02c334",
       "title": "미 공군 ‘클라우드 원’도 해킹 피해…전술·군수 데이터 유출됐나",
       "source": "한겨레",
@@ -740,6 +935,19 @@
       "mentions": [],
       "tags": [
         "침해 사고"
+      ]
+    },
+    {
+      "id": "a7d58be15c13ffed4fab",
+      "title": "유럽 슈퍼마켓 냉장고 해킹 잇따르는데... 댄포스 냉장 제어기에 치명적 결함, 보안 패치는 아직",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHVOTlVqZEswaW9Da0JlYTR1WTMyYkJDWmxraE5RU0RBSTBaaUpoMGNfcE8zN1o4RWlIczlQX0oxV2dYTi1xMHFlaXJMN3hlU2hsSDhwVGNnUXhKWmFwM29qamVWNXRZU0tB?oc=5",
+      "topic": "tech",
+      "published": "2026-11-29T16:47:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "보안 업데이트"
       ]
     },
     {
@@ -827,6 +1035,7 @@
       "title": "순창군립도서관 해킹으로 개인정보 유출…관리시스템 일시 중단",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VNIBYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VA?oc=5",
+      "topic": "incident",
       "published": "2026-11-29T07:26:01+09:00",
       "suspected": false,
       "mentions": [],
@@ -853,6 +1062,7 @@
       "title": "인터넷우체국 등기우편 고객정보 유출…하루치만 11만3천명 확인",
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3eEo0bUtmVk5HaVNtQUcxZkV0aXZnZXA1Y1RQbllKdWRiWXVBTW5TNm9Lby0yeU9BNXExRUNwa2tNY3dBa1EwSkVEV0t6Q0ZiOFRtNEFDQzZ1WUtGeVNQUW0yamt6bHdEcWNHVXFHU0tzQQ?oc=5",
+      "topic": "incident",
       "published": "2026-11-28T21:56:00+09:00",
       "suspected": false,
       "mentions": [
@@ -921,203 +1131,6 @@
       ]
     },
     {
-      "id": "59c1a1a4fd69274a2d5c",
-      "title": "“등기우편 수취인 정보 털렸다”…우체국 해킹 2차 피해 예방하려면",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2S2pMS0dyUjFUYlJhbEJndXFCT3RkeUpwYllhSkJHRG8zZGJqTlJpZzdlbGtVU2dKUnllOWVoQW5DTlIyTHloRlpLeWI1YWxYUmp6Rk1UQ29BX1QyWEgya200eEZPdEhTVzdSTk9NTDhEMDhGVFHSAWZBVV95cUxOYjJsT1l6d1hzR21YLW5jWmVoeUZGcFdYY1R1MWMxcmlieDVXMUVHU2kzQ2hpMVkyR3FnaXF1QWpRWnVyaGFmTGNhakZSYmEzV1Y5WE11TmVPWU1BeEEtc3lHNy1NN0E?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T13:02:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "ff6d78caaab885a0f4cb",
-      "title": "인터넷우체국 해킹 공격…약 11만명 개인정보 유출",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3TW44dmtXbXpkYklPcHJDRkxKdlNXOU85SG92Z1psdzlRQWN3YkN0SnVqcDFtU2tiZnV2RnQ4S24xNjY2VWctZTNaMjhwNEREOVB5Mg?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T12:11:21+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "6687a297c2a92c18093b",
-      "title": "삼성증권 해킹 피해 고객 1만2168명…처음 발표보다 47.7% 많아",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LeldoZ3l1dWN6OWRPSXFHSmtuYUVZNVFNWFJzdlVPcnVqbE9wZ2lTOUpOTHdQTVhxS1FSQlIwb0llS3VvMlVua0VzS0Yzb0J4cFdVcTkwdHlHUWtJZzBNOWJn?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T11:09:50+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities"
-      ],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "4ea856315e189c3a2fae",
-      "title": "인터넷우체국 해킹 피해…고객 11만 명 정보 유출",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QNWYxRWRSQUhMaTZ6cExCTTRmN3hodjF6a0tjZ0ZmZXJ1cWxJWVllZmdKTHhWZFFuYVBjTFV3a1I2UjROcV9BSVR0RlN0dm44R0xSa0FaazRwNzA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T10:55:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "d609062672a1ffe3d6df",
-      "title": "삼성증권 개인정보 유출, 8241명→1만2168명 확대",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92ZzRBdkg0aXNYTl9ZTW1WTHR4d0hVemZZSUgzWXRhWGk1Y0YxNy0yMjNodGRpMGRJOWdXREw4RjhINWJnWFpIN0FMRnZyV2dVREpxcVhnVW1OQXJEUW1uQXdDUUhHWXRhX1Nv?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T10:44:13+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "c74f6b55241ed015fc8c",
-      "title": "\"미 공군 핵심 클라우드 시스템 해킹 당해\"",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PaXRmWWNJV3pSVGZnb0QtelMtVVVBME1qV0RkLXhjSEhITGxyQVp1X3JtSWo5bi1JVHpXSTU5QS1YWWdUM0N3UVhWMEJ4bUtEaExUUjhlMDJqUFpjWEhsdnc0ZnVSTm8?oc=5",
-      "published": "2026-11-28T10:09:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "1544f476aa990159ba37",
-      "title": "인터넷우체국 해킹으로 개인정보 유출‥하루치만 11만3천여명",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVl9Zd2U4eG54Q1FKM0dTWHhJcnYwQ1p2WU9EeUlQcWg0SEZwRVRDMTNvWGpNeVRoajNQMDluUFZlaVlQQ0pFdVFBbnBhalVnM1R5QzJDcjg1V2NLcUtKQUQ4QjQwNng2dlE4RUJtUGQzMnNm0gF0QVVfeXFMTlhDbVpjS2xrdEF3NGxNTHhxNjk1V3lmc1BGTnhYbEI1cUx1YWY3Y3VQdUVxWm50LW5DVjVDeWJKZDMzSnl5cjUxUDBkSGJ6M0xRa3FhNWllZkFvU0E3WlpwaTBHZUU1QWlFQUlfOUJKQUE3Zzc?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T09:56:39+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "97fbeb8f9f962c505f0d",
-      "title": "인터넷우체국 해킹에 11만4000명 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rRlYwWkxTdHh6ZE5ZOEpjY1dYblhtTzNwTTRPSXNsM3RMY09KU0RSVjVKN09YbG84VFRtdGh1Sk5TQzdHbVFTNDFpclVBVG1PSTdNS2tJbGZPU1gtU1Q3UE1jZFp2cnNQZHBR?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T09:14:02+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "1db389e383180d15ad4b",
-      "title": "인터넷우체국 해킹에 개인정보 유출…하루치만 11만명",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PQ2VIYWZ0LXJhUkt0LXV4TzFBWWQwZHNFSTAtMVVhQy04elBqMDlhNFpNaUplTS0xNEtnWUsxZDhzOERyVEUzU0ROZFpZbUQtMHZHUXphamxPbFlZUGVLTNIBYEFVX3lxTE9PQ2VIYWZ0LXJhUkt0LXV4TzFBWWQwZHNFSTAtMVVhQy04elBqMDlhNFpNaUplTS0xNEtnWUsxZDhzOERyVEUzU0ROZFpZbUQtMHZHUXphamxPbFlZUGVLTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T08:47:59+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "a0e63c3a2b52ce78098d",
-      "title": "우체국도 ‘등기우편 수취인 11만여명’ 개인정보 유출···배달장소 변경서비스 통해 해커들 접근",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KdGdOS2hfQnAwd0pJZUEwVk9hQlM1Y3VUQXdNM19ZYlpJRXhFcFA3N2p5TmVXakZCeHYzaGNNS1NDRVM4Uml6ZndWaWFnaFF0OVZjOFoxRDVhd9IBX0FVX3lxTFBrTWxxTW5zTlZZR3BncjhHUXRhd2g0TTBZNjQwaVZDV2pKWDhnZXQ1RDAzZUE1UlhUYzhoQ0hJNE8xSi1Sak5fM2g4d0NXZFl1aDl2NW9VTllPX2c2TEpr?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T08:40:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "af6956b1d045c9c6b7e3",
-      "title": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나?",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iSVg4aWlsYnB1ZVhkbXZOUGdUNi1GMXFEZHV2Q2F3NVlwZ0JZUjVKU0Qwa3RGSXhEU0hZY3Q4bjNualBjdFZQTTFGUzhMS1NJRDRCRW9vSFQ5aDg?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T06:53:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "coupang"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "48eec2fbd2f69c6d08b9",
-      "title": "'방공레이더 지휘통제' 미 공군 핵심 시스템까지 해킹에 뚫렸다",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jemw2aW04N1dfZHZaTlFTUFJhZURYanRSNHFxZVpRSWdoUEhJWHdGN2xRamNnNDVLT05PM2RQTDJlY1VmLXdqcnVpOWxDOFNrdEswcTltTE0xU1RvWi1fZng3REc0RWtpeVFWM3NXZ2NuaUdu0gF0QVVfeXFMTXJHaXJRd1RRYUIzTkdLU2xDTEstV05CYkR6M0l4a1Y5U1JZcG1rczVodTVBUnZheFV1emg3VVItUkNqakxXYVZaQlBmOXVfeXNPdXJiek5SOWJvMGhuX0tTSTBTNFQ2eGRodk0yM2I3ZXltTE0?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T06:10:07+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "05cb28d479483c453943",
-      "title": "Have leading AI firms secretly broken internet encryption?",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUE5lX3AxcEVqYXdGc1dvQ3l3QWlxRkJRMDU4U1VSdVhURmxETWUxMllQaHVWSkxFNGpxUEdQUjRTUWNVZ1hmMEdUOEhrY3E0UTByYXNLMVZ0NTFxby1LcURQTVZzX0lOcUV6OFVWTlJmT0ZtSFBWQ3gtM3FReml5amw0WkxYRVlEWFBCNEVhbFRTWlZkUnZ3Q1FtT3hIUQ?oc=5",
-      "topic": "tech",
-      "published": "2026-11-28T05:32:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "tags": [
-        "암호 기술"
-      ]
-    },
-    {
-      "id": "7212c818180ec89fe5d4",
-      "title": "미 공군 클라우드까지 해킹…“피해 규모 파악 중”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TWFlwUjJXTy0tcEdPTjNyTVlhT3ZGaUV1U2ZDYmd4a3RVblVLa1lIYUxCSFVNVE13dnFIVW9tWEx6ekNDV1pWLVZFSUZIZnBwQWZoWGRRcDNVMWs?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T01:01:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
       "id": "b96780877563864b0c9d",
       "title": "AWS “중국 연계 해커, AI로 제로데이 찾아 서버 장악”",
       "source": "바이라인네트워크",
@@ -1131,12 +1144,25 @@
       ]
     },
     {
-      "id": "a7d58be15c13ffed4fab",
-      "title": "유럽 슈퍼마켓 냉장고 해킹 잇따르는데... 댄포스 냉장 제어기에 치명적 결함, 보안 패치는 아직",
+      "id": "047b70bdb0c4b85bc478",
+      "title": "중국 연계 해커 AI 에이전트, 제로데이 찾아 대학 서버 장악",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHVOTlVqZEswaW9Da0JlYTR1WTMyYkJDWmxraE5RU0RBSTBaaUpoMGNfcE8zN1o4RWlIczlQX0oxV2dYTi1xMHFlaXJMN3hlU2hsSDhwVGNnUXhKWmFwM29qamVWNXRZU0tB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16eW1Jdk90ZzZjbEFnMDQ0U183WHMxbzdvXzJrQTNJdlBCaTltRTQxaG9RcFlJZXlZanVIV2RoOFZCQzZPTGk2RXQ3Ql9QWmlvZ29BX0xoZUNaVjJ0VXVzeUtfanlGWXZjY0dF?oc=5",
       "topic": "tech",
-      "published": "2026-11-26T13:00:00+09:00",
+      "published": "2026-11-23T18:05:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "취약점"
+      ]
+    },
+    {
+      "id": "fcc0b02bcc79ae552146",
+      "title": "오라클, 신규 보안 패치 655건 배포…“웹로직·DB 등 로그인 없이 서버 장악 위험”",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfOGRfbHFjVmV1WHN5MGgyZUUxZV91YjA4M0dRbDJoWlo0VDJkT1JVYTVmZ1F5MTFXX0lmUEVZcWl0SjFYTldyWlI2ZEtaa2hPV2hjaktaSWhCY05HUVBWelN3?oc=5",
+      "topic": "tech",
+      "published": "2026-11-18T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "tags": [
@@ -1144,168 +1170,55 @@
       ]
     },
     {
-      "id": "adee363fb066339f2f06",
-      "title": "Microsoft’s historic cloud outage exposed an engineering “fog of war”",
-      "source": "Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3N2cjRYc2MyZTh4cGdIbjB4a2dac0h2VG5TN21RdllmQjdhNHg2UWNsRVNpaGUyUmFibjkwT1JEOWx2WE5QTmtXYUk2SXR3Y2VsQ3NBRFYzOUlIOXp3cHZYV0pabktqQlBnaUttQlFZcVlMMU90SGphZjJuREVsSnBLZEJBd0tuY0VFY0lKRU1feUVpMm5pa2FrcnRrMTZrYjlpbjA1aldzRDg?oc=5",
+      "id": "afb9d9486cb005300a77",
+      "title": "AI로 사이버 공격 빨라진다… F5 “단일 모델 의존도 낮추고 보안 패치 자동화해야”",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORHJBVEoxSEVRM2dfTFdfaXN1YVBuNUkyZGR0bldNTnA1TlRRN1lBVzF1OVNwRmxJR1hWUzE1WHgzSjVrTWo2Z0Y2bkw4bnhCTm5EN0ctMkRFdWdVeDdoNklaQ05KSFREaTdkWTFqQUFCUy1hZFZsSnU2NkoyaUt1M0NR0gGWAUFVX3lxTE9TX3gxcDJ1cnhtT2oxM2tIMS1GTXNwcUYzSjJDcTJ2RlhzRnpJQ3ZRcEtWYlltN0k3NDhwQkxOZlVDVlpGYmRoNVZERUVNZHdFUDREUlFsdmowUDF1bmh1U01pekRHem9hNWdhMDQ3WGZ4bzdMVFNvaVA0MmhFZ1UtX2l2RVI5Um5jZU0zcUhLam04MDNjdw?oc=5",
       "topic": "tech",
-      "published": "2026-11-25T07:36:28+09:00",
+      "published": "2026-11-18T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "tags": [
-        "서비스 장애"
+        "보안 업데이트"
       ]
     },
     {
-      "id": "11e5fd4c32be8137470c",
-      "title": "Security advisory permissions are now generally available",
-      "source": "GitHub Changelog",
-      "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
+      "id": "82545b6432ce80a616fe",
+      "title": "보안 업데이트 보고 공격 코드 짜는 AI…구글 \"자율 공격 시대 왔다\"",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdURDc2YwQXdIMGJ4cDFWMnFMcWV0OTVyTmd1Mi1VUE5GeVNlS0Raa0JxVjVkU2lUR28tal9MdDZBVV91TXBzMHBMWUJVdGtBTXI0NmhHM3MyMGVjYnAwa9IBeEFVX3lxTE9NWmp0MHJ5Y3FiVVlxdDNMZlVnMVRuV0hEQ2FiUnRyRVpUcFFTQ3FtcEVib1BCeFpjZlRTSHF2TGxYS0FYOEZTNDhiQmJFTmgxbXJyeG1sT0szNXZReVFUVFNlNVJCSndDU1lDSVV0VUZOTlNXbFNFRQ?oc=5",
       "topic": "tech",
-      "published": "2026-11-21T06:49:29+09:00",
+      "published": "2026-11-18T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "개발 생태계",
       "tags": [
-        "취약점",
-        "개발 생태계"
+        "보안 업데이트"
       ]
     },
     {
-      "id": "db03878aadae7bfab389",
-      "title": "2026-022: Critical vulnerabilities in Nginx",
-      "source": "CERT-EU",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+      "id": "f9afd7c0ffc696d4b18e",
+      "title": "구글, 보안 패치 분석·공격코드 생성 자동화한 AI 해킹 도구 발견",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqemktTnlzck5URDJiSjhtcEx1aDd2TE82RGFuTi1hUHExekZUbGdkeEN1QWlGdGZQM2JnSzZ2bWt3SkJqbF84eDZUMnVGRFJ1RE53a1AzcFdQRUZ4b3Zyd1I2aDlPbGxDU0E?oc=5",
       "topic": "tech",
-      "published": "2026-11-19T02:30:42+09:00",
+      "published": "2026-11-17T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "EU",
       "tags": [
-        "취약점",
-        "보안 권고"
+        "보안 업데이트"
       ]
     },
     {
-      "id": "7346e3ed8e3dd5d991ad",
-      "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
-      "source": "CERT-EU",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+      "id": "9b286b8d9e91bf97710b",
+      "title": "구글 “멀티 에이전트·보안 패치 역추적 공격 확인”",
+      "source": "데이터넷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ejlzVmttejBmSk9QUlllZ09aSHlrNVNrclRMVFNmSGQ2Ul9ZSGFFY0NIUFg2NlBaNEZ4czZpMndnMlF0Z2syWWZZTmprNEg2aHcwOWtUTHBtaUtzdE45ejhrOWY0eGk3VUtxQg?oc=5",
       "topic": "tech",
-      "published": "2026-11-18T18:11:05+09:00",
+      "published": "2026-11-17T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "EU",
       "tags": [
-        "취약점",
-        "보안 권고"
-      ]
-    },
-    {
-      "id": "f23a6bd9a3ab9800c943",
-      "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
-      "source": "CERT-EU",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
-      "topic": "tech",
-      "published": "2026-11-13T02:20:53+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "EU",
-      "tags": [
-        "취약점",
-        "보안 권고"
-      ]
-    },
-    {
-      "id": "4b78d6dfbdcc07033def",
-      "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
-      "source": "NIST",
-      "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
-      "topic": "tech",
-      "published": "2026-10-27T21:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "표준·연구",
-      "country": "US",
-      "tags": [
-        "암호 기술",
-        "표준·연구"
-      ]
-    },
-    {
-      "id": "3ecd3e0069f18c155419",
-      "title": "2026-018: Critical Vulnerabilities in PHP",
-      "source": "CERT-EU",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-018/",
-      "topic": "tech",
-      "published": "2026-10-23T23:36:26+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "EU",
-      "tags": [
-        "취약점",
-        "보안 권고"
-      ]
-    },
-    {
-      "id": "e96824c94de28a6de8e6",
-      "title": "2026-019: Critical Vulnerability in GitLab Community and Enterprise Editions",
-      "source": "CERT-EU",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-019/",
-      "topic": "tech",
-      "published": "2026-10-22T18:14:22+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "EU",
-      "tags": [
-        "취약점",
-        "보안 권고"
-      ]
-    },
-    {
-      "id": "92c5d839209fcbdb34c4",
-      "title": "2026-017: Critical Vulnerability in Cisco Secure Email Gateway",
-      "source": "CERT-EU",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-017/",
-      "topic": "tech",
-      "published": "2026-10-15T18:38:20+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "EU",
-      "tags": [
-        "취약점",
-        "보안 권고"
-      ]
-    },
-    {
-      "id": "8fdfb8c00837b1468676",
-      "title": "2026-016: Critical Vulnerability in GitLab CE and EE",
-      "source": "CERT-EU",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-016/",
-      "topic": "tech",
-      "published": "2026-10-12T21:57:02+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "EU",
-      "tags": [
-        "취약점",
-        "보안 권고"
+        "보안 업데이트"
       ]
     }
   ]

@@ -77,6 +77,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .timeline time{font:700 13px/1.8 var(--mono);color:var(--link)}
 .source{color:var(--link);font-weight:750;overflow-wrap:anywhere}
 .news-link .incident-meta{gap:9px}
+.news-references{display:flex;flex-wrap:wrap;gap:3px 12px;margin-top:8px}
+.news-references a{position:relative;z-index:1;color:var(--link);font-size:13px;text-decoration:underline;text-underline-offset:2px}
 .empty,.loading{padding:22px;margin:0;color:var(--muted)}
 .footer{border-top:1px solid var(--line);color:var(--muted)}
 .footer-inner{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;padding-block:18px;font-size:13px}

@@ -3638,13 +3638,17 @@
     },
     {
       "id": "chrome-158-2026-11",
-      "published": "2026-11-23",
+      "published": "2026-11-25",
       "topic": "tech",
       "label": "브라우저",
-      "title": "Chrome 158 데스크톱 안정 버전 업데이트",
-      "summary": "Google이 Windows, macOS, Linux용 Chrome 안정 버전 업데이트를 공개했습니다.",
-      "source": "Chrome Releases",
-      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
+      "title": "구글, 데스크톱 크롬 158 보안 업데이트 배포",
+      "summary": "구글이 데스크톱 크롬의 취약점을 수정한 안정 버전을 배포했습니다. 업데이트 후 브라우저를 다시 시작해 실행 중인 버전을 확인할 수 있습니다.",
+      "source": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209728",
+      "references": [
+        { "name": "Chrome Releases 영문 원문", "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html" }
+      ],
+      "coveredTerms": ["Chrome", "크롬"],
       "mentions": [],
       "country": "US",
       "tags": [
@@ -3654,29 +3658,39 @@
     },
     {
       "id": "java-update-2026-11",
-      "published": "2026-11-17",
+      "published": "2026-11-18",
       "topic": "tech",
       "label": "보안 업데이트",
-      "title": "Oracle Java 11월 보안 업데이트 공개",
-      "summary": "Oracle이 Java SE의 여러 보안 문제를 수정한 11월 업데이트를 공개했습니다.",
-      "source": "Oracle",
-      "url": "https://www.oracle.com/security-alerts/cspunov2026.html",
+      "title": "자바 보안 결함에 정부 긴급 점검·업데이트 권고",
+      "summary": "과기정통부와 KISA가 자바 실행환경의 취약점과 관련해 그룹웨어, ERP 등에서 사용 중인 버전을 점검하고 보안 업데이트를 적용하도록 권고했습니다.",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261118_0003872494",
+      "coveredTerms": ["Java", "자바", "Java4Shell", "자바포셸", "OpenJDK"],
+      "references": [
+        { "name": "KISA 보안 공지", "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72313" },
+        { "name": "Oracle 영문 원문", "url": "https://www.oracle.com/security-alerts/cspunov2026.html" }
+      ],
       "mentions": [],
       "country": "US",
       "tags": [
         "Java",
+        "자바",
+        "OpenJDK",
         "보안 업데이트"
       ]
     },
     {
       "id": "nodejs-update-2026-11",
-      "published": "2026-11-11",
+      "published": "2026-11-12",
       "topic": "tech",
       "label": "오픈소스",
       "title": "Node.js 22·24·26 보안 업데이트 공개",
       "summary": "Node.js 프로젝트가 세 가지 릴리스 계열에 보안 수정 버전을 공개했습니다.",
-      "source": "Node.js",
-      "url": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
+      "source": "KISA 보호나라",
+      "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72302",
+      "references": [
+        { "name": "Node.js 영문 원문", "url": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases" }
+      ],
       "mentions": [],
       "country": "US",
       "tags": [
@@ -3693,6 +3707,7 @@
       "title": "NIST, RSA 등 기존 공개키 암호의 양자내성 전환 지침 공개",
       "summary": "미국 표준기술연구소가 기존 공개키 암호 기술에서 양자내성 표준으로 전환하기 위한 일정과 적용 방향을 정리했습니다.",
       "source": "NIST",
+      "language": "en",
       "url": "https://csrc.nist.gov/pubs/ir/8547/final",
       "mentions": [],
       "country": "US",
@@ -3703,13 +3718,17 @@
     },
     {
       "id": "cirg-rsa-claims-2026-11",
-      "published": "2026-11-29",
+      "published": "2026-11-30",
       "topic": "tech",
       "label": "암호 연구",
       "title": "RSA 해독설 확산…암호학자 검토그룹 출범",
-      "summary": "AI가 널리 쓰이는 공개키 암호를 해독했다는 주장이 제기됐습니다. 암호학자 검토그룹(CIRG)은 출범했으며, 11월 30일 확인 시점에 검토 성명은 게시 전입니다.",
-      "source": "Cryptography Incident Review Group",
-      "url": "https://cirg.org/",
+      "summary": "AI가 RSA-2048을 해독했다는 소문이 퍼졌습니다. 공개 연구 결과나 독립 검증이 확인되지 않았으며, 암호학자 검토그룹(CIRG)은 성명을 예고했습니다.",
+      "source": "데이터넷",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300683",
+      "coveredTerms": ["RSA-2048", "암호 해독설"],
+      "references": [
+        { "name": "CIRG 영문 원문", "url": "https://cirg.org/" }
+      ],
       "country": "001",
       "suspected": true,
       "mentions": [],
@@ -3717,6 +3736,46 @@
         "RSA",
         "암호 연구"
       ]
+    },
+    {
+      "id": "kisa-linux-update-2026-11",
+      "published": "2026-11-26",
+      "topic": "tech",
+      "title": "리눅스 제품 보안 업데이트 권고",
+      "summary": "KISA 보호나라가 리눅스 제품에 대한 보안 업데이트 권고를 공개했습니다.",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72330",
+      "mentions": [],
+      "country": "KR",
+      "tags": [
+        "Linux",
+        "리눅스",
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "php-update-2026-11",
+      "published": "2026-11-20",
+      "topic": "tech",
+      "title": "PHP 보안 취약점 공개…정부, 긴급 업데이트 권고",
+      "summary": "PHP 개발팀이 보안 수정 버전을 배포했습니다. KISA는 영향받는 버전을 사용하는 기관과 이용자에게 최신 버전 적용을 권고했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261119185551017",
+      "coveredTerms": ["PHP"],
+      "mentions": [],
+      "tags": ["PHP", "보안 업데이트"]
+    },
+    {
+      "id": "nginx-update-2026-11",
+      "published": "2026-11-19",
+      "topic": "tech",
+      "title": "웹서버 엔진엑스 취약점 공개…정부, 긴급 보안 조치 권고",
+      "summary": "웹서버 소프트웨어 엔진엑스에서 보안 취약점이 공개됐습니다. KISA는 사용 중인 버전을 확인하고 최신 버전으로 업데이트할 것을 권고했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261119000251017",
+      "coveredTerms": ["NGINX", "엔진엑스"],
+      "mentions": [],
+      "tags": ["NGINX", "엔진엑스", "보안 업데이트"]
     }
   ]
 }
