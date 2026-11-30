@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11231f">
+  <meta name="theme-color" content="#faf9f6">
   <meta name="description" content="국내외 보안 사고, 날짜별 후속 발표, 유출 항목과 IT 소식을 원문과 함께 확인하세요.">
   <title>Hacking News | 보안 사고와 IT 소식</title>
-  <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=edition-2">
+  <script type="module" src="app.js?v=edition-2"></script>
 </head>
 <body>
   <a class="skip" href="#content">본문으로 건너뛰기</a>
   <header class="masthead">
     <div class="shell top">
-      <a class="brand" href="#incidents" aria-label="Hacking News 홈"><span class="brand-mark" aria-hidden="true"></span><span>Hacking News</span></a>
+      <a class="brand" href="#incidents" aria-label="Hacking News 홈">Hacking News<span aria-hidden="true">.</span></a>
       <nav aria-label="주 메뉴">
         <a href="#incidents" data-nav="incidents">사건 현황</a>
         <a href="#timeline" data-nav="timeline">타임라인</a>
@@ -23,27 +23,11 @@
     </div>
   </header>
   <main id="content" tabindex="-1">
-    <div id="overview">
-      <section class="hero">
-        <div class="shell hero-inner">
-          <div class="hero-copy">
-            <h1>보안 사고와<br><em>IT 소식</em></h1>
-            <p>국내외 보안 사고와 기술 이슈를<br class="desktop-break"> 날짜별로 살펴보고 원문을 확인하세요.</p>
-          </div>
-          <div class="radar" aria-hidden="true">
-            <div class="radar-grid"></div><div class="radar-ring outer"></div><div class="radar-ring middle"></div><div class="radar-ring inner"></div>
-            <div class="radar-sweep"></div><i class="radar-point point-a"></i><i class="radar-point point-b"></i><i class="radar-point point-c"></i>
-            <span class="radar-coordinate north">N</span><span class="radar-coordinate east">E</span><span class="radar-coordinate south">S</span><span class="radar-coordinate west">W</span>
-          </div>
-        </div>
-      </section>
-      <section class="stats shell" aria-label="수록 현황" id="stats" hidden></section>
-    </div>
     <div class="shell workspace" id="workspace" aria-busy="true"><p class="loading">사건 기록을 불러오는 중입니다.</p></div>
     <noscript><p class="shell">사건 현황을 보려면 자바스크립트를 활성화하세요.</p></noscript>
   </main>
   <footer class="footer">
-    <div class="shell footer-inner"><a class="brand" href="#incidents"><span class="brand-mark" aria-hidden="true"></span>Hacking News</a></div>
+    <div class="shell footer-inner"><a class="brand" href="#incidents">Hacking News<span aria-hidden="true">.</span></a></div>
   </footer>
 </body>
 </html>

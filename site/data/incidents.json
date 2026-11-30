@@ -3601,7 +3601,11 @@
       "title": "개인정보위, 유출 긴급대응 및 점검지원 체계 가동",
       "source": "개인정보보호위원회",
       "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12674",
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 보호",
+        "기관 대응"
+      ]
     },
     {
       "id": "president-nov27",
@@ -3611,6 +3615,10 @@
       "url": "https://www.president.go.kr/actually/r90MD0XL",
       "mentions": [
         "kepco"
+      ],
+      "tags": [
+        "2차 피해",
+        "금융 보안"
       ]
     },
     {
@@ -3622,19 +3630,11 @@
       "mentions": [
         "shinhan",
         "kb"
+      ],
+      "tags": [
+        "금융권 침해",
+        "기관 대응"
       ]
-    },
-    {
-      "id": "cloudflare-workers-2026-11",
-      "published": "2026-11-28",
-      "topic": "tech",
-      "label": "클라우드 장애",
-      "title": "Cloudflare Workers 일부 요청 오류 복구",
-      "summary": "일부 지역에서 Workers가 원본 서버로 보내는 요청에 간헐적으로 오류가 발생했습니다. Cloudflare는 문제를 해결했다고 발표했습니다.",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb",
-      "mentions": [],
-      "country": "US"
     },
     {
       "id": "chrome-158-2026-11",
@@ -3646,7 +3646,11 @@
       "source": "Chrome Releases",
       "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
       "mentions": [],
-      "country": "US"
+      "country": "US",
+      "tags": [
+        "Chrome",
+        "브라우저 업데이트"
+      ]
     },
     {
       "id": "java-update-2026-11",
@@ -3658,7 +3662,11 @@
       "source": "Oracle",
       "url": "https://www.oracle.com/security-alerts/cspunov2026.html",
       "mentions": [],
-      "country": "US"
+      "country": "US",
+      "tags": [
+        "Java",
+        "보안 업데이트"
+      ]
     },
     {
       "id": "nodejs-update-2026-11",
@@ -3670,7 +3678,12 @@
       "source": "Node.js",
       "url": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
       "mentions": [],
-      "country": "US"
+      "country": "US",
+      "tags": [
+        "Node.js",
+        "오픈소스",
+        "보안 업데이트"
+      ]
     },
     {
       "id": "nist-pqc-roadmap-2026",
@@ -3682,7 +3695,11 @@
       "source": "NIST",
       "url": "https://csrc.nist.gov/pubs/ir/8547/final",
       "mentions": [],
-      "country": "US"
+      "country": "US",
+      "tags": [
+        "양자내성암호",
+        "암호 표준"
+      ]
     },
     {
       "id": "cirg-rsa-claims-2026-11",
@@ -3695,7 +3712,11 @@
       "url": "https://cirg.org/",
       "country": "001",
       "suspected": true,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "RSA",
+        "암호 연구"
+      ]
     }
   ]
 }

@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-11-30T21:55:21+09:00",
+  "updatedAt": "2026-12-01T07:23:59+09:00",
   "items": [
-    {
-      "id": "f283033b17a2ad3fb816",
-      "title": "R2 elevated 500 errors",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
-      "topic": "tech",
-      "published": "2026-11-30T21:30:21+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "서비스 장애"
-    },
     {
       "id": "751dcc94a79df7c90424",
       "title": "인터넷우체국 해킹 정보 유출 73만명…피해규모 늘어",
@@ -23,6 +11,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -33,7 +24,10 @@
       "topic": "incident",
       "published": "2026-11-30T20:43:02+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "dd0b049ee687e1f8d1b3",
@@ -45,6 +39,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -55,7 +52,10 @@
       "topic": "incident",
       "published": "2026-11-30T20:17:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "93a34f21312cba88d28c",
@@ -67,6 +67,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -79,6 +82,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -91,6 +97,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -101,7 +110,10 @@
       "topic": "incident",
       "published": "2026-11-30T19:47:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "4163919c205059b5ef28",
@@ -111,7 +123,10 @@
       "topic": "incident",
       "published": "2026-11-30T19:42:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "f0c176e9c45a94fe148f",
@@ -121,7 +136,10 @@
       "topic": "incident",
       "published": "2026-11-30T19:39:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "3ffeb285987623b2641e",
@@ -131,7 +149,10 @@
       "topic": "incident",
       "published": "2026-11-30T19:23:21+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "982a91e99bca6f666e9b",
@@ -141,7 +162,10 @@
       "topic": "incident",
       "published": "2026-11-30T18:45:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "852bc3b304745083f37e",
@@ -153,6 +177,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -163,7 +190,10 @@
       "topic": "incident",
       "published": "2026-11-30T18:35:15+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "46d06dc3bb3d2e24b3a6",
@@ -173,7 +203,10 @@
       "topic": "incident",
       "published": "2026-11-30T18:28:53+09:00",
       "suspected": true,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "821ddd7f053365dd2da9",
@@ -183,7 +216,10 @@
       "topic": "incident",
       "published": "2026-11-30T18:00:48+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "091ed8cb5e27be64d32c",
@@ -193,7 +229,10 @@
       "topic": "incident",
       "published": "2026-11-30T17:51:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "6984e055c229473affda",
@@ -203,7 +242,10 @@
       "topic": "incident",
       "published": "2026-11-30T17:47:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "9a67903bda91e482c799",
@@ -213,7 +255,10 @@
       "topic": "incident",
       "published": "2026-11-30T17:38:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "85081d588391dd3d2614",
@@ -223,17 +268,10 @@
       "topic": "incident",
       "published": "2026-11-30T17:25:21+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "51435faf5d719dc1745c",
-      "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종목]",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxR2ZRSjhycDVMVkxUUmlJbTRraVZ6TW5BSnRxNlh1RHdyUktYd3RYWjBNNmhZbXRCanNOMlBnZzBOdzlKdXRxVnd3RFF5bERsTHlKeGZlckt5ZVE?oc=5",
-      "topic": "tech",
-      "published": "2026-11-30T17:03:55+09:00",
-      "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "b2c7a8dd42e500b34fcc",
@@ -243,7 +281,10 @@
       "topic": "incident",
       "published": "2026-11-30T16:51:43+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "a6b3ddb23d629b1b6574",
@@ -253,7 +294,10 @@
       "topic": "incident",
       "published": "2026-11-30T16:44:41+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "b681271c03854aff8f3c",
@@ -265,6 +309,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -275,7 +322,10 @@
       "topic": "incident",
       "published": "2026-11-30T16:29:59+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "cb3b28f24c70c5fef1f8",
@@ -287,6 +337,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -297,7 +350,10 @@
       "topic": "incident",
       "published": "2026-11-30T16:01:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "e81cfe769160fc33f71a",
@@ -307,7 +363,10 @@
       "topic": "incident",
       "published": "2026-11-30T15:55:15+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "812d13847d7df8584ed4",
@@ -316,7 +375,10 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DVnA1Z3oyaUJoY1JMeGJTRy13UzRueGVTNWpVN0lZZ2YxdVpoVGU2TTlGZXBmczA3cE43bnBfQUI2dU8zWXB1V2N2NXpLZXlrVmU4MlJqOUpPSHNDNjNFc1ZiQUlBdw?oc=5",
       "published": "2026-11-30T15:51:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "4d89a8ad9465283c76df",
@@ -326,7 +388,10 @@
       "topic": "incident",
       "published": "2026-11-30T15:44:08+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "d10e6dd00f1dde1bced5",
@@ -337,6 +402,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -346,7 +414,10 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xTVJiQ21QcXFFSVktNFh1QXoyUGdFRnhkZXMyVVZiVEg5anB6eHU5X1UzODBPcC14V05pd1V6SEtpLUhmMFFOcHRaMmJURUl1aHRPRlRlOUJMWW1YQTAwbtIBeEFVX3lxTE1tNUZMV2ZOMklYSWRTM2ZWRk5YeW9KaGU1WXE3a2JLR3ZvOTFlTmZtNzV0V19BLXY1Z25RemxlYlR6emRBWDVscWVWWXR5NW1KckVhbUp0OTNBZ0JVYTVwQzBJekpPTHZKRE5vcWJCRTZmR2w2T29oeQ?oc=5",
       "published": "2026-11-30T15:15:29+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "d4787cdadf3952797e97",
@@ -356,17 +427,10 @@
       "topic": "incident",
       "published": "2026-11-30T14:56:37+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "e21930597d811d9eb932",
-      "title": "랜섬웨어 차단 솔루션 앱체크, 일본 'ASPIC AI·클라우드 어워드' 사회공헌상 수상",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRWEtYOUNoX21WQ0JMbnRfNGJkN3VkTlJVMEtacmVtamF1WVZFQ3ptY2QwQzRNOVJoMG5BU1IyOHpRcDdqLS1yV3FSOUNOMlR6M2xkWnF1ekZFektjS3FKY19lcVF5VEROS2I3cw?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T14:48:38+09:00",
-      "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "948d1bcfc8a0501fb5fd",
@@ -376,7 +440,10 @@
       "topic": "incident",
       "published": "2026-11-30T14:29:36+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "630e36c736321ee64d5e",
@@ -388,6 +455,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -398,7 +468,10 @@
       "topic": "incident",
       "published": "2026-11-30T13:46:41+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "e6c8d3d08a0f61811850",
@@ -408,7 +481,10 @@
       "topic": "incident",
       "published": "2026-11-30T12:31:14+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "e7a12cec075e8111f921",
@@ -420,6 +496,9 @@
       "suspected": false,
       "mentions": [
         "skylife"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -432,6 +511,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -444,6 +526,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -454,7 +539,10 @@
       "topic": "incident",
       "published": "2026-11-30T11:46:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "fef763bcd029efb2ab5d",
@@ -466,6 +554,9 @@
       "suspected": false,
       "mentions": [
         "skylife"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -476,7 +567,10 @@
       "topic": "incident",
       "published": "2026-11-30T11:32:45+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "fe0056a9df0c156b500b",
@@ -486,7 +580,10 @@
       "topic": "incident",
       "published": "2026-11-30T11:12:22+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "027bc45d453c67d490a5",
@@ -498,17 +595,10 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
-    },
-    {
-      "id": "49dd3443d8d16a84b68c",
-      "title": "키팩터·KMS테크놀로지, 12월2일 PKI·양자내성암호 전환 대비 웨비나 개최",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2MnJzbnNjZVFpU0R4T3BZTERmdmZQcHU1RVZEd3JLb0RpZjl5TGU0VVVOcHhjTkpqWEtZNU81a2lCVEs2aUtlVGNYWHRuWmd1aW1vdTctMEx0cGkyd19LNU5ncWc?oc=5",
-      "topic": "tech",
-      "published": "2026-11-30T10:58:19+09:00",
-      "suspected": false,
-      "mentions": []
     },
     {
       "id": "9ce8684e47faab9a85e8",
@@ -520,6 +610,9 @@
       "suspected": false,
       "mentions": [
         "skylife"
+      ],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -530,7 +623,10 @@
       "topic": "incident",
       "published": "2026-11-30T10:35:19+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "807a3a0d3a1860ea587d",
@@ -540,7 +636,10 @@
       "topic": "incident",
       "published": "2026-11-30T10:08:43+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "2a3893161629eb71ea7e",
@@ -552,6 +651,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -564,6 +666,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -576,17 +681,10 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
-    },
-    {
-      "id": "fb2c322b3cb3c6144e83",
-      "title": "EU 양자내성암호 의무화 추진에…아이씨티케이 '上' [종목+]",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94UUoyendFMU0wSjdLeWt0ZHpqUVBQenJWSDJ0RHRZLXZkT3o0RzE4azcxYk1KdGZPaHI1TFVab0pEaUpadE4zTV9hM1QxWXVJSm42RXlGaXdmQQ?oc=5",
-      "topic": "tech",
-      "published": "2026-11-30T09:37:14+09:00",
-      "suspected": false,
-      "mentions": []
     },
     {
       "id": "a17aa840bccce4740a0d",
@@ -598,6 +696,9 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -610,20 +711,10 @@
       "suspected": false,
       "mentions": [
         "krx"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
-    },
-    {
-      "id": "4d62fb7795d966b95ac7",
-      "title": "SolarWinds 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
-      "topic": "tech",
-      "published": "2026-11-30T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR"
     },
     {
       "id": "6a30ab27ad9fec02c334",
@@ -633,7 +724,10 @@
       "topic": "incident",
       "published": "2026-11-29T18:00:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "11216df7ae186c528de0",
@@ -643,7 +737,10 @@
       "topic": "incident",
       "published": "2026-11-29T16:47:26+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "7c2de43b7b6192c4c940",
@@ -655,6 +752,9 @@
       "suspected": false,
       "mentions": [
         "danawa"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -665,19 +765,10 @@
       "topic": "incident",
       "published": "2026-11-29T14:04:00+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "4bdafd005f169f681811",
-      "title": "Availability issues affecting Workers AI Deepgram models",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
-      "topic": "tech",
-      "published": "2026-11-29T11:54:01+09:00",
-      "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "서비스 장애"
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "45ed6c139586e9bc7554",
@@ -687,7 +778,10 @@
       "topic": "incident",
       "published": "2026-11-29T10:33:47+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "6f2593dbfca64bb70243",
@@ -697,7 +791,10 @@
       "topic": "incident",
       "published": "2026-11-29T10:24:21+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "2750d3e97005553974b1",
@@ -707,7 +804,10 @@
       "topic": "incident",
       "published": "2026-11-29T09:48:02+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "f75ffe8efb319f199a4f",
@@ -717,7 +817,10 @@
       "topic": "incident",
       "published": "2026-11-29T09:30:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "f72ed50df8a6073de458",
@@ -726,31 +829,10 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VNIBYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VA?oc=5",
       "published": "2026-11-29T07:26:01+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "501d54a0fea8819a4403",
-      "title": "Elevated error rates on subset of R2 requests",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
-      "topic": "tech",
-      "published": "2026-11-29T07:23:57+09:00",
-      "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "서비스 장애"
-    },
-    {
-      "id": "deb992144f86dd948288",
-      "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
-      "topic": "tech",
-      "published": "2026-11-28T23:33:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "서비스 장애"
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "52218ad0277c876ff1d9",
@@ -761,6 +843,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -772,6 +857,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -784,6 +872,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -796,19 +887,10 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
-    },
-    {
-      "id": "ae5335fee9592eaff007",
-      "title": "Email Delivery Delays",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j",
-      "topic": "tech",
-      "published": "2026-11-28T16:21:21+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "서비스 장애"
     },
     {
       "id": "148edb53dddaa6f9e882",
@@ -820,19 +902,10 @@
       "suspected": false,
       "mentions": [
         "danawa"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
-    },
-    {
-      "id": "49b742696be207e804e1",
-      "title": "Elevated Errors for Cloudflare Workers Subrequests",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb",
-      "topic": "tech",
-      "published": "2026-11-28T13:45:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "서비스 장애"
     },
     {
       "id": "66cc5f07516b611dbe39",
@@ -842,7 +915,10 @@
       "topic": "tech",
       "published": "2026-11-28T13:36:07+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "취약점"
+      ]
     },
     {
       "id": "59c1a1a4fd69274a2d5c",
@@ -852,7 +928,10 @@
       "topic": "incident",
       "published": "2026-11-28T13:02:41+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "ff6d78caaab885a0f4cb",
@@ -864,6 +943,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -876,6 +958,9 @@
       "suspected": false,
       "mentions": [
         "samsung-securities"
+      ],
+      "tags": [
+        "침해 사고"
       ]
     },
     {
@@ -888,6 +973,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -900,6 +988,9 @@
       "suspected": false,
       "mentions": [
         "samsung-securities"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -909,7 +1000,10 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PaXRmWWNJV3pSVGZnb0QtelMtVVVBME1qV0RkLXhjSEhITGxyQVp1X3JtSWo5bi1JVHpXSTU5QS1YWWdUM0N3UVhWMEJ4bUtEaExUUjhlMDJqUFpjWEhsdnc0ZnVSTm8?oc=5",
       "published": "2026-11-28T10:09:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "1544f476aa990159ba37",
@@ -921,6 +1015,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -933,6 +1030,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -945,6 +1045,9 @@
       "suspected": false,
       "mentions": [
         "korea-post"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -955,7 +1058,10 @@
       "topic": "incident",
       "published": "2026-11-28T08:40:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "af6956b1d045c9c6b7e3",
@@ -967,6 +1073,9 @@
       "suspected": false,
       "mentions": [
         "coupang"
+      ],
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -977,7 +1086,10 @@
       "topic": "incident",
       "published": "2026-11-28T06:10:07+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "05cb28d479483c453943",
@@ -987,7 +1099,10 @@
       "topic": "tech",
       "published": "2026-11-28T05:32:00+09:00",
       "suspected": true,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "암호 기술"
+      ]
     },
     {
       "id": "7212c818180ec89fe5d4",
@@ -997,85 +1112,10 @@
       "topic": "incident",
       "published": "2026-11-28T01:01:00+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "84531b6fbe6738ec9dfc",
-      "title": "Cloudflare University website unavailable",
-      "source": "Cloudflare Status",
-      "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca",
-      "topic": "tech",
-      "published": "2026-11-27T23:49:03+09:00",
-      "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "서비스 장애"
-    },
-    {
-      "id": "a685e476543524016aaf",
-      "title": "ETRI, 디지털 트윈 프레임워크 '페딧' 개발해 오픈소스 공개",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40dFVUa281cHljOHN6RXVWSVYyLVZGUklLcjI2V0VUcTVHSHJaaTZlWjdBRTVzeFR0UkxQYjVBNnRtTW80Sm44OTJqM1BIMkgyZlBISHFQcWh5ZDV5MXBoNQ?oc=5",
-      "topic": "tech",
-      "published": "2026-11-27T16:44:33+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "5e2ee62509962ab03f01",
-      "title": "영남이공대, ‘오픈소스 아이디어대회’ 강릉과학산업진흥원장상",
-      "source": "중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HZGFWMHRSTklkalR1cW5JZGo5c2twS1JXSDAxc0FTenVCbGlTaGdZTXE1ZFNiY0dRTGdEOEhfaFd0R1FaZi1QREdIU3h3cFdmZTZxU3BR?oc=5",
-      "topic": "tech",
-      "published": "2026-11-27T11:25:00+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "945e2174f2383df349b6",
-      "title": "ETRI, 디지털 트윈들간 상호운용하는 기술 '페딧' 오픈소스 공개",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94RDJUSUhjbWlRZmYxenV1Vjh0d1NENC1BRDJ4b1M1NFJJTDNHLXhPQ2VXbWdYMzhxQjBFZVcwR3BwUFV0cEh6QUlvTXJxWjdNNU9VNXZZdWlyZFFSNmVqatIBYEFVX3lxTE94RDJUSUhjbWlRZmYxenV1Vjh0d1NENC1BRDJ4b1M1NFJJTDNHLXhPQ2VXbWdYMzhxQjBFZVcwR3BwUFV0cEh6QUlvTXJxWjdNNU9VNXZZdWlyZFFSNmVqag?oc=5",
-      "topic": "tech",
-      "published": "2026-11-27T11:05:56+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "267d1f1d29f4b248b6a2",
-      "title": "한성대 학생팀, 양자내성암호 경진대회 대상·해커톤 최우수상",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LeXkxRk93SmpTTkFXM0FyR283dzROMi1qT2ZzNXJaVVBnTjcydmJWZkFiTlhkZkMyTjhEcXV1MXgzTWUtTkVvNFdvNUVJWVJjNWVBTEVoWEU3QQ?oc=5",
-      "topic": "tech",
-      "published": "2026-11-27T09:20:13+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "e0fba9883bf43af81c95",
-      "title": "Palo Alto Networks 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
-      "topic": "tech",
-      "published": "2026-11-27T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR"
-    },
-    {
-      "id": "87e1d30dc22a92b0d0b6",
-      "title": "Synology 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72331",
-      "topic": "tech",
-      "published": "2026-11-27T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR"
+      "tags": [
+        "침해 사고"
+      ]
     },
     {
       "id": "b96780877563864b0c9d",
@@ -1085,17 +1125,10 @@
       "topic": "tech",
       "published": "2026-11-26T15:56:49+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "562fc7acc28ac71450b2",
-      "title": "미국 은행들 AI 보안 패치 속도 내다 과부하",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLUS1TcFVRc2ZHVU1vLVpNN09GLXpLcU1GNXJIZWFpNVd5VzZGaDFhekN4ckt4SG0wbFQzZ191V0VEbzg5VUFrN0VXVE9JSFU2NU1fVGxqRGk0MnNXOTc2TWZNQU5GcDUtdVlncE9MMk5YcDJp0gF0QVVfeXFMT1lQZ21oVFVkUkoweWFBNmsxM3gyQWhrN3pFc0VWTlNtenYtd192UjUzZmFMMXliXzV1WHkycHpTQ0c3QjhCUzJ1UTQtTkZtZm1vb1QyNW9QaHhiQTVEQUl0S1BISWdUOXhnMTh4X2pGaWdWVXM?oc=5",
-      "topic": "tech",
-      "published": "2026-11-26T13:57:14+09:00",
-      "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "tags": [
+        "취약점"
+      ]
     },
     {
       "id": "a7d58be15c13ffed4fab",
@@ -1105,79 +1138,10 @@
       "topic": "tech",
       "published": "2026-11-26T13:00:00+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "2ae36adcb896a3c3b7eb",
-      "title": "美 은행들 AI 보안 패치 속도내다 과부하로 먹통",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfSjRLdWxOdGtZeUdLaE9NcG9xTUlCcFFBdTdtV0pPSUtrSkdfODQyYjdhOENVSml0M1dRWnY1cWV4eGRHZnd6Rlk0ZV9EbkhuTEJsTW1MVnMwR3fSAWBBVV95cUxNVks1X3lNalg3cVVSRVJvWlNON0xwc2tGMkdiT1Bzd3ltTlBVRlJRVXpFYVB3NFJ6XzlRRlllTGhHTTBmY3JqdzQ0MXVsMFNkUVBtZlBVTG9lcWZoNlI0dnY?oc=5",
-      "topic": "tech",
-      "published": "2026-11-26T11:11:19+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "b29135f69fbf349f5613",
-      "title": "아톤, 양자내성암호 제품군 ‘퀀텀 세이프’로 2026 한경 핀테크 대상 최우수상 수상",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CRWduRlUxVWxjM0djOUdneWdLS1BSV2oyWEFLTmVfQ0FGaGRCSTc3YTRnN0hGRFhrVXVlWUJzNldJUENqMFN2Zm9ZWUtzaDNPaFlScVFjWkdTZw?oc=5",
-      "topic": "tech",
-      "published": "2026-11-26T10:00:09+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "a31f3972da093cbb03b0",
-      "title": "Linux 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72330",
-      "topic": "tech",
-      "published": "2026-11-26T09:00:00+09:00",
-      "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR"
-    },
-    {
-      "id": "344bd633902ecfe9acfb",
-      "title": "Drupal 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72329",
-      "topic": "tech",
-      "published": "2026-11-26T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR"
-    },
-    {
-      "id": "fa3f9b2dc341af883869",
-      "title": "HPE 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72327",
-      "topic": "tech",
-      "published": "2026-11-25T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR"
-    },
-    {
-      "id": "81ee6c4c6d0589e12b92",
-      "title": "VMware 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72328",
-      "topic": "tech",
-      "published": "2026-11-25T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR"
+      "tags": [
+        "보안 업데이트"
+      ]
     },
     {
       "id": "adee363fb066339f2f06",
@@ -1187,19 +1151,10 @@
       "topic": "tech",
       "published": "2026-11-25T07:36:28+09:00",
       "suspected": false,
-      "mentions": []
-    },
-    {
-      "id": "9ab1f2e40a6ea572ce09",
-      "title": "Secret scanning reduces false positives for Slack",
-      "source": "GitHub Changelog",
-      "url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
-      "topic": "tech",
-      "published": "2026-11-24T03:32:59+09:00",
-      "suspected": false,
       "mentions": [],
-      "official": true,
-      "label": "개발 생태계"
+      "tags": [
+        "서비스 장애"
+      ]
     },
     {
       "id": "11e5fd4c32be8137470c",
@@ -1211,7 +1166,11 @@
       "suspected": false,
       "mentions": [],
       "official": true,
-      "label": "개발 생태계"
+      "label": "개발 생태계",
+      "tags": [
+        "취약점",
+        "개발 생태계"
+      ]
     },
     {
       "id": "db03878aadae7bfab389",
@@ -1224,7 +1183,11 @@
       "mentions": [],
       "official": true,
       "label": "보안 권고",
-      "country": "EU"
+      "country": "EU",
+      "tags": [
+        "취약점",
+        "보안 권고"
+      ]
     },
     {
       "id": "7346e3ed8e3dd5d991ad",
@@ -1237,7 +1200,11 @@
       "mentions": [],
       "official": true,
       "label": "보안 권고",
-      "country": "EU"
+      "country": "EU",
+      "tags": [
+        "취약점",
+        "보안 권고"
+      ]
     },
     {
       "id": "f23a6bd9a3ab9800c943",
@@ -1250,20 +1217,11 @@
       "mentions": [],
       "official": true,
       "label": "보안 권고",
-      "country": "EU"
-    },
-    {
-      "id": "ce6fbb21ec1d6a50ad5c",
-      "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
-      "source": "NIST",
-      "url": "https://www.nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you",
-      "topic": "tech",
-      "published": "2026-11-02T21:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "표준·연구",
-      "country": "US"
+      "country": "EU",
+      "tags": [
+        "취약점",
+        "보안 권고"
+      ]
     },
     {
       "id": "4b78d6dfbdcc07033def",
@@ -1276,7 +1234,11 @@
       "mentions": [],
       "official": true,
       "label": "표준·연구",
-      "country": "US"
+      "country": "US",
+      "tags": [
+        "암호 기술",
+        "표준·연구"
+      ]
     },
     {
       "id": "3ecd3e0069f18c155419",
@@ -1289,7 +1251,11 @@
       "mentions": [],
       "official": true,
       "label": "보안 권고",
-      "country": "EU"
+      "country": "EU",
+      "tags": [
+        "취약점",
+        "보안 권고"
+      ]
     },
     {
       "id": "e96824c94de28a6de8e6",
@@ -1302,7 +1268,11 @@
       "mentions": [],
       "official": true,
       "label": "보안 권고",
-      "country": "EU"
+      "country": "EU",
+      "tags": [
+        "취약점",
+        "보안 권고"
+      ]
     },
     {
       "id": "92c5d839209fcbdb34c4",
@@ -1315,7 +1285,11 @@
       "mentions": [],
       "official": true,
       "label": "보안 권고",
-      "country": "EU"
+      "country": "EU",
+      "tags": [
+        "취약점",
+        "보안 권고"
+      ]
     },
     {
       "id": "8fdfb8c00837b1468676",
@@ -1328,7 +1302,11 @@
       "mentions": [],
       "official": true,
       "label": "보안 권고",
-      "country": "EU"
+      "country": "EU",
+      "tags": [
+        "취약점",
+        "보안 권고"
+      ]
     }
   ]
 }

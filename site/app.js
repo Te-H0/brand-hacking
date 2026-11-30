@@ -28,8 +28,6 @@ const countryNames = new Intl.DisplayNames(['ko'], { type: 'region' });
 
 const $ = (selector, scope = document) => scope.querySelector(selector);
 const workspace = $('#workspace');
-const overview = $('#overview');
-const stats = $('#stats');
 const states = {
   incidents: { category: 'all', query: '', sort: 'new', status: 'all', topic: 'all', limit: pageSize },
   timeline: { query: '' },
@@ -99,32 +97,31 @@ function badge(incident) {
 function exposureTags(incident, limit = incident.exposed.length) {
   if (!incident.exposed.length) return '';
   const suspected = incident.status === 'suspected' || incident.exposureStatus === 'possible';
-  const remaining = incident.exposed.length - limit;
+  const remaining = incident.exposed.slice(limit);
+  const extraId = 'extra-' + escapeHTML(incident.id);
   return `<ul class="exposure-tags${suspected ? ' is-suspected' : ''}" aria-label="${suspected ? '유출 가능성이 안내된 항목' : '공개된 유출 항목'}">
     ${suspected ? '<li class="exposure-label">유출 가능성</li>' : ''}
     ${incident.exposed.slice(0, limit).map((item) => `<li class="exposure-tag">${escapeHTML(item)}</li>`).join('')}
-    ${remaining > 0 ? `<li class="exposure-label">외 ${remaining}개</li>` : ''}
+    ${remaining.length ? `<li class="tag-overflow">
+      <button type="button" class="exposure-tag more-tags" aria-expanded="false" aria-controls="${extraId}">외 ${remaining.length}개</button>
+      <ul class="remaining-tags" id="${extraId}" aria-label="추가 유출 항목">${remaining.map((item) => `<li class="exposure-tag">${escapeHTML(item)}</li>`).join('')}</ul>
+    </li>` : ''}
   </ul>`;
 }
 
 function incidentRow(incident) {
   const org = organizations.get(incident.org);
-  return `<li data-feed-kind="incident"><a class="incident" href="${caseURL(incident)}">
-    ${logo(org)}
+  return `<li data-feed-kind="incident"><article class="feed-entry incident">
     <div><div class="incident-meta"><strong>${escapeHTML(org.name)}</strong><span aria-hidden="true">·</span>
       <span>${categoryName(org)}</span><span class="country-label">${escapeHTML(countryLabel(org))}</span>
       <time datetime="${escapeHTML(caseDate(incident))}">${dateLabel(caseDate(incident))}</time>
-    </div><h3>${escapeHTML(incident.title)}</h3><p>${escapeHTML(incident.summary)}</p>${exposureTags(incident, 5)}</div>
+    </div><h3><a class="story-link" href="${caseURL(incident)}">${escapeHTML(incident.title)}</a></h3><p>${escapeHTML(incident.summary)}</p>${exposureTags(incident, 5)}</div>
     ${badge(incident)}
-  </a></li>`;
+  </article></li>`;
 }
 
 function countLabel(count, unit = '건') {
   return count.toLocaleString('ko-KR') + unit;
-}
-
-function stat(label, value, icon) {
-  return `<div class="stat"><span class="stat-icon" aria-hidden="true">${icon}</span><div><span class="stat-label">${label}</span><strong class="stat-value">${value}</strong></div></div>`;
 }
 
 function filters(current) {
@@ -175,7 +172,7 @@ function periodText() {
 
 function renderIncidents() {
   const state = states.incidents;
-  workspace.innerHTML = `${pageHeading('h2', '사건 현황', '국내외 보안 사고와 IT 소식을 공개 날짜순으로 살펴보세요.', '사건, 유출 항목, IT 소식 검색', state.query)}
+  workspace.innerHTML = `${pageHeading('h1', '사건 현황', '보안 사고와 국내 개발자가 알아둘 기술 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
     <div class="filters dashboard-topics" role="group" aria-label="목록 종류">${Object.entries(dashboardTopics).map(([id, name]) =>
       `<button class="filter" type="button" data-dashboard-topic="${id}" aria-pressed="${state.topic === id}">${name}</button>`).join('')}</div>
     ${scopeFilters()}
@@ -190,6 +187,7 @@ function renderIncidents() {
 
 function matchingNews(item, query) {
   return matches(query, item.title, item.source, item.summary ?? '', item.label ?? '',
+    ...(item.tags ?? []),
     item.country ? countryNames.of(item.country) : '',
     ...item.mentions.map((id) => organizations.get(id)?.name ?? ''));
 }
@@ -246,7 +244,11 @@ function renderTimeline() {
     <section class="panel calendar" aria-label="날짜별 사건 경과">
       <div class="list-meta"><span id="count" role="status"></span><span id="range"></span></div>
       <div id="results"></div>
-    </section>`;
+    </section>
+    <dialog class="calendar-dialog" id="calendar-dialog" aria-labelledby="calendar-dialog-title">
+      <form method="dialog"><button class="filter" type="submit">닫기</button></form>
+      <h2 id="calendar-dialog-title"></h2><div class="calendar-dialog-events"></div>
+    </dialog>`;
   updateTimeline();
 }
 
@@ -265,9 +267,14 @@ function updateTimeline() {
   }
   $('#count').textContent = '공개 기록 ' + countLabel(total);
   $('#range').textContent = periodText();
-  $('#results').innerHTML = total ? [...days.keys()].sort().reverse().map((date) =>
-    `<section class="calendar-day"><h2><time datetime="${escapeHTML(date)}">${dateLabel(date)}</time></h2>
-      <ol class="list">${days.get(date).join('')}</ol></section>`).join('') : empty('조건에 맞는 공개 기록이 없습니다.');
+  $('#results').innerHTML = total ? `<div class="calendar-controls" aria-label="타임라인 이동">
+    <button type="button" data-calendar-scroll="-1">최신 날짜 쪽</button>
+    <button type="button" data-calendar-scroll="1">이전 날짜 쪽</button></div>
+    <ol class="calendar-track" tabindex="0" aria-label="최신 날짜부터 나열한 사건 경과">${[...days.keys()].sort().reverse().map((date) =>
+      `<li class="calendar-day"><h2><time datetime="${escapeHTML(date)}">${dateLabel(date)}</time></h2>
+        <ol class="list calendar-preview">${days.get(date).join('')}
+          ${days.get(date).length > 2 ? `<li class="calendar-extra"><button type="button" class="calendar-more" aria-haspopup="dialog">외 ${days.get(date).length - 2}건</button></li>` : ''}
+        </ol></li>`).join('')}</ol>` : empty('조건에 맞는 공개 기록이 없습니다.');
 }
 
 function renderOrganizations() {
@@ -294,12 +301,16 @@ function newsRow(item) {
   const attribution = linked.length ? `<span>언급 기관 ${escapeHTML(linked.join(', '))}</span>` : '';
   const href = sourceURL(item.url);
   if (!href) return '';
-  return `<li data-feed-kind="${item.topic === 'tech' ? 'tech' : 'incident-news'}"><a class="news-link" href="${href}" target="_blank" rel="noopener noreferrer">
-    <div class="incident-meta"><span class="news-topic${item.topic === 'tech' ? ' tech-topic' : ''}">${escapeHTML(item.label ?? newsTopics[item.topic ?? 'incident'])}</span>
-      <strong>${escapeHTML(item.source)}</strong><time datetime="${escapeHTML(item.published)}">${dateLabel(item.published)}</time>
+  const topic = item.topic ?? 'incident';
+  const fallback = item.label && item.label !== newsTopics[topic] ? [item.label] : [];
+  const tags = item.tags ?? fallback;
+  return `<li data-feed-kind="${topic === 'tech' ? 'tech' : 'incident-news'}"><a class="feed-entry news-link" href="${href}" target="_blank" rel="noopener noreferrer">
+    <div><div class="incident-meta"><strong>${escapeHTML(item.source)}</strong><time datetime="${escapeHTML(item.published)}">${dateLabel(item.published)}</time>
       ${attribution}${item.suspected ? badge({ status: 'suspected' }) : ''}</div>
     <h3>${escapeHTML(item.title)} <span aria-hidden="true">↗</span></h3>
     ${item.summary ? `<p class="news-summary">${escapeHTML(item.summary)}</p>` : ''}
+    ${tags.length ? `<ul class="exposure-tags tech-tags" aria-label="소식 태그">${tags.map((tag) => `<li class="exposure-tag">${escapeHTML(tag)}</li>`).join('')}</ul>` : ''}
+    </div><span class="news-topic${topic === 'tech' ? ' tech-topic' : ''}">${newsTopics[topic]}</span>
   </a></li>`;
 }
 
@@ -395,7 +406,6 @@ function renderRoute(focus = false) {
     if (link.dataset.nav === nav) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  overview.hidden = view !== 'incidents';
 
   const incident = view === 'incident' && data.incidents.find((item) => item.id === id);
   const org = view === 'organization' && organizations.get(id);
@@ -420,17 +430,11 @@ async function getJSON(path) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json'),
-    getJSON('data/news.json').catch(() => ({ items: [], updatedAt: null })),
+    getJSON('data/incidents.json?v=edition-2'),
+    getJSON('data/news.json?v=edition-2').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);
   organizations = new Map(data.organizations.map((org) => [org.id, org]));
-  const currentIncidents = data.incidents.filter(inRecentPeriod);
-  stats.innerHTML =
-    stat('최근 3개월 사건', countLabel(currentIncidents.length), '▤') +
-    stat('최근 3개월 기업·기관', countLabel(new Set(currentIncidents.map((incident) => incident.org)).size, '곳'), '▦') +
-    stat('사건 기록 검토일', dateLabel(data.reviewedOn), '◷');
-  stats.hidden = false;
   renderRoute();
   window.addEventListener('hashchange', () => renderRoute(true));
 
@@ -442,6 +446,31 @@ async function start() {
     listUpdates[view]();
   });
   workspace.addEventListener('click', (event) => {
+    const more = event.target.closest('.more-tags');
+    if (more) {
+      const expanded = more.getAttribute('aria-expanded') !== 'true';
+      more.setAttribute('aria-expanded', String(expanded));
+      more.closest('.tag-overflow').classList.toggle('dismissed', !expanded);
+      return;
+    }
+    const calendarControl = event.target.closest('[data-calendar-scroll]');
+    if (calendarControl) {
+      const track = $('.calendar-track');
+      track.scrollBy({ left: Number(calendarControl.dataset.calendarScroll) * track.clientWidth * .84 });
+      return;
+    }
+    const calendarMore = event.target.closest('.calendar-more');
+    if (calendarMore) {
+      const day = calendarMore.closest('.calendar-day');
+      const dialog = $('#calendar-dialog');
+      const events = $('.calendar-preview', day).cloneNode(true);
+      events.classList.remove('calendar-preview');
+      $('.calendar-extra', events)?.remove();
+      $('#calendar-dialog-title', dialog).textContent = $('time', day).textContent;
+      $('.calendar-dialog-events', dialog).replaceChildren(events);
+      dialog.showModal();
+      return;
+    }
     const topic = event.target.closest('[data-dashboard-topic]');
     if (topic) {
       states.incidents.topic = topic.dataset.dashboardTopic;
@@ -471,6 +500,19 @@ async function start() {
       item.setAttribute('aria-pressed', String(item === button));
     });
     listUpdates[view]();
+  });
+  workspace.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && event.target.matches('.more-tags')) {
+      event.target.setAttribute('aria-expanded', 'false');
+      event.target.closest('.tag-overflow').classList.add('dismissed');
+    }
+  });
+  workspace.addEventListener('focusin', (event) => {
+    if (event.target.matches('.more-tags')) event.target.closest('.tag-overflow').classList.remove('dismissed');
+  });
+  workspace.addEventListener('pointerover', (event) => {
+    const overflow = event.target.closest('.tag-overflow');
+    if (overflow && !overflow.contains(event.relatedTarget)) overflow.classList.remove('dismissed');
   });
   workspace.addEventListener('change', (event) => {
     const { view } = currentRoute();
