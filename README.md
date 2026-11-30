@@ -1,0 +1,36 @@
+# 침해레이더
+
+국내 기업·공공기관의 보안 사고와 개인정보 유출 정보를 공개 자료로 살펴보는 현황판입니다.
+
+## 로컬에서 열기
+
+```sh
+python3 -m http.server 8476 --bind 127.0.0.1 --directory site
+```
+
+브라우저에서 [로컬 현황판](http://127.0.0.1:8476/)을 엽니다.
+
+## 사건 이력 정리
+
+`site/data/incidents.json`에서 기업·기관과 사건을 관리합니다. 원문 발표를 확인한 뒤 상태, 발생·인지 상황, 자료 공개일, 피해 규모, 공개된 정보, 출처를 추가하거나 갱신합니다.
+
+- **의심** — 침해 정황이나 유출 가능성을 알렸으며 실제 유출 여부를 확인 중입니다.
+- **조사 착수** — 기관이 신고 등을 받고 조사에 착수했다고 발표했습니다.
+- **유출 확인** — 해당 기관이나 감독기관이 유출 확인 사실을 공개했습니다.
+- **제재 발표** — 감독기관이 조사 결과 및 제재를 발표했습니다.
+
+같은 사건의 상태가 바뀌면 기존 사건을 수정하고, 이전 상태와 변경 근거를 타임라인에 추가합니다. 피해 규모가 여러 차례 바뀌는 경우 발표별 집계를 구분합니다.
+
+## 뉴스 수집과 게시
+
+GitHub Pages의 게시 소스를 **GitHub Actions**로 지정합니다. 기본 브랜치 `main`의 배포 워크플로가 사이트를 게시합니다. Actions에서 수동으로 실행하거나 매시간 17분에 Google 뉴스 한국어 RSS를 확인합니다. 예약 실행은 GitHub 처리 상황에 따라 늦어질 수 있습니다.
+
+수집기는 허용된 언론사 제목에서 사고 관련 표현, 의심 표현, 등록 기관 이름을 찾습니다. 제목과 출처가 같은 항목을 중복 제거하고 최근 30일 내 최대 80건을 저장합니다. 기관 태그는 제목에 해당 기관이 등장했다는 뜻입니다. 자동 수집은 사건 이력 JSON을 수정하지 않습니다. GPT나 검색 API 키 없이 실행할 수 있습니다.
+
+```sh
+python3 scripts/collect_news.py
+```
+
+통신 문제가 발생하면 이전 뉴스 목록을 유지합니다. 출처 도메인 및 검색어는 수집기 파일에서 관리합니다.
+
+[GitHub Pages 게시 설정](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [GitHub Actions 예약 실행](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)

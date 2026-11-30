@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11231f">
+  <meta name="description" content="국내 기업·기관의 보안 사고와 개인정보 유출 사례를 원문 출처와 함께 살펴보세요.">
+  <title>침해레이더 | 국내 보안 사고 현황</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">본문으로 건너뛰기</a>
+  <header class="masthead">
+    <div class="shell top">
+      <a class="brand" href="#incidents" aria-label="침해레이더 홈"><span class="brand-mark" aria-hidden="true"></span><span>침해레이더</span></a>
+      <nav aria-label="주 메뉴">
+        <a href="#incidents" data-nav="incidents">사건 현황</a>
+        <a href="#organizations" data-nav="organizations">기업·기관</a>
+        <a href="#news" data-nav="news">최신 소식</a>
+      </nav>
+      <a href="#about" class="criteria" data-nav="about">수집 기준 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    <div id="overview">
+      <section class="hero">
+        <div class="shell hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> THREAT RADAR <span class="hero-divider"></span> 대한민국</div>
+            <h1>국내 보안 사고<br><em>현황판</em></h1>
+            <p>우리에게 익숙한 기업과 공공기관에서<br class="desktop-break"> 어떤 정보가 유출됐는지 원문과 함께 확인하세요.</p>
+          </div>
+          <div class="radar" aria-hidden="true">
+            <div class="radar-grid"></div><div class="radar-ring outer"></div><div class="radar-ring middle"></div><div class="radar-ring inner"></div>
+            <div class="radar-sweep"></div><i class="radar-point point-a"></i><i class="radar-point point-b"></i><i class="radar-point point-c"></i>
+            <span class="radar-coordinate north">N</span><span class="radar-coordinate east">E</span><span class="radar-coordinate south">S</span><span class="radar-coordinate west">W</span>
+          </div>
+        </div>
+      </section>
+      <section class="stats shell" aria-label="수록 현황" id="stats" hidden></section>
+    </div>
+    <div class="shell workspace" id="workspace" aria-busy="true"><p class="loading">사건 기록을 불러오는 중입니다.</p></div>
+    <noscript><p class="shell">사건 현황을 보려면 자바스크립트를 활성화하세요.</p></noscript>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner"><a class="brand" href="#incidents"><span class="brand-mark" aria-hidden="true"></span>침해레이더</a><p>국내 기업·기관의 공개 보안 사고 기록</p><a href="#about">수집 기준</a></div>
+  </footer>
+</body>
+</html>
