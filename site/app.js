@@ -169,6 +169,22 @@ function periodText() {
   return scope.period === 'recent' ? `${dateLabel(coverageStart())} ~ ${dateLabel(data.reviewedOn)}` : '전체 기간';
 }
 
+function dashboardUpdateTime() {
+  const updated = Date.parse(news.updatedAt);
+  if (Number.isFinite(updated)) {
+    const parts = new Intl.DateTimeFormat('ko-KR', {
+      timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+    }).formatToParts(updated);
+    const { year, month, day, hour, minute } = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+    const date = `${year}-${month}-${day}`;
+    if (date >= data.reviewedOn) {
+      return `<time datetime="${escapeHTML(news.updatedAt)}">${dateLabel(date)} ${hour}:${minute}</time>`;
+    }
+  }
+  return `<time datetime="${escapeHTML(data.reviewedOn)}">${dateLabel(data.reviewedOn)}</time>`;
+}
+
 function renderIncidents() {
   const state = states.incidents;
   workspace.innerHTML = `${pageHeading('h1', '사건 현황', '국내외 보안 관련 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
@@ -177,7 +193,11 @@ function renderIncidents() {
     ${scopeFilters()}
     <div id="dashboard-categories" ${state.topic === 'tech' ? 'hidden' : ''}>${filters(state.category)}</div>
     <div class="columns"><section class="panel" aria-label="사건과 IT 소식 목록">
-      <div class="list-meta"><div class="range-count"><span id="count" role="status"></span><span id="range"></span></div><div class="list-options"><span id="dashboard-status" ${state.topic === 'tech' ? 'hidden' : ''}>${statusOptions(Object.entries(statuses), state.status, '사건 상태 필터')}</span><select id="sort" aria-label="목록 정렬"><option value="new">공개 최신순</option><option value="old">공개 오래된순</option></select></div></div>
+      <div class="list-meta dashboard-list-meta">
+        <div class="dashboard-updated"><span>최근 업데이트</span>${dashboardUpdateTime()}</div>
+        <div class="list-options"><span id="dashboard-status" ${state.topic === 'tech' ? 'hidden' : ''}>${statusOptions(Object.entries(statuses), state.status, '사건 상태 필터')}</span><select id="sort" aria-label="목록 정렬"><option value="new">공개 최신순</option><option value="old">공개 오래된순</option></select></div>
+      </div>
+      <span id="count" class="sr-only" role="status"></span>
       <div id="results"></div>
     </section>${quickLinks()}</div>`;
   $('#sort').value = state.sort;
@@ -213,13 +233,7 @@ function updateIncidents() {
     ...incidents.map((item) => ({ item, date: caseDate(item), render: incidentRow })),
     ...[...tech, ...followups].map((item) => ({ item, date: item.published.slice(0, 10), render: newsRow })),
   ].sort((a, b) => sort === 'old' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
-  const labels = [];
-  if (topic !== 'tech') labels.push('사건 ' + countLabel(incidents.length));
-  if (followups.length) labels.push('사고 소식 ' + countLabel(followups.length));
-  if (topic !== 'incident') labels.push('IT 소식 ' + countLabel(tech.length));
-  $('#count').textContent = labels.join(' · ');
-  $('#range').textContent = scope.period === 'recent'
-    ? (topic === 'incident' && !followups.length ? periodText() : `${dateLabel(coverageStart())} 이후`) : '전체 기간';
+  $('#count').textContent = '목록 ' + countLabel(rows.length);
   $('#results').innerHTML = rows.length
     ? '<ol class="list">' + rows.slice(0, limit).map(({ item, render }) => render(item)).join('') + '</ol>' +
       (rows.length > limit ? `<button type="button" class="load-more" id="load-more">더 보기 (${rows.length - limit}건)</button>` : '')
@@ -431,7 +445,7 @@ async function getJSON(path) {
 async function start() {
   [data, news] = await Promise.all([
     getJSON('data/incidents.json?v=edition-4'),
-    getJSON('data/news.json?v=edition-3').catch(() => ({ items: [], updatedAt: null })),
+    getJSON('data/news.json?v=edition-6').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);
   organizations = new Map(data.organizations.map((org) => [org.id, org]));

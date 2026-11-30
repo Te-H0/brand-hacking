@@ -6,6 +6,7 @@ button,input,select{font:inherit}
 button,select{cursor:pointer}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 [hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
 .shell{width:min(1184px,calc(100% - 96px));margin-inline:auto}
 .skip{position:fixed;top:8px;left:8px;z-index:5;padding:10px;background:var(--accent);transform:translateY(-160%)}
 .skip:focus{transform:none;color:#fff}
@@ -101,7 +102,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .event-badge{background:#e8f1e5;color:#305541}
 .event-badge[data-kind=revised],.event-badge[data-kind=suspected]{background:#fff0d9;color:#7c4a15}
 .event-badge[data-kind=confirmed]{background:#e8f1fa;color:#245478}
-.range-count{display:flex;align-items:center;flex-wrap:wrap;gap:2px 12px}
+.dashboard-list-meta{flex-wrap:wrap}
+.dashboard-updated{display:flex;flex-wrap:wrap;gap:2px 8px}
+.dashboard-updated time{font-variant-numeric:tabular-nums;white-space:nowrap}
 #range{font-variant-numeric:tabular-nums;font-weight:600}
 .dashboard-topics{border-bottom:1px solid var(--line);padding-bottom:11px}
 .load-more{width:100%;padding:12px;color:var(--link);background:#f3efe8;border:0;border-top:1px solid var(--line);font-weight:800}
