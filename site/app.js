@@ -1,5 +1,5 @@
 const categories = {
-  all: '전체',
+  all: '모든 업종',
   public: '공공기관',
   finance: '금융·증권',
   telecom: '통신',
@@ -16,6 +16,13 @@ const statuses = {
 };
 
 const newsTopics = { all: '전체', incident: '사고 소식', tech: 'IT 소식' };
+const regions = { all: '전체', domestic: '국내', international: '해외' };
+const eventLabels = {
+  disclosed: '최초 공개', suspected: '유출 의심', investigating: '조사 착수',
+  confirmed: '유출 확인', revised: '규모 정정', sanctioned: '제재 발표',
+  update: '후속 발표', record: '근거 공개',
+};
+const countryNames = new Intl.DisplayNames(['ko'], { type: 'region' });
 
 const $ = (selector, scope = document) => scope.querySelector(selector);
 const workspace = $('#workspace');
@@ -23,9 +30,11 @@ const overview = $('#overview');
 const stats = $('#stats');
 const states = {
   incidents: { category: 'all', query: '', sort: 'new', status: 'all' },
+  timeline: { query: '' },
   organizations: { category: 'all', query: '' },
   news: { query: '', status: 'all' },
 };
+const scope = { region: 'all', period: 'recent' };
 let data;
 let news;
 let organizations;
@@ -53,6 +62,27 @@ const categoryName = (org) => escapeHTML(categories[org.category] ?? categories.
 const orgURL = (org) => '#organization/' + encodeURIComponent(org.id);
 const caseURL = (incident) => '#incident/' + encodeURIComponent(incident.id);
 const chevron = '<span class="chevron" aria-hidden="true">›</span>';
+const caseDate = (incident) => incident.firstPublished ?? incident.published;
+const byCaseDate = (a, b) => caseDate(b).localeCompare(caseDate(a));
+const countryLabel = (org) => org.country === 'KR' ? '국내' : countryNames.of(org.country);
+
+function coverageStart() {
+  const [year, month] = data.reviewedOn.split('-').map(Number);
+  return new Date(Date.UTC(year, month - 3, 1)).toISOString().slice(0, 10);
+}
+
+function inRecentPeriod(incident) {
+  return !!incident.firstPublished && incident.firstPublished >= coverageStart() &&
+    incident.firstPublished <= data.reviewedOn;
+}
+
+function scopedIncidents() {
+  return data.incidents.filter((incident) => {
+    const domestic = organizations.get(incident.org).country === 'KR';
+    return (scope.region === 'all' || domestic === (scope.region === 'domestic')) &&
+      (scope.period === 'all' || inRecentPeriod(incident));
+  });
+}
 
 function logo(org) {
   return '<span class="org-mark" data-color="' + escapeHTML(org.color) + '" aria-hidden="true">' + escapeHTML(org.mark) + '</span>';
@@ -78,8 +108,8 @@ function incidentRow(incident) {
   return `<li><a class="incident" href="${caseURL(incident)}">
     ${logo(org)}
     <div><div class="incident-meta"><strong>${escapeHTML(org.name)}</strong><span aria-hidden="true">·</span>
-      <span>${categoryName(org)}</span><span aria-hidden="true">·</span>
-      <time datetime="${escapeHTML(incident.published)}">${dateLabel(incident.published)}</time>
+      <span>${categoryName(org)}</span><span class="country-label">${escapeHTML(countryLabel(org))}</span>
+      <time datetime="${escapeHTML(caseDate(incident))}">${dateLabel(caseDate(incident))}</time>
     </div><h3>${escapeHTML(incident.title)}</h3><p>${escapeHTML(incident.summary)}</p>${exposureTags(incident, 5)}</div>
     ${badge(incident)}
   </a></li>`;
@@ -110,7 +140,7 @@ function empty(message) {
 }
 
 function quickLinks() {
-  const latest = [...new Set(data.incidents.map((incident) => incident.org))].slice(0, 4);
+  const latest = [...new Set(data.incidents.filter(inRecentPeriod).map((incident) => incident.org))].slice(0, 4);
   return `<aside class="sidebar">
     ${techPreview()}
     <section class="panel organizations-preview"><h3>최근 등장한 기업·기관</h3>${latest.map((id) => {
@@ -134,12 +164,28 @@ function statusOptions(choices, current, label) {
     `<option value="${id}" ${current === id ? 'selected' : ''}>${name}</option>`).join('')}</select>`;
 }
 
+function scopeFilters() {
+  return `<div class="scope-filters">
+    <div class="filters" role="group" aria-label="지역 필터">${Object.entries(regions).map(([id, label]) =>
+      `<button type="button" class="filter" data-region="${id}" aria-pressed="${scope.region === id}">${label}</button>`).join('')}</div>
+    <label class="period-picker"><span>기간</span><select id="period" aria-label="조회 기간">
+      <option value="recent" ${scope.period === 'recent' ? 'selected' : ''}>최근 3개월</option>
+      <option value="all" ${scope.period === 'all' ? 'selected' : ''}>전체 기간</option>
+    </select></label>
+  </div>`;
+}
+
+function periodText() {
+  return scope.period === 'recent' ? `${dateLabel(coverageStart())} ~ ${dateLabel(data.reviewedOn)}` : '전체 기간';
+}
+
 function renderIncidents() {
   const state = states.incidents;
-  workspace.innerHTML = `${pageHeading('h2', '사건 현황', '공개 자료로 확인한 국내 보안 사고를 살펴보세요.', '기업·기관, 사건, 유출 항목 검색', state.query)}
+  workspace.innerHTML = `${pageHeading('h2', '사건 현황', '국내외 보안 사고를 처음 공개된 날짜순으로 살펴보세요.', '기업·기관, 사건, 유출 항목 검색', state.query)}
+    ${scopeFilters()}
     ${filters(state.category)}
     <div class="columns"><section class="panel" aria-label="사건 목록">
-      <div class="list-meta"><span id="count" role="status"></span><div class="list-options">${statusOptions(Object.entries(statuses), state.status, '사건 상태 필터')}<select id="sort" aria-label="사건 정렬"><option value="new">공개 최신순</option><option value="old">공개 오래된순</option></select></div></div>
+      <div class="list-meta"><div class="range-count"><span id="count" role="status"></span><span id="range"></span></div><div class="list-options">${statusOptions(Object.entries(statuses), state.status, '사건 상태 필터')}<select id="sort" aria-label="사건 정렬"><option value="new">공개 최신순</option><option value="old">공개 오래된순</option></select></div></div>
       <div id="results"></div>
     </section>${quickLinks()}</div>`;
   $('#sort').value = state.sort;
@@ -148,17 +194,66 @@ function renderIncidents() {
 
 function updateIncidents() {
   const { category, query, sort, status } = states.incidents;
-  const incidents = data.incidents.filter((incident) => {
+  const incidents = scopedIncidents().filter((incident) => {
     const org = organizations.get(incident.org);
     return (status === 'all' || status === incident.status) &&
       (category === 'all' || org.category === category) && matches(
-      query, org.name, ...org.aliases, incident.title, incident.summary, incident.type, ...incident.exposed
+      query, org.name, ...org.aliases, countryLabel(org), incident.title, incident.summary, incident.type, ...incident.exposed
     );
-  }).sort(sort === 'old' ? (a, b) => newest(b, a) : newest);
+  }).sort(sort === 'old' ? (a, b) => byCaseDate(b, a) : byCaseDate);
   $('#count').textContent = '사건 ' + countLabel(incidents.length);
+  $('#range').textContent = periodText();
   $('#results').innerHTML = incidents.length
     ? '<ol class="list">' + incidents.map(incidentRow).join('') + '</ol>'
     : empty('조건에 맞는 사건이 없습니다.');
+}
+
+function publicEvents(incident) {
+  const events = incident.timeline.filter((item) => item.kind);
+  if (events.some((item) => item.date === caseDate(incident))) return events;
+  return [...events, {
+    date: caseDate(incident),
+    kind: incident.firstPublished ? 'disclosed' : 'record',
+    text: incident.summary,
+  }];
+}
+
+function timelineEntry(event, incident, org) {
+  return `<li><a class="calendar-entry" href="${caseURL(incident)}">
+    <div class="incident-meta"><span class="event-badge" data-kind="${escapeHTML(event.kind)}">${escapeHTML(eventLabels[event.kind])}</span>
+      <strong>${escapeHTML(org.name)}</strong><span class="country-label">${escapeHTML(countryLabel(org))}</span></div>
+    <h3>${escapeHTML(incident.title)}</h3><p>${escapeHTML(event.text)}</p>
+  </a></li>`;
+}
+
+function renderTimeline() {
+  workspace.innerHTML = `${pageHeading('h1', '타임라인', '최초 공개부터 조사·규모 정정·제재 등 후속 발표까지 날짜별로 확인하세요.', '기업·기관, 국가 또는 사건 검색', states.timeline.query)}
+    ${scopeFilters()}
+    <section class="panel calendar" aria-label="날짜별 사건 경과">
+      <div class="list-meta"><span id="count" role="status"></span><span id="range"></span></div>
+      <div id="results"></div>
+    </section>`;
+  updateTimeline();
+}
+
+function updateTimeline() {
+  const query = states.timeline.query;
+  const days = new Map();
+  let total = 0;
+  for (const incident of scopedIncidents()) {
+    const org = organizations.get(incident.org);
+    for (const event of publicEvents(incident)) {
+      if (!matches(query, org.name, ...org.aliases, countryLabel(org), incident.title, event.text, eventLabels[event.kind])) continue;
+      if (!days.has(event.date)) days.set(event.date, []);
+      days.get(event.date).push(timelineEntry(event, incident, org));
+      total++;
+    }
+  }
+  $('#count').textContent = '공개 기록 ' + countLabel(total);
+  $('#range').textContent = periodText();
+  $('#results').innerHTML = total ? [...days.keys()].sort().reverse().map((date) =>
+    `<section class="calendar-day"><h2><time datetime="${escapeHTML(date)}">${dateLabel(date)}</time></h2>
+      <ol class="list">${days.get(date).join('')}</ol></section>`).join('') : empty('조건에 맞는 공개 기록이 없습니다.');
 }
 
 function renderOrganizations() {
@@ -231,7 +326,7 @@ function organizationPage(org) {
   workspace.innerHTML = `<article class="subpage">
     <nav class="breadcrumb" aria-label="현재 위치"><a href="#organizations">기업·기관</a>${chevron}<span>${escapeHTML(org.name)}</span></nav>
     <header class="detail-head"><div class="detail-label">${logo(org)} ${categoryName(org)}</div>
-      <h1 data-page-heading tabindex="-1">${escapeHTML(org.name)}</h1><p>공개 자료로 확인한 사건 ${countLabel(incidents.length)}</p></header>
+      <h1 data-page-heading tabindex="-1">${escapeHTML(org.name)}</h1><p>${escapeHTML(countryLabel(org))} · 공개 자료로 확인한 사건 ${countLabel(incidents.length)}</p></header>
     <section class="panel" aria-label="사건 이력"><div class="list-meta">사건 이력 · 공개 최신순</div>
       ${incidents.length ? '<ol class="list">' + incidents.map(incidentRow).join('') + '</ol>' : empty('등록된 사건 이력이 없습니다.')}</section>
     ${related.length ? '<section class="panel" aria-label="관련 소식" style="margin-top:14px"><div class="list-meta">관련 소식</div><ol class="list">' + related.map(newsRow).join('') + '</ol></section>' : ''}
@@ -242,8 +337,10 @@ function incidentPage(incident) {
   const org = organizations.get(incident.org);
   const facts = [
     ['기업·기관', `<a class="source" href="${orgURL(org)}">${escapeHTML(org.name)} ${chevron}</a>`],
+    ['지역', escapeHTML(countryLabel(org))],
     ['발생·인지', escapeHTML(incident.occurred)],
-    ['근거 자료 공개일', `<time datetime="${escapeHTML(incident.published)}">${dateLabel(incident.published)}</time>`],
+    ...(incident.firstPublished ? [['최초 공개일', `<time datetime="${escapeHTML(incident.firstPublished)}">${dateLabel(incident.firstPublished)}</time>`]] : []),
+    ['최근 근거 자료 공개일', `<time datetime="${escapeHTML(incident.published)}">${dateLabel(incident.published)}</time>`],
     ['공개된 피해 규모', escapeHTML(incident.extent)],
   ];
   workspace.innerHTML = `<article class="subpage">
@@ -255,14 +352,14 @@ function incidentPage(incident) {
       ${exposureTags(incident)}${incident.exposureNote ? `<p class="exposure-note">${escapeHTML(incident.exposureNote)}</p>` : ''}
     </section>
     <section class="panel detail-section"><h2>사건 타임라인</h2><ol class="timeline">${incident.timeline.map((item) =>
-      `<li><time datetime="${escapeHTML(item.date)}">${dateLabel(item.date)}</time><span>${item.status ? badge(item) : ''}${escapeHTML(item.text)}</span></li>`).join('')}</ol></section>
+      `<li><time datetime="${escapeHTML(item.date)}">${dateLabel(item.date)}</time><span>${item.kind ? `<span class="event-badge" data-kind="${escapeHTML(item.kind)}">${escapeHTML(eventLabels[item.kind])}</span> ` : ''}${escapeHTML(item.text)}</span></li>`).join('')}</ol></section>
     <section class="panel detail-section"><h2>원문 출처</h2><ul>${incident.sources.map((source) =>
       `<li><a class="source" href="${sourceURL(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.name)} <span aria-hidden="true">↗</span></a></li>`).join('')}</ul></section>
     </article>`;
 }
 
-const listRenderers = { incidents: renderIncidents, organizations: renderOrganizations, news: renderNews };
-const listUpdates = { incidents: updateIncidents, organizations: updateOrganizations, news: updateNews };
+const listRenderers = { incidents: renderIncidents, timeline: renderTimeline, organizations: renderOrganizations, news: renderNews };
+const listUpdates = { incidents: updateIncidents, timeline: updateTimeline, organizations: updateOrganizations, news: updateNews };
 
 function currentRoute() {
   const [view, id] = location.hash.slice(1).split('/');
@@ -304,11 +401,12 @@ async function start() {
     getJSON('data/incidents.json'),
     getJSON('data/news.json').catch(() => ({ items: [], updatedAt: null })),
   ]);
-  data.incidents.sort(newest);
+  data.incidents.sort(byCaseDate);
   organizations = new Map(data.organizations.map((org) => [org.id, org]));
+  const currentIncidents = data.incidents.filter(inRecentPeriod);
   stats.innerHTML =
-    stat('수록 사건', countLabel(data.incidents.length), '▤') +
-    stat('등록 기업·기관', countLabel(data.organizations.length, '곳'), '▦') +
+    stat('최근 3개월 사건', countLabel(currentIncidents.length), '▤') +
+    stat('최근 3개월 기업·기관', countLabel(new Set(currentIncidents.map((incident) => incident.org)).size, '곳'), '▦') +
     stat('사건 기록 검토일', dateLabel(data.reviewedOn), '◷');
   stats.hidden = false;
   renderRoute();
@@ -321,18 +419,23 @@ async function start() {
     listUpdates[view]();
   });
   workspace.addEventListener('click', (event) => {
-    const button = event.target.closest('[data-category]');
+    const button = event.target.closest('[data-category], [data-region]');
     if (!button) return;
     const { view } = currentRoute();
-    states[view].category = button.dataset.category;
-    workspace.querySelectorAll('[data-category]').forEach((item) => {
+    const group = button.dataset.region ? 'region' : 'category';
+    if (group === 'region') scope.region = button.dataset.region;
+    else states[view].category = button.dataset.category;
+    workspace.querySelectorAll(`[data-${group}]`).forEach((item) => {
       item.setAttribute('aria-pressed', String(item === button));
     });
     listUpdates[view]();
   });
   workspace.addEventListener('change', (event) => {
-    if (event.target.id === 'status-filter') {
-      const { view } = currentRoute();
+    const { view } = currentRoute();
+    if (event.target.id === 'period') {
+      scope.period = event.target.value;
+      listUpdates[view]();
+    } else if (event.target.id === 'status-filter') {
       states[view].status = event.target.value;
       listUpdates[view]();
     } else if (event.target.id === 'sort') {
