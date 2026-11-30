@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17 0,6,12,18 * * *'
   workflow_dispatch:
 
 permissions:
@@ -17,6 +17,8 @@ concurrency:
 jobs:
   prepare:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.save.outputs.changed }}
     permissions:
       contents: write
     steps:
@@ -25,21 +27,24 @@ jobs:
           ref: main
       - name: Refresh the news feed
         if: github.event_name != 'push'
-        continue-on-error: true
         run: python3 scripts/collect_news.py
       - name: Save updated news
+        id: save
         if: github.event_name != 'push'
         run: |
           git add site/data/news.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update collected news'
           git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'schedule' || steps.save.outputs.changed == 'true'
         with:
           path: site
 
   deploy:
     needs: prepare
+    if: github.event_name != 'schedule' || needs.prepare.outputs.changed == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write

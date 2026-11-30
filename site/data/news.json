@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:35:50+09:00",
+  "updatedAt": "2026-12-01T08:41:02+09:00",
   "items": [
     {
       "id": "711200ca4ecea6aa7e50",
@@ -22,7 +22,10 @@
       "topic": "incident",
       "published": "2026-12-01T01:19:21+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "coinone",
+        "creverse"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -53,19 +56,6 @@
       "mentions": [
         "korea-post"
       ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "47a7eceec281efcb8bde",
-      "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qeWZ1MUtNRkFMNlZOVFd5bGJNa3JVZzNtSzg4QTJOWWUyc2pGLVdHTGwyR0Jhci14VThJUUx2dTFNMzdpd2pFbGU2UFRnWkdkV1VhSkplVWVPQ28?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T22:08:00+09:00",
-      "suspected": false,
-      "mentions": [],
       "tags": [
         "개인정보 유출"
       ]
@@ -215,6 +205,19 @@
       ]
     },
     {
+      "id": "47a7eceec281efcb8bde",
+      "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iczgzRHRoMnJkRHlOVHIydzJPQy0xdjRBNDlSSVo3U0IxbXh5Y1M0UHY1QUt4dEdNWjQ0ci11Y0lhaElLWTE3Z1lkb19BVFkyM1gyNmc2VXF0alJrVHZ6cXVxald3QS03Wm9j?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T19:51:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "1022d2f9e19d6a77d7a5",
       "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털렸다",
       "source": "경향신문",
@@ -276,7 +279,9 @@
       "topic": "incident",
       "published": "2026-11-30T18:45:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -317,6 +322,21 @@
       "topic": "incident",
       "published": "2026-11-30T18:28:53+09:00",
       "suspected": true,
+      "mentions": [
+        "fnguide"
+      ],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "1891ef070f47bfc97c5d",
+      "title": "거래소 상장공시시스템 해킹…138명 개인정보 유출",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52OFhxcXZ3M3g5YWwtbkZpV1pqME9ZQ3c3RTJZWEJHUnZIMHh2LVZlSGZ6cjJSWlBia3R4QnBMWkJLcGU3R2RNSC04YjFWWmNyYXc?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T18:03:59+09:00",
+      "suspected": false,
       "mentions": [],
       "tags": [
         "개인정보 유출"
@@ -330,7 +350,9 @@
       "topic": "incident",
       "published": "2026-11-30T18:00:48+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -343,7 +365,9 @@
       "topic": "incident",
       "published": "2026-11-30T17:51:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -356,7 +380,9 @@
       "topic": "incident",
       "published": "2026-11-30T17:47:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -369,7 +395,10 @@
       "topic": "incident",
       "published": "2026-11-30T17:38:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia",
+        "fnguide"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -382,7 +411,9 @@
       "topic": "incident",
       "published": "2026-11-30T17:31:11+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -395,7 +426,10 @@
       "topic": "incident",
       "published": "2026-11-30T17:25:21+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia",
+        "fnguide"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -408,7 +442,9 @@
       "topic": "incident",
       "published": "2026-11-30T16:56:00+09:00",
       "suspected": true,
-      "mentions": [],
+      "mentions": [
+        "coinone"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -421,7 +457,9 @@
       "topic": "incident",
       "published": "2026-11-30T16:51:43+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -448,7 +486,8 @@
       "published": "2026-11-30T16:41:00+09:00",
       "suspected": false,
       "mentions": [
-        "krx"
+        "krx",
+        "kofia"
       ],
       "tags": [
         "개인정보 유출"
@@ -462,7 +501,9 @@
       "topic": "incident",
       "published": "2026-11-30T16:29:59+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -503,7 +544,9 @@
       "topic": "incident",
       "published": "2026-11-30T15:55:15+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -512,11 +555,13 @@
       "id": "812d13847d7df8584ed4",
       "title": "거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출",
       "source": "news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DVnA1Z3oyaUJoY1JMeGJTRy13UzRueGVTNWpVN0lZZ2YxdVpoVGU2TTlGZXBmczA3cE43bnBfQUI2dU8zWXB1V2N2NXpLZXlrVmU4MlJqOUpPSHNDNjNFc1ZiQUlBdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3lMRnNZTTg1bi16Wk1BOERISU1zbTVETDUyN09qNkRHUVdnOGFRTjVBUGlnZU9yT3gwWDV4V2plLUlGbGt4Z1o2MmhEUkp0QWs0TGJSY2ExSUg3RmoxQUp1WEY3dmdrTzBIY3ZqSnF2eFFla0owVWFpdUdmejFJcUkyWWpoZw?oc=5",
       "topic": "incident",
-      "published": "2026-11-30T15:51:00+09:00",
+      "published": "2026-11-30T15:51:40+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -529,7 +574,9 @@
       "topic": "incident",
       "published": "2026-11-30T15:44:08+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -568,7 +615,9 @@
       "topic": "incident",
       "published": "2026-11-30T15:02:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -608,7 +657,8 @@
       "published": "2026-11-30T13:46:55+09:00",
       "suspected": false,
       "mentions": [
-        "krx"
+        "krx",
+        "kofia"
       ],
       "tags": [
         "침해 사고"
@@ -635,7 +685,9 @@
       "topic": "incident",
       "published": "2026-11-30T12:31:14+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "publog"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -708,7 +760,9 @@
       "topic": "incident",
       "published": "2026-11-30T11:46:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -736,7 +790,9 @@
       "topic": "incident",
       "published": "2026-11-30T11:32:45+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -749,7 +805,9 @@
       "topic": "incident",
       "published": "2026-11-30T11:12:22+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kofia"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -986,7 +1044,9 @@
       "topic": "incident",
       "published": "2026-11-29T10:33:47+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "college-board"
+      ],
       "tags": [
         "침해 사고"
       ]
@@ -1038,7 +1098,9 @@
       "topic": "incident",
       "published": "2026-11-29T07:26:01+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "sunchang-library"
+      ],
       "tags": [
         "개인정보 유출"
       ]
@@ -1097,21 +1159,6 @@
       "suspected": false,
       "mentions": [
         "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "148edb53dddaa6f9e882",
-      "title": "다나와 해킹으로 개인정보 유출…사흘째 서비스 중단",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNM2l6ZmhaSFdueWlOWnJUeWgxSGJ6NzQtU2U1UnJLblBObmlFc21TNnNVbjZWTVcwX0Z1N1lhQnpSdV9Jc05RTm1sdFpmUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T16:07:51+09:00",
-      "suspected": false,
-      "mentions": [
-        "danawa"
       ],
       "tags": [
         "개인정보 유출"

@@ -93,13 +93,16 @@ function badge(incident) {
   return '<span class="status ' + escapeHTML(incident.status) + '">' + escapeHTML(statuses[incident.status]) + '</span>';
 }
 
-function exposureTags(incident, limit = incident.exposed.length) {
-  if (!incident.exposed.length) return '';
+function exposureTags(incident, limit = incident.exposed.length, showExtent = false) {
+  const extent = showExtent && incident.extentLabel;
+  if (!incident.exposed.length && !extent) return '';
   const suspected = incident.status === 'suspected' || incident.exposureStatus === 'possible';
   const remaining = incident.exposed.slice(limit);
   const extraId = 'extra-' + escapeHTML(incident.id);
-  return `<ul class="exposure-tags${suspected ? ' is-suspected' : ''}" aria-label="${suspected ? '유출 가능성이 안내된 항목' : '공개된 유출 항목'}">
-    ${suspected ? '<li class="exposure-label">유출 가능성</li>' : ''}
+  const label = suspected ? '유출 가능성이 안내된 항목' : '공개된 유출 항목';
+  return `<ul class="exposure-tags${suspected ? ' is-suspected' : ''}" aria-label="${extent ? '피해 규모 및 ' : ''}${label}">
+    ${extent ? `<li class="exposure-tag exposure-size" title="${escapeHTML(incident.extent)}">${escapeHTML(extent)}</li>` : ''}
+    ${suspected && incident.exposed.length ? '<li class="exposure-label">유출 가능성</li>' : ''}
     ${incident.exposed.slice(0, limit).map((item) => `<li class="exposure-tag">${escapeHTML(item)}</li>`).join('')}
     ${remaining.length ? `<li class="tag-overflow">
       <button type="button" class="exposure-tag more-tags" aria-expanded="false" aria-controls="${extraId}">외 ${remaining.length}개</button>
@@ -114,7 +117,7 @@ function incidentRow(incident) {
     <div><div class="incident-meta"><strong>${escapeHTML(org.name)}</strong><span aria-hidden="true">·</span>
       <span>${categoryName(org)}</span><span class="country-label">${escapeHTML(countryLabel(org))}</span>
       <time datetime="${escapeHTML(caseDate(incident))}">${dateLabel(caseDate(incident))}</time>
-    </div><h3><a class="story-link" href="${caseURL(incident)}">${escapeHTML(incident.title)}</a></h3><p>${escapeHTML(incident.summary)}</p>${exposureTags(incident, 5)}</div>
+    </div><h3><a class="story-link" href="${caseURL(incident)}">${escapeHTML(incident.title)}</a></h3><p>${escapeHTML(incident.summary)}</p>${exposureTags(incident, 5, true)}</div>
     ${badge(incident)}
   </article></li>`;
 }
@@ -170,7 +173,10 @@ function periodText() {
 }
 
 function dashboardUpdateTime() {
-  const updated = Date.parse(news.updatedAt);
+  const newsTime = Date.parse(news.updatedAt);
+  const latest = Date.parse(data.updatedAt) > (Number.isFinite(newsTime) ? newsTime : -Infinity)
+    ? data.updatedAt : news.updatedAt;
+  const updated = Date.parse(latest);
   if (Number.isFinite(updated)) {
     const parts = new Intl.DateTimeFormat('ko-KR', {
       timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
@@ -179,7 +185,7 @@ function dashboardUpdateTime() {
     const { year, month, day, hour, minute } = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
     const date = `${year}-${month}-${day}`;
     if (date >= data.reviewedOn) {
-      return `<time datetime="${escapeHTML(news.updatedAt)}">${dateLabel(date)} ${hour}:${minute}</time>`;
+      return `<time datetime="${escapeHTML(latest)}">${dateLabel(date)} ${hour}:${minute}</time>`;
     }
   }
   return `<time datetime="${escapeHTML(data.reviewedOn)}">${dateLabel(data.reviewedOn)}</time>`;
@@ -444,7 +450,7 @@ async function getJSON(path) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-4'),
+    getJSON('data/incidents.json?v=edition-8'),
     getJSON('data/news.json?v=edition-6').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);

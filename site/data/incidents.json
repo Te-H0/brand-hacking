@@ -1,5 +1,6 @@
 {
-  "reviewedOn": "2026-11-30",
+  "reviewedOn": "2026-12-01",
+  "updatedAt": "2026-12-01T08:44:09+09:00",
   "organizations": [
     {
       "id": "samsung-securities",
@@ -824,6 +825,190 @@
         "생각하는황소"
       ],
       "country": "KR"
+    },
+    {
+      "id": "kofia",
+      "name": "금융투자협회",
+      "category": "finance",
+      "country": "KR",
+      "mark": "금투협",
+      "color": "blue",
+      "aliases": [
+        "금융투자협회",
+        "금투협",
+        "KOFIA"
+      ]
+    },
+    {
+      "id": "fnguide",
+      "name": "에프앤가이드",
+      "category": "finance",
+      "country": "KR",
+      "mark": "Fn",
+      "color": "blue",
+      "aliases": [
+        "에프앤가이드",
+        "FnGuide",
+        "와이즈리포트"
+      ]
+    },
+    {
+      "id": "coinone",
+      "name": "코인원",
+      "category": "finance",
+      "country": "KR",
+      "mark": "CO",
+      "color": "blue",
+      "aliases": [
+        "코인원",
+        "Coinone",
+        "메타엠"
+      ]
+    },
+    {
+      "id": "creverse",
+      "name": "크레버스",
+      "category": "other",
+      "country": "KR",
+      "mark": "크레버스",
+      "color": "blue",
+      "aliases": [
+        "크레버스",
+        "CREVERSE",
+        "청담어학원"
+      ]
+    },
+    {
+      "id": "sunchang-library",
+      "name": "순창군립도서관",
+      "category": "public",
+      "country": "KR",
+      "mark": "순창",
+      "color": "blue",
+      "aliases": [
+        "순창군립도서관",
+        "순창군립도서관 도서관리시스템"
+      ]
+    },
+    {
+      "id": "yeungnam-university",
+      "name": "영남대학교",
+      "category": "other",
+      "country": "KR",
+      "mark": "영남대",
+      "color": "blue",
+      "aliases": [
+        "영남대학교",
+        "영남대"
+      ]
+    },
+    {
+      "id": "publog",
+      "name": "퍼블로그",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "PB",
+      "color": "blue",
+      "aliases": [
+        "퍼블로그",
+        "Publog",
+        "아비즈"
+      ]
+    },
+    {
+      "id": "mofa",
+      "name": "외교부",
+      "category": "public",
+      "country": "KR",
+      "mark": "외교부",
+      "color": "blue",
+      "aliases": [
+        "외교부",
+        "대한민국 외교부",
+        "MOFA"
+      ]
+    },
+    {
+      "id": "naonow",
+      "name": "나오나우",
+      "category": "platform",
+      "country": "KR",
+      "mark": "NAO",
+      "color": "blue",
+      "aliases": [
+        "나오나우",
+        "Nao Now",
+        "NaoNow"
+      ]
+    },
+    {
+      "id": "college-board",
+      "name": "칼리지보드",
+      "category": "other",
+      "country": "US",
+      "mark": "CB",
+      "color": "blue",
+      "aliases": [
+        "칼리지보드",
+        "칼리지 보드",
+        "College Board",
+        "SAT"
+      ]
+    },
+    {
+      "id": "jagex",
+      "name": "자겍스",
+      "category": "platform",
+      "country": "GB",
+      "mark": "JG",
+      "color": "blue",
+      "aliases": [
+        "자겍스",
+        "Jagex",
+        "RuneScape",
+        "룬스케이프"
+      ]
+    },
+    {
+      "id": "sega",
+      "name": "세가",
+      "category": "platform",
+      "country": "JP",
+      "mark": "SEGA",
+      "color": "blue",
+      "aliases": [
+        "세가",
+        "SEGA",
+        "세가 페이브"
+      ]
+    },
+    {
+      "id": "treasure-factory",
+      "name": "트레저팩토리",
+      "category": "commerce",
+      "country": "JP",
+      "mark": "TF",
+      "color": "blue",
+      "aliases": [
+        "트레저팩토리",
+        "트레저 팩토리",
+        "Treasure Factory",
+        "トレジャー・ファクトリー"
+      ]
+    },
+    {
+      "id": "musashino-university",
+      "name": "무사시노대학교 학교법인",
+      "category": "other",
+      "country": "JP",
+      "mark": "MU",
+      "color": "blue",
+      "aliases": [
+        "무사시노대학교",
+        "무사시노대학",
+        "Musashino University",
+        "武蔵野大学"
+      ]
     }
   ],
   "incidents": [
@@ -878,6 +1063,7 @@
       "occurred": "2026.11.21",
       "published": "2026-11-27",
       "extent": "12,168명 (11월 27일 발표 기준)",
+      "extentLabel": "12,168명",
       "exposed": [
         "계좌번호",
         "운전면허번호",
@@ -1006,6 +1192,7 @@
       "occurred": "2026.11.09",
       "published": "2026-11-17",
       "extent": "개인정보 및 시스템 이용자 정보 수백 건, 초기 발표 기준",
+      "extentLabel": "초기 집계 수백 건",
       "exposed": [
         "증빙자료 일부",
         "일부 고객 및 임직원 개인정보",
@@ -1049,6 +1236,7 @@
       "occurred": "2026.09.30 인지·신고",
       "published": "2026-10-01",
       "extent": "약 2만 5천 명, 은행 초기 발표 기준",
+      "extentLabel": "초기 집계 약 2만 5천 명",
       "exposed": [
         "일부 주민등록번호",
         "전화번호",
@@ -1090,6 +1278,7 @@
       "occurred": "2024.06.21 ~ 2025.02.13",
       "published": "2026-08-31",
       "extent": "1,581,025명",
+      "extentLabel": "1,581,025명",
       "exposed": [
         "이름",
         "성별",
@@ -1127,6 +1316,7 @@
       "occurred": "2024.12.26 ~ 2025.01.04",
       "published": "2026-08-31",
       "extent": "79,128명",
+      "extentLabel": "79,128명",
       "exposed": [
         "이름",
         "성별",
@@ -1164,6 +1354,7 @@
       "occurred": "2025.09 유출 조사 및 신고",
       "published": "2026-07-30",
       "extent": "16,647명",
+      "extentLabel": "16,647명",
       "exposed": [
         "휴대전화번호",
         "가입자식별번호(IMSI)",
@@ -1233,6 +1424,7 @@
       "occurred": "2025.04.18 이상 징후 인지",
       "published": "2025-08-28",
       "extent": "약 2,300만 명",
+      "extentLabel": "약 2,300만 명",
       "exposed": [
         "가입자식별번호(IMSI)",
         "유심 인증키",
@@ -1336,6 +1528,7 @@
       "occurred": "2023.01 유출 신고",
       "published": "2025-06-26",
       "extent": "21,234명",
+      "extentLabel": "21,234명",
       "exposed": [
         "비밀번호",
         "아이디",
@@ -1375,6 +1568,7 @@
       "firstPublished": "2026-11-27",
       "published": "2026-11-30",
       "extent": "약 73만 명 (11월 30일 우정사업본부 발표)",
+      "extentLabel": "약 73만 명",
       "exposed": [
         "이름",
         "주소",
@@ -1405,6 +1599,10 @@
         {
           "name": "연합뉴스 · 우정사업본부 후속 발표",
           "url": "https://www.yna.co.kr/view/AKR20261130168401017"
+        },
+        {
+          "name": "YTN · 우정사업본부 발표 후속 보도",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612010017229996"
         }
       ]
     },
@@ -1419,6 +1617,7 @@
       "firstPublished": "2026-11-30",
       "published": "2026-11-30",
       "extent": "약 2만 4천 명 (학교 발표 인용 보도)",
+      "extentLabel": "약 2만 4천 명",
       "exposed": [
         "이름",
         "학번",
@@ -1454,6 +1653,7 @@
       "firstPublished": "2026-10-28",
       "published": "2026-10-28",
       "extent": "38,490명 (회사 발표 기준)",
+      "extentLabel": "38,490명",
       "exposed": [
         "이름",
         "이메일",
@@ -1541,6 +1741,7 @@
       "firstPublished": "2026-09-10",
       "published": "2026-09-22",
       "extent": "163,743명 (고유 휴대전화번호 기준)",
+      "extentLabel": "163,743명",
       "exposed": [
         "닉네임",
         "휴대전화번호",
@@ -1578,6 +1779,7 @@
       "firstPublished": "2026-09-22",
       "published": "2026-10-13",
       "extent": "약 237만 건 (개인정보위 접수 신고 기준)",
+      "extentLabel": "약 237만 건",
       "exposed": [
         "연계정보(CI)",
         "중복가입 확인정보(DI)"
@@ -1685,6 +1887,7 @@
       "firstPublished": "2026-11-02",
       "published": "2026-11-02",
       "extent": "임직원·협력사 약 9만 명 및 별도 고객·지원자 집계",
+      "extentLabel": "임직원·협력사 약 9만 명",
       "exposed": [
         "이름",
         "이메일",
@@ -1779,6 +1982,7 @@
       "firstPublished": "2026-09-11",
       "published": "2026-09-11",
       "extent": "약 24만 6천 건 (유출 가능 범위)",
+      "extentLabel": "유출 가능 약 24만 6천 건",
       "exposed": [
         "이름",
         "이메일",
@@ -1847,6 +2051,7 @@
       "firstPublished": "2026-11-30",
       "published": "2026-11-30",
       "extent": "고객관리번호와 휴대전화번호 합계 약 7만 건",
+      "extentLabel": "약 7만 건",
       "exposed": [
         "고객관리번호",
         "휴대전화번호",
@@ -1882,6 +2087,7 @@
       "firstPublished": "2026-11-30",
       "published": "2026-11-30",
       "extent": "상장 공시 담당자 138명, 표준코드 신청 담당자 106명 별도 보도",
+      "extentLabel": "공시 138명 · 표준코드 106명",
       "exposed": [
         "이름",
         "회사 전화번호",
@@ -1919,6 +2125,7 @@
       "firstPublished": "2026-11-26",
       "published": "2026-11-26",
       "extent": "이름·연락처 등 포함 790명, 별도 회원번호 포함 기록은 공지와 보도 참조",
+      "extentLabel": "이름·연락처 등 포함 790명",
       "exposed": [
         "회원번호",
         "이름",
@@ -2065,6 +2272,7 @@
       "firstPublished": "2026-11-21",
       "published": "2026-11-25",
       "extent": "약 1,100만 건 (회사 발표)",
+      "extentLabel": "약 1,100만 건",
       "exposed": [
         "이메일",
         "회원 ID",
@@ -2141,6 +2349,7 @@
       "firstPublished": "2026-11-18",
       "published": "2026-11-30",
       "extent": "약 21만 건(현·탈퇴 회원 포함)",
+      "extentLabel": "약 21만 건",
       "exposed": [
         "회원번호",
         "이름",
@@ -2270,6 +2479,7 @@
       "firstPublished": "2026-11-17",
       "published": "2026-11-17",
       "extent": "휴대전화번호 30건 확인",
+      "extentLabel": "휴대전화번호 30건",
       "exposed": [
         "휴대전화번호"
       ],
@@ -2290,7 +2500,11 @@
           "url": "https://www.news1.kr/industry/distribution/6357175"
         }
       ],
-      "exposureNote": "창업 문의 고객이 남긴 휴대전화번호와 이메일 등은 유출 가능성 단계로 안내됐습니다."
+      "exposureNote": "창업 문의 고객이 남긴 휴대전화번호와 이메일 등은 유출 가능성 단계로 안내됐습니다.",
+      "relatedIncidents": [
+        "coinone-2026",
+        "creverse-2026"
+      ]
     },
     {
       "id": "legoland-kr-2026",
@@ -2606,6 +2820,7 @@
       "firstPublished": "2026-10-29",
       "published": "2026-10-29",
       "extent": "회원 1,454명",
+      "extentLabel": "회원 1,454명",
       "exposed": [
         "이름",
         "생년월일",
@@ -2706,6 +2921,7 @@
       "firstPublished": "2026-10-24",
       "published": "2026-10-27",
       "extent": "Income Insurance의 한 기업계약 약 70명 (전체 사고 규모와 별도)",
+      "extentLabel": "한 기업계약 약 70명",
       "exposed": [
         "이름",
         "개인 식별번호",
@@ -2751,6 +2967,7 @@
       "firstPublished": "2026-10-23",
       "published": "2026-10-23",
       "extent": "5,108명(학생 5,106명, 업무 담당자 2명)",
+      "extentLabel": "5,108명",
       "exposed": [
         "이름",
         "학번·수험번호",
@@ -2943,6 +3160,7 @@
       "firstPublished": "2026-10-16",
       "published": "2026-10-19",
       "extent": "약 276만 건(과거 중복 회원 포함, 잠정)",
+      "extentLabel": "약 276만 건(잠정)",
       "exposed": [
         "아이디",
         "비밀번호",
@@ -2988,6 +3206,7 @@
       "firstPublished": "2026-10-13",
       "published": "2026-10-16",
       "extent": "518명(10월 16일 공개)",
+      "extentLabel": "518명",
       "exposed": [
         "이름",
         "계좌번호",
@@ -3120,6 +3339,7 @@
       "firstPublished": "2026-10-02",
       "published": "2026-10-26",
       "extent": "2,210명(10월 26일 공개)",
+      "extentLabel": "2,210명",
       "exposed": [
         "이름",
         "전화번호",
@@ -3160,6 +3380,7 @@
       "firstPublished": "2026-10-02",
       "published": "2026-10-03",
       "extent": "고객 89명",
+      "extentLabel": "고객 89명",
       "exposed": [
         "주민등록번호",
         "이름",
@@ -3304,6 +3525,7 @@
       "firstPublished": "2026-09-25",
       "published": "2026-09-25",
       "extent": "23,549명 (회사 발표)",
+      "extentLabel": "23,549명",
       "exposed": [
         "이름",
         "신분증 번호",
@@ -3340,6 +3562,7 @@
       "firstPublished": "2026-09-23",
       "published": "2026-10-02",
       "extent": "3,110명(10월 2일 회사 공지)",
+      "extentLabel": "3,110명",
       "exposed": [
         "이름",
         "아이디",
@@ -3487,6 +3710,7 @@
       "title": "강남언니 상담·시술 정보 유출",
       "summary": "운영사 힐링페이퍼가 상담 기록과 일부 이용자의 개인정보 유출을 확인했습니다.",
       "extent": "국내외 약 22만 명, 이 중 국내 약 16만 명 (회사 발표 인용)",
+      "extentLabel": "국내외 약 22만 명",
       "exposed": [
         "이름",
         "전화번호",
@@ -3537,6 +3761,7 @@
       "title": "위버스 내부 이용자 식별번호 유출",
       "summary": "위버스컴퍼니가 일부 계정의 내부 식별번호와 구매 관련 항목의 유출을 확인했습니다.",
       "extent": "422,584건 (계정 ID 단위)",
+      "extentLabel": "계정 ID 422,584건",
       "exposed": [
         "내부 이용자 식별번호",
         "구매 시각",
@@ -3592,6 +3817,515 @@
         }
       ],
       "exposureNote": "FNIM 발표에 따르면 영향 범위는 공급사 청구 자료였습니다."
+    },
+    {
+      "id": "kofia-2026",
+      "org": "kofia",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "금융투자협회 회원사 담당자 정보 유출",
+      "summary": "회원사 업무관리시스템 침해로 회원사 직원의 연락처 등 업무용 개인정보가 유출된 것으로 파악됐습니다.",
+      "occurred": "2026.11.27부터 주말 사이",
+      "firstPublished": "2026-11-30",
+      "published": "2026-11-30",
+      "extent": "회원사 담당자 16명 (연합뉴스 보도)",
+      "extentLabel": "회원사 담당자 16명",
+      "exposed": [
+        "이름",
+        "휴대전화번호",
+        "이메일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "협회의 금융감독원 보고와 점검에서 확인된 피해 범위가 보도됐습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 금융투자업계 취재",
+          "url": "https://www.yna.co.kr/view/AKR20261130075951008"
+        }
+      ]
+    },
+    {
+      "id": "fnguide-2026",
+      "org": "fnguide",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "에프앤가이드 웹서비스 회원 개인정보 유출",
+      "summary": "회사 공지에 따르면 와이즈리포트 등 웹서비스 네 곳에서 외부 비정상 접근으로 일부 회원의 개인정보가 유출됐습니다.",
+      "occurred": "2026.11.29 비정상 접근 확인",
+      "firstPublished": "2026-11-30",
+      "published": "2026-11-30",
+      "extent": "일부 회원 (유출 항목과 규모 조사 중)",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "회사가 회원 유출과 영향받은 서비스를 안내했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴스1 · 회사 공지 인용",
+          "url": "https://www.news1.kr/finance/general-stock/6370612"
+        },
+        {
+          "name": "머니투데이방송 · 영향받은 서비스",
+          "url": "https://news.mtn.co.kr/article/2026113017330081252"
+        }
+      ]
+    },
+    {
+      "id": "coinone-2026",
+      "org": "coinone",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "코인원 고객 상담 수탁업체에서 개인정보 유출",
+      "exposureStatus": "possible",
+      "summary": "코인원이 고객 상담 수탁사 메타엠의 서버 침해로 일부 고객이 상담 중 남긴 정보가 조회되거나 유출됐다고 공지했습니다.",
+      "occurred": "2026.11.12",
+      "firstPublished": "2026-11-15",
+      "published": "2026-11-15",
+      "extent": "고객센터 상담 이력이 있는 일부 고객 (인원 미공개)",
+      "exposed": [
+        "전화번호",
+        "이름",
+        "이메일",
+        "생년월일",
+        "계좌번호",
+        "비밀번호",
+        "주민등록번호",
+        "신분증 발급일자",
+        "주소",
+        "지갑주소",
+        "거래 식별자"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-15",
+          "kind": "disclosed",
+          "text": "코인원이 수탁사 서버 침해와 유출 사실을 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "코인원 공식 공지",
+          "url": "https://coinone.co.kr/info/notice/5950"
+        }
+      ],
+      "exposureNote": "회사 공지가 열거한 항목은 고객이 상담 중 남긴 정보의 유출 가능 범위입니다. 고객별 실제 영향 항목은 다르며 코인원 계정·거래·지갑 시스템의 직접 침해 정황은 확인되지 않았다고 밝혔습니다.",
+      "relatedIncidents": [
+        "creverse-2026",
+        "mega-coffee-2026"
+      ]
+    },
+    {
+      "id": "creverse-2026",
+      "org": "creverse",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "크레버스 고객 상담 수탁업체에서 전화번호 유출",
+      "summary": "고객센터 시스템 운영을 맡은 메타엠의 서버 침해로 일부 고객 휴대전화번호가 유출됐다고 회사가 알렸습니다.",
+      "occurred": "2026.11.12",
+      "firstPublished": "2026-11-30",
+      "published": "2026-11-30",
+      "extent": "휴대전화번호 16건 (회사 공지 인용 보도)",
+      "extentLabel": "휴대전화번호 16건",
+      "exposed": [
+        "휴대전화번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "크레버스의 사고 안내와 확인된 유출 항목이 보도됐습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "글로벌E · 크레버스 공지 인용",
+          "url": "https://www.globale.co.kr/news/articleView.html?idxno=41936"
+        }
+      ],
+      "relatedIncidents": [
+        "coinone-2026",
+        "mega-coffee-2026"
+      ]
+    },
+    {
+      "id": "sunchang-library-2026",
+      "org": "sunchang-library",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "순창군립도서관 회원 개인정보 유출",
+      "summary": "도서관리시스템의 외부 비인가 접근으로 일부 회원 정보가 유출돼 홈페이지와 무인 대출·반납기가 일시 중단됐습니다.",
+      "occurred": "2026.11.25 비인가 접근 확인",
+      "firstPublished": "2026-11-29",
+      "published": "2026-11-30",
+      "extent": "일부 회원 (군 공지에서 인원 미공개)",
+      "exposed": [
+        "회원번호",
+        "아이디",
+        "비밀번호",
+        "이름",
+        "생년월일",
+        "이메일",
+        "주소",
+        "회원카드 비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-29",
+          "kind": "disclosed",
+          "text": "순창군이 유출 및 도서관리시스템 운영 중단을 언론에 밝혔습니다."
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "update",
+          "text": "군이 회원 정보 항목과 도서관 서비스 이용 방법을 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "순창군 공식 공지",
+          "url": "https://www.sunchang.go.kr/board/post/view.do?boardUid=ff8080819a2f0e3b019a6c0c17ba1fd9&menuUid=ff8080819a2f0e3b019a5d1b0c40164a&postUid=4028a6f0a0e71d7601a22c6ff2063dc4"
+        },
+        {
+          "name": "연합뉴스 · 순창군 발표 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261129008400055"
+        }
+      ],
+      "exposureNote": "순창군은 회원별로 유출 항목이 다를 수 있다고 밝혔습니다."
+    },
+    {
+      "id": "yeungnam-university-2026",
+      "org": "yeungnam-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "영남대학교 전자책·취업 홈페이지 개인정보 유출",
+      "summary": "영남대가 소장 전자책 서비스와 취업 홈페이지에서 구성원 개인정보가 유출된 사실을 확인했습니다.",
+      "occurred": "2026.11.16",
+      "firstPublished": "2026-11-17",
+      "published": "2026-11-17",
+      "extent": "중복을 제거한 계정 31,432건 (학교 공지)",
+      "extentLabel": "계정 31,432건",
+      "exposed": [
+        "학번",
+        "이름",
+        "도서관 홈페이지 비밀번호",
+        "신분",
+        "소속",
+        "휴대전화번호",
+        "이메일",
+        "학적 상태"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-17",
+          "kind": "disclosed",
+          "text": "학교가 영향을 받은 두 홈페이지와 확인한 유출 범위를 공개했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "영남대학교 공식 공지",
+          "url": "https://www.yu.ac.kr/main/intro/yu-news.do?articleNo=232557685&mode=view"
+        }
+      ],
+      "exposureNote": "도서관 홈페이지 비밀번호는 전자책 서비스의 일부 계정 항목입니다. 홈페이지와 계정에 따라 유출 항목은 다릅니다."
+    },
+    {
+      "id": "publog-2026",
+      "org": "publog",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "퍼블로그 사진 인화 고객 개인정보 유출",
+      "summary": "운영사가 회원 데이터베이스에 외부인이 접근해 고객 개인정보를 유출한 사실을 확인했다고 공지했습니다.",
+      "occurred": "2026.11.09~11.10 비인가 접근, 11.26 점검 중 확인",
+      "firstPublished": "2026-11-30",
+      "published": "2026-11-30",
+      "extent": "회원·비회원·앱 이용자 일부 (인원 미공개)",
+      "exposed": [
+        "아이디",
+        "비밀번호",
+        "이름",
+        "이메일",
+        "휴대전화번호",
+        "앱·기기 고유번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "운영사의 개인정보 유출 안내와 고객 유형별 영향 범위가 보도됐습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "보안뉴스 · 회사 공지 인용",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147635"
+        }
+      ],
+      "exposureNote": "항목은 서비스 이용 형태에 따라 다릅니다. 운영사는 결제 정보와 연동 SNS 계정 비밀번호는 유출되지 않았다고 밝혔습니다."
+    },
+    {
+      "id": "mofa-2026",
+      "org": "mofa",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "외교부 수신 이메일 첨부파일 개인정보 노출",
+      "summary": "외교부가 수신 이메일의 일부 첨부파일이 외부 보안 검사 서비스에 게시돼 파일 속 개인정보가 노출됐다고 밝혔습니다.",
+      "occurred": "2026.01부터 노출, 2026.11.10 확인 (외교부 설명)",
+      "firstPublished": "2026-11-30",
+      "published": "2026-11-30",
+      "extent": "개별 통지 진행 (인원 미공개)",
+      "exposed": [
+        "이름",
+        "국적",
+        "성별",
+        "소속·직책",
+        "이메일",
+        "전화번호",
+        "주민등록번호",
+        "여권번호",
+        "운전면허번호",
+        "외국인등록번호",
+        "생년월일",
+        "주소",
+        "국외 계좌번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "외교부가 첨부파일 노출을 확인하고 11월 13일 개보위에 신고했다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 외교부 설명과 공지 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261130138800504"
+        }
+      ],
+      "exposureNote": "노출 항목은 문서와 개인에 따라 다릅니다. 최초 공개일은 확인한 공개 보도 기준입니다."
+    },
+    {
+      "id": "naonow-2026",
+      "org": "naonow",
+      "status": "suspected",
+      "type": "개인정보 유출",
+      "title": "나오나우 운영시스템 침해와 개인정보 유출 조사",
+      "summary": "화상영어 운영시스템에 외부인이 접근해 일부 수업 예약을 변경하거나 취소했습니다. 개인정보의 외부 유출 여부는 회사가 조사 중입니다.",
+      "occurred": "2026.11.19~11.27 (한국 시간)",
+      "firstPublished": "2026-11-28",
+      "published": "2026-11-28",
+      "extent": "유출 여부·영향 인원 미확인",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-11-28",
+          "kind": "disclosed",
+          "text": "회사가 무단 접근, 레슨 예약 피해와 개인정보 유출 가능성 조사 상황을 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "나오나우 공식 공지",
+          "url": "https://www.naonow.com/ko/security-notice"
+        }
+      ]
+    },
+    {
+      "id": "college-board-2026",
+      "org": "college-board",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "칼리지보드 일부 이용자 계정 정보 노출",
+      "summary": "미국 SAT 주관기관 칼리지보드가 신규 계정과 학자금 신청 시스템에서 일부 이용자 계정의 기본 정보에 비인가 접근이 있었다고 밝혔습니다.",
+      "occurred": "접근 시작 시점 조사 중",
+      "firstPublished": "2026-11-27",
+      "published": "2026-11-29",
+      "extent": "일부 이용자 (인원 미공개)",
+      "exposed": [
+        "기본 계정 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-27",
+          "kind": "disclosed",
+          "text": "칼리지보드가 사고와 신규 계정 생성 제한을 공개했습니다."
+        },
+        {
+          "date": "2026-11-29",
+          "kind": "update",
+          "text": "기관이 확인한 일부 계정의 영향 범위와 로그인 보호 조치를 공개했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "칼리지보드 공식 공지",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        },
+        {
+          "name": "연합뉴스 · 한국어 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261130002300071"
+        }
+      ],
+      "exposureNote": "일부 계정에서 비밀번호 재설정이 시도됐습니다. 기관은 시험 점수 및 시험 콘텐츠 저장소에 부적절한 접근이 있었다는 증거를 확인하지 못했다고 밝혔습니다."
+    },
+    {
+      "id": "jagex-2026",
+      "org": "jagex",
+      "status": "suspected",
+      "type": "개인정보 유출",
+      "title": "룬스케이프 운영사 계정 시스템 침해와 정보 노출 가능성",
+      "summary": "자겍스가 시스템 일부의 비인가 접근을 확인하고 인증 정보를 초기화했습니다. 계정 관련 정보의 실제 유출 범위는 조사 중입니다.",
+      "occurred": "2026.11.28 비인가 접근 발견",
+      "firstPublished": "2026-11-28",
+      "published": "2026-11-28",
+      "extent": "영향 인원과 실제 유출 여부 미확인",
+      "exposed": [
+        "이메일",
+        "비밀번호 해시",
+        "인증 앱 토큰 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-28",
+          "kind": "disclosed",
+          "text": "자겍스가 침해와 노출 가능 정보, 로그인 서비스 복구 상황을 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "룬스케이프 고객지원 공식 공지",
+          "url": "https://support.runescape.com/hc/en-gb/articles/53510390987409--28-NOV-Act-Keep-Your-Account-Safe"
+        }
+      ]
+    },
+    {
+      "id": "sega-2026",
+      "org": "sega",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "세가 뉴스레터 위탁 발송 이용자 이메일 유출",
+      "summary": "세가와 세가 페이브가 뉴스레터 발송을 위탁한 아라라의 서비스 침해로 구독자 이메일 주소가 유출됐습니다.",
+      "occurred": "2026.11.03 공급사에서 유출 확인 통보 (세가 공지)",
+      "firstPublished": "2026-11-09",
+      "published": "2026-11-09",
+      "extent": "일부 뉴스레터 구독자 (해당 공지에서 인원 미공개)",
+      "exposed": [
+        "이메일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-09",
+          "kind": "disclosed",
+          "text": "세가가 뉴스레터 이메일 유출과 영향을 받은 서비스를 공개했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "세가 공식 공지",
+          "url": "https://www.sega.co.jp/release/261109_1.html"
+        }
+      ],
+      "exposureNote": "세가는 별도 발송 시스템을 이용하는 SEGA Account 등록 이메일이 대상 범위에 들지 않는다고 안내했습니다."
+    },
+    {
+      "id": "treasure-factory-2026",
+      "org": "treasure-factory",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "트레저팩토리 방문 매입·이사 신청 고객 정보 유출",
+      "summary": "일본 중고품 유통업체의 방문 매입과 이사 서비스 신청 관리 시스템에서 고객과 거래처 정보가 유출됐습니다.",
+      "occurred": "2026.10.20",
+      "firstPublished": "2026-10-23",
+      "published": "2026-11-30",
+      "extent": "고객 746,277건, 거래처·직원 등 750건, 관련 단말 정보 1,000건 (최종 공시, 항목별 건수)",
+      "extentLabel": "고객 정보 746,277건",
+      "exposed": [
+        "이메일",
+        "일부 고객 이름·주소",
+        "거래처·직원 이름",
+        "단말 식별정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-23",
+          "kind": "disclosed",
+          "text": "회사가 신청 관리 시스템의 침해 및 정보 유출을 공개했습니다."
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "update",
+          "text": "회사가 조사 결과, 피해 건수 및 재발 방지 조치를 최종 공시했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "트레저팩토리 최초 공지",
+          "url": "https://www.treasure-f.com/info/detail/st825/"
+        },
+        {
+          "name": "트레저팩토리 최종 공시 PDF",
+          "url": "https://www.release.tdnet.info/inbs/140120261130588555.pdf"
+        }
+      ],
+      "exposureNote": "고객 정보는 이메일이 중심이며, 11건에 이름과 주소가 포함됐습니다. 3개 집계 범주의 건수는 사람 수와 같지 않습니다."
+    },
+    {
+      "id": "musashino-university-2026",
+      "org": "musashino-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "무사시노대학교 학교법인 랜섬웨어로 개인정보 유출",
+      "summary": "일본 무사시노대학교 학교법인이 랜섬웨어 사고 조사에서 학생·교직원·거래처 관련 개인정보가 유출됐다고 확인했습니다.",
+      "occurred": "2026.06.15 비인가 접근과 랜섬웨어 감염 확인",
+      "firstPublished": "2026-06-30",
+      "published": "2026-11-30",
+      "extent": "8,242명 (11월 30일 학교법인 조사 결과)",
+      "extentLabel": "8,242명",
+      "exposed": [
+        "이름",
+        "주소",
+        "연락처",
+        "학번·교직원 번호",
+        "성적·평가 정보",
+        "계좌 정보",
+        "근무 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-30",
+          "kind": "disclosed",
+          "text": "학교법인이 비인가 접근에 따른 시스템 장애를 공개했습니다."
+        },
+        {
+          "date": "2026-09-07",
+          "kind": "update",
+          "text": "학교법인이 일부 파일 유출 정황과 조사 진행 상황을 공개했습니다."
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "confirmed",
+          "text": "학교법인이 개인정보 유출 사실과 대상 8,242명을 공지하고 개별 통지를 시작했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "무사시노대학교 학교법인 2차 공지",
+          "url": "https://ef.musashino-u.ac.jp/news/20260907-8715.html"
+        },
+        {
+          "name": "무사시노대학교 학교법인 3차 공지",
+          "url": "https://ef.musashino-u.ac.jp/news/20261130-9041.html"
+        }
+      ]
     }
   ],
   "briefings": [
@@ -3724,13 +4458,13 @@
       "published": "2026-11-30",
       "topic": "tech",
       "label": "암호 연구",
-      "title": "RSA 해독설 확산…암호학자 검토그룹 출범",
-      "summary": "AI가 RSA-2048을 해독했다는 소문이 퍼졌습니다. 공개 연구 결과나 독립 검증이 확인되지 않았으며, 암호학자 검토그룹(CIRG)은 성명을 예고했습니다.",
+      "title": "RSA 해독설 후속…CIRG, 격자 암호 연구 초기 평가 공개",
+      "summary": "CIRG가 11월 30일 앤트로픽의 격자 암호 연구를 평가했습니다. 현재의 NIST 양자내성 표준을 실질적으로 위협하는 결과는 아니라고 판단했으며, RSA-2048 해독 주장을 뒷받침하는 근거는 확인되지 않았습니다.",
       "source": "데이터넷",
       "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300683",
       "coveredTerms": ["RSA-2048", "암호 해독설"],
       "references": [
-        { "name": "CIRG 영문 원문", "url": "https://cirg.org/" }
+        { "name": "CIRG 초기 평가 영문 원문", "url": "https://cirg.org/statements/1/" }
       ],
       "country": "001",
       "suspected": true,
@@ -3779,6 +4513,18 @@
       "coveredTerms": ["NGINX", "엔진엑스"],
       "mentions": [],
       "tags": ["NGINX", "엔진엑스", "보안 업데이트"]
+    },
+    {
+      "id": "drupal-update-2026-11",
+      "published": "2026-11-26",
+      "topic": "tech",
+      "title": "KISA, Drupal 코어 보안 업데이트 권고",
+      "summary": "KISA 보호나라가 Drupal 코어 10·11 계열의 보안 취약점과 수정 버전을 안내했습니다.",
+      "source": "KISA 보호나라",
+      "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&categoryCode=&menuNo=205020&nttId=72329&pageIndex=1&searchCnd=&searchWrd=",
+      "coveredTerms": ["Drupal", "드루팔"],
+      "mentions": [],
+      "tags": ["Drupal", "드루팔", "보안 업데이트"]
     }
   ]
 }

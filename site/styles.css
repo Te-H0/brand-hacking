@@ -90,6 +90,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .feed-entry .exposure-tags{margin-top:8px}
 .exposure-tag{border:1px solid #e1dcd2;border-radius:999px;background:#f4f1ea;color:#4e493f;padding:2px 9px;font-weight:740;font-size:13px;word-break:keep-all;overflow-wrap:anywhere}
 .exposure-tags.is-suspected .exposure-tag{border-color:#e6d8ef;background:#f6effa;color:#654484}
+.exposure-tags .exposure-tag.exposure-size{border-color:#eac2b8;background:#f8e6e1;color:#842e20;font-variant-numeric:tabular-nums}
 .exposure-label{padding:2px 3px;color:var(--muted);font-size:12px}
 .exposure-note,.news-summary{margin:7px 0 0;color:var(--muted);font-size:14px;word-break:keep-all}
 .news-topic{display:inline-flex;border-radius:5px;padding:2px 6px;background:#eef2ee;color:#43594d;font-size:12px;font-weight:800}
