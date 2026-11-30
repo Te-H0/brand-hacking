@@ -16,7 +16,7 @@ const statuses = {
 };
 
 const newsTopics = { incident: '사고 소식', tech: 'IT 소식' };
-const dashboardTopics = { all: '함께 보기', incident: '사건만', tech: 'IT 소식만' };
+const dashboardTopics = { all: '전체', incident: '사건·사고', tech: 'IT 소식' };
 const regions = { all: '전체', domestic: '국내', international: '해외' };
 const eventLabels = {
   disclosed: '최초 공개', suspected: '유출 의심', investigating: '조사 착수',
