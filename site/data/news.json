@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-30T21:34:36+09:00",
+  "updatedAt": "2026-11-30T21:55:21+09:00",
   "items": [
+    {
+      "id": "f283033b17a2ad3fb816",
+      "title": "R2 elevated 500 errors",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
+      "topic": "tech",
+      "published": "2026-11-30T21:30:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "서비스 장애"
+    },
     {
       "id": "751dcc94a79df7c90424",
       "title": "인터넷우체국 해킹 정보 유출 73만명…피해규모 늘어",
@@ -9,7 +21,9 @@
       "topic": "incident",
       "published": "2026-11-30T21:16:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "e890ed325b921b663f1e",
@@ -26,9 +40,12 @@
       "title": "인터넷우체국 해킹 개인정보 유출 규모 73만명으로 늘어",
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aZ2tCd29nODhRa0FHeEJZWG5zemN0SzJ0ZXpGVVAyNmxuNTJKVndGWGVtcTF2bTZhVC0yYTZHZ3lGVW5wem9SUXMteVVLeHZKMC15dnNEM3dqellwRk9mXw?oc=5",
+      "topic": "incident",
       "published": "2026-11-30T20:25:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "b2e746173fe58acb9ab4",
@@ -45,9 +62,12 @@
       "title": "인터넷우체국 해킹으로 73만여 명 이름·주소·전화번호 유출",
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlbS03T21QUWYxMmJCMTcyYW1vSUt5NzhpSW45R2VGZEUwT3ZVdFNxRF9GMkFrQ3hiS1hJSTJEVjNlUEQtak9WcXc1ZDcyN3dCaHlJaXprd0YtZDdtTUhsYTB2SjlPc0tMOTJld2dpZ1M5RFg2cGpj0gF3QVVfeXFMTnVhOExNV1BpNVZnVEFNZEVmUUVZVGoyZlBfSG1aSERyLU13eEEzVzV4aWJ4TVc2YVQyQnhoMEh3elVoYzRuV2lFYkZWRW5GOEJZZ0l6bUJuOGNqcVVnWHZXQzZMSzNRTDZNdGpxQ0FEVjZVZk9yMVk?oc=5",
+      "topic": "incident",
       "published": "2026-11-30T20:10:35+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "abc8316a346138f6b0df",
@@ -57,7 +77,9 @@
       "topic": "incident",
       "published": "2026-11-30T20:09:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "1022d2f9e19d6a77d7a5",
@@ -67,7 +89,9 @@
       "topic": "incident",
       "published": "2026-11-30T19:49:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "f41c379696f990f8221d",
@@ -127,7 +151,9 @@
       "topic": "incident",
       "published": "2026-11-30T18:44:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "45db2ec0a28ccf73942c",
@@ -200,22 +226,22 @@
       "mentions": []
     },
     {
-      "id": "6e3130da389895f8f437",
-      "title": "거래소·금투협에 에프앤가이드도…증권 유관기관·기업 잇단 해킹(종합2보)",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03VVNJdW5mZEpnMGdNRWhhcWVzdGRDcTFBaXJLXzk1ZWNzTzl6aXpwSUlxS2tkNVdJaVRoRHpfcFI2ZnUzelFEcUFlTElYMzY3MGpRWTJmN2c3ZnJkeHZMVNIBYEFVX3lxTE03VVNJdW5mZEpnMGdNRWhhcWVzdGRDcTFBaXJLXzk1ZWNzTzl6aXpwSUlxS2tkNVdJaVRoRHpfcFI2ZnUzelFEcUFlTElYMzY3MGpRWTJmN2c3ZnJkeHZMVA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T17:25:21+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
       "id": "51435faf5d719dc1745c",
       "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종목]",
       "source": "뉴스1",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxR2ZRSjhycDVMVkxUUmlJbTRraVZ6TW5BSnRxNlh1RHdyUktYd3RYWjBNNmhZbXRCanNOMlBnZzBOdzlKdXRxVnd3RFF5bERsTHlKeGZlckt5ZVE?oc=5",
       "topic": "tech",
       "published": "2026-11-30T17:03:55+09:00",
+      "suspected": false,
+      "mentions": []
+    },
+    {
+      "id": "b2c7a8dd42e500b34fcc",
+      "title": "금융투자협회도 해킹 피해…16명 개인정보 유출",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTTN4WDZsdVd0NmhVMXFIaUFYWHdwaGRJWE9SNGFHMzZzWFlUNjBRQWNCTzhDcG1vNTZUT0ZncldKMFp3LUZQb0t5czJXTkRzYVA2VFNkd2lsdw?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T16:51:43+09:00",
       "suspected": false,
       "mentions": []
     },
@@ -237,7 +263,9 @@
       "topic": "incident",
       "published": "2026-11-30T16:41:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "1452229e69e347c35a39",
@@ -257,7 +285,9 @@
       "topic": "incident",
       "published": "2026-11-30T16:15:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "c7472282b4e64cac4e76",
@@ -305,7 +335,9 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4ZHJ6NHZvMGhkOExRQkkwUnZKVktJdTlvVE5VUFdXRlVOQlBZLWtYLXQ5M0Y3eXlSaTUtSEZSVHpPaFM4RGhMQ2dBSzIwRUdGRkJpdkZ1aVVBQ3loSWZBY051emVWSGN3blZINWdfYXVncFRXb1JOQdIBeEFVX3lxTFB4ZHJ6NHZvMGhkOExRQkkwUnZKVktJdTlvVE5VUFdXRlVOQlBZLWtYLXQ5M0Y3eXlSaTUtSEZSVHpPaFM4RGhMQ2dBSzIwRUdGRkJpdkZ1aVVBQ3loSWZBY051emVWSGN3blZINWdfYXVncFRXb1JOQQ?oc=5",
       "published": "2026-11-30T15:36:17+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "4830027cd6a32309118a",
@@ -313,6 +345,26 @@
       "source": "뉴시스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xTVJiQ21QcXFFSVktNFh1QXoyUGdFRnhkZXMyVVZiVEg5anB6eHU5X1UzODBPcC14V05pd1V6SEtpLUhmMFFOcHRaMmJURUl1aHRPRlRlOUJMWW1YQTAwbtIBeEFVX3lxTE1tNUZMV2ZOMklYSWRTM2ZWRk5YeW9KaGU1WXE3a2JLR3ZvOTFlTmZtNzV0V19BLXY1Z25RemxlYlR6emRBWDVscWVWWXR5NW1KckVhbUp0OTNBZ0JVYTVwQzBJekpPTHZKRE5vcWJCRTZmR2w2T29oeQ?oc=5",
       "published": "2026-11-30T15:15:29+09:00",
+      "suspected": false,
+      "mentions": []
+    },
+    {
+      "id": "d4787cdadf3952797e97",
+      "title": "금융권 해킹, 거래소까지 번져…상장공시시스템 뚫려 138명 정보유출",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TdzFfcklib2VOeWZrb3NhZGw5VnZ1RnJpdTBTa1BOMGo4U19FaWViRVBaOEp6M01JdllOYnpvdGRaRWltcThkcjU1dGtqX1EwMVpFendJNV9wV3l2SVUxVjEzZ2ZBUjd6SWc?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T14:56:37+09:00",
+      "suspected": false,
+      "mentions": []
+    },
+    {
+      "id": "e21930597d811d9eb932",
+      "title": "랜섬웨어 차단 솔루션 앱체크, 일본 'ASPIC AI·클라우드 어워드' 사회공헌상 수상",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRWEtYOUNoX21WQ0JMbnRfNGJkN3VkTlJVMEtacmVtamF1WVZFQ3ptY2QwQzRNOVJoMG5BU1IyOHpRcDdqLS1yV3FSOUNOMlR6M2xkWnF1ekZFektjS3FKY19lcVF5VEROS2I3cw?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T14:48:38+09:00",
       "suspected": false,
       "mentions": []
     },
@@ -327,10 +379,23 @@
       "mentions": []
     },
     {
+      "id": "630e36c736321ee64d5e",
+      "title": "한국거래소 이어 금융투자협회도 해킹 공격…금감원 신고, 피해 여부 조사",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hR0YzUFVnWnNwRnFoQWwtaXhNNDUwdUdib0NtRXpicGRWQ0RRaldLSWJPcjBJUHExSFNaZGtCenNaUEpEZGpIWmhvX3A5MjVPQXFZeEJUbWJVZTl4VjhkY0pobFdZeVk0eDNrbw?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T13:46:55+09:00",
+      "suspected": false,
+      "mentions": [
+        "krx"
+      ]
+    },
+    {
       "id": "124f7fe096566ce1d22b",
       "title": "SK쉴더스-법무법인 동인, 정보 유출 공동 대응…포렌식부터 소송까지",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UNjVzMU9RNTQ5TzEwRXJXZ0FpbmtoYjMwa3dCcXI0U0ZwWk1GWnk4eXpKYXc5M3Q3S2hsSXdNdXh2ZDZwT1FsVkZPZF9uQQ?oc=5",
+      "topic": "incident",
       "published": "2026-11-30T13:46:41+09:00",
       "suspected": false,
       "mentions": []
@@ -353,7 +418,9 @@
       "topic": "incident",
       "published": "2026-11-30T12:08:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "skylife"
+      ]
     },
     {
       "id": "2c49733a322e8c8fa68c",
@@ -363,7 +430,9 @@
       "topic": "incident",
       "published": "2026-11-30T12:00:21+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "7cec20e375549b080f41",
@@ -373,7 +442,9 @@
       "topic": "incident",
       "published": "2026-11-30T11:52:47+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "4cb3fac51425d4bc62dd",
@@ -390,9 +461,12 @@
       "title": "KT스카이라이프 개인정보 유출…50여명 이름·주소 털렸다",
       "source": "디지털데일리",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmZzlIQ0o2eHRZdWEwSjNhV3ZYcHBXQ1JBMVg3M3k5cWlmSjhzM3B5M2pQY2NlSnpOUHdwMWc3TGdQaDM0RlR1dlg3TUp0eEVqNDBaNG1mcWd2WThod1pFU1pSdUo?oc=5",
+      "topic": "incident",
       "published": "2026-11-30T11:37:06+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "skylife"
+      ]
     },
     {
       "id": "4a3a834b1624b01995c1",
@@ -422,7 +496,9 @@
       "topic": "incident",
       "published": "2026-11-30T11:03:48+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "49dd3443d8d16a84b68c",
@@ -442,7 +518,9 @@
       "topic": "incident",
       "published": "2026-11-30T10:47:10+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "skylife"
+      ]
     },
     {
       "id": "c0d33bb2b8d4784f6616",
@@ -465,23 +543,16 @@
       "mentions": []
     },
     {
-      "id": "d08dda5efd11727b4979",
-      "title": "한국거래소 상장공시시스템 해킹…138명 개인정보 유출",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pUEpZa05IbWl3Z0kzSmQtelRBWW90d2l4UEdZaXpkSUV2Q08tWEE5dmk0RHNUYUhwS0JJQWIzOWVTeFNYaHlVbDNNMkRjdw?oc=5",
-      "published": "2026-11-30T10:03:08+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
       "id": "2a3893161629eb71ea7e",
       "title": "한국거래소 상장공시시스템서 138명 개인정보 유출",
       "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02ZzAyakJhcHVQR2RDZG1FQ1cyT2FOWmtnV3R4QXlOQm15andnOXhEeGhRa2gxeDNabHJCc1hYdWdEdTJsdlM2aHpHMXVILWV5dy1DbmJwby1GWS1qcnBlbFgybDNfbDk3NFRKQ3VRVnRMUzJR0gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15Wml5WWRMaG9aNkpueVRpbjZ3SV82WVB5VkdZTXVpUmw2a004WllWUDVnVzRvRnhXckhESW9HTUpNb1VRMlkyYnU1ZnFDNHNQU1ZEeDVpc2VsUnBWbGs3bFktMkd0S1BIQ1R3X3ZwZmdlazd00gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
       "topic": "incident",
       "published": "2026-11-30T09:50:02+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "7320b86b6b30b65eacaa",
@@ -491,7 +562,9 @@
       "topic": "incident",
       "published": "2026-11-30T09:45:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "fc0f6620c334939e32a3",
@@ -501,7 +574,9 @@
       "topic": "incident",
       "published": "2026-11-30T09:41:57+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "fb2c322b3cb3c6144e83",
@@ -521,7 +596,9 @@
       "topic": "incident",
       "published": "2026-11-30T09:35:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
     },
     {
       "id": "a0bfbdc6caa1a15de73a",
@@ -531,7 +608,22 @@
       "topic": "incident",
       "published": "2026-11-30T09:25:06+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "krx"
+      ]
+    },
+    {
+      "id": "4d62fb7795d966b95ac7",
+      "title": "SolarWinds 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
+      "topic": "tech",
+      "published": "2026-11-30T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR"
     },
     {
       "id": "6a30ab27ad9fec02c334",
@@ -574,6 +666,18 @@
       "published": "2026-11-29T14:04:00+09:00",
       "suspected": false,
       "mentions": []
+    },
+    {
+      "id": "4bdafd005f169f681811",
+      "title": "Availability issues affecting Workers AI Deepgram models",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+      "topic": "tech",
+      "published": "2026-11-29T11:54:01+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "서비스 장애"
     },
     {
       "id": "45ed6c139586e9bc7554",
@@ -625,13 +729,39 @@
       "mentions": []
     },
     {
+      "id": "501d54a0fea8819a4403",
+      "title": "Elevated error rates on subset of R2 requests",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
+      "topic": "tech",
+      "published": "2026-11-29T07:23:57+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "서비스 장애"
+    },
+    {
+      "id": "deb992144f86dd948288",
+      "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
+      "topic": "tech",
+      "published": "2026-11-28T23:33:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "서비스 장애"
+    },
+    {
       "id": "52218ad0277c876ff1d9",
       "title": "인터넷우체국 해킹에 고객 개인정보 유출…하루치만 11만명",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiS3J1TTIxWTlOY1J6LThDTG1UZ2pEOGM1Tk9lZmR2bmN1VmoyOExGcVhwNmUxbVlwZEtLQmtuV253SG1NTGtrUFRMM0lDQQ?oc=5",
       "published": "2026-11-28T23:02:01+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "cba4a162e158e27b2fce",
@@ -640,7 +770,9 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3eEo0bUtmVk5HaVNtQUcxZkV0aXZnZXA1Y1RQbllKdWRiWXVBTW5TNm9Lby0yeU9BNXExRUNwa2tNY3dBa1EwSkVEV0t6Q0ZiOFRtNEFDQzZ1WUtGeVNQUW0yamt6bHdEcWNHVXFHU0tzQQ?oc=5",
       "published": "2026-11-28T21:56:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "581af1a2da44f6eecee3",
@@ -650,7 +782,9 @@
       "topic": "incident",
       "published": "2026-11-28T20:02:18+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "d4ba95273ab1bd932600",
@@ -660,18 +794,55 @@
       "topic": "incident",
       "published": "2026-11-28T16:59:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
+    },
+    {
+      "id": "ae5335fee9592eaff007",
+      "title": "Email Delivery Delays",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j",
+      "topic": "tech",
+      "published": "2026-11-28T16:21:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "서비스 장애"
     },
     {
       "id": "148edb53dddaa6f9e882",
       "title": "다나와 해킹으로 개인정보 유출…사흘째 서비스 중단",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNM2l6ZmhaSFdueWlOWnJUeWgxSGJ6NzQtU2U1UnJLblBObmlFc21TNnNVbjZWTVcwX0Z1N1lhQnpSdV9Jc05RTm1sdFpmUQ?oc=5",
+      "topic": "incident",
       "published": "2026-11-28T16:07:51+09:00",
       "suspected": false,
       "mentions": [
         "danawa"
       ]
+    },
+    {
+      "id": "49b742696be207e804e1",
+      "title": "Elevated Errors for Cloudflare Workers Subrequests",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb",
+      "topic": "tech",
+      "published": "2026-11-28T13:45:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "서비스 장애"
+    },
+    {
+      "id": "66cc5f07516b611dbe39",
+      "title": "네트워크 관리 솔루션 Cacti 제로데이 공개…패치 전 긴급 보안조치 필요",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wSWQwektDOE5qQjlmMWUzdGxSZThwWExEY3p4SUVpdDlaS1liakJSR01SRk51QzJJODNhMXNoTzdERFg4ZC1uMmtRczhDd2hBcFFlTDhVcTVORGU1ak9NN3lKZUltOUFNZGhKbw?oc=5",
+      "topic": "tech",
+      "published": "2026-11-28T13:36:07+09:00",
+      "suspected": false,
+      "mentions": []
     },
     {
       "id": "59c1a1a4fd69274a2d5c",
@@ -684,22 +855,16 @@
       "mentions": []
     },
     {
-      "id": "9ab743dc71169f05e29d",
-      "title": "\"등기우편 수취인 정보 털렸다\"…우체국 해킹 2차 피해 예방하려면",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PYTU4NGMtaFctUmFSZE1MRWtfa0FmLVlGcE82aEgtM1RSUGREYXpCdjRkcWN5ek1oblhOVGtKdUljNVpSd1lrODdrSjdzWmNoVFRMT0RmcEo1cjJvSXZFa9IBeEFVX3lxTE5vQnoyYVYxLVFYZWxGaklmRUZmaFA5UEhtOWEydGhFdWkzN1IyZWN0WF94N0JBZVJfd3NTN09aNnFlWGladmFGQUhxeVdrVC1vMHlON0R1VlpXZU05MlJBVGJRVHIxOG5ZUDRZenM5aWppNUpZVzJ4Sg?oc=5",
-      "published": "2026-11-28T12:54:47+09:00",
-      "suspected": false,
-      "mentions": []
-    },
-    {
       "id": "ff6d78caaab885a0f4cb",
       "title": "인터넷우체국 해킹 공격…약 11만명 개인정보 유출",
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3TW44dmtXbXpkYklPcHJDRkxKdlNXOU85SG92Z1psdzlRQWN3YkN0SnVqcDFtU2tiZnV2RnQ4S24xNjY2VWctZTNaMjhwNEREOVB5Mg?oc=5",
+      "topic": "incident",
       "published": "2026-11-28T12:11:21+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "6687a297c2a92c18093b",
@@ -721,7 +886,9 @@
       "topic": "incident",
       "published": "2026-11-28T10:55:00+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "d609062672a1ffe3d6df",
@@ -752,7 +919,9 @@
       "topic": "incident",
       "published": "2026-11-28T09:56:39+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "97fbeb8f9f962c505f0d",
@@ -762,16 +931,21 @@
       "topic": "incident",
       "published": "2026-11-28T09:14:02+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "1db389e383180d15ad4b",
       "title": "인터넷우체국 해킹에 개인정보 유출…하루치만 11만명",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PQ2VIYWZ0LXJhUkt0LXV4TzFBWWQwZHNFSTAtMVVhQy04elBqMDlhNFpNaUplTS0xNEtnWUsxZDhzOERyVEUzU0ROZFpZbUQtMHZHUXphamxPbFlZUGVLTNIBYEFVX3lxTE9PQ2VIYWZ0LXJhUkt0LXV4TzFBWWQwZHNFSTAtMVVhQy04elBqMDlhNFpNaUplTS0xNEtnWUsxZDhzOERyVEUzU0ROZFpZbUQtMHZHUXphamxPbFlZUGVLTA?oc=5",
+      "topic": "incident",
       "published": "2026-11-28T08:47:59+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [
+        "korea-post"
+      ]
     },
     {
       "id": "a0e63c3a2b52ce78098d",
@@ -788,6 +962,7 @@
       "title": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나?",
       "source": "KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iSVg4aWlsYnB1ZVhkbXZOUGdUNi1GMXFEZHV2Q2F3NVlwZ0JZUjVKU0Qwa3RGSXhEU0hZY3Q4bjNualBjdFZQTTFGUzhMS1NJRDRCRW9vSFQ5aDg?oc=5",
+      "topic": "incident",
       "published": "2026-11-28T06:53:00+09:00",
       "suspected": false,
       "mentions": [
@@ -805,6 +980,16 @@
       "mentions": []
     },
     {
+      "id": "05cb28d479483c453943",
+      "title": "Have leading AI firms secretly broken internet encryption?",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUE5lX3AxcEVqYXdGc1dvQ3l3QWlxRkJRMDU4U1VSdVhURmxETWUxMllQaHVWSkxFNGpxUEdQUjRTUWNVZ1hmMEdUOEhrY3E0UTByYXNLMVZ0NTFxby1LcURQTVZzX0lOcUV6OFVWTlJmT0ZtSFBWQ3gtM3FReml5amw0WkxYRVlEWFBCNEVhbFRTWlZkUnZ3Q1FtT3hIUQ?oc=5",
+      "topic": "tech",
+      "published": "2026-11-28T05:32:00+09:00",
+      "suspected": true,
+      "mentions": []
+    },
+    {
       "id": "7212c818180ec89fe5d4",
       "title": "미 공군 클라우드까지 해킹…“피해 규모 파악 중”",
       "source": "KBS 뉴스",
@@ -815,13 +1000,16 @@
       "mentions": []
     },
     {
-      "id": "ab809dd49245edec34e7",
-      "title": "'방공레이더 지휘통제' 美공군 핵심 시스템까지 해킹에 뚫렸다",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41VW9SU0I1VmxHUTRLQ3ZJekdoMDlkeDY4UHAyOWYtVHFlWW0xZ3ZrQk5FTHZUYXprcVZJRnROcUFlYW8wQjhvMTBMSTl6VGZjTVMxcS1PYXZZNjE5TkhUWNIBYEFVX3lxTE41VW9SU0I1VmxHUTRLQ3ZJekdoMDlkeDY4UHAyOWYtVHFlWW0xZ3ZrQk5FTHZUYXprcVZJRnROcUFlYW8wQjhvMTBMSTl6VGZjTVMxcS1PYXZZNjE5TkhUWA?oc=5",
-      "published": "2026-11-28T00:49:42+09:00",
+      "id": "84531b6fbe6738ec9dfc",
+      "title": "Cloudflare University website unavailable",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca",
+      "topic": "tech",
+      "published": "2026-11-27T23:49:03+09:00",
       "suspected": false,
-      "mentions": []
+      "mentions": [],
+      "official": true,
+      "label": "서비스 장애"
     },
     {
       "id": "a685e476543524016aaf",
@@ -860,6 +1048,42 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LeXkxRk93SmpTTkFXM0FyR283dzROMi1qT2ZzNXJaVVBnTjcydmJWZkFiTlhkZkMyTjhEcXV1MXgzTWUtTkVvNFdvNUVJWVJjNWVBTEVoWEU3QQ?oc=5",
       "topic": "tech",
       "published": "2026-11-27T09:20:13+09:00",
+      "suspected": false,
+      "mentions": []
+    },
+    {
+      "id": "e0fba9883bf43af81c95",
+      "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
+      "topic": "tech",
+      "published": "2026-11-27T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR"
+    },
+    {
+      "id": "87e1d30dc22a92b0d0b6",
+      "title": "Synology 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72331",
+      "topic": "tech",
+      "published": "2026-11-27T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR"
+    },
+    {
+      "id": "b96780877563864b0c9d",
+      "title": "AWS “중국 연계 해커, AI로 제로데이 찾아 서버 장악”",
+      "source": "바이라인네트워크",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tZHNzd3lTWi1jcGlYQ1J5Y1NiZ1V0ekVrTGJXcm03YmlqdTU4cm5ITl9xTFk5Y05yeTktVEFQZndlUmk0WTVHWFhrNDhGZ00?oc=5",
+      "topic": "tech",
+      "published": "2026-11-26T15:56:49+09:00",
       "suspected": false,
       "mentions": []
     },
@@ -904,14 +1128,207 @@
       "mentions": []
     },
     {
-      "id": "540942027d9925bf5e21",
-      "title": "LGU+, AI 통화 서비스 장애 대응 시간 85% 줄였다",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81MWlTZlQzZW1sVXlxczVSdVFnekVDamFOWnYxODJPbGFDVDk0NXhUQ1FFQXI3Z2psTkwxTTNZTTNWSjRXQjVILWFON0dIVHBmc3JrZno1Si1BM0dXMG9xZNIBeEFVX3lxTE5ucThDNGxCZlJuM3NNakRmQXZodjlfQUtzWV90UlZBeGIzeGwxRGpiZkpVYUpxYmJQU0g3ZEZ4VkJ5bFVXWWU0a3B1eVpxYVJPX3pOS0lEeVZsZ1FRQnpyYTg1TUh4TWdVZVRDdmVzTjJ2VURMUlVLdQ?oc=5",
+      "id": "a31f3972da093cbb03b0",
+      "title": "Linux 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72330",
       "topic": "tech",
-      "published": "2026-11-24T09:03:45+09:00",
+      "published": "2026-11-26T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR"
+    },
+    {
+      "id": "344bd633902ecfe9acfb",
+      "title": "Drupal 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72329",
+      "topic": "tech",
+      "published": "2026-11-26T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR"
+    },
+    {
+      "id": "fa3f9b2dc341af883869",
+      "title": "HPE 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72327",
+      "topic": "tech",
+      "published": "2026-11-25T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR"
+    },
+    {
+      "id": "81ee6c4c6d0589e12b92",
+      "title": "VMware 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72328",
+      "topic": "tech",
+      "published": "2026-11-25T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR"
+    },
+    {
+      "id": "adee363fb066339f2f06",
+      "title": "Microsoft’s historic cloud outage exposed an engineering “fog of war”",
+      "source": "Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3N2cjRYc2MyZTh4cGdIbjB4a2dac0h2VG5TN21RdllmQjdhNHg2UWNsRVNpaGUyUmFibjkwT1JEOWx2WE5QTmtXYUk2SXR3Y2VsQ3NBRFYzOUlIOXp3cHZYV0pabktqQlBnaUttQlFZcVlMMU90SGphZjJuREVsSnBLZEJBd0tuY0VFY0lKRU1feUVpMm5pa2FrcnRrMTZrYjlpbjA1aldzRDg?oc=5",
+      "topic": "tech",
+      "published": "2026-11-25T07:36:28+09:00",
       "suspected": false,
       "mentions": []
+    },
+    {
+      "id": "9ab1f2e40a6ea572ce09",
+      "title": "Secret scanning reduces false positives for Slack",
+      "source": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
+      "topic": "tech",
+      "published": "2026-11-24T03:32:59+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "개발 생태계"
+    },
+    {
+      "id": "11e5fd4c32be8137470c",
+      "title": "Security advisory permissions are now generally available",
+      "source": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
+      "topic": "tech",
+      "published": "2026-11-21T06:49:29+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "개발 생태계"
+    },
+    {
+      "id": "db03878aadae7bfab389",
+      "title": "2026-022: Critical vulnerabilities in Nginx",
+      "source": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+      "topic": "tech",
+      "published": "2026-11-19T02:30:42+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "EU"
+    },
+    {
+      "id": "7346e3ed8e3dd5d991ad",
+      "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+      "source": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+      "topic": "tech",
+      "published": "2026-11-18T18:11:05+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "EU"
+    },
+    {
+      "id": "f23a6bd9a3ab9800c943",
+      "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+      "source": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+      "topic": "tech",
+      "published": "2026-11-13T02:20:53+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "EU"
+    },
+    {
+      "id": "ce6fbb21ec1d6a50ad5c",
+      "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
+      "source": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you",
+      "topic": "tech",
+      "published": "2026-11-02T21:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "표준·연구",
+      "country": "US"
+    },
+    {
+      "id": "4b78d6dfbdcc07033def",
+      "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+      "source": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+      "topic": "tech",
+      "published": "2026-10-27T21:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "표준·연구",
+      "country": "US"
+    },
+    {
+      "id": "3ecd3e0069f18c155419",
+      "title": "2026-018: Critical Vulnerabilities in PHP",
+      "source": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-018/",
+      "topic": "tech",
+      "published": "2026-10-23T23:36:26+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "EU"
+    },
+    {
+      "id": "e96824c94de28a6de8e6",
+      "title": "2026-019: Critical Vulnerability in GitLab Community and Enterprise Editions",
+      "source": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-019/",
+      "topic": "tech",
+      "published": "2026-10-22T18:14:22+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "EU"
+    },
+    {
+      "id": "92c5d839209fcbdb34c4",
+      "title": "2026-017: Critical Vulnerability in Cisco Secure Email Gateway",
+      "source": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-017/",
+      "topic": "tech",
+      "published": "2026-10-15T18:38:20+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "EU"
+    },
+    {
+      "id": "8fdfb8c00837b1468676",
+      "title": "2026-016: Critical Vulnerability in GitLab CE and EE",
+      "source": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-016/",
+      "topic": "tech",
+      "published": "2026-10-12T21:57:02+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "EU"
     }
   ]
 }
