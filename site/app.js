@@ -15,6 +15,8 @@ const statuses = {
   sanctioned: '제재 발표',
 };
 
+const newsTopics = { all: '전체', incident: '사고 소식', tech: 'IT 소식' };
+
 const $ = (selector, scope = document) => scope.querySelector(selector);
 const workspace = $('#workspace');
 const overview = $('#overview');
@@ -60,6 +62,17 @@ function badge(incident) {
   return '<span class="status ' + escapeHTML(incident.status) + '">' + escapeHTML(statuses[incident.status]) + '</span>';
 }
 
+function exposureTags(incident, limit = incident.exposed.length) {
+  if (!incident.exposed.length) return '';
+  const suspected = incident.status === 'suspected';
+  const remaining = incident.exposed.length - limit;
+  return `<ul class="exposure-tags${suspected ? ' is-suspected' : ''}" aria-label="${suspected ? '유출 가능성이 안내된 항목' : '공개된 유출 항목'}">
+    ${suspected ? '<li class="exposure-label">유출 가능성</li>' : ''}
+    ${incident.exposed.slice(0, limit).map((item) => `<li class="exposure-tag">${escapeHTML(item)}</li>`).join('')}
+    ${remaining > 0 ? `<li class="exposure-label">외 ${remaining}개</li>` : ''}
+  </ul>`;
+}
+
 function incidentRow(incident) {
   const org = organizations.get(incident.org);
   return `<li><a class="incident" href="${caseURL(incident)}">
@@ -67,7 +80,7 @@ function incidentRow(incident) {
     <div><div class="incident-meta"><strong>${escapeHTML(org.name)}</strong><span aria-hidden="true">·</span>
       <span>${categoryName(org)}</span><span aria-hidden="true">·</span>
       <time datetime="${escapeHTML(incident.published)}">${dateLabel(incident.published)}</time>
-    </div><h3>${escapeHTML(incident.title)}</h3><p>${escapeHTML(incident.summary)}</p></div>
+    </div><h3>${escapeHTML(incident.title)}</h3><p>${escapeHTML(incident.summary)}</p>${exposureTags(incident, 5)}</div>
     ${badge(incident)}
   </a></li>`;
 }
@@ -99,12 +112,21 @@ function empty(message) {
 function quickLinks() {
   const latest = [...new Set(data.incidents.map((incident) => incident.org))].slice(0, 4);
   return `<aside class="sidebar">
-    <section class="panel"><h3>최근 등장한 기업·기관</h3>${latest.map((id) => {
+    ${techPreview()}
+    <section class="panel organizations-preview"><h3>최근 등장한 기업·기관</h3>${latest.map((id) => {
       const org = organizations.get(id);
       return `<a class="quick-link" href="${orgURL(org)}">${logo(org)}<strong>${escapeHTML(org.name)}</strong>${chevron}</a>`;
     }).join('')}<a class="sidebar-all" href="#organizations">모든 기업·기관 보기</a></section>
-    <div class="note"><strong>날짜 기준</strong><p>사건 목록은 근거 자료가 공개된 날짜를 기준으로 정렬합니다. 발생·인지 날짜는 사건 상세에서 확인할 수 있습니다.</p></div>
   </aside>`;
+}
+
+function techPreview() {
+  const items = newsItems().filter((item) => item.topic === 'tech').slice(0, 3);
+  if (!items.length) return '';
+  return `<section class="panel tech-preview" aria-labelledby="tech-preview-title">
+    <h3 id="tech-preview-title">최신 IT 소식</h3><ol class="list">${items.map(newsRow).join('')}</ol>
+    <a class="sidebar-all" href="#news/tech">IT 소식 더 보기</a>
+  </section>`;
 }
 
 function statusOptions(choices, current, label) {
@@ -114,7 +136,7 @@ function statusOptions(choices, current, label) {
 
 function renderIncidents() {
   const state = states.incidents;
-  workspace.innerHTML = `${pageHeading('h2', '사건 현황', '공개 자료로 확인한 국내 보안 사고를 살펴보세요.', '기업·기관 또는 사건 검색', state.query)}
+  workspace.innerHTML = `${pageHeading('h2', '사건 현황', '공개 자료로 확인한 국내 보안 사고를 살펴보세요.', '기업·기관, 사건, 유출 항목 검색', state.query)}
     ${filters(state.category)}
     <div class="columns"><section class="panel" aria-label="사건 목록">
       <div class="list-meta"><span id="count" role="status"></span><div class="list-options">${statusOptions(Object.entries(statuses), state.status, '사건 상태 필터')}<select id="sort" aria-label="사건 정렬"><option value="new">공개 최신순</option><option value="old">공개 오래된순</option></select></div></div>
@@ -160,29 +182,45 @@ function updateOrganizations() {
 
 function newsRow(item) {
   const linked = item.mentions.map((id) => organizations.get(id)?.name).filter(Boolean);
-  const attribution = linked.length ? ' · 언급 기관 ' + escapeHTML(linked.join(', ')) : '';
+  const attribution = linked.length ? `<span>언급 기관 ${escapeHTML(linked.join(', '))}</span>` : '';
   const href = sourceURL(item.url);
   if (!href) return '';
   return `<li><a class="news-link" href="${href}" target="_blank" rel="noopener noreferrer">
-    <div class="incident-meta"><strong>${escapeHTML(item.source)}</strong><time datetime="${escapeHTML(item.published)}">${dateLabel(item.published)}</time>
-      <span>${item.auto ? '자동 수집' : '공식 발표'}${attribution}</span>${item.suspected ? badge({ status: 'suspected' }) : ''}</div><h3>${escapeHTML(item.title)} <span aria-hidden="true">↗</span></h3></a></li>`;
+    <div class="incident-meta"><span class="news-topic${item.topic === 'tech' ? ' tech-topic' : ''}">${escapeHTML(item.label ?? newsTopics[item.topic ?? 'incident'])}</span>
+      <strong>${escapeHTML(item.source)}</strong><time datetime="${escapeHTML(item.published)}">${dateLabel(item.published)}</time>
+      ${attribution}${item.suspected ? badge({ status: 'suspected' }) : ''}</div>
+    <h3>${escapeHTML(item.title)} <span aria-hidden="true">↗</span></h3>
+    ${item.summary ? `<p class="news-summary">${escapeHTML(item.summary)}</p>` : ''}
+  </a></li>`;
 }
 
 function newsItems() {
-  return [...data.briefings, ...news.items.map((item) => ({ ...item, auto: true }))].sort(newest);
+  return [...data.briefings, ...news.items].sort(newest);
+}
+
+function currentNewsTopic() {
+  const { id } = currentRoute();
+  return id && Object.hasOwn(newsTopics, id) ? id : 'all';
 }
 
 function renderNews() {
-  workspace.innerHTML = `${pageHeading('h1', '최신 소식', '보안 사고 관련 공식 발표와 언론 보도를 공개 최신순으로 확인하세요.', '소식 검색', states.news.query)}
-    <div class="note news-note"><strong>자동 수집 안내</strong><p>${news.updatedAt ? '수집 목록 갱신 ' + dateLabel(news.updatedAt) : '자동 수집된 뉴스가 아직 없습니다.'} 자동 수집 항목의 사건 여부와 피해 범위는 원문에서 확인해 주세요.</p></div>
-    <section class="panel" aria-label="최신 소식 목록"><div class="list-meta"><span id="count" role="status"></span>${statusOptions([['suspected', '의심']], states.news.status, '소식 상태 필터')}</div><div id="results"></div></section>`;
+  const topic = currentNewsTopic();
+  workspace.innerHTML = `${pageHeading('h1', '최신 소식', '사고 후속 보도, 소프트웨어 업데이트, 클라우드 장애와 기술 이슈를 모았습니다.', '제목, 주제 또는 출처 검색', states.news.query)}
+    <nav class="filters" aria-label="소식 종류">${Object.entries(newsTopics).map(([id, label]) =>
+      `<a class="filter" href="#news${id === 'all' ? '' : '/' + id}" ${topic === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav>
+    <section class="panel" aria-label="최신 소식 목록"><div class="list-meta"><span id="count" role="status"></span>
+      ${topic !== 'tech' ? statusOptions([['suspected', '의심']], states.news.status, '소식 상태 필터') : ''}</div><div id="results"></div></section>`;
   updateNews();
 }
 
 function updateNews() {
   const { query, status } = states.news;
-  const items = newsItems().filter((item) => (status === 'all' || item.suspected) && matches(query, item.title, item.source,
-    ...item.mentions.map((id) => organizations.get(id)?.name ?? '')));
+  const topic = currentNewsTopic();
+  const items = newsItems().filter((item) =>
+    (topic === 'all' || topic === (item.topic ?? 'incident')) &&
+    (topic === 'tech' || status === 'all' || item.suspected) &&
+    matches(query, item.title, item.source, item.summary ?? '', item.label ?? '',
+      ...item.mentions.map((id) => organizations.get(id)?.name ?? '')));
   $('#count').textContent = '소식 ' + countLabel(items.length);
   $('#results').innerHTML = items.length ? '<ol class="list">' + items.map(newsRow).join('') + '</ol>' : empty('조건에 맞는 소식이 없습니다.');
 }
@@ -213,7 +251,9 @@ function incidentPage(incident) {
     <header class="detail-head"><div class="detail-label">${badge(incident)}<span>${escapeHTML(incident.type)}</span></div>
       <h1 data-page-heading tabindex="-1">${escapeHTML(incident.title)}</h1><p>${escapeHTML(incident.summary)}</p></header>
     <section class="panel detail-section" aria-label="사건 정보"><dl class="facts">${facts.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></section>
-    <section class="panel detail-section"><h2>${incident.status === 'suspected' ? '유출 가능성이 안내된 항목' : '공개된 유출 항목'}</h2><ul>${incident.exposed.map((item) => `<li>${escapeHTML(item)}</li>`).join('')}</ul></section>
+    <section class="panel detail-section"><h2>${incident.status === 'suspected' ? '유출 가능성이 안내된 항목' : '공개된 유출 항목'}</h2>
+      ${exposureTags(incident)}${incident.exposureNote ? `<p class="exposure-note">${escapeHTML(incident.exposureNote)}</p>` : ''}
+    </section>
     <section class="panel detail-section"><h2>사건 타임라인</h2><ol class="timeline">${incident.timeline.map((item) =>
       `<li><time datetime="${escapeHTML(item.date)}">${dateLabel(item.date)}</time><span>${item.status ? badge(item) : ''}${escapeHTML(item.text)}</span></li>`).join('')}</ol></section>
     <section class="panel detail-section"><h2>원문 출처</h2><ul>${incident.sources.map((source) =>
@@ -221,21 +261,12 @@ function incidentPage(incident) {
     </article>`;
 }
 
-function renderAbout() {
-  workspace.innerHTML = `<article class="subpage">
-    <header class="detail-head"><h1 data-page-heading tabindex="-1">수집 기준</h1><p>국내 기업과 공공기관의 공개 보안 사고를 기록합니다.</p></header>
-    <section class="panel detail-section"><h2>사건 이력</h2><p>회사나 기관의 공지, 감독기관 발표, 발표 내용을 인용한 보도를 확인해 기록합니다. 사건 상태는 등록된 원문 기준이며, 피해 범위는 조사에 따라 달라질 수 있습니다. 발표일과 발생·인지일을 따로 표시합니다. ‘의심’은 유출 가능성이나 침해 정황이 제기된 단계이며, 확인된 정보가 나오면 사건 이력에 후속 경과를 표시합니다.</p></section>
-    <section class="panel detail-section"><h2>최신 소식</h2><p>공식 브리핑과 Google 뉴스 RSS에서 수집한 국내 언론 보도를 제공합니다. 자동 수집은 기사 제목의 사고 관련 표현과 기관 이름을 분류합니다. 기관 표시는 기사에서 언급된 곳을 뜻하며, 자동 수집 항목은 검토를 거쳐 사건 이력에 반영합니다.</p></section>
-    <section class="panel detail-section"><h2>수록 범위</h2><p>화면의 건수는 이 현황판에 수록된 기록을 집계합니다. 유출 여부, 규모, 신고 및 문의 창구는 각 사건의 원문에서 확인할 수 있습니다.</p></section>
-  </article>`;
-}
-
 const listRenderers = { incidents: renderIncidents, organizations: renderOrganizations, news: renderNews };
 const listUpdates = { incidents: updateIncidents, organizations: updateOrganizations, news: updateNews };
 
 function currentRoute() {
   const [view, id] = location.hash.slice(1).split('/');
-  return { view: !view || view === 'content' ? 'incidents' : view, id };
+  return { view: !view || view === 'content' || view === 'about' ? 'incidents' : view, id };
 }
 
 function renderRoute(focus = false) {
@@ -252,11 +283,10 @@ function renderRoute(focus = false) {
   if (Object.hasOwn(listRenderers, view)) listRenderers[view]();
   else if (incident) incidentPage(incident);
   else if (org) organizationPage(org);
-  else if (view === 'about') renderAbout();
   else workspace.innerHTML = '<h1 class="section-title" data-page-heading tabindex="-1">페이지를 찾을 수 없습니다.</h1><p><a class="source" href="#incidents">사건 현황으로 돌아가기</a></p>';
 
   const heading = $('[data-page-heading]', workspace);
-  document.title = view === 'incidents' ? '침해레이더 | 국내 보안 사고 현황' : heading.textContent + ' | 침해레이더';
+  document.title = view === 'incidents' ? 'Hacking News | 보안 사고와 IT 소식' : heading.textContent + ' | Hacking News';
   if (focus && location.hash !== '#content') {
     window.scrollTo(0, 0);
     (view === 'incidents' ? $('#content') : heading).focus({ preventScroll: true });

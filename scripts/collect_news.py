@@ -1,4 +1,4 @@
-"""Collect public Korean news headlines without changing reviewed incident records."""
+"""Collect Korean-language incident and technology headlines."""
 
 import argparse
 import hashlib
@@ -16,8 +16,15 @@ from zoneinfo import ZoneInfo
 
 SITE_DATA = Path(__file__).resolve().parents[1] / "site/data"
 SEOUL = ZoneInfo("Asia/Seoul")
-QUERIES = ('"개인정보 유출" when:7d', '"해킹" "피해" when:7d',
-           '"랜섬웨어" "공격" when:7d')
+QUERIES = (
+    '"개인정보 유출" when:7d',
+    '"해킹" "피해" when:7d',
+    '"랜섬웨어" "공격" when:7d',
+    '("보안 업데이트" OR "보안 패치" OR "제로데이") when:7d',
+    '("클라우드 장애" OR "데이터센터 장애" OR "서비스 장애") when:7d',
+    '("오픈소스" OR "양자내성암호" OR "소프트웨어 공급망") when:7d',
+)
+TOPIC_LIMITS = {"incident": 80, "tech": 40}
 PUBLISHERS = {
     "yna.co.kr", "yonhapnewstv.co.kr", "einfomax.co.kr", "imbc.com", "kbs.co.kr",
     "sbs.co.kr", "ytn.co.kr", "jtbc.co.kr", "news1.kr", "newsis.com",
@@ -29,6 +36,12 @@ INCIDENT_LANGUAGE = re.compile(
     r"해킹|사이버\s*공격|침해\s*사고|랜섬웨어|개인\s*(?:신용\s*)?정보\s*유출|"
     r"고객\s*정보\s*유출|정보\s*(?:가\s*)?(?:유출|탈취)"
 )
+TECH_LANGUAGE = re.compile(
+    r"보안\s*(?:업데이트|패치|권고)|제로\s*데이|취약점\s*(?:수정|패치|공개)|"
+    r"(?:클라우드|데이터\s*센터|API|DNS|서비스|네트워크).{0,20}(?:장애|접속\s*오류)|"
+    r"오픈\s*소스|양자\s*내성\s*암호|공개키\s*암호|소프트웨어\s*공급망",
+    re.IGNORECASE,
+)
 SUSPECTED_LANGUAGE = re.compile(
     r"(?:유출|해킹|침해|탈취)(?:\s*(?:이|가|를|을|로|된|당한|여부|사실)){0,3}\s*"
     r"(?:의심|의혹|정황|추정|가능성|확인\s*중|조사\s*중|미확인)"
@@ -39,7 +52,7 @@ SUSPECTED_LANGUAGE = re.compile(
 def fetch_feed(query):
     query_string = urlencode({"q": query, "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
     request = Request("https://news.google.com/rss/search?" + query_string,
-                      headers={"User-Agent": "BreachRadar/1.0 (public news reader)"})
+                      headers={"User-Agent": "HackingNews/1.0 (public news reader)"})
     try:
         with urlopen(request, timeout=20) as response:
             return response.read(2_000_000)
@@ -81,7 +94,8 @@ def parse_feed(content, organizations, now):
             continue
         name = source.text.strip()
         title = " ".join((entry.findtext("title") or "").split()).removesuffix(" - " + name).strip()
-        if len(title) > 300 or not INCIDENT_LANGUAGE.search(title):
+        topic = "tech" if TECH_LANGUAGE.search(title) else "incident"
+        if len(title) > 300 or (topic == "incident" and not INCIDENT_LANGUAGE.search(title)):
             continue
         url = entry.findtext("link", "").strip()
         link = urlsplit(url)
@@ -96,7 +110,7 @@ def parse_feed(content, organizations, now):
         key = headline_key(title)
         items.append({
             "id": hashlib.sha256((name + "|" + key).encode()).hexdigest()[:20],
-            "title": title, "source": name, "url": url,
+            "title": title, "source": name, "url": url, "topic": topic,
             "published": date.isoformat(timespec="seconds"),
             "suspected": bool(SUSPECTED_LANGUAGE.search(title)),
             "mentions": mentioned_organizations(title, organizations),
@@ -138,7 +152,14 @@ def main():
     for item in previous["items"]:
         if item["published"] >= cutoff:
             items.setdefault(item["id"], item)
-    recent = sorted(items.values(), key=lambda item: (item["published"], item["id"]), reverse=True)[:80]
+    ranked = sorted(items.values(), key=lambda item: (item["published"], item["id"]), reverse=True)
+    recent = []
+    remaining = TOPIC_LIMITS.copy()
+    for item in ranked:
+        topic = item.get("topic", "incident")
+        if remaining.get(topic, 0):
+            recent.append(item)
+            remaining[topic] -= 1
     if recent == previous["items"]:
         print(f"No changes to the {len(recent)} collected headlines.")
         return

@@ -131,6 +131,27 @@
         "KB국민은행",
         "국민은행"
       ]
+    },
+    {
+      "id": "tving",
+      "name": "티빙",
+      "category": "platform",
+      "mark": "TV",
+      "color": "red",
+      "aliases": [
+        "티빙",
+        "TVING"
+      ]
+    },
+    {
+      "id": "kab",
+      "name": "한국인정지원센터",
+      "category": "other",
+      "mark": "KAB",
+      "color": "mint",
+      "aliases": [
+        "한국인정지원센터"
+      ]
     }
   ],
   "incidents": [
@@ -145,8 +166,10 @@
       "published": "2026-11-28",
       "extent": "일부 회원, 인원 미공개",
       "exposed": [
-        "성명과 아이디",
-        "휴대전화번호와 전화번호"
+        "이름",
+        "아이디",
+        "휴대전화번호",
+        "전화번호"
       ],
       "timeline": [
         {
@@ -169,7 +192,8 @@
           "name": "전자신문 · 후속 회사 발표 인용",
           "url": "https://m.etnews.com/20261128000028"
         }
-      ]
+      ],
+      "exposureNote": "2026년 11월 28일 회사 발표 기준으로 비밀번호와 결제정보는 유출되지 않은 것으로 파악됐습니다."
     },
     {
       "id": "samsung-securities-2026",
@@ -182,8 +206,11 @@
       "published": "2026-11-27",
       "extent": "12,168명 (11월 27일 발표 기준)",
       "exposed": [
-        "이름·주소·연락처",
-        "계좌번호·운전면허번호 등"
+        "계좌번호",
+        "운전면허번호",
+        "이름",
+        "주소",
+        "연락처"
       ],
       "timeline": [
         {
@@ -221,8 +248,10 @@
       "published": "2026-11-23",
       "extent": "유출 여부 확인 중",
       "exposed": [
-        "성명과 연락처",
-        "대상에 따라 주민등록번호와 계좌번호 포함 가능"
+        "이름",
+        "연락처",
+        "주민등록번호 (일부 대상 가능성)",
+        "계좌번호 (일부 대상 가능성)"
       ],
       "timeline": [
         {
@@ -252,8 +281,14 @@
       "published": "2026-11-23",
       "extent": "조사 중",
       "exposed": [
-        "한전ON 고객 정보",
-        "전자조달시스템(SRM) 이용자 정보"
+        "주민등록·외국인등록번호",
+        "계좌 또는 카드 정보",
+        "이메일",
+        "이름",
+        "전화번호",
+        "고객번호",
+        "소속",
+        "사번"
       ],
       "timeline": [
         {
@@ -270,7 +305,8 @@
           "name": "개인정보보호위원회",
           "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12664"
         }
-      ]
+      ],
+      "exposureNote": "한전ON 고객 정보와 전자조달시스템 이용자 정보에 포함된 항목은 서로 다릅니다."
     },
     {
       "id": "fsec-2026",
@@ -319,10 +355,12 @@
       "published": "2026-10-01",
       "extent": "약 2만 5천 명, 은행 초기 발표 기준",
       "exposed": [
-        "고객명과 전화번호",
+        "일부 주민등록번호",
+        "전화번호",
         "연계정보(CI)",
-        "연소득과 대출 산출 한도",
-        "일부 주민등록번호"
+        "연소득",
+        "대출 산출 한도",
+        "이름"
       ],
       "timeline": [
         {
@@ -356,8 +394,12 @@
       "published": "2026-08-31",
       "extent": "1,581,025명",
       "exposed": [
-        "이름·성별·생년월일",
-        "연락처·주소·이메일 등"
+        "이름",
+        "성별",
+        "생년월일",
+        "연락처",
+        "주소",
+        "이메일"
       ],
       "timeline": [
         {
@@ -387,8 +429,12 @@
       "published": "2026-08-31",
       "extent": "79,128명",
       "exposed": [
-        "이름·성별·생년월일",
-        "연락처·주소·이메일 등"
+        "이름",
+        "성별",
+        "생년월일",
+        "연락처",
+        "주소",
+        "이메일"
       ],
       "timeline": [
         {
@@ -454,8 +500,10 @@
       "published": "2026-06-11",
       "extent": "자세한 집계는 조사 결과 원문 참조",
       "exposed": [
-        "고객 계정의 이름과 이메일 등",
-        "배송지 수령인 정보와 주소 등"
+        "이름",
+        "이메일",
+        "배송지 수령인 정보",
+        "배송지 주소"
       ],
       "timeline": [
         {
@@ -523,6 +571,86 @@
           "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=10180"
         }
       ]
+    },
+    {
+      "id": "tving-2026",
+      "org": "tving",
+      "status": "investigating",
+      "type": "개인정보 유출",
+      "title": "티빙 이용자 개인정보 유출 조사",
+      "summary": "개인정보보호위원회가 티빙의 유출 신고를 접수하고 조사에 착수했다고 밝혔습니다.",
+      "occurred": "2026.06.02 유출 정황 인지",
+      "published": "2026-06-04",
+      "extent": "초기 조사 착수 발표에서 미공개",
+      "exposed": [
+        "비밀번호",
+        "아이디",
+        "이메일",
+        "휴대전화번호",
+        "환불 계좌번호",
+        "이름",
+        "생년월일",
+        "성별",
+        "연계정보(CI)",
+        "중복가입 확인정보(DI)"
+      ],
+      "exposureNote": "위원회는 신고된 유출 항목 중 일부가 암호화돼 있었다고 밝혔습니다.",
+      "timeline": [
+        {
+          "date": "2026-06-02",
+          "text": "티빙이 개인정보 유출 정황을 인지."
+        },
+        {
+          "date": "2026-06-03",
+          "text": "위원회가 신고를 접수하고 조사에 착수."
+        },
+        {
+          "date": "2026-06-04",
+          "text": "위원회가 조사 착수 및 신고된 유출 항목을 공개."
+        }
+      ],
+      "sources": [
+        {
+          "name": "개인정보보호위원회",
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12147"
+        }
+      ]
+    },
+    {
+      "id": "kab-2023",
+      "org": "kab",
+      "status": "sanctioned",
+      "type": "개인정보 유출",
+      "title": "한국인정지원센터 홈페이지 회원정보 유출",
+      "summary": "개인정보보호위원회는 홈페이지 회원 정보 유출을 확인하고 한국인정지원센터에 제재를 의결했습니다.",
+      "occurred": "2023.01 유출 신고",
+      "published": "2025-06-26",
+      "extent": "21,234명",
+      "exposed": [
+        "비밀번호",
+        "아이디",
+        "주민등록번호",
+        "휴대전화번호",
+        "이름",
+        "주소",
+        "생년월일"
+      ],
+      "timeline": [
+        {
+          "date": "2025-06-25",
+          "text": "개인정보보호위원회가 과징금·과태료 부과 및 결과 공표를 의결."
+        },
+        {
+          "date": "2025-06-26",
+          "text": "위원회가 조사 결과 및 유출 항목을 공개."
+        }
+      ],
+      "sources": [
+        {
+          "name": "개인정보보호위원회",
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=11311"
+        }
+      ]
     }
   ],
   "briefings": [
@@ -554,6 +682,61 @@
         "shinhan",
         "kb"
       ]
+    },
+    {
+      "id": "cloudflare-workers-2026-11",
+      "published": "2026-11-28",
+      "topic": "tech",
+      "label": "클라우드 장애",
+      "title": "Cloudflare Workers 일부 요청 오류 복구",
+      "summary": "일부 지역에서 Workers가 원본 서버로 보내는 요청에 간헐적으로 오류가 발생했습니다. Cloudflare는 문제를 해결했다고 발표했습니다.",
+      "source": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb",
+      "mentions": []
+    },
+    {
+      "id": "chrome-158-2026-11",
+      "published": "2026-11-23",
+      "topic": "tech",
+      "label": "브라우저",
+      "title": "Chrome 158 데스크톱 안정 버전 업데이트",
+      "summary": "Google이 Windows, macOS, Linux용 Chrome 안정 버전 업데이트를 공개했습니다.",
+      "source": "Chrome Releases",
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
+      "mentions": []
+    },
+    {
+      "id": "java-update-2026-11",
+      "published": "2026-11-17",
+      "topic": "tech",
+      "label": "보안 업데이트",
+      "title": "Oracle Java 11월 보안 업데이트 공개",
+      "summary": "Oracle이 Java SE의 여러 보안 문제를 수정한 11월 업데이트를 공개했습니다.",
+      "source": "Oracle",
+      "url": "https://www.oracle.com/security-alerts/cspunov2026.html",
+      "mentions": []
+    },
+    {
+      "id": "nodejs-update-2026-11",
+      "published": "2026-11-11",
+      "topic": "tech",
+      "label": "오픈소스",
+      "title": "Node.js 22·24·26 보안 업데이트 공개",
+      "summary": "Node.js 프로젝트가 세 가지 릴리스 계열에 보안 수정 버전을 공개했습니다.",
+      "source": "Node.js",
+      "url": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
+      "mentions": []
+    },
+    {
+      "id": "nist-pqc-roadmap-2026",
+      "published": "2026-10-27",
+      "topic": "tech",
+      "label": "암호 기술",
+      "title": "NIST, RSA 등 기존 공개키 암호의 양자내성 전환 지침 공개",
+      "summary": "미국 표준기술연구소가 기존 공개키 암호 기술에서 양자내성 표준으로 전환하기 위한 일정과 적용 방향을 정리했습니다.",
+      "source": "NIST",
+      "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+      "mentions": []
     }
   ]
 }
