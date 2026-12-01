@@ -368,8 +368,9 @@ function renderIncidentMonth() {
 }
 
 function renderIncidentStreak() {
-  const today = todayInSeoul();
-  const cutoff = data.reviewedOn < today ? data.reviewedOn : today;
+  const [year, month, day] = todayInSeoul().split('-').map(Number);
+  const yesterday = calendarDate(year, month - 1, day - 1);
+  const cutoff = data.reviewedOn < yesterday ? data.reviewedOn : yesterday;
   const trackingStart = data.trackingStartedOn ?? coverageStart();
   const domesticDays = firstDisclosures(data.incidents.filter((incident) =>
     organizations.get(incident.org).country === 'KR'
@@ -380,7 +381,7 @@ function renderIncidentStreak() {
   board.innerHTML = `<h2 id="incident-streak-title" class="incident-streak-current"><span class="incident-streak-phrase"><span class="incident-streak-region">국내</span>
       ${hasIncident ? '연속 사고' : '무사고'}</span> <strong>${current}</strong>일차</h2>
     <p class="incident-streak-records"><span>무사고 최장 ${longest.quiet}일</span> <span>이슈 발생 최장 ${longest.active}일</span></p>
-    <p class="incident-streak-note"><time datetime="${escapeHTML(trackingStart)}">${dateLabel(trackingStart)}</time>–<time datetime="${escapeHTML(today)}">${dateLabel(today)}</time></p>`;
+    <p class="incident-streak-note"><time datetime="${escapeHTML(trackingStart)}">${dateLabel(trackingStart)}</time>–<time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time></p>`;
 }
 
 function calendarDialog() {

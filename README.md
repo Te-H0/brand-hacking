@@ -25,7 +25,7 @@ python3 -m http.server 8476 --bind 127.0.0.1 --directory site
 - 기업·기관의 `country`에는 해당 조직의 국가 코드(예: `KR`, `JP`)를 기록합니다. 지역 필터는 이 값을 사용합니다.
 - `firstPublished`에는 확인한 최초 공개일을, `published`에는 최신 근거 공개일을 기록합니다. 최초 공개일을 확인하지 못한 과거 기록은 `null`로 둡니다.
 - 사건 현황과 타임라인은 보유한 기록을 최신 날짜부터 보여줍니다. 이슈 달력은 `calendarStartedOn`이 속한 2026년 6월부터 조회할 수 있습니다.
-- 연속 기록은 `trackingStartedOn`부터 `reviewedOn`까지 국내 사건의 최초 공개일만 집계합니다.
+- 연속 기록은 `trackingStartedOn`부터 한국 시간 기준 어제까지 국내 사건의 최초 공개일만 집계합니다. 마지막 사건 검토일인 `reviewedOn`이 더 이르면 그 날짜까지만 집계합니다.
 - 사건의 `timeline`에는 발생·인지 및 후속 날짜를 기록합니다. 공개된 이정표에는 `kind`를 붙입니다. 예를 들어 최초 공개는 `disclosed`, 유출 확인은 `confirmed`, 규모 정정은 `revised`, 제재 발표는 `sanctioned`입니다.
 
 - **의심** — 침해 정황이나 유출 가능성을 알렸으며 실제 유출 여부를 확인 중입니다.
