@@ -1,3 +1,5 @@
+import { recordVisit } from './analytics.js?v=1';
+
 const categories = {
   all: '모든 업종',
   public: '공공기관',
@@ -396,7 +398,7 @@ function incidentPage(incident) {
   ];
   workspace.innerHTML = `<article class="subpage">
     <nav class="breadcrumb" aria-label="현재 위치"><a href="#incidents">사건 현황</a>${chevron}<a href="${orgURL(org)}">${escapeHTML(org.name)}</a></nav>
-    <header class="detail-head"><div class="detail-label">${badge(incident)}<span>${escapeHTML(incident.type)}</span></div>
+    <header class="detail-head"><div class="detail-label">${badge(incident)}<span>${escapeHTML(incident.type)}</span><span id="case-views" hidden></span></div>
       <h1 data-page-heading tabindex="-1">${escapeHTML(incident.title)}</h1><p>${escapeHTML(incident.summary)}</p></header>
     <section class="panel detail-section" aria-label="사건 정보"><dl class="facts">${facts.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></section>
     <section class="panel detail-section"><h2>${incident.status === 'suspected' || incident.exposureStatus === 'possible' ? '유출 가능성이 안내된 항목' : '공개된 유출 항목'}</h2>
@@ -454,6 +456,11 @@ function renderRoute(focus = false) {
 
   const heading = $('[data-page-heading]', workspace);
   document.title = view === 'incidents' ? 'Hacking News | 국내외 보안 관련 소식' : heading.textContent + ' | Hacking News';
+  if (location.hash !== '#content') {
+    if (incident) recordVisit(`/incident/${encodeURIComponent(incident.id)}`, heading.textContent, $('#case-views'));
+    else if (org) recordVisit(`/organization/${encodeURIComponent(org.id)}`, heading.textContent);
+    else if (Object.hasOwn(listRenderers, view)) recordVisit(view === 'incidents' ? '/' : '/' + view, heading.textContent);
+  }
   if (focus && location.hash !== '#content') {
     window.scrollTo(0, 0);
     (view === 'incidents' ? $('#content') : heading).focus({ preventScroll: true });

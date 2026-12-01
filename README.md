@@ -10,6 +10,10 @@ python3 -m http.server 8476 --bind 127.0.0.1 --directory site
 
 브라우저에서 [로컬 현황판](http://127.0.0.1:8476/)을 엽니다.
 
+## 방문 통계
+
+사이트에 방문 통계를 연결하려면 `site/index.html`의 `goatcounter-site` 메타 태그에 본인 GoatCounter 사이트 코드를 넣습니다. 집계는 HTTPS 페이지에서만 동작합니다. 공개 조회수 표시를 사용하려면 GoatCounter 설정에서 **Allow adding visitor counts on your website**를 켭니다. 사건별 집계 값은 상세 화면에만 표시하며, 검색어와 필터 상태는 전송하지 않습니다.
+
 ## 사건 이력 정리
 
 `site/data/incidents.json`에서 기업·기관과 사건을 관리합니다. 원문 발표를 확인한 뒤 상태, 발생·인지 상황, 자료 공개일, 피해 규모, 공개된 정보, 출처를 추가하거나 갱신합니다.
