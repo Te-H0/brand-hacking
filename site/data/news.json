@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:55:36+09:00",
+  "updatedAt": "2026-12-02T07:36:30+09:00",
   "items": [
     {
       "id": "aac41068ba616d348972",
@@ -14,21 +14,6 @@
       "tags": [
         "랜섬웨어",
         "AI 보안"
-      ]
-    },
-    {
-      "id": "1708db4ef6c4925bae62",
-      "title": "한화생명, 고객·설계사 288명 개인정보 유출…홈페이지 접속 중단",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZU0tmTXowSFI1ZzZTdnpHdnhPSEpWbUJQY0hTWDFod1I3RDUwQ2lGd3JDYW1WSG9vemlmN0JsYVlINUxLTUpzYjJiWWstdw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-01T15:50:26+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "서비스 장애"
       ]
     },
     {
@@ -60,17 +45,17 @@
       ]
     },
     {
-      "id": "dc7467a669db4be3e2a9",
-      "title": "NH투자증권 외부 해킹으로 임직원 5,042명·고객 60명 정보 유출",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qV1NEWWtONFh6d3BmdkFPZFhYSVBRSW9ldzlZVDZMekdZVHRtZURYdWNIQ25kOEN0RlVwTHc0WHM5aVZSMkRkdkN1TlhzYVpXdzZtdWRheXo2OUk?oc=5",
+      "id": "25796fd33f444a192b91",
+      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENWl3bGNuZENGUVFEVzQ5eXV4NnY4Nkg2MmVhSDR4dS13eG5wVTI2eF85UjVlb3hqOGFweXhYNW1LUEI1UXQwQ01SR0tWMk81eXNBWXRXTm5VZTBYOVdFaHk5Q09KTEZpdy1j?oc=5",
       "topic": "incident",
-      "published": "2026-12-01T11:19:00+09:00",
+      "published": "2026-12-01T11:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "개인정보 유출"
+        "AI 보안"
       ]
     },
     {
@@ -130,19 +115,6 @@
       ],
       "tags": [
         "개인정보 유출"
-      ]
-    },
-    {
-      "id": "a6b3ddb23d629b1b6574",
-      "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRXBKTndvd3ZkZ1VNa3V6dkd1X0tPYUtRZGFBLTFuTnpGaUdRSEZTbnJxclRlbzFxWHM5YXlWUG12NXEyQUtSMG9YTC0yRy03dkhPaG1GUGpwR1dNM3ZBSEc4Qk42Nm11QVBjb1ktR1LSAXRBVV95cUxNVGNPSFRKeUdHMVVOMUZDQXdNcU5rTmg0WFhiRUpXZzNoTGpVclpuQmxCS0UtZkVGd2pPak5zcnJpaVQ3bS00YTVNdFc4b1A5WUlZLVVQYU13dGdmMjdOdGtwRVhqdlR6M3h3Nmw1QkNOekMwXw?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T16:44:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
       ]
     },
     {
@@ -299,6 +271,20 @@
       ]
     },
     {
+      "id": "ecd7ee44af965881a2b5",
+      "title": "미국 CISA, 미텔 마이콜랩 등 취약점 10건 악용 경고",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcmctOU02a2daS3dvT2NFTEgxdHp4clJJZm41ZmlyaGRKdWt2UGYybzBTZG90NTJtMTY0YVZtckgteTVQZzhOZzlsUGV3RkFpOXdkWDNITldjeXlfZDJkdTRYM1MtYjZaaERz?oc=5",
+      "topic": "tech",
+      "published": "2026-11-29T16:47:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ]
+    },
+    {
       "id": "a7d58be15c13ffed4fab",
       "title": "유럽 슈퍼마켓 냉장고 해킹 잇따르는데... 댄포스 냉장 제어기에 치명적 결함, 보안 패치는 아직",
       "source": "보안뉴스",
@@ -351,6 +337,20 @@
       "mentions": [],
       "tags": [
         "침해 사고"
+      ]
+    },
+    {
+      "id": "c91ab2eaae4fdcfb7332",
+      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
+      "topic": "incident",
+      "published": "2026-11-29T11:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
       ]
     },
     {
@@ -472,6 +472,34 @@
       ]
     },
     {
+      "id": "58451d1db281f58a70b4",
+      "title": "FIFA도 해킹피해…\"재무·계약 관련 자료 빼내\"",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wZUcwZW1pTVlDV2pxTVFLdC05VnA5X2k1MWRTUTVteWpjbzg1MnVxRmhaRFhGWHFrOU5PcHA1OG9YUmZNMTREUzlwRmFwbmVmNGt6YmxuMWJWSnRhUHZ5QTBId0ppTjA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-27T05:14:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
+      "id": "28758ce7ea027af7aec9",
+      "title": "자금세탁 감시 기관도 뚫렸다... 미국 FinCEN, 무단 접근에 시스템 일부 오프라인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QVGx0WkFOTmx1c0xUNTVXWDNySkRCOTVNSXZxMS1hSEUtUXNzR00wd2tCeHFnQ3c1bWZfSmJFaExUbnRBbG9ZUjdUWFRwZG9fZXc0cEUyQkI5ZlE4TUk5QjJLZmZrTkFVdm1F?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T15:15:13+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ]
+    },
+    {
       "id": "2ae36adcb896a3c3b7eb",
       "title": "美 은행들 AI 보안 패치 속도내다 과부하로 먹통",
       "source": "연합뉴스",
@@ -484,6 +512,50 @@
       "tags": [
         "보안 업데이트",
         "서비스 장애"
+      ]
+    },
+    {
+      "id": "829e0f4361b659cecdf6",
+      "title": "경남대도 해킹 피해…교직원·학생 개인정보 1천202건 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRR0tHdEpIdllwZmdCS0xJOEdYTl9KcmE2enNFY1ZkSDZESXR0NHJHZjBuQ3otZ212VUZsY2hXUV93VFg4VThKOTZDRzA1UktDOWdMXzNhLTJNN0nSAWBBVV95cUxOb29ncnl4YVBXOEx3YnVQQXgzRWtxUlRsUTQzWGIzV2pOem4xOXVMRmJkQTFVNXY5a3ptbnZiS2J2dHRhT1B0Yy1Nc1MxbE9RclBITHZpS2NOYWVoWDN4cHo?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T08:47:19+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "2300dd05e8750ca8d5f9",
+      "title": "한국투자저축은행 8만 명 개인정보 유출…업권 최대 규모",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZc0VtYW4zSkw5TGVieldIUDg2MUlVVjdxUzdiQlFZUnJxamh2d09rcUcxU25oODdPZGUzSjVlTW1VemFLVlRTZERhSmZVU1JGYmFFS3hlZ0xjSHZDODVDMWtOMnN2WTQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T20:57:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "07df9f91d4058ce15130",
+      "title": "보름넘게 개인정보 빼가는데도 몰랐다니…빗썸, 해킹피해 추가 확인",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wLVUxMWltTGcyX29RVUxpTmE3SktpT3BsR050LWY2ZWFvazVwY0k4RlIyVHBLYXdTd1h3amlwaG1xeWxYQnlidFA5X1VuXzg3MGc?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T20:39:39+09:00",
+      "suspected": false,
+      "mentions": [
+        "bithumb"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
