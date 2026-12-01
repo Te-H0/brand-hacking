@@ -120,6 +120,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .news-topic{white-space:nowrap}
 .news-topic.tech-topic{color:#614d25;background:#f2ead6}
 .tech-tags .exposure-tag{border-color:#e8ddc3;background:#faf5e9;color:#674f28}
+.tech-tags .followup-tag{border-color:#cadce6;background:#e8f1f7;color:#2a526a}
 .tag-overflow{position:relative;z-index:1;display:flex}
 .more-tags{border-style:dashed;background:transparent}
 .tag-overflow .remaining-tags{display:none;position:absolute;top:100%;left:0;z-index:2;width:max-content;max-width:min(280px,65vw);padding:8px;flex-wrap:wrap;gap:5px;background:var(--surface);border:1px solid #bcb1a1;border-radius:6px;box-shadow:0 7px 18px #30282020;list-style:none;margin:0}

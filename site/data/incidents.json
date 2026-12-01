@@ -4459,6 +4459,7 @@
       "id": "cirg-rsa-claims-2026-11",
       "published": "2026-12-01",
       "topic": "tech",
+      "followup": "연구 검증",
       "label": "암호 연구",
       "title": "RSA 해독설 후속…CIRG, 격자 암호 연구 초기 평가 공개",
       "summary": "CIRG가 11월 30일 앤트로픽의 격자 암호 연구를 평가했습니다. 현재의 NIST 양자내성 표준을 실질적으로 위협하는 결과는 아니라고 판단했으며, RSA-2048 해독 주장을 뒷받침하는 근거는 확인되지 않았습니다.",
@@ -4566,6 +4567,21 @@
       "coveredTerms": [["구글", "패치", "공격"], ["구글", "보안 업데이트", "공격 코드"], ["구글", "자율 공격"]],
       "mentions": [],
       "tags": ["위협 동향", "AI 보안"]
+    },
+    {
+      "id": "korea-post-compensation-2026-12",
+      "published": "2026-12-01",
+      "topic": "incident",
+      "followup": "배상 안내",
+      "relatedIncidentId": "korea-post-2026",
+      "title": "우정사업본부, 인터넷우체국 유출 피해 배상 안내",
+      "summary": "우정사업본부는 실질적인 피해가 확인되면 관련 법령에 따라 배상하겠다고 밝혔습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261201079800017",
+      "country": "KR",
+      "coveredTerms": [["인터넷우체국", "피해 발생하면 손해배상"]],
+      "mentions": ["korea-post"],
+      "tags": ["개인정보 유출"]
     }
   ]
 }

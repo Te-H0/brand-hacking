@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:01:03+09:00",
+  "updatedAt": "2026-12-01T19:05:09+09:00",
   "items": [
     {
       "id": "8366f743f2a7aee6c034",
@@ -27,22 +27,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "ed081d38bf52db136c16",
-      "title": "우본, 인터넷우체국 개인정보 유출로 피해 발생하면 손해배상",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZE5OTnZEempIOG9oUW42MGxrakQtVnh0Unh0RlBUOWxfR3otSHptYi1zdHc5ZzhVT0ZaUHVNcjF5M1FNcF81UUl1ZFJlZjh3VGY2MFBBaENVczDSAWBBVV95cUxNLU5wUjFldzZVM3cyT1lpcjdfNlJvY3ZVeW9FSldzdDFuMWdubWtVODRHTnFudGo5U1pIa0R4eDNDMzhjQlpFeHFuRVlzY1dYRkFsaDk3dE9oU0pLUHZtYUw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-01T11:22:10+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {

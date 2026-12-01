@@ -212,9 +212,14 @@ function renderIncidents() {
 
 function matchingNews(item, query) {
   return matches(query, item.title, item.source, item.summary ?? '', item.label ?? '',
+    item.followup ? '후속 ' + item.followup : '',
     ...(item.tags ?? []),
     item.country ? countryNames.of(item.country) : '',
     ...item.mentions.map((id) => organizations.get(id)?.name ?? ''));
+}
+
+function newsIncident(item) {
+  return item.relatedIncidentId && data.incidents.find((incident) => incident.id === item.relatedIncidentId);
 }
 
 function updateIncidents() {
@@ -227,10 +232,12 @@ function updateIncidents() {
     );
   }) : [];
   const incidentSources = new Set(data.incidents.flatMap((incident) => incident.sources.map((source) => sourceURL(source.url))));
-  const briefings = newsItems({ includeCollectedIncidents: false }).filter((item) =>
-    !incidentSources.has(sourceURL(item.url)) && inRegion(item.country) &&
-    (scope.period === 'all' || item.published.slice(0, 10) >= coverageStart()) &&
-    matchingNews(item, query));
+  const briefings = newsItems({ includeCollectedIncidents: false }).filter((item) => {
+    const country = item.country ?? organizations.get(newsIncident(item)?.org)?.country;
+    return !incidentSources.has(sourceURL(item.url)) && inRegion(country) &&
+      (scope.period === 'all' || item.published.slice(0, 10) >= coverageStart()) &&
+      matchingNews(item, query);
+  });
   const tech = topic !== 'incident' ? briefings.filter((item) => item.topic === 'tech') : [];
   const followups = topic !== 'tech' ? briefings.filter((item) => item.topic !== 'tech' &&
     (status === 'all' || (status === 'suspected' && item.suspected)) &&
@@ -329,7 +336,9 @@ function newsRow(item) {
   if (!href) return '';
   const topic = item.topic ?? 'incident';
   const fallback = item.label && item.label !== newsTopics[topic] ? [item.label] : [];
-  const tags = item.tags ?? fallback;
+  const followup = item.followup;
+  const tags = followup ? [...new Set([followup, ...(item.tags ?? fallback)])] : (item.tags ?? fallback);
+  const related = newsIncident(item);
   const references = (item.references ?? []).flatMap((reference) => {
     const url = sourceURL(reference.url);
     return url ? [`<a href="${url}" target="_blank" rel="noopener noreferrer">${escapeHTML(reference.name)} ↗</a>`] : [];
@@ -339,15 +348,21 @@ function newsRow(item) {
       ${item.language === 'en' ? '<span>영문 원문</span>' : ''}${attribution}${item.suspected ? badge({ status: 'suspected' }) : ''}</div>
     <h3><a class="story-link" href="${href}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.title)} <span aria-hidden="true">↗</span></a></h3>
     ${item.summary ? `<p class="news-summary">${escapeHTML(item.summary)}</p>` : ''}
-    ${tags.length ? `<ul class="exposure-tags tech-tags" aria-label="소식 태그">${tags.map((tag) => `<li class="exposure-tag">${escapeHTML(tag)}</li>`).join('')}</ul>` : ''}
-    ${references.length ? `<div class="news-references">${references.join('')}</div>` : ''}
+    ${tags.length ? `<ul class="exposure-tags tech-tags" aria-label="소식 태그">
+      ${followup ? '<li class="exposure-tag followup-tag">후속</li>' : ''}
+      ${tags.map((tag) => `<li class="exposure-tag">${escapeHTML(tag)}</li>`).join('')}
+    </ul>` : ''}
+    ${related || references.length ? `<div class="news-references">
+      ${related ? `<a href="${caseURL(related)}">관련 사건 보기</a>` : ''}${references.join('')}
+    </div>` : ''}
     </div><span class="news-topic${topic === 'tech' ? ' tech-topic' : ''}">${newsTopics[topic]}</span>
   </article></li>`;
 }
 
 function newsItems({ includeCollectedIncidents = true } = {}) {
   const bySource = new Map();
-  const collected = includeCollectedIncidents ? news.items : news.items.filter((item) => item.topic === 'tech');
+  const collected = includeCollectedIncidents ? news.items :
+    news.items.filter((item) => item.topic === 'tech' || (item.followup && newsIncident(item)));
   for (const item of [...data.briefings, ...collected]) {
     const url = sourceURL(item.url);
     if (url && !bySource.has(url)) bySource.set(url, item);
@@ -453,8 +468,8 @@ async function getJSON(path) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-10'),
-    getJSON('data/news.json?v=edition-10').catch(() => ({ items: [], updatedAt: null })),
+    getJSON('data/incidents.json?v=edition-11'),
+    getJSON('data/news.json?v=edition-11').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);
   organizations = new Map(data.organizations.map((org) => [org.id, org]));
