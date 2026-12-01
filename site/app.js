@@ -418,8 +418,11 @@ function renderRoute(focus = false) {
   const { view, id } = currentRoute();
   if (view === 'incidents' && location.hash !== '#content') {
     const topic = Object.hasOwn(dashboardTopics, id) ? id : 'all';
-    if (states.incidents.topic !== topic) states.incidents.limit = pageSize;
-    states.incidents.topic = topic;
+    if (states.incidents.topic !== topic) {
+      states.incidents.topic = topic;
+      states.incidents.query = '';
+      states.incidents.limit = pageSize;
+    }
   }
   const nav = { incident: 'incidents', organization: 'organizations' }[view] ?? view;
   document.querySelectorAll('[data-nav]').forEach((link) => {
@@ -458,6 +461,14 @@ async function start() {
   renderRoute();
   window.addEventListener('hashchange', () => renderRoute(true));
 
+  $('nav[aria-label="주 메뉴"]').addEventListener('click', (event) => {
+    const link = event.target.closest('[data-nav]');
+    if (!link || link.hasAttribute('aria-current') || event.defaultPrevented ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const { nav } = link.dataset;
+    states[nav].query = '';
+    if (nav === 'incidents') states.incidents.limit = pageSize;
+  });
   workspace.addEventListener('input', (event) => {
     if (event.target.id !== 'query') return;
     const { view } = currentRoute();
@@ -493,7 +504,9 @@ async function start() {
     }
     const topic = event.target.closest('[data-dashboard-topic]');
     if (topic) {
+      if (topic.getAttribute('aria-pressed') === 'true') return;
       states.incidents.topic = topic.dataset.dashboardTopic;
+      states.incidents.query = $('#query').value = '';
       states.incidents.limit = pageSize;
       history.replaceState(null, '', dashboardHash(states.incidents.topic));
       workspace.querySelectorAll('[data-dashboard-topic]').forEach((item) => {
@@ -511,11 +524,12 @@ async function start() {
       return;
     }
     const button = event.target.closest('[data-category], [data-region]');
-    if (!button) return;
+    if (!button || button.getAttribute('aria-pressed') === 'true') return;
     const { view } = currentRoute();
     const group = button.dataset.region ? 'region' : 'category';
     if (group === 'region') scope.region = button.dataset.region;
     else states[view].category = button.dataset.category;
+    states[view].query = $('#query').value = '';
     if (view === 'incidents') states.incidents.limit = pageSize;
     workspace.querySelectorAll(`[data-${group}]`).forEach((item) => {
       item.setAttribute('aria-pressed', String(item === button));
