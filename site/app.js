@@ -195,7 +195,8 @@ function dashboardUpdateTime() {
 
 function renderIncidents() {
   const state = states.incidents;
-  workspace.innerHTML = `${pageHeading('h1', '사건 현황', '국내외 보안 관련 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
+  workspace.innerHTML = `${incidentOverview(true)}
+    ${pageHeading('h1', '사건 현황', '국내외 보안 관련 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
     <div class="filters dashboard-topics" role="group" aria-label="목록 종류">${Object.entries(dashboardTopics).map(([id, name]) =>
       `<button class="filter" type="button" data-dashboard-topic="${id}" aria-pressed="${state.topic === id}">${name}</button>`).join('')}</div>
     ${scopeFilters()}
@@ -207,8 +208,10 @@ function renderIncidents() {
       </div>
       <span id="count" class="sr-only" role="status"></span>
       <div id="results"></div>
-    </section>${quickLinks()}</div>`;
+    </section>${quickLinks()}</div>
+    ${calendarDialog()}`;
   $('#sort').value = state.sort;
+  renderIncidentMonth();
   updateIncidents();
 }
 
@@ -288,6 +291,14 @@ function firstDisclosures(incidents) {
   return days;
 }
 
+function incidentOverview(onHome = false) {
+  return `<div class="incident-overview${onHome ? ' home-overview' : ''}" id="incident-overview">
+    <section class="incident-streak" aria-label="사고 현황판"></section>
+    ${onHome ? '<button class="home-calendar-toggle" type="button" aria-expanded="false" aria-controls="incident-month">최초 공개 달력</button>' : ''}
+    <section class="panel incident-month" id="incident-month" aria-labelledby="incident-month-title"></section>
+  </div>`;
+}
+
 function renderIncidentMonth() {
   const days = firstDisclosures(scopedIncidents());
   const cutoff = data.reviewedOn;
@@ -325,8 +336,7 @@ function renderIncidentMonth() {
     streak++;
   }
 
-  $('#incident-overview').innerHTML = `<section class="panel incident-month" aria-labelledby="incident-month-title">
-    <div class="incident-month-header"><h2 id="incident-month-title">최초 공개 달력</h2>
+  $('#incident-month').innerHTML = `<div class="incident-month-header"><h2 id="incident-month-title">최초 공개 달력</h2>
       <div class="incident-month-nav">
         <button type="button" data-incident-month="${calendarDate(year, number - 2, 1).slice(0, 7)}" aria-label="이전 달" ${month <= earliestMonth ? 'disabled' : ''}>‹</button>
         <span role="status" tabindex="-1">${year}년 ${number}월</span>
@@ -336,26 +346,29 @@ function renderIncidentMonth() {
     <div class="incident-month-grid">
       ${[...'일월화수목금토'].map((day) => `<span class="incident-month-weekday" aria-hidden="true">${day}</span>`).join('')}
       ${cells.join('')}
-    </div>
-  </section>
-  <section class="incident-streak${active ? ' is-active' : ''}" aria-label="사고 현황판">
-    <p class="incident-streak-value">${active ? '연속 사고' : '무사고'} <strong>${streak}</strong>일차</p>
-    <p class="incident-streak-note">Hacking News 신규 공개 사건 기준<br><time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>
-  </section>`;
+    </div>`;
+  const board = $('.incident-streak');
+  board.classList.toggle('is-active', active);
+  board.innerHTML = `<p class="incident-streak-value">${active ? '연속 사고' : '무사고'} <strong>${streak}</strong>일차</p>
+    <p class="incident-streak-note">Hacking News 신규 공개 사건 기준<br><time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>`;
+}
+
+function calendarDialog() {
+  return `<dialog class="calendar-dialog" id="calendar-dialog" aria-labelledby="calendar-dialog-title">
+    <form method="dialog"><button class="filter" type="submit">닫기</button></form>
+    <h2 id="calendar-dialog-title"></h2><div class="calendar-dialog-events"></div>
+  </dialog>`;
 }
 
 function renderTimeline() {
   workspace.innerHTML = `${pageHeading('h1', '타임라인', '최초 공개부터 조사·규모 정정·제재 등 후속 발표까지 날짜별로 확인하세요.', '기업·기관, 국가 또는 사건 검색', states.timeline.query)}
     ${scopeFilters()}
-    <div class="incident-overview" id="incident-overview"></div>
+    ${incidentOverview()}
     <section class="panel calendar" aria-label="날짜별 사건 경과">
       <div class="list-meta"><span id="count" role="status"></span><span id="range"></span></div>
       <div id="results"></div>
     </section>
-    <dialog class="calendar-dialog" id="calendar-dialog" aria-labelledby="calendar-dialog-title">
-      <form method="dialog"><button class="filter" type="submit">닫기</button></form>
-      <h2 id="calendar-dialog-title"></h2><div class="calendar-dialog-events"></div>
-    </dialog>`;
+    ${calendarDialog()}`;
   renderIncidentMonth();
   updateTimeline();
 }
@@ -579,6 +592,11 @@ async function start() {
       more.closest('.tag-overflow').classList.toggle('dismissed', !expanded);
       return;
     }
+    const toggle = event.target.closest('.home-calendar-toggle');
+    if (toggle) {
+      toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') === 'false'));
+      return;
+    }
     const monthControl = event.target.closest('[data-incident-month]');
     if (monthControl) {
       const label = monthControl.getAttribute('aria-label');
@@ -648,7 +666,7 @@ async function start() {
     workspace.querySelectorAll(`[data-${group}]`).forEach((item) => {
       item.setAttribute('aria-pressed', String(item === button));
     });
-    if (view === 'timeline' && group === 'region') renderIncidentMonth();
+    if (group === 'region' && $('#incident-overview')) renderIncidentMonth();
     listUpdates[view]();
   });
   workspace.addEventListener('keydown', (event) => {
@@ -669,7 +687,7 @@ async function start() {
     if (view === 'incidents') states.incidents.limit = pageSize;
     if (event.target.id === 'period') {
       scope.period = event.target.value;
-      if (view === 'timeline') renderIncidentMonth();
+      if ($('#incident-overview')) renderIncidentMonth();
       listUpdates[view]();
     } else if (event.target.id === 'status-filter') {
       states[view].status = event.target.value;
