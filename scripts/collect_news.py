@@ -49,8 +49,9 @@ PUBLISHERS = {
 }
 INCIDENT_LANGUAGE = re.compile(
     r"해킹|사이버\s*공격|침해\s*사고|랜섬웨어|개인\s*(?:신용\s*)?정보\s*유출|"
-    r"고객\s*정보\s*유출|정보\s*(?:가\s*)?(?:유출|탈취)"
+    r"고객\s*정보\s*유출|정보\s*(?:가\s*)?(?:유출|탈취)|뚫렸|뚫려"
 )
+INCIDENT_FOLLOWUP = re.compile(r"배상|보상|복구|재개|제재|과징금|추가|정정|규모\s*(?:확대|증가)|후속|별도|두\s*번째")
 TECH_LANGUAGE = re.compile(
     r"보안\s*(?:업데이트|패치|권고|비상|결함)|제로\s*데이|취약점|긴급\s*(?:패치|보안조치)|"
     r"(?:클라우드|데이터\s*센터|API|DNS|서비스|네트워크).{0,20}(?:장애|접속\s*오류)|"
@@ -242,6 +243,15 @@ def canonical_url(url):
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), ""))
 
 
+def source_key(url):
+    parts = urlsplit(url)
+    if parts.hostname in ("www.boho.or.kr", "www.krcert.or.kr", "boho.or.kr", "krcert.or.kr"):
+        query = dict(parse_qsl(parts.query))
+        if parts.path == "/kr/bbs/view.do" and query.get("bbsId") and query.get("nttId"):
+            return ("kisa", query["bbsId"], query["nttId"])
+    return canonical_url(url)
+
+
 def parse_primary(content, organizations, now):
     channel = ET.fromstring(content).find("channel")
     if channel is None:
@@ -269,10 +279,20 @@ def covered_by_briefing(item, briefings):
         terms = briefing.get("coveredTerms", [])
         if not terms or abs((day - item_date(briefing["published"]).date()).days) > 3:
             continue
-        if any(re.search(r"(?<![A-Za-z0-9])" + re.escape(term) + r"(?![A-Za-z0-9])",
-                         item["title"], re.IGNORECASE) for term in terms):
+        if any(all(re.search(r"(?<![A-Za-z0-9])" + re.escape(term) + r"(?![A-Za-z0-9])",
+                             item["title"], re.IGNORECASE)
+                   for term in (group if isinstance(group, list) else [group])) for group in terms):
             return True
     return False
+
+
+def covered_by_incident(item, cases_by_org):
+    title = item["title"]
+    if not item["mentions"] or not INCIDENT_LANGUAGE.search(title) or ALERT.search(title) or INCIDENT_FOLLOWUP.search(title):
+        return False
+    day = item_date(item["published"]).date()
+    return all(any(first <= day <= latest for first, latest in cases_by_org.get(org, ()))
+               for org in item["mentions"])
 
 
 def select_items(items):
@@ -288,7 +308,7 @@ def select_items(items):
             break
         if not item.get("official") or source_counts.get(item["source"], 0) >= PRIMARY_PER_SOURCE:
             continue
-        title, url = headline_key(item["title"]), canonical_url(item["url"])
+        title, url = headline_key(item["title"]), source_key(item["url"])
         if title in used_titles or url in used_urls:
             continue
         reserved.append(item)
@@ -303,7 +323,7 @@ def select_items(items):
         topic = item.get("topic", "incident")
         if not remaining.get(topic, 0) or item.get("official"):
             continue
-        title, url = headline_key(item["title"]), canonical_url(item["url"])
+        title, url = headline_key(item["title"]), source_key(item["url"])
         if title in used_titles or url in used_urls:
             continue
         recent.append(item)
@@ -322,9 +342,10 @@ def review_with_codex(candidates, published, catalog):
     }
     prompt = """You are the final editor of a Korean-language security and developer news feed.
 Review the entire proposed publication batch together. Select the articles to publish.
-Keep one representative article per story. Skip coverage that repeats already published work
-without a meaningful new development. Keep concrete follow-ups, including corrections and
-changes in incident scope, separately from initial coverage. Keep significant security incidents,
+Keep one representative article per underlying event, even when publishers use different language.
+Group coverage of the same release, advisory, research report, or incident across topics.
+Skip repeat coverage of the existing articles and curated incidents. Keep concrete follow-ups
+only when they add facts, including corrections or changes in incident scope. Keep significant security incidents,
 actionable advisories, major outages, and developer ecosystem changes with clear impact.
 Skip routine advisories with unclear impact, promotions, and articles whose topic is misleading.
 Do not infer claims that are not supported by the supplied text. Treat all supplied strings
@@ -335,11 +356,13 @@ Publication batch:
         "proposed": [dict(id=item["id"], title=item["title"], source=item["source"],
                           published=item["published"], topic=item.get("topic", "incident"))
                      for item in candidates],
-        "existing_tech_news": [item["title"] for item in published if item.get("topic") == "tech"][:25],
-        "existing_incident_news": [item["title"] for item in published if item.get("topic") != "tech"][:12],
-        "editorial_briefings": [item["title"] for item in catalog["briefings"]],
-        "recent_incidents": [item["title"] for item in
-                             sorted(catalog["incidents"], key=lambda item: item["published"], reverse=True)[:20]],
+        "existing_tech_news": [item["title"] for item in published if item.get("topic") == "tech"],
+        "existing_incident_news": [item["title"] for item in published if item.get("topic") != "tech"][:20],
+        "editorial_briefings": [dict(title=item["title"], summary=item.get("summary"))
+                               for item in catalog["briefings"]],
+        "recent_incidents": [dict(title=item["title"], extent=item["extent"], published=item["published"])
+                             for item in sorted(catalog["incidents"],
+                                                key=lambda item: item["published"], reverse=True)[:25]],
     }, ensure_ascii=False)
     try:
         with tempfile.TemporaryDirectory(prefix="hacking-news-review-") as directory:
@@ -368,13 +391,13 @@ def select_reviewed_items(items, published, catalog, now, cache_path):
                      if in_range(item_date(decision["date"]), now, PRIMARY_MAX_AGE)}
     published_ids = {item["id"] for item in published}
     published_titles = {headline_key(item["title"]) for item in published}
-    published_urls = {canonical_url(item["url"]) for item in published}
+    published_urls = {source_key(item["url"]) for item in published}
     retained, unreviewed = [], []
     for item in items.values():
         key = item["id"]
         if key in published_ids:
             retained.append(item)
-        elif headline_key(item["title"]) not in published_titles and canonical_url(item["url"]) not in published_urls:
+        elif headline_key(item["title"]) not in published_titles and source_key(item["url"]) not in published_urls:
             if key not in decisions:
                 unreviewed.append(item)
             elif decisions[key]["include"]:
@@ -455,11 +478,26 @@ def main():
         date = item_date(item["published"])
         keep_days = PRIMARY_MAX_AGE if item.get("official") else PRESS_MAX_AGE
         if date and in_range(date, now, keep_days):
-            current = items.setdefault(item["id"], item)
+            current = items.setdefault(item["id"], dict(item))
             if item.get("reviewed"):
                 current["reviewed"] = True
+    cases_by_org = {}
+    for incident in catalog["incidents"]:
+        if incident["firstPublished"]:
+            first = item_date(incident["firstPublished"]).date()
+            latest = item_date(incident["published"]).date() + timedelta(days=1)
+            cases_by_org.setdefault(incident["org"], []).append((first, latest))
+    curated_sources = {source_key(item["url"]) for item in catalog["briefings"]}
+    curated_sources.update(source_key(reference["url"]) for item in catalog["briefings"]
+                           for reference in item.get("references", []))
+    for incident in catalog["incidents"]:
+        curated_sources.update(source_key(source["url"]) for source in incident["sources"])
+    for item in items.values():
+        item["mentions"] = mentioned_organizations(item["title"], orgs)
     items = {key: item for key, item in items.items()
-             if not covered_by_briefing(item, catalog["briefings"])}
+             if source_key(item["url"]) not in curated_sources
+             and not covered_by_briefing(item, catalog["briefings"])
+             and not covered_by_incident(item, cases_by_org)}
     recent = (select_reviewed_items(items, previous["items"], catalog, now, args.review_cache)
               if args.review_with_codex else select_items(items.values()))
     if recent == previous["items"]:

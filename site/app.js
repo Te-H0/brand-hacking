@@ -453,8 +453,8 @@ async function getJSON(path) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-8'),
-    getJSON('data/news.json?v=edition-6').catch(() => ({ items: [], updatedAt: null })),
+    getJSON('data/incidents.json?v=edition-10'),
+    getJSON('data/news.json?v=edition-10').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);
   organizations = new Map(data.organizations.map((org) => [org.id, org]));

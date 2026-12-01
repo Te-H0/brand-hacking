@@ -176,7 +176,8 @@
       "mark": "우편",
       "color": "cyan",
       "aliases": [
-        "인터넷우체국"
+        "인터넷우체국",
+        "우체국"
       ]
     },
     {
@@ -187,7 +188,8 @@
       "mark": "계명",
       "color": "cyan",
       "aliases": [
-        "계명대학교"
+        "계명대학교",
+        "계명대"
       ]
     },
     {
@@ -4455,14 +4457,14 @@
     },
     {
       "id": "cirg-rsa-claims-2026-11",
-      "published": "2026-11-30",
+      "published": "2026-12-01",
       "topic": "tech",
       "label": "암호 연구",
       "title": "RSA 해독설 후속…CIRG, 격자 암호 연구 초기 평가 공개",
       "summary": "CIRG가 11월 30일 앤트로픽의 격자 암호 연구를 평가했습니다. 현재의 NIST 양자내성 표준을 실질적으로 위협하는 결과는 아니라고 판단했으며, RSA-2048 해독 주장을 뒷받침하는 근거는 확인되지 않았습니다.",
-      "source": "데이터넷",
-      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300683",
-      "coveredTerms": ["RSA-2048", "암호 해독설"],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261201068300091",
+      "coveredTerms": ["RSA-2048", "암호 해독설", ["앤트로픽", "양자내성암호"], ["앤트로픽", "격자 암호"], ["앤트로픽", "차세대 암호"]],
       "references": [
         { "name": "CIRG 초기 평가 영문 원문", "url": "https://cirg.org/statements/1/" }
       ],
@@ -4525,6 +4527,45 @@
       "coveredTerms": ["Drupal", "드루팔"],
       "mentions": [],
       "tags": ["Drupal", "드루팔", "보안 업데이트"]
+    },
+    {
+      "id": "etri-fedit-2026-11",
+      "published": "2026-11-27",
+      "topic": "tech",
+      "title": "ETRI, 디지털 트윈 연동 프레임워크 페딧 공개",
+      "summary": "ETRI가 서로 다른 디지털 트윈을 연결하는 오픈소스 프레임워크 페딧(FeDiT)을 공개했습니다.",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/local/daejeon-chungnam/6368742",
+      "country": "KR",
+      "coveredTerms": ["페딧", "FeDiT"],
+      "mentions": [],
+      "tags": ["오픈소스", "디지털 트윈"]
+    },
+    {
+      "id": "aws-university-threat-report-2026-11",
+      "published": "2026-11-26",
+      "topic": "tech",
+      "title": "AWS, 동아시아 대학 대상 AI 활용 침해 사례 공개",
+      "summary": "AWS가 동아시아 대학을 표적으로 삼은 침해 사례를 분석하고, 공격 대응 시간을 줄일 필요성을 지적했습니다.",
+      "source": "바이라인네트워크",
+      "url": "https://byline.network/2026/11/26-665/",
+      "country": "001",
+      "coveredTerms": [["중국 연계", "제로데이", "대학"], ["AWS", "중국 연계", "제로데이"]],
+      "mentions": [],
+      "tags": ["위협 동향", "AI 보안"]
+    },
+    {
+      "id": "google-ai-threat-report-2026-11",
+      "published": "2026-11-18",
+      "topic": "tech",
+      "title": "구글 위협 분석팀, AI를 활용한 사이버 공격 동향 공개",
+      "summary": "구글이 위협 동향 보고서에서 AI를 사용한 공격 사례와 보안 업데이트를 신속하게 적용할 필요성을 설명했습니다.",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261118_0003872912",
+      "country": "US",
+      "coveredTerms": [["구글", "패치", "공격"], ["구글", "보안 업데이트", "공격 코드"], ["구글", "자율 공격"]],
+      "mentions": [],
+      "tags": ["위협 동향", "AI 보안"]
     }
   ]
 }
