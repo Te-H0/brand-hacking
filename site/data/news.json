@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-01T19:05:09+09:00",
+  "updatedAt": "2026-12-01T23:55:36+09:00",
   "items": [
+    {
+      "id": "aac41068ba616d348972",
+      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "AI 보안"
+      ]
+    },
+    {
+      "id": "1708db4ef6c4925bae62",
+      "title": "한화생명, 고객·설계사 288명 개인정보 유출…홈페이지 접속 중단",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZU0tmTXowSFI1ZzZTdnpHdnhPSEpWbUJQY0hTWDFod1I3RDUwQ2lGd3JDYW1WSG9vemlmN0JsYVlINUxLTUpzYjJiWWstdw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T15:50:26+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "서비스 장애"
+      ]
+    },
     {
       "id": "8366f743f2a7aee6c034",
       "title": "캐나다 정부, AI 사이버 공격 감지…보안 패치 위해 서비스 중단 예고",
@@ -237,6 +267,25 @@
       ]
     },
     {
+      "id": "f7b2921365ca162e11e5",
+      "title": "다나와 해킹으로 회원 개인정보 유출…서비스 순차 재개",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56ZGt6d2c1OHVpWFhMeHlzeU0zMnZ1amwxemwwZnlZNDlCWjRVMm9IN256ckZud0pRd2gydWtzSThNbDVCb0VBU3RuWDBDN3h6S1p4bGRYdnVaNEUya1Q4eTJGcGdkbmlIcG82T2F0cXNJcU1l0gF0QVVfeXFMTnpka3p3ZzU4dWlYWEx4eXN5TTMydnVqbDF6bDBmeVk0OUJaNFUyb0g3bnpyRm53SlF3aDJ1a3NJOE1sNUJvRUFTdG5YMEM3eHpLWnhsZFh2dVo0RTJrVDh5MkZwZ2RuaUhwbzZPYXRxc0lxTWU?oc=5",
+      "topic": "incident",
+      "published": "2026-11-29T16:49:16+09:00",
+      "suspected": false,
+      "mentions": [
+        "danawa"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "서비스 장애"
+      ],
+      "followup": "서비스 복구",
+      "relatedIncidentId": "danawa-2026"
+    },
+    {
       "id": "11216df7ae186c528de0",
       "title": "공공부문 해킹 사고 발생 시 기관장 등 감독자도 징계받는다",
       "source": "보안뉴스",
@@ -344,6 +393,49 @@
       ]
     },
     {
+      "id": "58304bf0e1c832bdb9a7",
+      "title": "다른 사람의 로그인 상태를 가로챌 수 있었다…깃랩, 자체 구축판 보안 패치",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ba1cyVnQtRDFHdjNTNzNfeUItQ0xKUUk0T2xCeFJMdHp6MURmb2VtaHIwU1JYTFRUOFFCV0htaXJwU1FXb0I2SExCeTV2ZnZUeTBvUmRybE1BYmZXTDJrRUZmcDhlLTltX2h0cA?oc=5",
+      "topic": "tech",
+      "published": "2026-11-28T11:45:08+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "b753a783230442a132d5",
+      "title": "영국 노동연금부, 사이버 공격 감지…서비스 일부 중단",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wdl9nZDdMYXdVVkJXcFhHaElyWVVaRERCMUJmcmxCRnNtMkUtRDNKSUpuanFOM2EzY3RfZmVRbjRuNE5XZFpxWHEtMkxES3JNUFZCb0p3?oc=5",
+      "topic": "incident",
+      "published": "2026-11-27T22:44:56+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ]
+    },
+    {
+      "id": "30ab3e20bfde05c399d3",
+      "title": "반도체 장비 업체 ‘팸텍’ 랜섬웨어 당했다... 개인정보 유출 가능성 제기",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PLUFyUkFQVW1IUVQycDQ0c09Ob21QOUJRaUtMOXJIWk0xdjcxeFViLWVYTDRQUldZYTFNZWM3SktwSzZJZlVpQzZQdmR2bGdUSDhXcHRieXg5NjNDUWNsd2JSNDhXUnB6MWtr?oc=5",
+      "topic": "incident",
+      "published": "2026-11-27T18:47:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ]
+    },
+    {
       "id": "e0fba9883bf43af81c95",
       "title": "Palo Alto Networks 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -392,6 +484,21 @@
       "tags": [
         "보안 업데이트",
         "서비스 장애"
+      ]
+    },
+    {
+      "id": "83f0f5479637b9447a64",
+      "title": "MMORPG ‘다크에덴’서 개인정보 유출... 홈페이지 취약점 악용 공격에 당했다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NUXA5X245Rl84S1FGZmNfMlBQNGQ2X3haOVNHLXNHLUFXVG9HaUtQQ0NVSHRsVDdxNVRJWk1qeVVDUVFrZ2VpRnJVb3hSNUF2WWV1RUI3dzA5d0llcjRMVGkwanJEOFRwZXUw?oc=5",
+      "topic": "tech",
+      "published": "2026-11-25T17:49:13+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "취약점"
       ]
     },
     {
@@ -557,6 +664,21 @@
       "mentions": [],
       "tags": [
         "보안 업데이트"
+      ]
+    },
+    {
+      "id": "930974a641f9de457bba",
+      "title": "AI 에이전트 확산에 클라우드 보안 비상…기업 40% “AI 행동 추적 불가능”, 보안 취약점 수정에 평균 18.4일",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ubjB4UjE3a2RJRENERkFDLVplVFhoUm5TMFg1LWVSeG1pUGtTTFBsSVA0d1pFUmYxMjVxbzE0WEh4MmdHZ2QwZE42SC16OWFhZmwwSkRudm1GRHR0OTVSdkdFYmh3Z0JFcVdGZw?oc=5",
+      "topic": "tech",
+      "published": "2026-11-18T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "취약점"
       ]
     },
     {
