@@ -24,10 +24,15 @@ git_with_auth() {
 
 export GIT_TERMINAL_PROMPT=0
 git_with_auth clone --quiet --depth 1 --branch main -- "$origin" "$checkout"
+review_cache="$project/.hacking-news-cache/review.json"
 if "$dry_run"; then
   cp "$project/scripts/collect_news.py" "$checkout/scripts/collect_news.py"
+  if [[ -f "$review_cache" ]]; then
+    cp "$review_cache" "$checkout/review.json"
+  fi
+  review_cache="$checkout/review.json"
 fi
-python3 "$checkout/scripts/collect_news.py" --review-with-codex
+python3 "$checkout/scripts/collect_news.py" --review-with-codex --review-cache "$review_cache"
 
 git -C "$checkout" add -- site/data/news.json
 if git -C "$checkout" diff --cached --quiet; then
