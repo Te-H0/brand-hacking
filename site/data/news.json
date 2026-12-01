@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-01T11:09:16+09:00",
+  "updatedAt": "2026-12-01T15:54:53+09:00",
   "items": [
+    {
+      "id": "8366f743f2a7aee6c034",
+      "title": "캐나다 정부, AI 사이버 공격 감지…보안 패치 위해 서비스 중단 예고",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Yb1FJbXZBSXZfa3MtRnhSN0M5UTdiVlc0TF9OaC1SMWJTdGZMWThwVWdGOXUwaDFIekI5Sy1Nc3l3alpMdFd3eXoyU3JFaGM0NmhVMHhfdlNIOFVYU09oZNIBeEFVX3lxTE96SlF1UnI0OHBWOFc5X3JFdmdjcUp1V2U4SnZBUmczQXFYR2lUMS1fdlhTT1QxTmtwanBaSWtvMHVFekY2S3RRVDBTaDNMSWlOTmttV1lSc2hZbWk2YTBmRDJRYmNiMmw2QjE1VHlhbWZCUGRqckFYdQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T15:27:34+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "4988e030ac2df603c858",
+      "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kMXVoY25IQ1Z6WDZfYmpJQzJmS0s4Y2xRdFhfZHZxTWI4N1F6UUYyVkJYdnNlUW85Mlk4LVYxMGFUQXRUN1dta0VCN3BNVlVRSHZHY08wTlNzOWcwYTJnNXY2RnRYUUlpV0E?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T12:03:02+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
+    {
+      "id": "ed081d38bf52db136c16",
+      "title": "우본, 인터넷우체국 개인정보 유출로 피해 발생하면 손해배상",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZE5OTnZEempIOG9oUW42MGxrakQtVnh0Unh0RlBUOWxfR3otSHptYi1zdHc5ZzhVT0ZaUHVNcjF5M1FNcF81UUl1ZFJlZjh3VGY2MFBBaENVczDSAWBBVV95cUxNLU5wUjFldzZVM3cyT1lpcjdfNlJvY3ZVeW9FSldzdDFuMWdubWtVODRHTnFudGo5U1pIa0R4eDNDMzhjQlpFeHFuRVlzY1dYRkFsaDk3dE9oU0pLUHZtYUw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T11:22:10+09:00",
+      "suspected": false,
+      "mentions": [
+        "korea-post"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "dc7467a669db4be3e2a9",
+      "title": "NH투자증권 외부 해킹으로 임직원 5,042명·고객 60명 정보 유출",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qV1NEWWtONFh6d3BmdkFPZFhYSVBRSW9ldzlZVDZMekdZVHRtZURYdWNIQ25kOEN0RlVwTHc0WHM5aVZSMkRkdkN1TlhzYVpXdzZtdWRheXo2OUk?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T11:19:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "8e988fff34f51fc07ac3",
       "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
@@ -250,7 +308,7 @@
       "id": "f41c379696f990f8221d",
       "title": "우체국 73만 명 개인정보 유출...이름·주소·전화번호 등",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNFVTNnhXMi1mZzlNSzlzU29nMF9jaXJJUjRLZmwyLXR0c0d6RHlGZU5MZnNoS0dzckZrODRvYTl4Q2dScXNLaEVKaUV3QUt1d2VVUk9MSFVoY3dIVElWd3ZKTnpNX1k3OXdMX2gtUFFRMzFJVGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nS2Ztd0lfSGJJTmpPbm9JYWtRNk43SThDOTMxakc5UzJ3aWNzdkNONDRER0w5OWRfV2FjOERyMFg1OGpxTGFvVGZFYUFmbXNfZEVreUhyMFlDelpqNFE?oc=5",
       "topic": "incident",
       "published": "2026-11-30T19:47:00+09:00",
       "suspected": false,
@@ -499,7 +557,7 @@
       "id": "a6b3ddb23d629b1b6574",
       "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UY09IVEp5R0cxVU4xRkNBd01xTmtOaDRYWGJFSldnM2hMalVyWm5CbEJLRS1mRUZ3ak9qTnNycmlpVDdtLTRhNU10VzhvUDlZSVktVVBhTXd0Z2YyN050a3BFWGp2VHozeHc2bDVCQ056QzBf0gF0QVVfeXFMTVRjT0hUSnlHRzFVTjFGQ0F3TXFOa05oNFhYYkVKV2czaExqVXJabkJsQktFLWZFRndqT2pOc3JyaWlUN20tNGE1TXRXOG9QOVlJWS1VUGFNd3RnZjI3TnRrcEVYanZUejN4dzZsNUJDTnpDMF8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRXBKTndvd3ZkZ1VNa3V6dkd1X0tPYUtRZGFBLTFuTnpGaUdRSEZTbnJxclRlbzFxWHM5YXlWUG12NXEyQUtSMG9YTC0yRy03dkhPaG1GUGpwR1dNM3ZBSEc4Qk42Nm11QVBjb1ktR1LSAXRBVV95cUxNVGNPSFRKeUdHMVVOMUZDQXdNcU5rTmg0WFhiRUpXZzNoTGpVclpuQmxCS0UtZkVGd2pPak5zcnJpaVQ3bS00YTVNdFc4b1A5WUlZLVVQYU13dGdmMjdOdGtwRVhqdlR6M3h3Nmw1QkNOekMwXw?oc=5",
       "topic": "incident",
       "published": "2026-11-30T16:44:41+09:00",
       "suspected": false,
@@ -917,7 +975,7 @@
       "id": "2a3893161629eb71ea7e",
       "title": "한국거래소 상장공시시스템서 138명 개인정보 유출",
       "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15Wml5WWRMaG9aNkpueVRpbjZ3SV82WVB5VkdZTXVpUmw2a004WllWUDVnVzRvRnhXckhESW9HTUpNb1VRMlkyYnU1ZnFDNHNQU1ZEeDVpc2VsUnBWbGs3bFktMkd0S1BIQ1R3X3ZwZmdlazd00gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02ZzAyakJhcHVQR2RDZG1FQ1cyT2FOWmtnV3R4QXlOQm15andnOXhEeGhRa2gxeDNabHJCc1hYdWdEdTJsdlM2aHpHMXVILWV5dy1DbmJwby1GWS1qcnBlbFgybDNfbDk3NFRKQ3VRVnRMUzJR0gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
       "topic": "incident",
       "published": "2026-11-30T09:50:02+09:00",
       "suspected": false,
@@ -1190,36 +1248,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3eEo0bUtmVk5HaVNtQUcxZkV0aXZnZXA1Y1RQbllKdWRiWXVBTW5TNm9Lby0yeU9BNXExRUNwa2tNY3dBa1EwSkVEV0t6Q0ZiOFRtNEFDQzZ1WUtGeVNQUW0yamt6bHdEcWNHVXFHU0tzQQ?oc=5",
       "topic": "incident",
       "published": "2026-11-28T21:56:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "581af1a2da44f6eecee3",
-      "title": "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우려",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OT2dxS3FFdFJKR29PRGhzN09Jd3J0Z2dKQmozLUthMVUwUXJvR0g4NU1nS1lnaUN3X3lXdDd0bnRRUzcwRjdHYkFiSmRmdkJyX1gyVlM5bHpvUW9abk50VFFWUnYxZnFkbGJwb2dOOWljbVktSERHQdIBeEFVX3lxTE1QeUNWQWNVb3hocFNlOEZ5STlwUDZfT0ZoRzlUYkFQQ01oUkNPTk5icXM4ZUo5YkRpdmpnYXBvX0dMeXN0VDdrZDgyaTFqUUJDWFFiQ0lPNlFRX21FS0tDTHFGM1pRMHU4QWVTbVNaNkNIRVVfRnJIaw?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T20:02:18+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "d4ba95273ab1bd932600",
-      "title": "인터넷우체국 해킹…등기 이용자 11만명 이상 정보 유출",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fYV8wU2RocTBlVFFqb3JxQkJ0bFVGVmdIRklwV1FtclFnWmY2Vmw5LV9DdkFZS0lKSENHSWlyRmdxSHlzUkNPQkJGMmJycmxCYlFpQlVQdExrdGc?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T16:59:00+09:00",
       "suspected": false,
       "mentions": [
         "korea-post"
