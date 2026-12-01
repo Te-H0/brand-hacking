@@ -316,6 +316,7 @@ function incidentOverview(onHome = false) {
 function renderIncidentMonth() {
   const days = firstDisclosures(scopedIncidents());
   const cutoff = data.reviewedOn;
+  const trackingStart = data.trackingStartedOn ?? coverageStart();
   const latestMonth = cutoff.slice(0, 7);
   const earliest = scope.period === 'recent' ? coverageStart() :
     [...firstDisclosures(data.incidents).keys()].sort()[0] ?? coverageStart();
@@ -329,7 +330,8 @@ function renderIncidentMonth() {
   const [year, number] = month.split('-').map(Number);
   const firstWeekday = new Date(Date.UTC(year, number - 1, 1)).getUTCDay();
   const length = new Date(Date.UTC(year, number, 0)).getUTCDate();
-  const cells = Array.from({ length: firstWeekday }, () => '<span aria-hidden="true"></span>');
+  const blankDay = '<span class="incident-month-blank" aria-hidden="true"></span>';
+  const cells = Array(firstWeekday).fill(blankDay);
   for (let day = 1; day <= length; day++) {
     const date = calendarDate(year, number - 1, day);
     const count = days.get(date)?.length ?? 0;
@@ -338,10 +340,12 @@ function renderIncidentMonth() {
       cells.push(`<button type="button" class="incident-month-day" data-incident-day="${date}" data-intensity="${intensity}"
         aria-haspopup="dialog" aria-label="${number}월 ${day}일 최초 공개 ${countLabel(count)}"><span>${day}</span><strong>${countLabel(count)}</strong></button>`);
     } else {
-      const outside = date > cutoff || date < earliest;
+      const outside = date > cutoff || date < trackingStart;
       cells.push(`<span class="incident-month-day"${outside ? ' data-unreviewed' : ''} aria-label="${number}월 ${day}일 ${outside ? '집계 기간 밖' : '최초 공개 0건'}">${day}</span>`);
     }
   }
+  const trailingDays = (7 - cells.length % 7) % 7;
+  cells.push(...Array(trailingDays).fill(blankDay));
 
   $('#incident-month').innerHTML = `<div class="incident-month-header"><h2 id="incident-month-title">이슈 달력</h2>
       <div class="incident-month-nav">
@@ -354,12 +358,15 @@ function renderIncidentMonth() {
       ${[...'일월화수목금토'].map((day) => `<span class="incident-month-weekday" aria-hidden="true">${day}</span>`).join('')}
       ${cells.join('')}
     </div>`;
-  const { longest, current, hasIncident } = incidentRuns(days, earliest, cutoff);
+  const trackedDays = firstDisclosures(data.incidents.filter((incident) =>
+    inRegion(organizations.get(incident.org).country)
+  ));
+  const { longest, current, hasIncident } = incidentRuns(trackedDays, trackingStart, cutoff);
   const board = $('.incident-streak');
   board.classList.toggle('is-active', hasIncident);
   board.innerHTML = `<h2 id="incident-streak-title" class="incident-streak-current">${hasIncident ? '연속 사고' : '무사고'} <strong>${current}</strong>일차</h2>
     <p class="incident-streak-records"><span>무사고 최장 ${longest.quiet}일</span> <span>이슈 발생 최장 ${longest.active}일</span></p>
-    <p class="incident-streak-note"><time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>`;
+    <p class="incident-streak-note"><time datetime="${escapeHTML(trackingStart)}">${dateLabel(trackingStart)}</time>–<time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>`;
 }
 
 function calendarDialog() {
@@ -570,7 +577,7 @@ async function getJSON(path) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-11'),
+    getJSON('data/incidents.json?v=edition-18'),
     getJSON('data/news.json?v=edition-11').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);
