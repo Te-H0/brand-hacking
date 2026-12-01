@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:41:02+09:00",
+  "updatedAt": "2026-12-01T09:15:01+09:00",
   "items": [
     {
       "id": "711200ca4ecea6aa7e50",
@@ -56,6 +56,19 @@
       "mentions": [
         "korea-post"
       ],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "47a7eceec281efcb8bde",
+      "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qeWZ1MUtNRkFMNlZOVFd5bGJNa3JVZzNtSzg4QTJOWWUyc2pGLVdHTGwyR0Jhci14VThJUUx2dTFNMzdpd2pFbGU2UFRnWkdkV1VhSkplVWVPQ28?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T22:08:00+09:00",
+      "suspected": false,
+      "mentions": [],
       "tags": [
         "개인정보 유출"
       ]
@@ -200,19 +213,6 @@
       "mentions": [
         "korea-post"
       ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "47a7eceec281efcb8bde",
-      "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iczgzRHRoMnJkRHlOVHIydzJPQy0xdjRBNDlSSVo3U0IxbXh5Y1M0UHY1QUt4dEdNWjQ0ci11Y0lhaElLWTE3Z1lkb19BVFkyM1gyNmc2VXF0alJrVHZ6cXVxald3QS03Wm9j?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T19:51:00+09:00",
-      "suspected": false,
-      "mentions": [],
       "tags": [
         "개인정보 유출"
       ]
@@ -435,6 +435,23 @@
       ]
     },
     {
+      "id": "d61e52002d1189ec9661",
+      "title": "증권사 이어 한국거래소·금투협도 뚫렸다…자본시장 전산망 보안 비상",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5RElEV0IxWHItR1l6bXFWZGkzNDlNTzhIanVNazJJRmVHS29yQmxERmkwZm9FN2dwU1g0Ymh0TjVlVUNFb21lREVDbU9OSzJKb3hjSFAwSEE0Q3FKREFGSzFIVVd4TUFhR09uRzIyVC1hMWJSNVHSAWZBVV95cUxQclZ6ck93Zi03QWdLM3FmajlGRUpkR2xwb1BaSHAxWm9sUFB4M0dObW1QOUhHNV9RVFFQOWlZdHE0SjNMWW4wcVlfZmNBanZMM2VpYnpKb1dYTlEwWUZvaEN0STJSb2c?oc=5",
+      "topic": "tech",
+      "published": "2026-11-30T16:59:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "krx",
+        "kofia"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
+      ]
+    },
+    {
       "id": "8d13b7ed0ade31b844c3",
       "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
       "source": "SBS Biz",
@@ -586,6 +603,7 @@
       "title": "\"주식시장도 해킹되나\" \"계좌도 털릴라\"…한국거래소마저 뚫리자 커지는 개미들 불신",
       "source": "뉴시스",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4ZHJ6NHZvMGhkOExRQkkwUnZKVktJdTlvVE5VUFdXRlVOQlBZLWtYLXQ5M0Y3eXlSaTUtSEZSVHpPaFM4RGhMQ2dBSzIwRUdGRkJpdkZ1aVVBQ3loSWZBY051emVWSGN3blZINWdfYXVncFRXb1JOQdIBeEFVX3lxTFB4ZHJ6NHZvMGhkOExRQkkwUnZKVktJdTlvVE5VUFdXRlVOQlBZLWtYLXQ5M0Y3eXlSaTUtSEZSVHpPaFM4RGhMQ2dBSzIwRUdGRkJpdkZ1aVVBQ3loSWZBY051emVWSGN3blZINWdfYXVncFRXb1JOQQ?oc=5",
+      "topic": "incident",
       "published": "2026-11-30T15:36:17+09:00",
       "suspected": false,
       "mentions": [
@@ -957,6 +975,24 @@
       ]
     },
     {
+      "id": "4d62fb7795d966b95ac7",
+      "title": "SolarWinds 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
+      "topic": "tech",
+      "published": "2026-11-30T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
       "id": "8fc1c3edbab231749cc6",
       "title": "우정사업본부, 해킹 공격에 최소 11만명 개인정보 유출",
       "source": "연합인포맥스",
@@ -1006,6 +1042,20 @@
       "mentions": [],
       "tags": [
         "보안 업데이트"
+      ]
+    },
+    {
+      "id": "96ba0d9b06028e92d875",
+      "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLS15cWlCd2RjZm1oR3FvaHBjQzBDZVZoYkZTZk01Ml9OV0ljOHpuV3hLQUZ0MEpRb3Jwd2h5Z1lXLUJoRnBDS1ZqQWR6Vk1uT1lTOUNzdWRzN21GMEhqdXUyNllSVG5LRkE?oc=5",
+      "topic": "tech",
+      "published": "2026-11-29T15:35:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "오픈소스·릴리스"
       ]
     },
     {
@@ -1178,6 +1228,70 @@
       ]
     },
     {
+      "id": "a685e476543524016aaf",
+      "title": "ETRI, 디지털 트윈 프레임워크 '페딧' 개발해 오픈소스 공개",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40dFVUa281cHljOHN6RXVWSVYyLVZGUklLcjI2V0VUcTVHSHJaaTZlWjdBRTVzeFR0UkxQYjVBNnRtTW80Sm44OTJqM1BIMkgyZlBISHFQcWh5ZDV5MXBoNQ?oc=5",
+      "topic": "tech",
+      "published": "2026-11-27T16:44:33+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "오픈소스·릴리스"
+      ]
+    },
+    {
+      "id": "945e2174f2383df349b6",
+      "title": "ETRI, 디지털 트윈들간 상호운용하는 기술 '페딧' 오픈소스 공개",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbHQ1YW1QM29YQ012eUhMZ1FURzViTHY5UDJjOFhLeGZDa1c5WmVxa3NUT3VpVFFkQkhaWXMxdVozOXZxRW5ZZ3MyekdrOUM5RzZRWkZSUWpidDDSAWBBVV95cUxPeEQyVElIY21pUWZmMXp1dVY4dHdTRDQtQUQyeG9TNTRSSUwzRy14T0NlV21nWDM4cUIwRWVXMEdwcFBVdHBIekFJb01ycVo3TTVPVTV2WXVpcmRRUjZlamo?oc=5",
+      "topic": "tech",
+      "published": "2026-11-27T11:05:56+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "오픈소스·릴리스"
+      ]
+    },
+    {
+      "id": "e0fba9883bf43af81c95",
+      "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
+      "topic": "tech",
+      "published": "2026-11-27T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
+      "id": "87e1d30dc22a92b0d0b6",
+      "title": "Synology 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72331",
+      "topic": "tech",
+      "published": "2026-11-27T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
       "id": "b96780877563864b0c9d",
       "title": "AWS “중국 연계 해커, AI로 제로데이 찾아 서버 장악”",
       "source": "바이라인네트워크",
@@ -1191,6 +1305,92 @@
       ]
     },
     {
+      "id": "a31f3972da093cbb03b0",
+      "title": "Linux 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72330",
+      "topic": "tech",
+      "published": "2026-11-26T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
+      "id": "fa3f9b2dc341af883869",
+      "title": "HPE 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72327",
+      "topic": "tech",
+      "published": "2026-11-25T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
+      "id": "81ee6c4c6d0589e12b92",
+      "title": "VMware 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72328",
+      "topic": "tech",
+      "published": "2026-11-25T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
+      "id": "fd0c0540beafca7f0463",
+      "title": "패치 나올 때까지 AI가 방패…오픈AI·시스코, 오픈소스 `시루도` 공개",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PZ1ZXbG9oN0YtVThVSnp2MTFYZWNUUjFYM2ZoeTBIN1E2bUxIZDhrRGowTzRZeXFXeHVNQjVSODZPY2hPdGp0V2xxWjc4andLeGlJZUFYNmE1QjNvcGIzZEp3?oc=5",
+      "topic": "tech",
+      "published": "2026-11-25T06:04:16+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "오픈소스·릴리스"
+      ]
+    },
+    {
+      "id": "d093e144b51b2a327123",
+      "title": "BeyondTrust 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72324",
+      "topic": "tech",
+      "published": "2026-11-24T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
       "id": "047b70bdb0c4b85bc478",
       "title": "중국 연계 해커 AI 에이전트, 제로데이 찾아 대학 서버 장악",
       "source": "보안뉴스",
@@ -1201,6 +1401,33 @@
       "mentions": [],
       "tags": [
         "취약점"
+      ]
+    },
+    {
+      "id": "1b2d2c7446f9d3371d9e",
+      "title": "브로드컴, VM웨어 v센터 인증 우회 취약점 긴급 패치",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzcUVQYmZjSW1GLWJDa2gxeldlTjk3eUdnSDJYcFBjMFhodnBibVhseXJhcUYwc0FRZmxHQ2hFcG81ZHJ4MDV6VmgtRThmTVNhUERXYVNHOWNlcDU2LUotOTdn?oc=5",
+      "topic": "tech",
+      "published": "2026-11-21T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "539ccc21ee39fa401e5d",
+      "title": "AI 해킹 도구로 韓 대학 공격 정황…공통 업무시스템 보안 비상",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VM1BBUXRCdWxxUGhGeTNKaEdJODhwLWRPZjRGcHFVUEhiUDZXcU1jU0xfTUYxd0tBcHVjLWtteFFuUUVqMzcyd2gtNzJxdw?oc=5",
+      "topic": "tech",
+      "published": "2026-11-19T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
       ]
     },
     {
@@ -1262,6 +1489,45 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ejlzVmttejBmSk9QUlllZ09aSHlrNVNrclRMVFNmSGQ2Ul9ZSGFFY0NIUFg2NlBaNEZ4czZpMndnMlF0Z2syWWZZTmprNEg2aHcwOWtUTHBtaUtzdE45ejhrOWY0eGk3VUtxQg?oc=5",
       "topic": "tech",
       "published": "2026-11-17T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "7695e64dbac7e284f351",
+      "title": "엔에이블 원격관리 서버, 긴급 패치 후 추가 취약점 공개…레거시 API 점검 필요",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yMHl5V0VWeTY1d2k5N0pCanJRcndfOV9sNHRPdnhHS1ZVRUNxY2RUTlYxWURwdFNSeGZKdUxFYmFPY090cVVFSloyYy1JWUdsZ3czN080elVvVEkybFdNZkhnWjJWeGN1UFotOQ?oc=5",
+      "topic": "tech",
+      "published": "2026-11-13T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "b3527fb083ca9b1238c8",
+      "title": "비운 메모리 다시 건드리는 결함... 구글, 올해 8번째 크롬 제로데이 긴급 패치",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VWDJyUWswZUtqdXhVdEpNRWlKcHp4N2N0UHN0d0JWdlN1cU82ekFUakhpel9KeDlGdHR2anRWUTBVZGdPdEl1X3hQMW9zdVpvZGkxWXMwSVJ1UXJkWFQzQWx5Tl9MbDVTRjBB?oc=5",
+      "topic": "tech",
+      "published": "2026-11-12T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "d8d69cab240e247dde9b",
+      "title": "큐냅 NAS 실제 해킹 피해 확인, 'Plex2Shell' 취약점 긴급 패치 권고",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZejdoMER4TnBNRWUwUkItMUpuS2dUQWdrTkV1ZDU3OXdlRGlGSVgtMVIwYnEwTTBKZHB2SDhRZGRrY0hscjgwZWNNU1UtQklxZXltRnVyVy0xSzlxdXFnbEpWakFSY0huQ3JGag?oc=5",
+      "topic": "tech",
+      "published": "2026-11-07T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "tags": [
