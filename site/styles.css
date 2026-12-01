@@ -180,6 +180,39 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .status.investigating{color:#695183;background:#f0e9f6}
 .status.confirmed{color:#245478;background:#e8f0f8}
 .status.sanctioned{color:#853325;background:#f9eae4}
+.incident-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,28%);gap:18px;align-items:center;margin-block:0 22px}
+.incident-month{padding:13px 15px 15px}
+.incident-month-header{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px}
+.incident-month-header h2{font-size:17px;line-height:1.25;letter-spacing:-.04em;margin:0}
+.incident-month-nav{display:flex;gap:6px;align-items:center;white-space:nowrap;font-size:14px;font-weight:750}
+.incident-month-nav button{display:grid;place-items:center;width:36px;height:36px;padding:0;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 21px/1 var(--sans)}
+.incident-month-nav button:enabled:hover{background:#eee9df}
+.incident-month-nav button:disabled{color:#b3aaa0;cursor:default}
+.incident-month-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.incident-month-weekday{text-align:center;color:var(--muted);font-size:12px;font-weight:700}
+.incident-month-day{display:flex;align-items:baseline;justify-content:space-between;gap:2px;min-height:35px;padding:6px 7px;border:1px solid transparent;background:#f4f1eb;text-align:left;color:var(--muted);font:650 12px/1.5 var(--mono)}
+.incident-month-day[data-unreviewed]{border-color:#eae5db;background:transparent;color:#766e63}
+.incident-month-day[data-intensity]{color:#67321f;background:#f4e3d6}
+.incident-month-day[data-intensity="2"]{background:#ebc5ad}
+.incident-month-day[data-intensity="3"]{color:#fff;background:#a44830}
+.incident-month-day strong{white-space:nowrap;font-family:var(--sans)}
+button.incident-month-day:hover{border-color:currentColor}
+.incident-streak{border:4px solid #25221a;background:#f5e9b6;color:#25221a;padding:21px 9px 17px;text-align:center;outline:1px solid #25221a;outline-offset:-9px}
+.incident-streak-value{margin:0;font-size:clamp(19px,2.4vw,29px);font-weight:900;line-height:1.1;white-space:nowrap;letter-spacing:-.055em}
+.incident-streak-value strong{display:inline-block;color:#24613a;font:900 2em/.95 var(--mono);letter-spacing:-.08em}
+.incident-streak.is-active strong{color:#a32c23}
+.incident-streak-note{margin:11px 0 0;color:#5e4c2b;font-size:12px;font-weight:700}
+@media(max-width:680px){
+  .incident-overview{grid-template-columns:minmax(0,1fr);gap:12px}
+  .incident-month{padding-inline:9px}
+  .incident-month-day{padding-inline:3px}
+  .incident-streak{justify-self:center;width:min(100%,290px);padding-block:14px 12px}
+  .incident-streak-note{margin-top:6px}
+}
+@media(max-width:380px){
+  .incident-month-grid{gap:3px}
+  .incident-month-day{flex-direction:column;min-height:43px;gap:0}
+}
 .calendar-dialog{width:min(560px,calc(100% - 36px));max-height:80vh;border:1px solid var(--line);padding:15px;background:var(--surface);color:var(--ink)}
 .calendar-dialog::backdrop{background:#21181480}
 .calendar-dialog form{float:right}

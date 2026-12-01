@@ -32,7 +32,7 @@ const $ = (selector, scope = document) => scope.querySelector(selector);
 const workspace = $('#workspace');
 const states = {
   incidents: { category: 'all', query: '', sort: 'new', status: 'all', topic: 'all', limit: pageSize },
-  timeline: { query: '' },
+  timeline: { query: '', month: null },
   organizations: { category: 'all', query: '' },
 };
 const scope = { region: 'all', period: 'recent' };
@@ -273,9 +273,81 @@ function timelineEntry(event, incident, org) {
   </a></li>`;
 }
 
+function calendarDate(year, month, day) {
+  return new Date(Date.UTC(year, month, day)).toISOString().slice(0, 10);
+}
+
+function firstDisclosures(incidents) {
+  const days = new Map();
+  for (const incident of incidents) {
+    const date = incident.firstPublished;
+    if (!date || date > data.reviewedOn) continue;
+    if (!days.has(date)) days.set(date, []);
+    days.get(date).push(incident);
+  }
+  return days;
+}
+
+function renderIncidentMonth() {
+  const days = firstDisclosures(scopedIncidents());
+  const cutoff = data.reviewedOn;
+  const latestMonth = cutoff.slice(0, 7);
+  const earliest = scope.period === 'recent' ? coverageStart() :
+    [...firstDisclosures(data.incidents).keys()].sort()[0] ?? coverageStart();
+  const earliestMonth = earliest.slice(0, 7);
+  const state = states.timeline;
+  if (!state.month || state.month < earliestMonth || state.month > latestMonth) {
+    state.month = [...days.keys()].sort().at(-1)?.slice(0, 7) ?? latestMonth;
+  }
+
+  const month = state.month;
+  const [year, number] = month.split('-').map(Number);
+  const firstWeekday = new Date(Date.UTC(year, number - 1, 1)).getUTCDay();
+  const length = new Date(Date.UTC(year, number, 0)).getUTCDate();
+  const cells = Array.from({ length: firstWeekday }, () => '<span aria-hidden="true"></span>');
+  for (let day = 1; day <= length; day++) {
+    const date = calendarDate(year, number - 1, day);
+    const count = days.get(date)?.length ?? 0;
+    if (count) {
+      const intensity = count === 1 ? 1 : count < 4 ? 2 : 3;
+      cells.push(`<button type="button" class="incident-month-day" data-incident-day="${date}" data-intensity="${intensity}"
+        aria-haspopup="dialog" aria-label="${number}월 ${day}일 최초 공개 ${countLabel(count)}"><span>${day}</span><strong>${countLabel(count)}</strong></button>`);
+    } else {
+      const outside = date > cutoff || date < earliest;
+      cells.push(`<span class="incident-month-day"${outside ? ' data-unreviewed' : ''} aria-label="${number}월 ${day}일 ${outside ? '집계 기간 밖' : '최초 공개 0건'}">${day}</span>`);
+    }
+  }
+
+  const active = days.has(cutoff);
+  let streak = 0;
+  const [endYear, endMonth, endDay] = cutoff.split('-').map(Number);
+  for (let date = cutoff; date >= earliest && days.has(date) === active; date = calendarDate(endYear, endMonth - 1, endDay - streak)) {
+    streak++;
+  }
+
+  $('#incident-overview').innerHTML = `<section class="panel incident-month" aria-labelledby="incident-month-title">
+    <div class="incident-month-header"><h2 id="incident-month-title">최초 공개 달력</h2>
+      <div class="incident-month-nav">
+        <button type="button" data-incident-month="${calendarDate(year, number - 2, 1).slice(0, 7)}" aria-label="이전 달" ${month <= earliestMonth ? 'disabled' : ''}>‹</button>
+        <span role="status" tabindex="-1">${year}년 ${number}월</span>
+        <button type="button" data-incident-month="${calendarDate(year, number, 1).slice(0, 7)}" aria-label="다음 달" ${month >= latestMonth ? 'disabled' : ''}>›</button>
+      </div>
+    </div>
+    <div class="incident-month-grid">
+      ${[...'일월화수목금토'].map((day) => `<span class="incident-month-weekday" aria-hidden="true">${day}</span>`).join('')}
+      ${cells.join('')}
+    </div>
+  </section>
+  <section class="incident-streak${active ? ' is-active' : ''}" aria-label="사고 현황판">
+    <p class="incident-streak-value">${active ? '연속 사고' : '무사고'} <strong>${streak}</strong>일차</p>
+    <p class="incident-streak-note">Hacking News 신규 공개 사건 기준<br><time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>
+  </section>`;
+}
+
 function renderTimeline() {
   workspace.innerHTML = `${pageHeading('h1', '타임라인', '최초 공개부터 조사·규모 정정·제재 등 후속 발표까지 날짜별로 확인하세요.', '기업·기관, 국가 또는 사건 검색', states.timeline.query)}
     ${scopeFilters()}
+    <div class="incident-overview" id="incident-overview"></div>
     <section class="panel calendar" aria-label="날짜별 사건 경과">
       <div class="list-meta"><span id="count" role="status"></span><span id="range"></span></div>
       <div id="results"></div>
@@ -284,6 +356,7 @@ function renderTimeline() {
       <form method="dialog"><button class="filter" type="submit">닫기</button></form>
       <h2 id="calendar-dialog-title"></h2><div class="calendar-dialog-events"></div>
     </dialog>`;
+  renderIncidentMonth();
   updateTimeline();
 }
 
@@ -506,6 +579,25 @@ async function start() {
       more.closest('.tag-overflow').classList.toggle('dismissed', !expanded);
       return;
     }
+    const monthControl = event.target.closest('[data-incident-month]');
+    if (monthControl) {
+      const label = monthControl.getAttribute('aria-label');
+      states.timeline.month = monthControl.dataset.incidentMonth;
+      renderIncidentMonth();
+      const nav = $('.incident-month-nav');
+      ($(`button[aria-label="${label}"]:enabled`, nav) ?? $('[role="status"]', nav)).focus();
+      return;
+    }
+    const incidentDay = event.target.closest('[data-incident-day]');
+    if (incidentDay) {
+      const date = incidentDay.dataset.incidentDay;
+      const incidents = firstDisclosures(scopedIncidents()).get(date);
+      const dialog = $('#calendar-dialog');
+      $('#calendar-dialog-title', dialog).textContent = dateLabel(date) + ' 최초 공개 사건';
+      $('.calendar-dialog-events', dialog).innerHTML = '<ol class="list">' + incidents.map(incidentRow).join('') + '</ol>';
+      dialog.showModal();
+      return;
+    }
     const calendarControl = event.target.closest('[data-calendar-scroll]');
     if (calendarControl) {
       const track = $('.calendar-track');
@@ -556,6 +648,7 @@ async function start() {
     workspace.querySelectorAll(`[data-${group}]`).forEach((item) => {
       item.setAttribute('aria-pressed', String(item === button));
     });
+    if (view === 'timeline' && group === 'region') renderIncidentMonth();
     listUpdates[view]();
   });
   workspace.addEventListener('keydown', (event) => {
@@ -576,6 +669,7 @@ async function start() {
     if (view === 'incidents') states.incidents.limit = pageSize;
     if (event.target.id === 'period') {
       scope.period = event.target.value;
+      if (view === 'timeline') renderIncidentMonth();
       listUpdates[view]();
     } else if (event.target.id === 'status-filter') {
       states[view].status = event.target.value;
