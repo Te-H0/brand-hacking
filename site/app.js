@@ -291,7 +291,7 @@ function firstDisclosures(incidents) {
   return days;
 }
 
-function longestIncidentRuns(days, start, end) {
+function incidentRuns(days, start, end) {
   const longest = { quiet: 0, active: 0 };
   const [year, month, firstDay] = start.split('-').map(Number);
   let previous;
@@ -302,7 +302,7 @@ function longestIncidentRuns(days, start, end) {
     longest[kind] = Math.max(longest[kind], length);
     previous = kind;
   }
-  return longest;
+  return { longest, current: length, hasIncident: previous === 'active' };
 }
 
 function incidentOverview(onHome = false) {
@@ -354,12 +354,11 @@ function renderIncidentMonth() {
       ${[...'일월화수목금토'].map((day) => `<span class="incident-month-weekday" aria-hidden="true">${day}</span>`).join('')}
       ${cells.join('')}
     </div>`;
-  const { quiet, active } = longestIncidentRuns(days, earliest, cutoff);
-  $('.incident-streak').innerHTML = `<h2 id="incident-streak-title">연속 기록</h2>
-    <dl class="incident-streak-records">
-      <div><dt>무사고</dt><dd>최장 <strong>${quiet}</strong>일</dd></div>
-      <div><dt>이슈 발생</dt><dd>최장 <strong>${active}</strong>일</dd></div>
-    </dl>
+  const { longest, current, hasIncident } = incidentRuns(days, earliest, cutoff);
+  const board = $('.incident-streak');
+  board.classList.toggle('is-active', hasIncident);
+  board.innerHTML = `<h2 id="incident-streak-title" class="incident-streak-current">${hasIncident ? '연속 사고' : '무사고'} <strong>${current}</strong>일차</h2>
+    <p class="incident-streak-records"><span>무사고 최장 ${longest.quiet}일</span> <span>이슈 발생 최장 ${longest.active}일</span></p>
     <p class="incident-streak-note"><time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>`;
 }
 
