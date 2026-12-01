@@ -1,5 +1,6 @@
 {
-  "updatedAt": "2026-12-02T07:36:30+09:00",
+  "updatedAt": "2026-12-02T07:41:57+09:00",
+  "checkedAt": "2026-12-02T07:41:57+09:00",
   "items": [
     {
       "id": "aac41068ba616d348972",
@@ -380,6 +381,34 @@
       ]
     },
     {
+      "id": "1b4259a2b3e535a7a67c",
+      "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fS0ZBU0hRRl9IQWpWbGdfalItUERaVVR0eENBOW9oT2JlT2xOVkhmUGRqekFHM3dCY05ZRTRONnRZNTlWeFBlZ3EwNkdqX3UwTlJQcnpEcUwwS0VPZFh6d2ZCTFBsdHIxcUNwUg?oc=5",
+      "topic": "incident",
+      "published": "2026-11-29T05:12:25+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "f9d4698949de4de0fd93",
+      "title": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4WlQxWFpCa2lFYlhlQTBGUEUxenJQRHJ3b2hxdkpOWmRmMnJZV3BIQXlRc3ZMMXpUWlVKdDljZlR1UHpNaVpOUkdCb2ppRVgwc09Cczdxa2Q4eHFpVFBnVXVMTXVvZDVFS00zeQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-29T04:37:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "66cc5f07516b611dbe39",
       "title": "네트워크 관리 솔루션 Cacti 제로데이 공개…패치 전 긴급 보안조치 필요",
       "source": "데일리시큐",
@@ -405,6 +434,21 @@
       "tags": [
         "취약점",
         "보안 업데이트"
+      ]
+    },
+    {
+      "id": "e7976a21bf4a88960daf",
+      "title": "75만명 개인정보 유출 '동행복권'…법원 \"5억원 과징금 적법\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzdUxxdkhjMzZCVi1KNWZlT1ZMNGxfUG1HVHE2S05Qc0VFLXBRanc1VG00LWMxX1NxZmJNTC0tMHNCV2Z6WVB0dzEyMXNtVEluS21mXzZjTkRWNHfSAWBBVV95cUxOdE9OcGRRbUpPZklHTDVHelRIdUVOM3VndU5KOTNQQ0tsTUVNMk80WUc5enl2VG5DYk11Ul9tSUtUMjJxZU5ZYk9sZWpleW9zOWR1UnBPVFhvcGVadDhjcWM?oc=5",
+      "topic": "incident",
+      "published": "2026-11-28T07:00:02+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "보안 정책"
       ]
     },
     {
@@ -559,6 +603,22 @@
       ]
     },
     {
+      "id": "fa2362da6eb089f2dc99",
+      "title": "빗썸, 해킹 피해 추가 확인…“사고 발생 보름 뒤 인지”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWU9fcDh6RXoyQ2ZURGNxMFhLeGx5Q3BpRll2OGdwQTZZZjJmbVU2TWNrSDVzVUo0MWVfenFUc0sxcG5Odk52Nlo1MkRIaWd4cGRQWDhfU01vdG8?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T20:13:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "bithumb"
+      ],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
       "id": "83f0f5479637b9447a64",
       "title": "MMORPG ‘다크에덴’서 개인정보 유출... 홈페이지 취약점 악용 공격에 당했다",
       "source": "보안뉴스",
@@ -571,6 +631,64 @@
       "tags": [
         "개인정보 유출",
         "취약점"
+      ]
+    },
+    {
+      "id": "10c2a076183733872ad0",
+      "title": "한국투자저축은행, 8만6433명 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kdExkX3JIUkZUQXhZSUpuSnduZ216cXhidzZvVmRTcVFZVm95T1hDUUVnUUNMWFVscWRoR2s1ZWtpeHlFX3RWVmZIdTlfb0lnYjhTU3BYVnJwM0NWSXdkNFFUVWJpNWd6dWl3?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T17:13:25+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "1060c8c0b4873a2a0ff4",
+      "title": "[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0weGtNYm92aFZPbUlMNXRScExmdjhocTBiZ0RfWjdTOTk3YjU2MEhiQmh0V3ZfNzNVdGlYYTZCSGZvVG04ZkMtZUpGbHdGRUlpbmREQWxyTkVjenFFMHZEcVl5TFdyR3JSMkdYLQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T17:00:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "d98da513a2eb54f8026c",
+      "title": "해킹 당한 더존비즈온, 보안 강화 ‘분골쇄신’... ‘보안 특별 자문위원회’ 출범",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sZnhMVDlabk1uXzZiSUJ0dHBvLVdNNGw5eUc3cnNIbllCX3YzY21scDl2M2N0M3RUb1RvRTdmVFVyNnE0VW1XQ0ZpZkk5YXByUXB6TmRSTERQMUVuWUJGeXAxeHJ4QjJNU1BN?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T16:23:08+09:00",
+      "suspected": false,
+      "mentions": [
+        "douzone"
+      ],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ]
+    },
+    {
+      "id": "e1f21b90069cd90f36dc",
+      "title": "“개인정보 유출됐습니다” 개인정보위 사칭 악성메일 유포…해킹 피해 불안감 악용 주의",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LR0dvaTZDQkJZNE5FUklWamR0eGl1Qkg3RjQ4VENXQVFTM2pvMHJGaV9RcjJNd1pVZ0pvc3o2eHpBdTBvVnVVYzc0eVkteG5rR052My0zbi1kTU9pTWFJU2VNLVBDSzFqWXdiaQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T15:29:37+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
