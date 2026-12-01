@@ -21,25 +21,8 @@ function loadTracker() {
   return tracker;
 }
 
-export function recordVisit(path, title, counter) {
-  if (!analyticsHost) return;
-
-  if (path !== lastPath) {
-    lastPath = path;
-    loadTracker().then((analytics) => analytics?.count?.({ path, title, referrer: '' }));
-  }
-
-  if (!counter) return;
-  fetch(analyticsHost + '/counter/' + encodeURIComponent(path) + '.json', {
-    credentials: 'omit',
-    referrerPolicy: 'no-referrer',
-  })
-    .then((response) => response.ok ? response.json() : null)
-    .then((stats) => {
-      const count = stats?.count?.replace(/[\s,]/g, '');
-      if (!counter.isConnected || !/^\d+$/.test(count ?? '')) return;
-      counter.textContent = `조회 ${Number(count).toLocaleString('ko-KR')}회`;
-      counter.hidden = false;
-    })
-    .catch(() => {});
+export function recordVisit(path, title) {
+  if (!analyticsHost || path === lastPath) return;
+  lastPath = path;
+  loadTracker().then((analytics) => analytics?.count?.({ path, title, referrer: '' }));
 }

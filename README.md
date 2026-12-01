@@ -12,7 +12,7 @@ python3 -m http.server 8476 --bind 127.0.0.1 --directory site
 
 ## 방문 통계
 
-사이트에 방문 통계를 연결하려면 `site/index.html`의 `goatcounter-site` 메타 태그에 본인 GoatCounter 사이트 코드를 넣습니다. 집계는 HTTPS 페이지에서만 동작합니다. 공개 조회수 표시를 사용하려면 GoatCounter 설정에서 **Allow adding visitor counts on your website**를 켭니다. 사건별 집계 값은 상세 화면에만 표시하며, 검색어와 필터 상태는 전송하지 않습니다.
+사이트에 방문 통계를 연결하려면 `site/index.html`의 `goatcounter-site` 메타 태그에 본인 GoatCounter 사이트 코드를 넣습니다. 집계는 HTTPS 페이지에서만 동작하며, 통계는 로그인한 운영자가 GoatCounter 화면에서 확인합니다. 검색어와 필터 상태는 전송하지 않습니다.
 
 ## 사건 이력 정리
 
