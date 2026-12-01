@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-01T09:15:01+09:00",
+  "updatedAt": "2026-12-01T11:09:16+09:00",
   "items": [
+    {
+      "id": "8e988fff34f51fc07ac3",
+      "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43aVo4TUxVRnQxdUtkZ3V0blZWeFdOUE56QkVLV291TGE2VXRldno4dVRFc0ZObUNteW1JT3d2elhyM2N4dEEzQVluNlROZkJCeVhtSGhNd3R1eGlxMFFlYnhGbVFfdTdNYlE?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T07:44:50+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
     {
       "id": "711200ca4ecea6aa7e50",
       "title": "우체국 해킹에 고객 73만명 개인정보 유출",
@@ -903,7 +917,7 @@
       "id": "2a3893161629eb71ea7e",
       "title": "한국거래소 상장공시시스템서 138명 개인정보 유출",
       "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02ZzAyakJhcHVQR2RDZG1FQ1cyT2FOWmtnV3R4QXlOQm15andnOXhEeGhRa2gxeDNabHJCc1hYdWdEdTJsdlM2aHpHMXVILWV5dy1DbmJwby1GWS1qcnBlbFgybDNfbDk3NFRKQ3VRVnRMUzJR0gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15Wml5WWRMaG9aNkpueVRpbjZ3SV82WVB5VkdZTXVpUmw2a004WllWUDVnVzRvRnhXckhESW9HTUpNb1VRMlkyYnU1ZnFDNHNQU1ZEeDVpc2VsUnBWbGs3bFktMkd0S1BIQ1R3X3ZwZmdlazd00gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
       "topic": "incident",
       "published": "2026-11-30T09:50:02+09:00",
       "suspected": false,
@@ -1305,6 +1319,21 @@
       ]
     },
     {
+      "id": "2ae36adcb896a3c3b7eb",
+      "title": "美 은행들 AI 보안 패치 속도내다 과부하로 먹통",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfSjRLdWxOdGtZeUdLaE9NcG9xTUlCcFFBdTdtV0pPSUtrSkdfODQyYjdhOENVSml0M1dRWnY1cWV4eGRHZnd6Rlk0ZV9EbkhuTEJsTW1MVnMwR3fSAWBBVV95cUxNVks1X3lNalg3cVVSRVJvWlNON0xwc2tGMkdiT1Bzd3ltTlBVRlJRVXpFYVB3NFJ6XzlRRlllTGhHTTBmY3JqdzQ0MXVsMFNkUVBtZlBVTG9lcWZoNlI0dnY?oc=5",
+      "topic": "tech",
+      "published": "2026-11-26T11:11:19+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "서비스 장애"
+      ]
+    },
+    {
       "id": "a31f3972da093cbb03b0",
       "title": "Linux 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1359,6 +1388,20 @@
       ]
     },
     {
+      "id": "54586828bf4ee9235d77",
+      "title": "이번엔 CIA·국가정보국도 뚫렸다…美 정보기관 보안 비상",
+      "source": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAydnI2SzJOeWNpUjg1Q0Z5X1BIODVrYnlFQkdxNjlhY3BjOUVDLWY0WFFKV1F6aFNmNzl6aTd3YzExWk11ZGdVZW5UcEE5ejhqU1Vhbm1n?oc=5",
+      "topic": "tech",
+      "published": "2026-11-25T08:56:44+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
+      ]
+    },
+    {
       "id": "fd0c0540beafca7f0463",
       "title": "패치 나올 때까지 AI가 방패…오픈AI·시스코, 오픈소스 `시루도` 공개",
       "source": "디지털데일리",
@@ -1404,6 +1447,21 @@
       ]
     },
     {
+      "id": "61a2e0d7cef1576f41ca",
+      "title": "美 NSA 기밀 통신망 사흘 넘게 마비됐다 복구…“보안 업데이트 중 장애 추정”",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03dlo3NUs1R3A0aGFZbmJ4UVlHZGJNaWYyLWRZUU83VDdnSHFqNEVQVEdORzgtNWJFWlBVbmVUYjQ1M3ZVR0dxLXJlUVZOQWw5V09EeWhQTzM1aThUVzNKSG1zcGpJTWpzb1V2bzNRQ0NSMzDSAWZBVV95cUxNU0J3Z2M3dTViUGUyZVhxY1VmQkFTZ04taW1udzBtUHBRMV9qdlU2aHJOM2FzaWlydHFmYk9neVFVaFA0UEdaVE1SNm9FcjUwcUJ1YzNJcHBUZnpjM2ppbmU5Y2xna0E?oc=5",
+      "topic": "tech",
+      "published": "2026-11-21T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "서비스 장애"
+      ]
+    },
+    {
       "id": "1b2d2c7446f9d3371d9e",
       "title": "브로드컴, VM웨어 v센터 인증 우회 취약점 긴급 패치",
       "source": "디지털데일리",
@@ -1428,6 +1486,21 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
+      ]
+    },
+    {
+      "id": "12f5336649ed68ce6ba2",
+      "title": "美 연쇄 전산망 장애…\"사이버 공격 아닌 AI發 보안 패치 대란\"",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaGh2bVl5TFB0MUJ5NWZCNUtyQ1dYR1FldWhUSlZrV3ZZcGRYb0N2TUZqaURQZzZURFN3SnBKX2tRMFFhQVdZVDRsS0o5RUUyUGUzLVVVUUJzMzJvRm9LUtIBeEFVX3lxTE1TTzVIN0RrMzEyMUtBZ2tJV0lSSFJJZmR3THlLRkFKX1U0TUZJUWpZTXVPT2RlN1I1ekZNQWFxVFBPZUlieVBBd2ZaSUpoWXZGWTlBdFZuRjFzY000aDBHaUJZci0tVEpBNU5CdWVpbzFyZHBIb1BPSQ?oc=5",
+      "topic": "tech",
+      "published": "2026-11-19T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "서비스 장애"
       ]
     },
     {
