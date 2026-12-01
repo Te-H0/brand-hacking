@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
   <meta name="description" content="국내외 보안 관련 소식">
-  <meta name="goatcounter-site" content="">
+  <meta name="goatcounter-site" content="th-hacking-news">
   <title>Hacking News | 국내외 보안 관련 소식</title>
-  <link rel="stylesheet" href="styles.css?v=edition-18">
-  <script type="module" src="app.js?v=edition-18"></script>
+  <link rel="stylesheet" href="styles.css?v=edition-35">
+  <script type="module" src="app.js?v=edition-33"></script>
 </head>
 <body>
   <a class="skip" href="#content">본문으로 건너뛰기</a>
@@ -23,11 +23,22 @@
     </div>
   </header>
   <main id="content" tabindex="-1">
-    <div class="shell workspace" id="workspace" aria-busy="true"><p class="loading">사건 기록을 불러오는 중입니다.</p></div>
+    <div class="shell workspace" id="workspace" aria-busy="true">
+      <div id="route-content"><p class="loading">사건 기록을 불러오는 중입니다.</p></div>
+    </div>
     <noscript><p class="shell">사건 현황을 보려면 자바스크립트를 활성화하세요.</p></noscript>
   </main>
   <footer class="footer">
-    <div class="shell footer-inner"><a class="brand" href="#incidents">Hacking News<span aria-hidden="true">.</span></a></div>
+    <div class="shell footer-inner">
+      <a class="brand" href="#incidents">Hacking News<span aria-hidden="true">.</span></a>
+      <div class="footer-links">
+        <details id="analytics-info" hidden>
+          <summary>방문 통계 안내</summary>
+          <p>페이지별 방문 통계에 GoatCounter를 사용합니다. 사이트 검색어와 필터 설정은 보내지 않습니다. <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">GoatCounter 개인정보 안내</a></p>
+        </details>
+        <a id="developer-support" href="https://buymeacoffee.com/te___ho" target="_blank" rel="noopener noreferrer" hidden>개발자 후원 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

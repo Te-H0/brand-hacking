@@ -1,4 +1,4 @@
-import { recordVisit } from './analytics.js?v=2';
+import { analyticsEnabled, recordVisit } from './analytics.js?v=3';
 
 const categories = {
   all: '모든 업종',
@@ -27,15 +27,27 @@ const eventLabels = {
 };
 const pageSize = 24;
 const countryNames = new Intl.DisplayNames(['ko'], { type: 'region' });
+const organizationNames = new Intl.Collator('ko', { numeric: true });
+const startsWithHangul = /^\p{Script=Hangul}/u;
+const seoulDate = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
+});
 
 const $ = (selector, scope = document) => scope.querySelector(selector);
 const workspace = $('#workspace');
+const routeContent = $('#route-content');
+const supportLink = $('#developer-support');
+$('#analytics-info').hidden = !analyticsEnabled;
+supportLink.hidden = !(supportLink.protocol === 'https:' &&
+  ['buymeacoffee.com', 'www.buymeacoffee.com'].includes(supportLink.hostname) &&
+  /^\/[a-z0-9_-]+\/?$/i.test(supportLink.pathname) &&
+  !supportLink.username && !supportLink.password && !supportLink.port);
 const states = {
   incidents: { category: 'all', query: '', sort: 'new', status: 'all', topic: 'all', limit: pageSize },
   timeline: { query: '', month: null },
   organizations: { category: 'all', query: '' },
 };
-const scope = { region: 'all', period: 'recent' };
+const scope = { region: 'all' };
 let data;
 let news;
 let organizations;
@@ -83,8 +95,7 @@ function inRegion(country) {
 }
 
 function scopedIncidents() {
-  return data.incidents.filter((incident) => inRegion(organizations.get(incident.org).country) &&
-    (scope.period === 'all' || inRecentPeriod(incident)));
+  return data.incidents.filter((incident) => inRegion(organizations.get(incident.org).country));
 }
 
 function logo(org) {
@@ -160,18 +171,8 @@ function statusOptions(choices, current, label) {
 }
 
 function scopeFilters() {
-  return `<div class="scope-filters">
-    <div class="filters" role="group" aria-label="지역 필터">${Object.entries(regions).map(([id, label]) =>
-      `<button type="button" class="filter" data-region="${id}" aria-pressed="${scope.region === id}">${label}</button>`).join('')}</div>
-    <label class="period-picker"><span>기간</span><select id="period" aria-label="조회 기간">
-      <option value="recent" ${scope.period === 'recent' ? 'selected' : ''}>최근 3개월</option>
-      <option value="all" ${scope.period === 'all' ? 'selected' : ''}>전체 기간</option>
-    </select></label>
-  </div>`;
-}
-
-function periodText() {
-  return scope.period === 'recent' ? `${dateLabel(coverageStart())} ~ ${dateLabel(data.reviewedOn)}` : '전체 기간';
+  return `<div class="filters" role="group" aria-label="지역 필터">${Object.entries(regions).map(([id, label]) =>
+    `<button type="button" class="filter" data-region="${id}" aria-pressed="${scope.region === id}">${label}</button>`).join('')}</div>`;
 }
 
 function dashboardUpdateTime() {
@@ -195,8 +196,7 @@ function dashboardUpdateTime() {
 
 function renderIncidents() {
   const state = states.incidents;
-  workspace.innerHTML = `${incidentOverview(true)}
-    ${pageHeading('h1', '사건 현황', '국내외 보안 관련 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
+  routeContent.innerHTML = `${pageHeading('h1', '사건 현황', '국내외 보안 관련 소식', '사건, 유출 항목, IT 소식 검색', state.query)}
     <div class="filters dashboard-topics" role="group" aria-label="목록 종류">${Object.entries(dashboardTopics).map(([id, name]) =>
       `<button class="filter" type="button" data-dashboard-topic="${id}" aria-pressed="${state.topic === id}">${name}</button>`).join('')}</div>
     ${scopeFilters()}
@@ -208,10 +208,8 @@ function renderIncidents() {
       </div>
       <span id="count" class="sr-only" role="status"></span>
       <div id="results"></div>
-    </section>${quickLinks()}</div>
-    ${calendarDialog()}`;
+    </section>${quickLinks()}</div>`;
   $('#sort').value = state.sort;
-  renderIncidentMonth();
   updateIncidents();
 }
 
@@ -239,9 +237,7 @@ function updateIncidents() {
   const incidentSources = new Set(data.incidents.flatMap((incident) => incident.sources.map((source) => sourceURL(source.url))));
   const briefings = newsItems({ includeCollectedIncidents: false }).filter((item) => {
     const country = item.country ?? organizations.get(newsIncident(item)?.org)?.country;
-    return !incidentSources.has(sourceURL(item.url)) && inRegion(country) &&
-      (scope.period === 'all' || item.published.slice(0, 10) >= coverageStart()) &&
-      matchingNews(item, query);
+    return !incidentSources.has(sourceURL(item.url)) && inRegion(country) && matchingNews(item, query);
   });
   const tech = topic !== 'incident' ? briefings.filter((item) => item.topic === 'tech') : [];
   const followups = topic !== 'tech' ? briefings.filter((item) => item.topic !== 'tech' &&
@@ -280,6 +276,11 @@ function calendarDate(year, month, day) {
   return new Date(Date.UTC(year, month, day)).toISOString().slice(0, 10);
 }
 
+function todayInSeoul() {
+  const parts = Object.fromEntries(seoulDate.formatToParts(new Date()).map(({ type, value }) => [type, value]));
+  return `${parts.year}-${parts.month}-${parts.day}`;
+}
+
 function firstDisclosures(incidents) {
   const days = new Map();
   for (const incident of incidents) {
@@ -305,10 +306,10 @@ function incidentRuns(days, start, end) {
   return { longest, current: length, hasIncident: previous === 'active' };
 }
 
-function incidentOverview(onHome = false) {
-  return `<div class="incident-overview${onHome ? ' home-overview' : ''}" id="incident-overview">
+function incidentOverview() {
+  return `<div class="incident-overview" id="incident-overview" hidden>
     <section class="incident-streak" aria-labelledby="incident-streak-title"></section>
-    ${onHome ? '<button class="home-calendar-toggle" type="button" aria-expanded="false" aria-controls="incident-month">이슈 달력</button>' : ''}
+    <button class="calendar-toggle" type="button" aria-expanded="false" aria-controls="incident-month">이슈 달력</button>
     <section class="panel incident-month" id="incident-month" aria-labelledby="incident-month-title"></section>
   </div>`;
 }
@@ -316,14 +317,14 @@ function incidentOverview(onHome = false) {
 function renderIncidentMonth() {
   const days = firstDisclosures(scopedIncidents());
   const cutoff = data.reviewedOn;
+  const calendarStart = data.calendarStartedOn ?? '2026-06-01';
   const trackingStart = data.trackingStartedOn ?? coverageStart();
-  const latestMonth = cutoff.slice(0, 7);
-  const earliest = scope.period === 'recent' ? coverageStart() :
-    [...firstDisclosures(data.incidents).keys()].sort()[0] ?? coverageStart();
-  const earliestMonth = earliest.slice(0, 7);
+  const today = todayInSeoul();
+  const earliestMonth = calendarStart.slice(0, 7);
+  const latestMonth = today < calendarStart ? earliestMonth : today.slice(0, 7);
   const state = states.timeline;
   if (!state.month || state.month < earliestMonth || state.month > latestMonth) {
-    state.month = [...days.keys()].sort().at(-1)?.slice(0, 7) ?? latestMonth;
+    state.month = latestMonth;
   }
 
   const month = state.month;
@@ -335,13 +336,19 @@ function renderIncidentMonth() {
   for (let day = 1; day <= length; day++) {
     const date = calendarDate(year, number - 1, day);
     const count = days.get(date)?.length ?? 0;
+    const current = date === today ? ' aria-current="date"' : '';
+    const dayLabel = `${date === today ? '오늘, ' : ''}${number}월 ${day}일`;
     if (count) {
       const intensity = count === 1 ? 1 : count < 4 ? 2 : 3;
       cells.push(`<button type="button" class="incident-month-day" data-incident-day="${date}" data-intensity="${intensity}"
-        aria-haspopup="dialog" aria-label="${number}월 ${day}일 최초 공개 ${countLabel(count)}"><span>${day}</span><strong>${countLabel(count)}</strong></button>`);
+        aria-haspopup="dialog"${current} aria-label="${dayLabel} 최초 공개 ${countLabel(count)}"><span>${day}</span><strong>${countLabel(count)}</strong></button>`);
     } else {
-      const outside = date > cutoff || date < trackingStart;
-      cells.push(`<span class="incident-month-day"${outside ? ' data-unreviewed' : ''} aria-label="${number}월 ${day}일 ${outside ? '집계 기간 밖' : '최초 공개 0건'}">${day}</span>`);
+      const future = date > today;
+      const unreviewed = future || date > cutoff;
+      const outside = unreviewed || date < trackingStart;
+      const status = future ? '미래 날짜' : unreviewed ? '아직 검토 전' : outside ? '집계 기간 밖' : '최초 공개 0건';
+      cells.push(`<span class="incident-month-day"${outside ? ' data-unreviewed' : ''}${future ? ' data-future' : ''}${current}
+        aria-label="${dayLabel} ${status}">${day}</span>`);
     }
   }
   const trailingDays = (7 - cells.length % 7) % 7;
@@ -358,15 +365,22 @@ function renderIncidentMonth() {
       ${[...'일월화수목금토'].map((day) => `<span class="incident-month-weekday" aria-hidden="true">${day}</span>`).join('')}
       ${cells.join('')}
     </div>`;
-  const trackedDays = firstDisclosures(data.incidents.filter((incident) =>
-    inRegion(organizations.get(incident.org).country)
+}
+
+function renderIncidentStreak() {
+  const today = todayInSeoul();
+  const cutoff = data.reviewedOn < today ? data.reviewedOn : today;
+  const trackingStart = data.trackingStartedOn ?? coverageStart();
+  const domesticDays = firstDisclosures(data.incidents.filter((incident) =>
+    organizations.get(incident.org).country === 'KR'
   ));
-  const { longest, current, hasIncident } = incidentRuns(trackedDays, trackingStart, cutoff);
+  const { longest, current, hasIncident } = incidentRuns(domesticDays, trackingStart, cutoff);
   const board = $('.incident-streak');
   board.classList.toggle('is-active', hasIncident);
-  board.innerHTML = `<h2 id="incident-streak-title" class="incident-streak-current">${hasIncident ? '연속 사고' : '무사고'} <strong>${current}</strong>일차</h2>
+  board.innerHTML = `<h2 id="incident-streak-title" class="incident-streak-current"><span class="incident-streak-phrase"><span class="incident-streak-region">국내</span>
+      ${hasIncident ? '연속 사고' : '무사고'}</span> <strong>${current}</strong>일차</h2>
     <p class="incident-streak-records"><span>무사고 최장 ${longest.quiet}일</span> <span>이슈 발생 최장 ${longest.active}일</span></p>
-    <p class="incident-streak-note"><time datetime="${escapeHTML(trackingStart)}">${dateLabel(trackingStart)}</time>–<time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>`;
+    <p class="incident-streak-note"><time datetime="${escapeHTML(trackingStart)}">${dateLabel(trackingStart)}</time>–<time datetime="${escapeHTML(today)}">${dateLabel(today)}</time></p>`;
 }
 
 function calendarDialog() {
@@ -377,15 +391,12 @@ function calendarDialog() {
 }
 
 function renderTimeline() {
-  workspace.innerHTML = `${pageHeading('h1', '타임라인', '최초 공개부터 조사·규모 정정·제재 등 후속 발표까지 날짜별로 확인하세요.', '기업·기관, 국가 또는 사건 검색', states.timeline.query)}
+  routeContent.innerHTML = `${pageHeading('h1', '타임라인', '최초 공개부터 조사·규모 정정·제재 등 후속 발표까지 날짜별로 확인하세요.', '기업·기관, 국가 또는 사건 검색', states.timeline.query)}
     ${scopeFilters()}
-    ${incidentOverview()}
     <section class="panel calendar" aria-label="날짜별 사건 경과">
-      <div class="list-meta"><span id="count" role="status"></span><span id="range"></span></div>
+      <div class="list-meta"><span id="count" role="status"></span></div>
       <div id="results"></div>
-    </section>
-    ${calendarDialog()}`;
-  renderIncidentMonth();
+    </section>`;
   updateTimeline();
 }
 
@@ -403,7 +414,6 @@ function updateTimeline() {
     }
   }
   $('#count').textContent = '공개 기록 ' + countLabel(total);
-  $('#range').textContent = periodText();
   $('#results').innerHTML = total ? `<div class="calendar-controls" aria-label="타임라인 이동">
     <button type="button" data-calendar-scroll="-1">최신 날짜 쪽</button>
     <button type="button" data-calendar-scroll="1">이전 날짜 쪽</button></div>
@@ -416,7 +426,7 @@ function updateTimeline() {
 
 function renderOrganizations() {
   const state = states.organizations;
-  workspace.innerHTML = `${pageHeading('h1', '기업·기관', '기업이나 기관을 선택하면 관련 사건 이력이 열립니다.', '기업·기관 검색', state.query)}
+  routeContent.innerHTML = `${pageHeading('h1', '기업·기관', '기업이나 기관을 선택하면 관련 사건 이력이 열립니다.', '기업·기관 검색', state.query)}
     ${filters(state.category)}<p class="intro" id="count" role="status"></p><div id="results"></div>`;
   updateOrganizations();
 }
@@ -425,7 +435,10 @@ function updateOrganizations() {
   const { category, query } = states.organizations;
   const orgs = data.organizations.filter((org) =>
     (category === 'all' || org.category === category) && matches(query, org.name, ...org.aliases)
-  );
+  ).sort((a, b) => {
+    const hangulFirst = Number(startsWithHangul.test(b.name)) - Number(startsWithHangul.test(a.name));
+    return hangulFirst || organizationNames.compare(a.name, b.name);
+  });
   $('#count').textContent = countLabel(orgs.length, '곳');
   $('#results').innerHTML = orgs.length ? `<div class="cards" style="margin-top:10px">${orgs.map((org) => {
     const count = data.incidents.filter((incident) => incident.org === org.id).length;
@@ -477,7 +490,7 @@ function newsItems({ includeCollectedIncidents = true } = {}) {
 function organizationPage(org) {
   const incidents = data.incidents.filter((incident) => incident.org === org.id);
   const related = newsItems().filter((item) => item.mentions.includes(org.id));
-  workspace.innerHTML = `<article class="subpage">
+  routeContent.innerHTML = `<article class="subpage">
     <nav class="breadcrumb" aria-label="현재 위치"><a href="#organizations">기업·기관</a>${chevron}<span>${escapeHTML(org.name)}</span></nav>
     <header class="detail-head"><div class="detail-label">${logo(org)} ${categoryName(org)}</div>
       <h1 data-page-heading tabindex="-1">${escapeHTML(org.name)}</h1><p>${escapeHTML(countryLabel(org))} · 공개 자료로 확인한 사건 ${countLabel(incidents.length)}</p></header>
@@ -498,7 +511,7 @@ function incidentPage(incident) {
     ['최근 근거 자료 공개일', `<time datetime="${escapeHTML(incident.published)}">${dateLabel(incident.published)}</time>`],
     ['공개된 피해 규모', escapeHTML(incident.extent)],
   ];
-  workspace.innerHTML = `<article class="subpage">
+  routeContent.innerHTML = `<article class="subpage">
     <nav class="breadcrumb" aria-label="현재 위치"><a href="#incidents">사건 현황</a>${chevron}<a href="${orgURL(org)}">${escapeHTML(org.name)}</a></nav>
     <header class="detail-head"><div class="detail-label">${badge(incident)}<span>${escapeHTML(incident.type)}</span></div>
       <h1 data-page-heading tabindex="-1">${escapeHTML(incident.title)}</h1><p>${escapeHTML(incident.summary)}</p></header>
@@ -535,6 +548,9 @@ function renderRoute(focus = false) {
     history.replaceState(null, '', dashboardHash(topic));
   }
   const { view, id } = currentRoute();
+  const overview = $('#incident-overview');
+  overview.hidden = view !== 'incidents' && view !== 'timeline';
+  $('#calendar-dialog').close();
   if (view === 'incidents' && location.hash !== '#content') {
     const topic = Object.hasOwn(dashboardTopics, id) ? id : 'all';
     if (states.incidents.topic !== topic) {
@@ -554,7 +570,7 @@ function renderRoute(focus = false) {
   if (Object.hasOwn(listRenderers, view)) listRenderers[view]();
   else if (incident) incidentPage(incident);
   else if (org) organizationPage(org);
-  else workspace.innerHTML = '<h1 class="section-title" data-page-heading tabindex="-1">페이지를 찾을 수 없습니다.</h1><p><a class="source" href="#incidents">사건 현황으로 돌아가기</a></p>';
+  else routeContent.innerHTML = '<h1 class="section-title" data-page-heading tabindex="-1">페이지를 찾을 수 없습니다.</h1><p><a class="source" href="#incidents">사건 현황으로 돌아가기</a></p>';
 
   const heading = $('[data-page-heading]', workspace);
   document.title = view === 'incidents' ? 'Hacking News | 국내외 보안 관련 소식' : heading.textContent + ' | Hacking News';
@@ -577,11 +593,15 @@ async function getJSON(path) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-18'),
+    getJSON('data/incidents.json?v=edition-30'),
     getJSON('data/news.json?v=edition-11').catch(() => ({ items: [], updatedAt: null })),
   ]);
   data.incidents.sort(byCaseDate);
   organizations = new Map(data.organizations.map((org) => [org.id, org]));
+  routeContent.insertAdjacentHTML('beforebegin', incidentOverview());
+  routeContent.insertAdjacentHTML('afterend', calendarDialog());
+  renderIncidentMonth();
+  renderIncidentStreak();
   renderRoute();
   window.addEventListener('hashchange', () => renderRoute(true));
 
@@ -608,7 +628,7 @@ async function start() {
       more.closest('.tag-overflow').classList.toggle('dismissed', !expanded);
       return;
     }
-    const toggle = event.target.closest('.home-calendar-toggle');
+    const toggle = event.target.closest('.calendar-toggle');
     if (toggle) {
       toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') === 'false'));
       return;
@@ -682,7 +702,7 @@ async function start() {
     workspace.querySelectorAll(`[data-${group}]`).forEach((item) => {
       item.setAttribute('aria-pressed', String(item === button));
     });
-    if (group === 'region' && $('#incident-overview')) renderIncidentMonth();
+    if (group === 'region') renderIncidentMonth();
     listUpdates[view]();
   });
   workspace.addEventListener('keydown', (event) => {
@@ -701,11 +721,7 @@ async function start() {
   workspace.addEventListener('change', (event) => {
     const { view } = currentRoute();
     if (view === 'incidents') states.incidents.limit = pageSize;
-    if (event.target.id === 'period') {
-      scope.period = event.target.value;
-      if ($('#incident-overview')) renderIncidentMonth();
-      listUpdates[view]();
-    } else if (event.target.id === 'status-filter') {
+    if (event.target.id === 'status-filter') {
       states[view].status = event.target.value;
       listUpdates[view]();
     } else if (event.target.id === 'sort') {

@@ -2,6 +2,7 @@ const siteCode = document.querySelector('meta[name="goatcounter-site"]')?.conten
 const analyticsHost = location.protocol === 'https:' && /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(siteCode)
   ? `https://${siteCode}.goatcounter.com`
   : '';
+export const analyticsEnabled = Boolean(analyticsHost);
 
 let tracker;
 let lastPath;
