@@ -543,16 +543,25 @@ def main():
              and not covered_by_incident(item, cases_by_org)}
     recent = (select_reviewed_items(items, previous["items"], catalog, now, args.review_cache)
               if args.review_with_codex else select_items(items.values()))
-    if recent == previous["items"]:
+    content_changed = recent != previous["items"]
+    finished_at = datetime.now(SEOUL).isoformat(timespec="seconds")
+    payload = {
+        "updatedAt": finished_at if content_changed else previous["updatedAt"],
+        "checkedAt": finished_at if not args.refilter_existing and not args.feed_file else previous.get("checkedAt"),
+        "items": recent,
+    }
+    if payload["checkedAt"] is None:
+        del payload["checkedAt"]
+    if payload == previous:
         print(f"No changes to the {len(recent)} collected headlines.")
         return
-
-    payload = {"updatedAt": now.isoformat(timespec="seconds"), "items": recent}
     temporary = target.with_suffix(".tmp")
     temporary.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
     temporary.replace(target)
     if args.refilter_existing:
         print(f"Refiltered the saved list to {len(recent)} headlines.")
+    elif not content_changed:
+        print(f"Checked {successful} feed(s). No headline changes; updated the check time.")
     else:
         print(f"Saved {len(recent)} headlines from {successful} available feed(s).")
 

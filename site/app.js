@@ -176,9 +176,9 @@ function scopeFilters() {
 }
 
 function dashboardUpdateTime() {
-  const newsTime = Date.parse(news.updatedAt);
-  const latest = Date.parse(data.updatedAt) > (Number.isFinite(newsTime) ? newsTime : -Infinity)
-    ? data.updatedAt : news.updatedAt;
+  const latest = [data.updatedAt, news.updatedAt, news.checkedAt]
+    .filter((value) => Number.isFinite(Date.parse(value)))
+    .sort((a, b) => Date.parse(b) - Date.parse(a))[0];
   const updated = Date.parse(latest);
   if (Number.isFinite(updated)) {
     const parts = new Intl.DateTimeFormat('ko-KR', {
@@ -586,8 +586,8 @@ function renderRoute(focus = false) {
   }
 }
 
-async function getJSON(path) {
-  const response = await fetch(path);
+async function getJSON(path, options) {
+  const response = await fetch(path, options);
   if (!response.ok) throw new Error('HTTP ' + response.status);
   return response.json();
 }
@@ -595,7 +595,7 @@ async function getJSON(path) {
 async function start() {
   [data, news] = await Promise.all([
     getJSON('data/incidents.json?v=edition-30'),
-    getJSON('data/news.json?v=edition-11').catch(() => ({ items: [], updatedAt: null })),
+    getJSON('data/news.json?v=edition-37', { cache: 'no-cache' }).catch(() => ({ items: [] })),
   ]);
   data.incidents.sort(byCaseDate);
   organizations = new Map(data.organizations.map((org) => [org.id, org]));
