@@ -291,10 +291,24 @@ function firstDisclosures(incidents) {
   return days;
 }
 
+function longestIncidentRuns(days, start, end) {
+  const longest = { quiet: 0, active: 0 };
+  const [year, month, firstDay] = start.split('-').map(Number);
+  let previous;
+  let length = 0;
+  for (let day = firstDay, date = start; date <= end; date = calendarDate(year, month - 1, ++day)) {
+    const kind = days.has(date) ? 'active' : 'quiet';
+    length = kind === previous ? length + 1 : 1;
+    longest[kind] = Math.max(longest[kind], length);
+    previous = kind;
+  }
+  return longest;
+}
+
 function incidentOverview(onHome = false) {
   return `<div class="incident-overview${onHome ? ' home-overview' : ''}" id="incident-overview">
-    <section class="incident-streak" aria-label="사고 현황판"></section>
-    ${onHome ? '<button class="home-calendar-toggle" type="button" aria-expanded="false" aria-controls="incident-month">최초 공개 달력</button>' : ''}
+    <section class="incident-streak" aria-labelledby="incident-streak-title"></section>
+    ${onHome ? '<button class="home-calendar-toggle" type="button" aria-expanded="false" aria-controls="incident-month">이슈 달력</button>' : ''}
     <section class="panel incident-month" id="incident-month" aria-labelledby="incident-month-title"></section>
   </div>`;
 }
@@ -329,14 +343,7 @@ function renderIncidentMonth() {
     }
   }
 
-  const active = days.has(cutoff);
-  let streak = 0;
-  const [endYear, endMonth, endDay] = cutoff.split('-').map(Number);
-  for (let date = cutoff; date >= earliest && days.has(date) === active; date = calendarDate(endYear, endMonth - 1, endDay - streak)) {
-    streak++;
-  }
-
-  $('#incident-month').innerHTML = `<div class="incident-month-header"><h2 id="incident-month-title">최초 공개 달력</h2>
+  $('#incident-month').innerHTML = `<div class="incident-month-header"><h2 id="incident-month-title">이슈 달력</h2>
       <div class="incident-month-nav">
         <button type="button" data-incident-month="${calendarDate(year, number - 2, 1).slice(0, 7)}" aria-label="이전 달" ${month <= earliestMonth ? 'disabled' : ''}>‹</button>
         <span role="status" tabindex="-1">${year}년 ${number}월</span>
@@ -347,10 +354,13 @@ function renderIncidentMonth() {
       ${[...'일월화수목금토'].map((day) => `<span class="incident-month-weekday" aria-hidden="true">${day}</span>`).join('')}
       ${cells.join('')}
     </div>`;
-  const board = $('.incident-streak');
-  board.classList.toggle('is-active', active);
-  board.innerHTML = `<p class="incident-streak-value">${active ? '연속 사고' : '무사고'} <strong>${streak}</strong>일차</p>
-    <p class="incident-streak-note">Hacking News 신규 공개 사건 기준<br><time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>`;
+  const { quiet, active } = longestIncidentRuns(days, earliest, cutoff);
+  $('.incident-streak').innerHTML = `<h2 id="incident-streak-title">연속 기록</h2>
+    <dl class="incident-streak-records">
+      <div><dt>무사고</dt><dd>최장 <strong>${quiet}</strong>일</dd></div>
+      <div><dt>이슈 발생</dt><dd>최장 <strong>${active}</strong>일</dd></div>
+    </dl>
+    <p class="incident-streak-note"><time datetime="${escapeHTML(cutoff)}">${dateLabel(cutoff)}</time> · ${regions[scope.region]}</p>`;
 }
 
 function calendarDialog() {
