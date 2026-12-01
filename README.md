@@ -34,7 +34,7 @@ python3 -m http.server 8476 --bind 127.0.0.1 --directory site
 
 공식 발표나 편집한 IT 소식은 `site/data/incidents.json`의 `briefings`에 추가합니다. IT 소식에는 `topic: "tech"`를 붙이고, 한국어 기사나 공지를 기본 링크로 둡니다. 해외 공식 자료는 `references`에 추가합니다. 한국어 출처를 확인하기 어려운 주요 이슈는 한국어로 요약한 뒤 기본 링크에 `language: "en"`을 붙여 영문 출처임을 표시합니다.
 
-GitHub Pages의 게시 소스는 **GitHub Actions**입니다. 기본 브랜치 `main`에서 한국 시간 03:17, 09:17, 15:17, 21:17에 한국어 뉴스 RSS와 KISA 보안 공지를 확인합니다. 예약 실행은 저장된 목록이 달라질 때만 게시합니다. 긴급 갱신이 필요하면 Actions에서 수동으로 실행할 수 있습니다.
+노트북의 **Codex 로컬 자동화**가 한국 시간 08:00, 12:00, 15:00, 18:00, 22:00에 한국어 뉴스 RSS와 KISA 보안 공지를 수집합니다. 같은 실행에서 GPT-6 Luna로 애매한 기사 후보를 검토합니다. 뉴스 목록이 바뀌면 임시 체크아웃에서 `site/data/news.json`만 `main`에 반영하고 GitHub Actions가 사이트를 배포합니다. 예약 실행에는 노트북과 Codex 앱을 실행할 수 있는 상태, 인터넷 연결, Codex와 GitHub 로그인이 필요합니다.
 
 사건 이력은 매일 한 번 국내외 원문을 확인해 정리합니다. 전날의 새 공지와 최근 조사 중인 사건의 후속 발표부터 확인합니다. 기존 사건의 후속 발표는 새 항목을 만들지 않고 기존 사건에 추가합니다.
 
@@ -48,8 +48,8 @@ GitHub Pages의 게시 소스는 **GitHub Actions**입니다. 기본 브랜치 `
 python3 scripts/collect_news.py
 ```
 
-로컬에서 Claude Code에 로그인한 경우 `python3 scripts/collect_news.py --review-with-haiku`로 애매한 제목을 최대 30개까지 추가 검토할 수 있습니다. 모델에는 제목과 출처만 전달하고, 통과한 항목은 기존 기사 정보로 기록합니다. GitHub 예약 작업은 비용과 로그인 없이 기본 분류를 실행합니다.
+예약과 같은 작업은 `bash scripts/refresh_news_local.sh`로 즉시 실행할 수 있습니다. 명령에 `--dry-run`을 붙이면 배포 없이 수집과 검토를 시험합니다. Codex에는 최대 30건의 기사 제목과 출처만 전달합니다.
 
 통신 문제가 발생하면 이전 뉴스 목록을 유지합니다. 출처 도메인 및 검색어는 수집기 파일에서 관리합니다.
 
-[GitHub Pages 게시 설정](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [GitHub Actions 예약 실행](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+[GitHub Pages 게시 설정](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
