@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-02T18:00:33+09:00",
-  "checkedAt": "2026-12-02T18:00:33+09:00",
+  "updatedAt": "2026-12-02T20:58:04+09:00",
+  "checkedAt": "2026-12-02T20:58:04+09:00",
   "items": [
+    {
+      "id": "aac41068ba616d348972",
+      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "topic": "incident",
+      "published": "2026-12-02T19:03:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "AI 보안"
+      ]
+    },
+    {
+      "id": "059cd567a32ec6bc264d",
+      "title": "[단독] 테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12LS1yOTNhdXcwMnMyRGd3S2FvcDRwSTZ1bXF2X3B5bVVVcE85ZWdBVWF3eTVJMloyQ0JEeFlVLUFJMjlIdExvQW1PQTJBS0pObzBYanVB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-02T18:38:22+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ]
+    },
     {
       "id": "6aec75af3c09fa85d60e",
       "title": "삼성화재, 고객정보 18건 유출… 위탁업체 해킹 피해",
@@ -15,21 +45,6 @@
       "tags": [
         "개인정보 유출",
         "공급망"
-      ]
-    },
-    {
-      "id": "aac41068ba616d348972",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T14:12:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "AI 보안"
       ]
     },
     {
@@ -63,6 +78,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "72a8abb6dfa80e9fcc49",
+      "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWVhjdmVQdFg5dkM3cWkwbjFzOXRBUS0tbHpaaTBPWHpzTlVXYnE1Uk02N2o4dDFZeGtzYTRGQ3duTnFxQ2h0VEt5SklaaTlmRnVuc2QyS3JkVVkwcXFHRjRGeW8xN0tNTDdTcQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-02T07:53:33+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "피해 규모 정정"
     },
     {
       "id": "ee01ad3b4b5e9cc786be",
@@ -254,6 +284,25 @@
       "tags": [
         "오픈소스·릴리스"
       ]
+    },
+    {
+      "id": "7c2de43b7b6192c4c940",
+      "title": "다나와 해킹으로 정보 유출…사흘 만에 PC 가격 조회만 재개",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVhNYUhoRlRBSGRqVXBLNFpFekRPaVRIVjNmMDdmVlJrQmVLVlZlNVZRNkN1TTZja2h6cG9qUzhlZVg4OWhTXy0yaEMtckxURkFMTk1MN2hBR0FoQ1d3TDUtYnhLcDBEcHB3WVM1aHBUc3ZSVF9jX25nT3luaDFKSUl5MA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-29T14:24:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "danawa"
+      ],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애",
+        "개인정보 유출"
+      ],
+      "followup": "서비스 복구",
+      "relatedIncidentId": "danawa-2026"
     },
     {
       "id": "e6151b7929e664992c2e",
