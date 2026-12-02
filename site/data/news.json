@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T07:41:57+09:00",
-  "checkedAt": "2026-12-02T07:58:45+09:00",
+  "updatedAt": "2026-12-02T11:03:24+09:00",
+  "checkedAt": "2026-12-02T11:03:24+09:00",
   "items": [
     {
       "id": "aac41068ba616d348972",
@@ -286,19 +286,6 @@
       ]
     },
     {
-      "id": "a7d58be15c13ffed4fab",
-      "title": "유럽 슈퍼마켓 냉장고 해킹 잇따르는데... 댄포스 냉장 제어기에 치명적 결함, 보안 패치는 아직",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHVOTlVqZEswaW9Da0JlYTR1WTMyYkJDWmxraE5RU0RBSTBaaUpoMGNfcE8zN1o4RWlIczlQX0oxV2dYTi1xMHFlaXJMN3hlU2hsSDhwVGNnUXhKWmFwM29qamVWNXRZU0tB?oc=5",
-      "topic": "tech",
-      "published": "2026-11-29T16:47:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
-      ]
-    },
-    {
       "id": "96ba0d9b06028e92d875",
       "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
       "source": "AI타임스",
@@ -544,6 +531,19 @@
       ]
     },
     {
+      "id": "a7d58be15c13ffed4fab",
+      "title": "유럽 슈퍼마켓 냉장고 해킹 잇따르는데... 댄포스 냉장 제어기에 치명적 결함, 보안 패치는 아직",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHVOTlVqZEswaW9Da0JlYTR1WTMyYkJDWmxraE5RU0RBSTBaaUpoMGNfcE8zN1o4RWlIczlQX0oxV2dYTi1xMHFlaXJMN3hlU2hsSDhwVGNnUXhKWmFwM29qamVWNXRZU0tB?oc=5",
+      "topic": "tech",
+      "published": "2026-11-26T13:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "tags": [
+        "보안 업데이트"
+      ]
+    },
+    {
       "id": "2ae36adcb896a3c3b7eb",
       "title": "美 은행들 AI 보안 패치 속도내다 과부하로 먹통",
       "source": "연합뉴스",
@@ -631,6 +631,20 @@
       "tags": [
         "개인정보 유출",
         "취약점"
+      ]
+    },
+    {
+      "id": "4cd3092386d0c2f5875b",
+      "title": "국립순천대 개인정보 유출 가능성... 개인정보 비인가 조회 정황도",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zRVZ0aC13OTl1bGIwc1pzcHZENF9ocktPZWZYNzZVY1NUdWpTQzE0azdmWUVzbEdRdFZWZUROY3BieG1QUTRoWV9pVWUyZGtYR000ZkZZaDBkeF9ESU9EMGZUSDNyRHhjVENZ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T17:32:02+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
