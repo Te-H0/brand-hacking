@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T20:58:04+09:00",
-  "checkedAt": "2026-12-02T20:58:04+09:00",
+  "updatedAt": "2026-12-02T23:57:09+09:00",
+  "checkedAt": "2026-12-02T23:57:09+09:00",
   "items": [
     {
       "id": "aac41068ba616d348972",
@@ -14,6 +14,20 @@
       "reviewed": true,
       "tags": [
         "랜섬웨어",
+        "AI 보안"
+      ]
+    },
+    {
+      "id": "25796fd33f444a192b91",
+      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENWl3bGNuZENGUVFEVzQ5eXV4NnY4Nkg2MmVhSDR4dS13eG5wVTI2eF85UjVlb3hqOGFweXhYNW1LUEI1UXQwQ01SR0tWMk81eXNBWXRXTm5VZTBYOVdFaHk5Q09KTEZpdy1j?oc=5",
+      "topic": "incident",
+      "published": "2026-12-02T19:03:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
         "AI 보안"
       ]
     },
@@ -95,12 +109,26 @@
       "followup": "피해 규모 정정"
     },
     {
+      "id": "d28fde5295d18b6804a8",
+      "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xamR5V1pxSUkwWmswV1hVSDVBVFBBbGM0X0toT2NXQW53Zi1wMERzbklKNW9ZUWlYeXduWkQtQXFEcmdZVGo4bXBmUDg3VHNBQnJ5RGZaMGxnUWFTWkR6ZlZwNjlnV1VyTjdnWA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-02T00:06:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "ee01ad3b4b5e9cc786be",
       "title": "독일, ‘AI 암호체계 해독설’ 검토 착수...보안 책임자 “그런 증거 없어”",
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdGZ2ZWhtOUh1b0VSZHhCejJyQlcwSUZRUElOaGhiam1GcGV6b0tFWEE0MEJ6ejQwSl9ZNG5rWXVsNTZjd0szMEVCT2JwZFV5MVJrVTI0Qk9OdWQyZU1fQVoyNHdZX0FobWFjQldxOA?oc=5",
       "topic": "tech",
-      "published": "2026-12-01T19:51:00+09:00",
+      "published": "2026-12-01T16:23:00+09:00",
       "suspected": true,
       "mentions": [],
       "reviewed": true,
@@ -135,20 +163,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "25796fd33f444a192b91",
-      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENWl3bGNuZENGUVFEVzQ5eXV4NnY4Nkg2MmVhSDR4dS13eG5wVTI2eF85UjVlb3hqOGFweXhYNW1LUEI1UXQwQ01SR0tWMk81eXNBWXRXTm5VZTBYOVdFaHk5Q09KTEZpdy1j?oc=5",
-      "topic": "incident",
-      "published": "2026-12-01T11:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안"
       ]
     },
     {
@@ -443,20 +457,6 @@
       ]
     },
     {
-      "id": "30ab3e20bfde05c399d3",
-      "title": "반도체 장비 업체 ‘팸텍’ 랜섬웨어 당했다... 개인정보 유출 가능성 제기",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PLUFyUkFQVW1IUVQycDQ0c09Ob21QOUJRaUtMOXJIWk0xdjcxeFViLWVYTDRQUldZYTFNZWM3SktwSzZJZlVpQzZQdmR2bGdUSDhXcHRieXg5NjNDUWNsd2JSNDhXUnB6MWtr?oc=5",
-      "topic": "incident",
-      "published": "2026-11-27T18:47:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ]
-    },
-    {
       "id": "e0fba9883bf43af81c95",
       "title": "Palo Alto Networks 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -521,6 +521,34 @@
       ]
     },
     {
+      "id": "30ab3e20bfde05c399d3",
+      "title": "반도체 장비 업체 ‘팸텍’ 랜섬웨어 당했다... 개인정보 유출 가능성 제기",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PLUFyUkFQVW1IUVQycDQ0c09Ob21QOUJRaUtMOXJIWk0xdjcxeFViLWVYTDRQUldZYTFNZWM3SktwSzZJZlVpQzZQdmR2bGdUSDhXcHRieXg5NjNDUWNsd2JSNDhXUnB6MWtr?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T15:03:30+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ]
+    },
+    {
+      "id": "3ee378c6bfb92a8551f4",
+      "title": "국토부 산하 공간정보산업진흥원 개인정보 유출 가능성",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1SU9PTjRkbzV6TmR1ZnJaSllxZ2VGcnZGbFVONlhDZ29iM2NZUE5jZzlBSk01VDI4c1ZobmxtUXlfUmdac3ZCTjd4RXJiandyS3pYMTdWLVJXRDN2UDRpZklMZUE0NDNYR2s4?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T14:57:41+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "a7d58be15c13ffed4fab",
       "title": "유럽 슈퍼마켓 냉장고 해킹 잇따르는데... 댄포스 냉장 제어기에 치명적 결함, 보안 패치는 아직",
       "source": "보안뉴스",
@@ -571,6 +599,22 @@
       "published": "2026-11-26T07:42:59+09:00",
       "suspected": false,
       "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
+      "id": "310aafb89bce24c643aa",
+      "title": "[뉴스픽] 빗썸, 해킹 피해 추가 확인‥보름 동안 몰라",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9udkdyVFU1b2RMOXlLS192MU1CaGd2b21fYTNtVlNqOXE0T0sycjhfS0k4THVZcF81bE1xMFBCOVlGeEUweFFHbFVJM3ZGUGNZalpqclhqNmIzREpWYS02V1pBTHBjTUoycVNwTFV3dEtidlBmWjc1YjZn0gF6QVVfeXFMTVUxVkJPRHlMVWZpSFJlVUo2TTVRRlVLZVBjMFFxYnFzX3VDRWhTTXdlVlJQd1BzZWxtX2hRekt6TFdkaVhEM3prTlEtdFV2d1NqNngxUjFha01DT0g0elVkbmo5OGE3SlZ3Q0p3X0VwUUFZc3h2RXQ2ZUE?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T06:54:59+09:00",
+      "suspected": false,
+      "mentions": [
+        "bithumb"
+      ],
       "reviewed": true,
       "tags": [
         "침해 사고"
