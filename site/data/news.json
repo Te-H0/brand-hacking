@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T00:16:54+09:00",
-  "checkedAt": "2026-12-02T23:57:09+09:00",
+  "updatedAt": "2026-12-03T07:31:08+09:00",
+  "checkedAt": "2026-12-03T07:31:08+09:00",
   "items": [
     {
       "id": "aac41068ba616d348972",
@@ -90,6 +90,34 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
+      ]
+    },
+    {
+      "id": "48b3e97c21ee62267b77",
+      "title": "영국 정부도 'AI 해킹' 피해...버넘 \"AI 안전장치 필요\"",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZnRRdk9ESnJVdWRjQnRpQmthdmY3bXJ3WGhabHhSTUNkUzVoVndEdlBFb0xZMXYwamw5RTFyRktURXlRdUktZFZTVVRraWlvMEk1bElJb3F6UHZ2akE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T20:37:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
+      ]
+    },
+    {
+      "id": "a316ef29b2403a04ccd6",
+      "title": "삼성 기술 유출에 로펌 대표까지 연루…K반도체 보안 비상",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWUwTFIzdG5WY19Gck9kdHBCOXFlZFk3UEMtR3FpQTY2WklvdGdEUFY3Q1NZV0RLbmVVSk5EU3RPb04yRXhvUDJyX08xV2UzV3FpSzVSWTBsSHdzY043WU8xcHJuLUplWU4wTW9vNmM4U2l2MFVxNDkwTVIyMTVJRA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T17:04:40+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
       ]
     },
     {
