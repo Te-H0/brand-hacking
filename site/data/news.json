@@ -1,21 +1,7 @@
 {
-  "updatedAt": "2026-12-02T13:59:29+09:00",
+  "updatedAt": "2026-12-02T14:28:18+09:00",
   "checkedAt": "2026-12-02T13:59:29+09:00",
   "items": [
-    {
-      "id": "01500515af467a72cdd4",
-      "title": "AI 시대 오픈소스 경쟁력 키운다…NIPA-현대차그룹 협력",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRGdObTRPRUdQeUlEMG5WWmd0S21ZX0JWMUVrWmRPdWVfQXg5M21tZzRLOC1QTXRodnlzbmZuWnhCRUlVY3F2VVlRVmJ2MUV6ekZuV013?oc=5",
-      "topic": "tech",
-      "published": "2026-12-02T13:00:01+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "오픈소스"
-      ]
-    },
     {
       "id": "5a81ddb50447ed08adf0",
       "title": "병원 예약관리 플랫폼 ‘굿닥’ 9만3332명 개인정보 유출",
@@ -104,34 +90,6 @@
       ]
     },
     {
-      "id": "e890ed325b921b663f1e",
-      "title": "우체국 해킹 피해 73만명으로 늘어…'추가 배송비' 문자 조심하세요",
-      "source": "주간조선",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QU2otcEExQVZERTJlbVo3bXlQd0lLN2tpLXpSMFVncXZNSkVFOUdjc3FsNmZsYU1LTy1tUFpOdjBwRTl3MzVZM3pIUzV3Skc2T3EwNmM2eF9HdkFRTkV0NERETGJseWhucDk0?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T20:43:02+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "1891ef070f47bfc97c5d",
-      "title": "거래소 상장공시시스템 해킹…138명 개인정보 유출",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52OFhxcXZ3M3g5YWwtbkZpV1pqME9ZQ3c3RTJZWEJHUnZIMHh2LVZlSGZ6cjJSWlBia3R4QnBMWkJLcGU3R2RNSC04YjFWWmNyYXc?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T18:03:59+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "8d13b7ed0ade31b844c3",
       "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
       "source": "SBS Biz",
@@ -159,71 +117,6 @@
       ]
     },
     {
-      "id": "d4787cdadf3952797e97",
-      "title": "금융권 해킹, 거래소까지 번져…상장공시시스템 뚫려 138명 정보유출",
-      "source": "AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TdzFfcklib2VOeWZrb3NhZGw5VnZ1RnJpdTBTa1BOMGo4U19FaWViRVBaOEp6M01JdllOYnpvdGRaRWltcThkcjU1dGtqX1EwMVpFendJNV9wV3l2SVUxVjEzZ2ZBUjd6SWc?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T14:56:37+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "124f7fe096566ce1d22b",
-      "title": "SK쉴더스-법무법인 동인, 정보 유출 공동 대응…포렌식부터 소송까지",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UNjVzMU9RNTQ5TzEwRXJXZ0FpbmtoYjMwa3dCcXI0U0ZwWk1GWnk4eXpKYXc5M3Q3S2hsSXdNdXh2ZDZwT1FsVkZPZF9uQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T13:46:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "c0d33bb2b8d4784f6616",
-      "title": "증권사 이어 거래소까지 뚫렸다…자본시장 해킹 피해 확산(종합)",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XN0pLWXl0Rm5TZ0ZKWHZCblJ0azlVbnZfcFcwckYyaDBmbTNKbjdtY2p6eEx2UVRsbWlmVmFCYjZoRDZWZ1RVeUR4emppV3pZbmVCQ243SDlBNkwzR2M4?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T10:35:19+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "090cb28113b6b11c7bad",
-      "title": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 전체 | 카드/한컷 | 멀티미디어",
-      "source": "대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ENkpsLVlFcXFVaXJZOGtHbDdFcWo1TzVsYUx2MTIycE5UQzFueHVNckxES1pzNkhfZjg1U3hscW9uQmQ1eWo5ajM4NnpnUU83RzlLYk5RcmNKcWNLOGJNYkQwZWZOMHFXRmRuRE5n?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T10:13:08+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "807a3a0d3a1860ea587d",
-      "title": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 카드/한컷 | 멀티미디어",
-      "source": "대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmZtYTVnU240NW5wWnZ5bnlTd3VvTXlteGJNdnhTY09nNWlNUHZyeXpWYm1yZEhQYmNPQ1g5RUhZYkJtbkFYUm1aSjJUOHRiOFQzZWJVMnhlRWdZYkI1VVZydWNhbXhjMTNtZV9VNnhUbTRWRl9TOGlLLWJvRTNSUDFfTFJyR21KODBJ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T10:08:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "4d62fb7795d966b95ac7",
       "title": "SolarWinds 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -239,19 +132,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "8fc1c3edbab231749cc6",
-      "title": "우정사업본부, 해킹 공격에 최소 11만명 개인정보 유출",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oc1V6MEdtTS03ai1VQ2ZzM2lqa0wyb1hLdXFwYVJHQlg4Uy1yZEtrTGxzQnJwNzN4RHR5djJtQXRBU3FacmlucXZYNW8zUE13QXJ1OE9aSFRjTWpHdUFnVUhDaTZtNE5KalBVeWJZMkI?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T08:54:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -325,21 +205,6 @@
       "reviewed": true,
       "tags": [
         "오픈소스·릴리스"
-      ]
-    },
-    {
-      "id": "7c2de43b7b6192c4c940",
-      "title": "다나와 해킹으로 정보 유출…사흘 만에 PC 가격 조회만 재개",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVhNYUhoRlRBSGRqVXBLNFpFekRPaVRIVjNmMDdmVlJrQmVLVlZlNVZRNkN1TTZja2h6cG9qUzhlZVg4OWhTXy0yaEMtckxURkFMTk1MN2hBR0FoQ1d3TDUtYnhLcDBEcHB3WVM1aHBUc3ZSVF9jX25nT3luaDFKSUl5MA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T14:24:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "danawa"
-      ],
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -615,66 +480,6 @@
       ]
     },
     {
-      "id": "2300dd05e8750ca8d5f9",
-      "title": "한국투자저축은행 8만 명 개인정보 유출…업권 최대 규모",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZc0VtYW4zSkw5TGVieldIUDg2MUlVVjdxUzdiQlFZUnJxamh2d09rcUcxU25oODdPZGUzSjVlTW1VemFLVlRTZERhSmZVU1JGYmFFS3hlZ0xjSHZDODVDMWtOMnN2WTQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T20:57:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "07df9f91d4058ce15130",
-      "title": "보름넘게 개인정보 빼가는데도 몰랐다니…빗썸, 해킹피해 추가 확인",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wLVUxMWltTGcyX29RVUxpTmE3SktpT3BsR050LWY2ZWFvazVwY0k4RlIyVHBLYXdTd1h3amlwaG1xeWxYQnlidFA5X1VuXzg3MGc?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T20:39:39+09:00",
-      "suspected": false,
-      "mentions": [
-        "bithumb"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "fa2362da6eb089f2dc99",
-      "title": "빗썸, 해킹 피해 추가 확인…“사고 발생 보름 뒤 인지”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWU9fcDh6RXoyQ2ZURGNxMFhLeGx5Q3BpRll2OGdwQTZZZjJmbVU2TWNrSDVzVUo0MWVfenFUc0sxcG5Odk52Nlo1MkRIaWd4cGRQWDhfU01vdG8?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T20:13:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "bithumb"
-      ],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "7ba2ed0f5eb6456645d0",
-      "title": "한국투자저축은행 8만 6천여 명 개인정보 유출‥\"업권 최대 규모\"",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fMzJtUEpMY29rWWNTLVZyTWlweXJsU25fQ1EwenYxczhpLXJjWXBiLTczb3c2Yi1jOWZleE1XMmljSzQybTdxS1FVLTl1OTczYjRwdFF0Ml9Gc0s5UndlemNxRjN1RndfQ2pxekFDOFdTVlFC0gF0QVVfeXFMT2JsV3VIRzFFT1VWci1GTHA4Ql9KXzQ5UDNFY0tWNXROTmJLeldIME9Rc2JlZkpmZ1Fta3BnWXlHTFRDZHZjaE9jaXYxNU1JRkd6ZFVGVjJHbDkwTDBUY2hlTDBFcERDOVNoUzYyNklEeW5RXy0?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T19:00:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "83f0f5479637b9447a64",
       "title": "MMORPG ‘다크에덴’서 개인정보 유출... 홈페이지 취약점 악용 공격에 당했다",
       "source": "보안뉴스",
@@ -729,22 +534,6 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
-    },
-    {
-      "id": "d98da513a2eb54f8026c",
-      "title": "해킹 당한 더존비즈온, 보안 강화 ‘분골쇄신’... ‘보안 특별 자문위원회’ 출범",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sZnhMVDlabk1uXzZiSUJ0dHBvLVdNNGw5eUc3cnNIbllCX3YzY21scDl2M2N0M3RUb1RvRTdmVFVyNnE0VW1XQ0ZpZkk5YXByUXB6TmRSTERQMUVuWUJGeXAxeHJ4QjJNU1BN?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T16:23:08+09:00",
-      "suspected": false,
-      "mentions": [
-        "douzone"
-      ],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
       ]
     },
     {
