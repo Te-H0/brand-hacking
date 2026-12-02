@@ -7,6 +7,16 @@ export const analyticsEnabled = Boolean(analyticsHost);
 let tracker;
 let lastPath;
 
+function getReferrerOrigin() {
+  try {
+    const referrer = new URL(document.referrer);
+    if (!['https:', 'http:'].includes(referrer.protocol) || referrer.hostname === location.hostname) return '';
+    return `${referrer.protocol}//${referrer.hostname}`;
+  } catch {
+    return '';
+  }
+}
+
 function loadTracker() {
   tracker ??= new Promise((resolve) => {
     const script = document.createElement('script');
@@ -25,5 +35,6 @@ function loadTracker() {
 export function recordVisit(path, title) {
   if (!analyticsHost || path === lastPath) return;
   lastPath = path;
-  loadTracker().then((analytics) => analytics?.count?.({ path, title, referrer: '' }));
+  const referrer = getReferrerOrigin();
+  loadTracker().then((analytics) => analytics?.count?.({ path, title, referrer }));
 }
