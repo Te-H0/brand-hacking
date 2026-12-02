@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:57:09+09:00",
+  "updatedAt": "2026-12-03T00:16:54+09:00",
   "checkedAt": "2026-12-02T23:57:09+09:00",
   "items": [
     {
@@ -29,36 +29,6 @@
       "reviewed": true,
       "tags": [
         "AI 보안"
-      ]
-    },
-    {
-      "id": "059cd567a32ec6bc264d",
-      "title": "[단독] 테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12LS1yOTNhdXcwMnMyRGd3S2FvcDRwSTZ1bXF2X3B5bVVVcE85ZWdBVWF3eTVJMloyQ0JEeFlVLUFJMjlIdExvQW1PQTJBS0pObzBYanVB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T18:38:22+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ]
-    },
-    {
-      "id": "6aec75af3c09fa85d60e",
-      "title": "삼성화재, 고객정보 18건 유출… 위탁업체 해킹 피해",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1FBc3hkbVZGa1VkNEVFa2p1OVUzWkQ0aWU3al9RU3Z1TUlEczhZcV9kS1lOY0JZLWJsMHVTdUJTbjZsQnhmZjI5WXNkUi0tc3c5RUFXaVplRkRwN1VYblFDelZFMExXcGVhMFh0N05qajVQN2dYNTRMSm9Gb3V5VdIBlAFBVV95cUxPYzlDODMxM2Z6VENmVWoxdTV2X2ZOZ3pMaE1MLU01LW1xVnFCTUh6OHdoSmczcXhqMk8weXBlQUxwc3RuQU0zd1NDVjRBd2RhejhVNWVDNkhoM1VzeGxmYVpLeHRNWFZXLTViNnZUZUhJcEJ1akxyNHNUeVdLRzBvbTB6T3pOODVJS2tvTzlaSGN2VW1h?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T15:33:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
       ]
     },
     {

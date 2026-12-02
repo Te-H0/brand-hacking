@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-01",
-  "updatedAt": "2026-12-01T23:33:53+09:00",
+  "reviewedOn": "2026-12-02",
+  "updatedAt": "2026-12-03T00:16:54+09:00",
   "organizations": [
     {
       "id": "samsung-securities",
@@ -1657,9 +1657,104 @@
         "어린이포털"
       ],
       "country": "KR"
+    },
+    {
+      "id": "torder",
+      "name": "티오더",
+      "category": "platform",
+      "country": "KR",
+      "mark": "티오더",
+      "color": "blue",
+      "aliases": [
+        "티오더",
+        "torder"
+      ]
+    },
+    {
+      "id": "samsung-fire",
+      "name": "삼성화재",
+      "category": "finance",
+      "country": "KR",
+      "mark": "삼성",
+      "color": "blue",
+      "aliases": [
+        "삼성화재",
+        "Samsung Fire"
+      ]
     }
   ],
   "incidents": [
+    {
+      "id": "torder-2026-12",
+      "org": "torder",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "티오더 가맹점 계정과 고객 정보 유출",
+      "summary": "티오더는 외부 공격으로 가맹점 계정 정보와 일부 매장 이용 고객의 휴대전화번호 등이 유출됐다고 공지했습니다.",
+      "occurred": "2026.11.29",
+      "firstPublished": "2026-12-02",
+      "published": "2026-12-02",
+      "extent": "유출 대상 매장·고객 수 미공개",
+      "exposed": [
+        "매장 계정 아이디",
+        "비밀번호",
+        "고객 휴대전화번호",
+        "매장 이용 정보",
+        "사업자등록번호",
+        "계약 정보",
+        "일부 매장 계좌번호·연락처"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "kind": "disclosed",
+          "text": "티오더가 가맹점과 매장 이용 고객의 정보 유출 사실을 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · 회사 공지 인용",
+          "url": "https://nwww.newsis.com/view/NISX20261202_0003893233"
+        },
+        {
+          "name": "매일경제 · 유출 항목 보도",
+          "url": "https://www.mk.co.kr/news/business/12224361"
+        }
+      ]
+    },
+    {
+      "id": "samsung-fire-2026-12",
+      "org": "samsung-fire",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "삼성화재 상담 위탁업체 침해로 고객 휴대전화번호 유출",
+      "summary": "삼성화재는 상담업무 수탁사 메타엠의 사고로 고객 휴대전화번호 18건이 유출됐다고 밝혔습니다.",
+      "occurred": "2026.11.12 수탁사 인지",
+      "firstPublished": "2026-12-02",
+      "published": "2026-12-02",
+      "extent": "고객 휴대전화번호 18건",
+      "extentLabel": "18건",
+      "exposed": [
+        "휴대전화번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "kind": "disclosed",
+          "text": "삼성화재가 수탁사의 조사 결과로 확인된 고객 휴대전화번호 유출 사실을 공개했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 삼성화재 발표 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261202141800002"
+        },
+        {
+          "name": "조선비즈 · 삼성화재 공지 인용",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/02/5HNKRQ4BNRA3NK77QTT6JFK2ZM/"
+        }
+      ]
+    },
     {
       "id": "danawa-2026",
       "org": "danawa",

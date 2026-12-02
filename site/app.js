@@ -235,17 +235,19 @@ function updateIncidents() {
     );
   }) : [];
   const incidentSources = new Set(data.incidents.flatMap((incident) => incident.sources.map((source) => sourceURL(source.url))));
-  const briefings = newsItems({ includeCollectedIncidents: false }).filter((item) => {
-    const country = item.country ?? organizations.get(newsIncident(item)?.org)?.country;
+  const briefings = newsItems({ dashboard: true }).filter((item) => {
+    const mentionedCountries = new Set(item.mentions.map((id) => organizations.get(id)?.country).filter(Boolean));
+    const country = item.country ?? organizations.get(newsIncident(item)?.org)?.country ??
+      (mentionedCountries.size === 1 ? mentionedCountries.values().next().value : undefined);
     return !incidentSources.has(sourceURL(item.url)) && inRegion(country) && matchingNews(item, query);
   });
   const tech = topic !== 'incident' ? briefings.filter((item) => item.topic === 'tech') : [];
-  const followups = topic !== 'tech' ? briefings.filter((item) => item.topic !== 'tech' &&
+  const incidentNews = topic !== 'tech' ? briefings.filter((item) => item.topic !== 'tech' &&
     (status === 'all' || (status === 'suspected' && item.suspected)) &&
     (category === 'all' || item.mentions.some((id) => organizations.get(id)?.category === category))) : [];
   const rows = [
     ...incidents.map((item) => ({ item, date: caseDate(item), render: incidentRow })),
-    ...[...tech, ...followups].map((item) => ({ item, date: item.published.slice(0, 10), render: newsRow })),
+    ...[...tech, ...incidentNews].map((item) => ({ item, date: item.published.slice(0, 10), render: newsRow })),
   ].sort((a, b) => sort === 'old' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
   $('#count').textContent = '목록 ' + countLabel(rows.length);
   $('#results').innerHTML = rows.length
@@ -477,10 +479,10 @@ function newsRow(item) {
   </article></li>`;
 }
 
-function newsItems({ includeCollectedIncidents = true } = {}) {
+function newsItems({ dashboard = false } = {}) {
   const bySource = new Map();
-  const collected = includeCollectedIncidents ? news.items :
-    news.items.filter((item) => item.topic === 'tech' || (item.followup && newsIncident(item)));
+  const collected = dashboard ? news.items.filter((item) =>
+    item.topic === 'tech' || item.reviewed === true || (item.followup && newsIncident(item))) : news.items;
   for (const item of [...data.briefings, ...collected]) {
     const url = sourceURL(item.url);
     if (url && !bySource.has(url)) bySource.set(url, item);
@@ -594,7 +596,7 @@ async function getJSON(path, options) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-30'),
+    getJSON('data/incidents.json?v=edition-31'),
     getJSON('data/news.json?v=edition-37', { cache: 'no-cache' }).catch(() => ({ items: [] })),
   ]);
   data.incidents.sort(byCaseDate);
