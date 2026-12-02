@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-02T11:03:24+09:00",
-  "checkedAt": "2026-12-02T11:03:24+09:00",
+  "updatedAt": "2026-12-02T13:59:29+09:00",
+  "checkedAt": "2026-12-02T13:59:29+09:00",
   "items": [
+    {
+      "id": "01500515af467a72cdd4",
+      "title": "AI 시대 오픈소스 경쟁력 키운다…NIPA-현대차그룹 협력",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRGdObTRPRUdQeUlEMG5WWmd0S21ZX0JWMUVrWmRPdWVfQXg5M21tZzRLOC1QTXRodnlzbmZuWnhCRUlVY3F2VVlRVmJ2MUV6ekZuV013?oc=5",
+      "topic": "tech",
+      "published": "2026-12-02T13:00:01+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "오픈소스"
+      ]
+    },
+    {
+      "id": "5a81ddb50447ed08adf0",
+      "title": "병원 예약관리 플랫폼 ‘굿닥’ 9만3332명 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05U1lOSGlFZUZrSmFxa1EzVVlraGVFa3NkbDBzeHk2ZVcxYWNXaVhmaGJ2aklPZm9kXzRoVklscWNyS1NoMy1vWXZUZmZHN1hPeVQxWmRqWUhvWjlsZ3VjVXN5cUJvYXRlZWtV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-02T11:06:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "aac41068ba616d348972",
       "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
@@ -573,6 +601,20 @@
       ]
     },
     {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T07:42:59+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
       "id": "2300dd05e8750ca8d5f9",
       "title": "한국투자저축은행 8만 명 개인정보 유출…업권 최대 규모",
       "source": "연합뉴스TV",
@@ -616,6 +658,20 @@
       "reviewed": true,
       "tags": [
         "침해 사고"
+      ]
+    },
+    {
+      "id": "7ba2ed0f5eb6456645d0",
+      "title": "한국투자저축은행 8만 6천여 명 개인정보 유출‥\"업권 최대 규모\"",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fMzJtUEpMY29rWWNTLVZyTWlweXJsU25fQ1EwenYxczhpLXJjWXBiLTczb3c2Yi1jOWZleE1XMmljSzQybTdxS1FVLTl1OTczYjRwdFF0Ml9Gc0s5UndlemNxRjN1RndfQ2pxekFDOFdTVlFC0gF0QVVfeXFMT2JsV3VIRzFFT1VWci1GTHA4Ql9KXzQ5UDNFY0tWNXROTmJLeldIME9Rc2JlZkpmZ1Fta3BnWXlHTFRDZHZjaE9jaXYxNU1JRkd6ZFVGVjJHbDkwTDBUY2hlTDBFcERDOVNoUzYyNklEeW5RXy0?oc=5",
+      "topic": "incident",
+      "published": "2026-11-25T19:00:41+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
