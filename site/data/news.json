@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-04T00:03:48+09:00",
-  "checkedAt": "2026-12-04T00:03:48+09:00",
+  "updatedAt": "2026-12-04T05:03:14+09:00",
+  "checkedAt": "2026-12-04T05:03:14+09:00",
   "items": [
+    {
+      "id": "0b977f26397e8b28ac49",
+      "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWWR0cTU0RXZINmw1UG1ZNGhEVjBhZExrMmxJRDFxUHVnUWQyWVdYX3pGb1VTWmhYdFJONk9aLXV5MjRZX2pVZHNZMHFKTU4yMk5Ra2hSb01nSHNuVHFHUHZoZ2o2cFM2bThKWg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T21:29:23+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "e739d0ae69a0995943e4",
       "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
@@ -28,20 +42,6 @@
       "mentions": [
         "mss-modoo-startup"
       ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "e3148f942683000d804d",
-      "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NjRtSm1HVE1wZlZRZTBBeEZoRHBPbUt3MGh6X3FpUHdwTU4zT3dFdDFaUHpzQ0J4SVg2T3FNaFgtWFI2YW94N0NMajRSbVZZX0FLOHNUQnY1eFF6dWF0UnpFN25ueHVxeXNz?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T15:30:00+09:00",
-      "suspected": false,
-      "mentions": [],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
