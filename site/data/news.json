@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T18:03:45+09:00",
-  "checkedAt": "2026-12-03T18:03:45+09:00",
+  "updatedAt": "2026-12-03T20:56:43+09:00",
+  "checkedAt": "2026-12-03T20:56:43+09:00",
   "items": [
     {
       "id": "e739d0ae69a0995943e4",
@@ -15,6 +15,22 @@
       "tags": [
         "암호 기술",
         "보안 정책"
+      ]
+    },
+    {
+      "id": "9501c46b479179b80d7f",
+      "title": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFQU43Tmh6a1U3T05xV2t6bEJtMEN2bkFrM0NsQldPZHZLSTNBeWRINnZuVHhleUg2dnpiZnp2NkdIMlhCVHBDd2p4eGcxQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T16:43:53+09:00",
+      "suspected": false,
+      "mentions": [
+        "mss-modoo-startup"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -246,6 +262,20 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
+      ]
+    },
+    {
+      "id": "a182f44399b008a22457",
+      "title": "엑스게이트, 앤트로픽 AI 모델 활용 리눅스 RCE 취약점 발견",
+      "source": "데이터넷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13OTlLM05JeFdBelNDN0hENlR0eVc5V0tsWlhPUS1POFc4TzBkZ0xsWlVTZVFlOHdxaFVJTEJQWm02M0c1ZnNTMUJ3dTJWWjNLUzJGRVVQZ0JsZDRpMWMzMHZ1akR0cU4tWXktTg?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T08:47:16+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
       ]
     },
     {
