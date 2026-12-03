@@ -1,7 +1,64 @@
 {
-  "updatedAt": "2026-12-03T14:01:36+09:00",
-  "checkedAt": "2026-12-03T14:01:36+09:00",
+  "updatedAt": "2026-12-03T18:03:45+09:00",
+  "checkedAt": "2026-12-03T18:03:45+09:00",
   "items": [
+    {
+      "id": "e739d0ae69a0995943e4",
+      "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
+      "topic": "tech",
+      "published": "2026-12-03T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
+      ]
+    },
+    {
+      "id": "e3148f942683000d804d",
+      "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NjRtSm1HVE1wZlZRZTBBeEZoRHBPbUt3MGh6X3FpUHdwTU4zT3dFdDFaUHpzQ0J4SVg2T3FNaFgtWFI2YW94N0NMajRSbVZZX0FLOHNUQnY1eFF6dWF0UnpFN25ueHVxeXNz?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T15:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "709752f8c5b782399012",
+      "title": "비대면 모바일 결제 ‘망고페이’ 3차례 해킹에 1400여건 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nbEhZR0ZjemhnbVAwcGxsclJ6SzR1LWs0Tk05WmV3cUNGeTNjdXh4cmZUUnR2N1VNZVN4cWxZdUFjUjZkT3FKMGItaHNEc1NPYm04a1BFaWQ5NURkYVROTW13aV9HV0xSNXlV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T15:15:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "3d3c41705f6f4ceb270c",
+      "title": "랜섬웨어 조직 “35GB 빼냈다”... 액센츄어 “단일 환경에 국한” 조사 나서",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BTGF2RFQzbWZTVm5UVWUwUEJ1Q2ZNRldfTW90ZGdUaDVwQkdRbUMxdGFBaFBLV29BOWZMOXRHbl9HRTZGYUdSTWNFU0pvYnRtbmlyZlBwMjBUa2NwZGNrYmx3cWtQWTY0NFRV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T14:10:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ]
+    },
     {
       "id": "f2c68d025e06d2008a62",
       "title": "[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’",
