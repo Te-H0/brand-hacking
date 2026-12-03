@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-03T08:02:28+09:00",
-  "checkedAt": "2026-12-03T08:02:28+09:00",
+  "updatedAt": "2026-12-03T11:00:34+09:00",
+  "checkedAt": "2026-12-03T11:00:34+09:00",
   "items": [
+    {
+      "id": "f8e8cea20c476bf2df17",
+      "title": "프로야구 구단 ‘엔씨다이노스’ 개인정보 유출... 유출 접속 키 악용 공격 탓",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LbmJ5TFNuUWFWNEptWmlMeVRRVmFXdENjYTFxbmowUFppUUdyU2xPa3FhUHh2dHEtMWpQVzFSUEd6aVMwTW9JNXhkYkZRR2dtYk5USDcxa0YwaUpXYXhEWTdxeDFpVjRVRzhR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T10:05:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "25796fd33f444a192b91",
       "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
