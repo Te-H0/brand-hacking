@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-02",
-  "updatedAt": "2026-12-03T00:16:54+09:00",
+  "reviewedOn": "2026-12-03",
+  "updatedAt": "2026-12-04T00:05:51+09:00",
   "organizations": [
     {
       "id": "samsung-securities",
@@ -1681,9 +1681,148 @@
         "삼성화재",
         "Samsung Fire"
       ]
+    },
+    {
+      "id": "lezhin",
+      "name": "레진엔터테인먼트",
+      "category": "platform",
+      "country": "KR",
+      "mark": "레진",
+      "color": "blue",
+      "aliases": [
+        "레진코믹스",
+        "레진엔터테인먼트"
+      ]
+    },
+    {
+      "id": "airs-medical",
+      "name": "에어스메디컬",
+      "category": "other",
+      "country": "KR",
+      "mark": "에어스",
+      "color": "blue",
+      "aliases": [
+        "에어스메디컬",
+        "AIRS Medical"
+      ]
+    },
+    {
+      "id": "moca-system",
+      "name": "모카시스템",
+      "category": "other",
+      "country": "KR",
+      "mark": "모카",
+      "color": "blue",
+      "aliases": [
+        "모카시스템",
+        "드림플러스 강남"
+      ]
     }
   ],
   "incidents": [
+    {
+      "id": "moca-system-2026-12",
+      "org": "moca-system",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "드림플러스 강남 방문객 개인정보 유출",
+      "summary": "방문자 관리 시스템 공급사 모카시스템이 드림플러스 강남 현장 방문객의 방문 기록이 외부로 유출됐다고 공지했습니다.",
+      "occurred": "2026.11.30 침해 인지",
+      "firstPublished": "2026-12-03",
+      "published": "2026-12-03",
+      "extent": "유출 인원 미공개. 2025.10.26~2026.10.25 현장 등록 방문객 대상",
+      "exposed": [
+        "성명",
+        "휴대전화번호",
+        "방문 장소와 목적",
+        "입·퇴실 시각",
+        "출입카드 번호",
+        "방문 상태 및 출입 제한 여부"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "방문자 관리 시스템 공급사 모카시스템이 드림플러스 강남 현장 방문객의 방문 기록이 외부로 유출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "한경매거진 · 모카시스템 공지 인용",
+          "url": "https://magazine.hankyung.com/job-joy/article/202612037147d"
+        }
+      ]
+    },
+    {
+      "id": "airs-medical-2026-12",
+      "org": "airs-medical",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "에어스메디컬 고객 지원·영업 자료에서 개인정보 유출",
+      "summary": "에어스메디컬이 고객 지원과 영업에 사용하던 세일즈포스 환경에서 이메일과 파일이 반출됐다고 공지했습니다.",
+      "occurred": "2026.11.27 침입 시작",
+      "firstPublished": "2026-12-03",
+      "published": "2026-12-03",
+      "extent": "임직원 제외 1만 2,997명(국내 589명 포함)",
+      "exposed": [
+        "고객·협력사 담당자 연락처",
+        "일부 채용 지원자 정보",
+        "일부 환자 검사 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "에어스메디컬이 고객 지원과 영업에 사용하던 세일즈포스 환경에서 이메일과 파일이 반출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "글로벌E · 회사 공지 인용",
+          "url": "https://www.globale.co.kr/news/articleView.html?idxno=42009"
+        },
+        {
+          "name": "내외경제TV · 회사 공지와 개별 통지 일정",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028348"
+        }
+      ]
+    },
+    {
+      "id": "lezhin-2026-12",
+      "org": "lezhin",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "레진코믹스 과거 가입 고객 개인정보 유출",
+      "summary": "레진엔터테인먼트가 2024년 6월 이전 가입 고객의 데이터 유출을 공개하고 개인정보보호위원회에 신고했습니다.",
+      "occurred": "2026.11.30 유출 정황 확인",
+      "firstPublished": "2026-12-03",
+      "published": "2026-12-03",
+      "extent": "생년월일·이메일 포함 정보 약 324만 건, 고객 문의 내역 약 4만 9,000건",
+      "exposed": [
+        "회원 ID",
+        "생년월일",
+        "이메일 주소",
+        "고객 문의 내역"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "레진엔터테인먼트가 2024년 6월 이전 가입 고객의 데이터 유출을 공개하고 개인정보보호위원회에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "머니투데이 · 회사 발표 인용",
+          "url": "https://www.mt.co.kr/culture/2026/12/03/2026120309417878871"
+        },
+        {
+          "name": "스포츠투데이 · 서비스 공지 인용",
+          "url": "https://stoo.com/article.php?aid=110196082308"
+        }
+      ],
+      "exposureNote": "회사 공지는 암호화해 저장한 이름·전화번호·주소·환불계좌정보도 유출됐거나 유출 가능성이 있는 항목으로 안내했습니다."
+    },
     {
       "id": "torder-2026-12",
       "org": "torder",
@@ -3754,7 +3893,7 @@
       "summary": "회사는 백업 서버에서 일부 암호화 데이터가 외부로 반출된 정황을 확인하고 영향 가능 고객사에 안내했습니다.",
       "occurred": "정확한 발생일 조사 중",
       "firstPublished": "2026-10-23",
-      "published": "2026-10-26",
+      "published": "2026-12-02",
       "extent": "유출 여부와 영향 고객사 조사 중",
       "exposed": [],
       "exposureNote": "회사는 백업 내용에 개인정보가 포함된 고객사에서 유출 가능성이 있다고 밝혔습니다. 개발 서버 사건과의 관련성은 당시 조사 중이었습니다.",
@@ -3768,6 +3907,11 @@
           "date": "2026-10-26",
           "kind": "update",
           "text": "관계기관 신고 및 영향 가능 고객사 안내 사실을 추가로 설명."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "update",
+          "text": "티앤에스엔지니어링이 APO 백업서버 침해와 관련해 거래처 관계자의 개인정보 유출 가능성을 안내한 사실이 보도됐습니다."
         }
       ],
       "sources": [
@@ -3778,6 +3922,10 @@
         {
           "name": "더존비즈온 10월 26일 보도자료",
           "url": "https://www.douzone.com/media/media_room_read.jsp?id=3514"
+        },
+        {
+          "name": "데일리시큐 · 티앤에스엔지니어링 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209240"
         }
       ],
       "relatedIncidents": [
