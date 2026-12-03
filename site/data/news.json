@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T05:03:14+09:00",
-  "checkedAt": "2026-12-04T05:03:14+09:00",
+  "updatedAt": "2026-12-04T08:04:15+09:00",
+  "checkedAt": "2026-12-04T08:04:15+09:00",
   "items": [
     {
       "id": "0b977f26397e8b28ac49",
@@ -14,6 +14,21 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
+      ]
+    },
+    {
+      "id": "aac41068ba616d348972",
+      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T18:32:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "AI 보안"
       ]
     },
     {
@@ -104,10 +119,10 @@
       ]
     },
     {
-      "id": "25796fd33f444a192b91",
-      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
+      "id": "c91ab2eaae4fdcfb7332",
+      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENWl3bGNuZENGUVFEVzQ5eXV4NnY4Nkg2MmVhSDR4dS13eG5wVTI2eF85UjVlb3hqOGFweXhYNW1LUEI1UXQwQ01SR0tWMk81eXNBWXRXTm5VZTBYOVdFaHk5Q09KTEZpdy1j?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
       "topic": "incident",
       "published": "2026-12-02T22:41:00+09:00",
       "suspected": false,
@@ -118,17 +133,16 @@
       ]
     },
     {
-      "id": "aac41068ba616d348972",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "id": "25796fd33f444a192b91",
+      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENWl3bGNuZENGUVFEVzQ5eXV4NnY4Nkg2MmVhSDR4dS13eG5wVTI2eF85UjVlb3hqOGFweXhYNW1LUEI1UXQwQ01SR0tWMk81eXNBWXRXTm5VZTBYOVdFaHk5Q09KTEZpdy1j?oc=5",
       "topic": "incident",
-      "published": "2026-12-02T19:03:00+09:00",
+      "published": "2026-12-02T22:41:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "랜섬웨어",
         "AI 보안"
       ]
     },
@@ -442,20 +456,6 @@
       "mentions": [],
       "tags": [
         "침해 사고"
-      ]
-    },
-    {
-      "id": "c91ab2eaae4fdcfb7332",
-      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T11:30:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안"
       ]
     },
     {
