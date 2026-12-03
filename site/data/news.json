@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-03T11:00:34+09:00",
-  "checkedAt": "2026-12-03T11:00:34+09:00",
+  "updatedAt": "2026-12-03T14:01:36+09:00",
+  "checkedAt": "2026-12-03T14:01:36+09:00",
   "items": [
+    {
+      "id": "f2c68d025e06d2008a62",
+      "title": "[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’",
+      "source": "월간조선",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWx5aEpVSDlsWnMwZEJ4LVUxd0ItRXFLNUFydmxPMUw0OUVFa3pLOGpVY3BWLUU5MDVlS3FZMnpXZXhhZExmaVRsQVlpQnV3Ukh6Snl4dFpzQjR5SC03YUhUWW9FR3hDcml4Ng?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T11:39:57+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "f8e8cea20c476bf2df17",
       "title": "프로야구 구단 ‘엔씨다이노스’ 개인정보 유출... 유출 접속 키 악용 공격 탓",
