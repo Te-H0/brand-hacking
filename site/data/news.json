@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T20:56:43+09:00",
-  "checkedAt": "2026-12-03T20:56:43+09:00",
+  "updatedAt": "2026-12-04T00:03:48+09:00",
+  "checkedAt": "2026-12-04T00:03:48+09:00",
   "items": [
     {
       "id": "e739d0ae69a0995943e4",
@@ -208,6 +208,21 @@
       ]
     },
     {
+      "id": "ee01ad3b4b5e9cc786be",
+      "title": "독일, ‘AI 암호체계 해독설’ 검토 착수...보안 책임자 “그런 증거 없어”",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdGZ2ZWhtOUh1b0VSZHhCejJyQlcwSUZRUElOaGhiam1GcGV6b0tFWEE0MEJ6ejQwSl9ZNG5rWXVsNTZjd0szMEVCT2JwZFV5MVJrVTI0Qk9OdWQyZU1fQVoyNHdZX0FobWFjQldxOA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T19:51:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "AI 보안"
+      ]
+    },
+    {
       "id": "a316ef29b2403a04ccd6",
       "title": "삼성 기술 유출에 로펌 대표까지 연루…K반도체 보안 비상",
       "source": "이데일리",
@@ -219,21 +234,6 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
-      ]
-    },
-    {
-      "id": "ee01ad3b4b5e9cc786be",
-      "title": "독일, ‘AI 암호체계 해독설’ 검토 착수...보안 책임자 “그런 증거 없어”",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdGZ2ZWhtOUh1b0VSZHhCejJyQlcwSUZRUElOaGhiam1GcGV6b0tFWEE0MEJ6ejQwSl9ZNG5rWXVsNTZjd0szMEVCT2JwZFV5MVJrVTI0Qk9OdWQyZU1fQVoyNHdZX0FobWFjQldxOA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T16:23:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "AI 보안"
       ]
     },
     {
