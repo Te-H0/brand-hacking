@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-05T04:57:38+09:00",
-  "checkedAt": "2026-12-05T04:57:38+09:00",
+  "updatedAt": "2026-12-05T07:58:43+09:00",
+  "checkedAt": "2026-12-05T07:58:43+09:00",
   "items": [
+    {
+      "id": "259f3de982cc13e7a101",
+      "title": "구글 크롬, 내년 3월 일부 타원곡선 암호 사용 차단…양자내성암호 전환 신호탄",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHaHJQUFE0TW5ZM3M5Tlc5djZ1bWtIZzhxT2ctN0ZWOURoQ3BwMXNEelZxV1FfZndqVTl3SV9zWUxtY1FQRWJ0Umx1WDZlRWFPYmfSAVNBVV95cUxPMGh1ekN2Z3dodlF6TlNkWmlvN0o3Nk9NX0taTUhlc1RZaWpscHpTZy1ZT1lUbDg3d2pDWDVISmt1a0U4QkxBck5tVlRIUWtfZFFmUQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-05T06:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "호환성 변경"
+      ]
+    },
+    {
+      "id": "3fa172cf85bf4387bc95",
+      "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00NVFDOW1LTkM4eVVNSEp0b2dBY2FuRE9ydlRDNlNZT1FMNEpkOFh4Nkxfc0JRUHdyTGhiWmxMWnZXQXlrYzZDdkd2cS1neVZKdWNKZFhCWkw0VGc1Y2xsVjBJR1E5aWFaUXNSRg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T00:32:50+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "3ee088c3f7e49686e8e9",
       "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
