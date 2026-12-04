@@ -421,15 +421,25 @@ Publication batch:
             schema_path = temp / "schema.json"
             output_path = temp / "review.json"
             schema_path.write_text(json.dumps(schema))
-            subprocess.run(
-                ["codex", "exec", "--model", "gpt-6.2-sol", "--sandbox", "read-only",
-                 "--skip-git-repo-check", "--ephemeral", "--ignore-user-config",
-                 "--disable", "shell_tool", "-c", 'web_search="disabled"',
-                 "-c", 'approval_policy="never"', "-c", 'model_reasoning_effort="low"',
-                 "--output-schema", str(schema_path), "--output-last-message", str(output_path), "-"],
-                input=prompt, text=True, capture_output=True, cwd=directory, timeout=90, check=True,
-            )
-            reviewed = json.loads(output_path.read_text())["include"]
+            command = ["codex", "exec", "--model", "gpt-6.2-sol", "--sandbox", "read-only",
+                       "--skip-git-repo-check", "--ephemeral", "--ignore-user-config",
+                       "--disable", "shell_tool", "-c", 'web_search="disabled"',
+                       "-c", 'approval_policy="never"', "-c", 'model_reasoning_effort="low"',
+                       "--output-schema", str(schema_path), "--output-last-message", str(output_path), "-"]
+            for attempt in (1, 2):
+                output_path.unlink(missing_ok=True)
+                try:
+                    subprocess.run(command, input=prompt, text=True, capture_output=True,
+                                   cwd=directory, timeout=90, check=True)
+                    reviewed = json.loads(output_path.read_text())["include"]
+                    break
+                except (subprocess.SubprocessError, FileNotFoundError, ValueError, KeyError, TypeError) as error:
+                    reason = type(error).__name__
+                    if isinstance(error, subprocess.CalledProcessError):
+                        reason = f"Codex exited with status {error.returncode}"
+                    print(f"Sol review attempt {attempt}/2 failed ({reason}).", file=sys.stderr)
+                    if attempt == 2:
+                        raise
     except (OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError) as error:
         raise SystemExit("Sol review failed. The published news was kept for the next retry.") from error
     approved = {}
