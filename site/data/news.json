@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-04T21:01:38+09:00",
-  "checkedAt": "2026-12-04T21:01:38+09:00",
+  "updatedAt": "2026-12-04T23:56:41+09:00",
+  "checkedAt": "2026-12-04T23:56:41+09:00",
   "items": [
+    {
+      "id": "82422b5fe6c62f23a2aa",
+      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvaER2aTNmZWItaHBLRG9wMXFrSjhuRTlsX1ZtT1B6SnFvWTRFQktGQkFWOWNfazV0cXpwQjJiN0Q2ZGZTQk11VE5HMmdRX0NtQmc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T22:33:34+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "서비스 장애"
+      ]
+    },
+    {
+      "id": "72feac4d413d4009ecc5",
+      "title": "네이트, 외주 상담망 침해…\"개인정보 유출 여부 조사 중\"",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNTlKcVlhV3NvZndmaFVhb2NzUVZsckhiNzUzbkVWaTdFbk9FbGRTWThRVTNYYUNGVEVLUFlvX281RkI4NUxzOGFHNjFtcXJGX0VCV2I3OUNXcEhySzBlTkcyS1A?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T19:02:02+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ]
+    },
     {
       "id": "6f7669ef636f31a706c5",
       "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
@@ -51,6 +81,23 @@
       "relatedIncidentId": "nh-investment-2026"
     },
     {
+      "id": "606b33ede6d6f31ebc61",
+      "title": "삼성증권, 정보유출 고객 3만원 지원금·보상보험 제공",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sQVVmdzJ6dVdPSHlrV1JfVUJkNl96aXc5bFVmR0laOFBKcXowRmVqMmlvRGtsYjNQY05OVDlReHllREIzWkR5dGFYb19scHZ1bkk4ZVVGVW5sVXl6cDhsVjVpd0VoQjBjWU1EdnBVbjHSAXRBVV95cUxOVUdoTFJPQ2NfejFlT1VUaUNCVHNaaXk1STNNeGEteWo2Rk02eWcwbzRUU3NNcjNwWWpkYU9mek15ODBWaDZaQlA5dnpjVGpuT1VZbW5ubkJFbnc4VlZPQS1BQ20yQjM5WEdjRF9NVHp5VXhKQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T16:43:03+09:00",
+      "suspected": false,
+      "mentions": [
+        "samsung-securities"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "배상 안내"
+    },
+    {
       "id": "408420739786661f81cc",
       "title": "삼성증권, 개인정보 유출 고객에 3만원씩 지급…피해자 1만3895명으로 늘어",
       "source": "디지털데일리",
@@ -98,6 +145,20 @@
       ]
     },
     {
+      "id": "3435e11c2d1d1e8b5280",
+      "title": "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CeFpuOHdLamRXMW0wVzZ3TTg2ZGRmMTBENmhOdENmRDhlTU5ScXdwUHE4LWZHTzl0V1l2ME01X25oQVhneTdmbGh0bTl0QVNOdFVQUklsQUdNQjFreUthWWIzcmdpd1pSWkkxUw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T08:05:34+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "0b977f26397e8b28ac49",
       "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
       "source": "데일리시큐",
@@ -139,6 +200,21 @@
       "tags": [
         "암호 기술",
         "보안 정책"
+      ]
+    },
+    {
+      "id": "36dc892f17ddf4c60448",
+      "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0QUVoRmNycVN6QjEyOXItLUJMcUtkOWRCeTI2anVMSlZfOHN6WTg5cnRNWk1wel9YOTBsQndZSWhZcktfM0owdjVPNGdDa2d6YmdubFVrWjBvU203VjFYSEFxUExtM3YzQXZ0Qw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
       ]
     },
     {
@@ -510,7 +586,7 @@
       "id": "f7b2921365ca162e11e5",
       "title": "다나와 해킹으로 회원 개인정보 유출…서비스 순차 재개",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56ZGt6d2c1OHVpWFhMeHlzeU0zMnZ1amwxemwwZnlZNDlCWjRVMm9IN256ckZud0pRd2gydWtzSThNbDVCb0VBU3RuWDBDN3h6S1p4bGRYdnVaNEUya1Q4eTJGcGdkbmlIcG82T2F0cXNJcU1l0gF0QVVfeXFMTnpka3p3ZzU4dWlYWEx4eXN5TTMydnVqbDF6bDBmeVk0OUJaNFUyb0g3bnpyRm53SlF3aDJ1a3NJOE1sNUJvRUFTdG5YMEM3eHpLWnhsZFh2dVo0RTJrVDh5MkZwZ2RuaUhwbzZPYXRxc0lxTWU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PdXdzakdIa0sxNlo4RVpFaGEwU1Z1QU55bGM3WmtpX21BVnJVTF9VZGw1T0MwUGs0M2l0NG9oWUpCSHQwSTJVOGh0MlFMZ2dIM0RubHpmUFBEQ3FvWHFBME1Jclc0V0pxbVhLMGwyRlHSAXRBVV95cUxOemRrendnNTh1aVhYTHh5c3lNMzJ2dWpsMXpsMGZ5WTQ5Qlo0VTJvSDduenJGbndKUXdoMnVrc0k4TWw1Qm9FQVN0blgwQzd4ektaeGxkWHZ1WjRFMmtUOHkyRnBnZG5pSHBvNk9hdHFzSXFNZQ?oc=5",
       "topic": "incident",
       "published": "2026-11-29T16:49:16+09:00",
       "suspected": false,
