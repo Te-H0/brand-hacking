@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-03",
-  "updatedAt": "2026-12-04T00:05:51+09:00",
+  "reviewedOn": "2026-12-04",
+  "updatedAt": "2026-12-05T00:00:11+09:00",
   "organizations": [
     {
       "id": "samsung-securities",
@@ -1717,9 +1717,301 @@
         "모카시스템",
         "드림플러스 강남"
       ]
+    },
+    {
+      "id": "hwasun-cnuh",
+      "name": "화순전남대학교병원",
+      "category": "public",
+      "mark": "화순",
+      "color": "blue",
+      "aliases": [
+        "화순전남대학교병원"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "korea-development-bank",
+      "name": "한국산업은행",
+      "category": "finance",
+      "mark": "산은",
+      "color": "blue",
+      "aliases": [
+        "한국산업은행"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "trost",
+      "name": "트로스트",
+      "category": "platform",
+      "mark": "트로",
+      "color": "blue",
+      "aliases": [
+        "트로스트"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "segye-ilbo",
+      "name": "세계일보",
+      "category": "other",
+      "mark": "세계",
+      "color": "blue",
+      "aliases": [
+        "세계일보"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "greatbooks",
+      "name": "그레이트북스",
+      "category": "commerce",
+      "mark": "GB",
+      "color": "blue",
+      "aliases": [
+        "그레이트북스"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "hyosung-fms",
+      "name": "효성에프엠에스",
+      "category": "finance",
+      "mark": "효성",
+      "color": "blue",
+      "aliases": [
+        "효성에프엠에스"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "spectra",
+      "name": "스펙트라",
+      "category": "platform",
+      "mark": "스펙",
+      "color": "blue",
+      "aliases": [
+        "스펙트라"
+      ],
+      "country": "KR"
     }
   ],
   "incidents": [
+    {
+      "id": "spectra-2026-12",
+      "org": "spectra",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "스펙트라 상담 서비스 서버 침해 및 정보 유출 가능성",
+      "summary": "스펙트라가 일부 서버에서 외부 비인가 접근을 확인하고 상담 서비스 이용자 연락처의 유출 가능성을 공지했습니다.",
+      "occurred": "2026.12.02 침해 확인",
+      "firstPublished": "2026-12-02",
+      "published": "2026-12-02",
+      "extent": "유출 여부 및 규모 조사 중",
+      "exposed": [
+        "상담 서비스 이용자 연락처 유출 가능성"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "kind": "disclosed",
+          "text": "스펙트라가 일부 서버에서 외부 비인가 접근을 확인하고 상담 서비스 이용자 연락처의 유출 가능성을 공지했습니다."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "update",
+          "text": "위탁 고객사 네이트가 이메일 상담 시스템에서 고객 이메일 주소 조회 및 추출 정황을 확인했다고 안내했습니다. 실제 외부 반출 여부는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "스펙트라 공식 공지",
+          "url": "https://www.spectra.co.kr/NoticeView.html?id=security-incident-2026-12"
+        },
+        {
+          "name": "월요신문 · 네이트 고객 안내 인용",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321584"
+        }
+      ]
+    },
+    {
+      "id": "hyosung-fms-2026-12",
+      "org": "hyosung-fms",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "효성에프엠에스 자동이체 서비스 개인정보 유출",
+      "summary": "효성에프엠에스가 연동 프로그램과 관련된 접근 정보 노출로 시스템에 비정상적인 접근이 발생해 개인정보가 유출됐다고 공지했습니다.",
+      "occurred": "2026.11.28 비정상 접근",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "인원 미공개",
+      "exposed": [
+        "성명과 전화번호",
+        "일부 등록 이메일과 주소",
+        "일부 마스킹된 계좌번호와 신용카드 번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "효성에프엠에스가 연동 프로그램과 관련된 접근 정보 노출로 시스템에 비정상적인 접근이 발생해 개인정보가 유출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "효성에프엠에스 공식 공지",
+          "url": "https://www.hyosungfms.com/fo/bbs/noticeView.do?nttId=3170"
+        }
+      ]
+    },
+    {
+      "id": "greatbooks-2026-12",
+      "org": "greatbooks",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "그레이트북스 홈페이지 회원 개인정보 유출",
+      "summary": "그레이트북스가 홈페이지에 무단 접근한 제3자가 회원 개인정보를 조회한 사실을 확인해 고객에게 통지했습니다.",
+      "occurred": "2026.12.03 유출 인지",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "인원 미공개",
+      "exposed": [
+        "회원번호와 성명",
+        "전화번호와 주소 및 이메일",
+        "동의정보",
+        "로그인 아이디와 암호화된 비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "그레이트북스가 홈페이지에 무단 접근한 제3자가 회원 개인정보를 조회한 사실을 확인해 고객에게 통지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "경인매일 · 회사 안내 인용",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=661150"
+        }
+      ]
+    },
+    {
+      "id": "segye-ilbo-2026-12",
+      "org": "segye-ilbo",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "세계일보 채용 지원자 개인정보 유출",
+      "summary": "세계일보가 외부 침해로 채용 시스템에 보관된 입사지원자 정보가 유출됐다고 지원자들에게 알렸습니다.",
+      "occurred": "2026.11.21 최초 침해 확인",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "인원 미공개. 2016년 9월부터 2026년까지 입사지원서를 작성하거나 임시저장한 사람",
+      "exposed": [
+        "성명과 생년월일",
+        "전화번호와 이메일 및 주소",
+        "증명사진",
+        "학력과 경력 및 자기소개서",
+        "본인확인 연계정보(CI)와 전형결과"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "세계일보가 외부 침해로 채용 시스템에 보관된 입사지원자 정보가 유출됐다고 지원자들에게 알렸습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "TV조선 · 세계일보 이메일 통지 인용",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490254.html"
+        }
+      ]
+    },
+    {
+      "id": "trost-2026-12",
+      "org": "trost",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "트로스트 이용자·상담사 개인정보 및 정신건강 정보 유출",
+      "summary": "트로스트 운영사 다인이 일반 회원과 상담사 대상 공지에서 외부 침해로 개인정보와 상담 관련 민감정보가 유출됐다고 밝혔습니다.",
+      "occurred": "2026.11.26~11.30 침해",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "전체 피해 인원 미공개",
+      "exposed": [
+        "성명과 휴대전화번호",
+        "정신과 진료 경험과 상담 관련 내용",
+        "상담사 메모와 감정일기",
+        "일부 상담사 주민등록번호와 계좌정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "트로스트 운영사 다인이 일반 회원과 상담사 대상 공지에서 외부 침해로 개인정보와 상담 관련 민감정보가 유출됐다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 트로스트 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965"
+        }
+      ]
+    },
+    {
+      "id": "korea-development-bank-2026-12",
+      "org": "korea-development-bank",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "산업은행 퇴직연금·뱅킹 시스템 비정상 접근",
+      "summary": "산업은행이 퇴직연금 및 뱅킹 시스템의 비정상 외부 접근을 확인하고 고객 정보 유출 여부를 조사 중이라고 밝혔습니다.",
+      "occurred": "2026.12.03 비정상 접근 확인",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "유출 여부 및 규모 조사 중",
+      "exposed": [
+        "퇴직연금 가입정보 등 개인신용정보 유출 가능성"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "산업은행이 퇴직연금 및 뱅킹 시스템의 비정상 외부 접근을 확인하고 고객 정보 유출 여부를 조사 중이라고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · 산업은행 설명",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896725"
+        }
+      ]
+    },
+    {
+      "id": "hwasun-cnuh-2026-12",
+      "org": "hwasun-cnuh",
+      "status": "investigating",
+      "type": "랜섬웨어 의심",
+      "title": "화순전남대병원 전산 장애 및 랜섬웨어 의심",
+      "summary": "병원이 내부 전산 장애를 조사하다 랜섬웨어 공격 정황을 확인해 관계 당국에 신고했습니다. 당국은 환자 개인정보 유출 여부를 조사 중입니다.",
+      "occurred": "2026.12.02 전산 장애 발생",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "환자 개인정보 유출 여부 조사 중",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "병원이 내부 전산 장애를 조사하다 랜섬웨어 공격 정황을 확인해 관계 당국에 신고했습니다. 당국은 환자 개인정보 유출 여부를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 병원 설명",
+          "url": "https://www.yna.co.kr/view/AKR20261204175200054"
+        }
+      ]
+    },
     {
       "id": "moca-system-2026-12",
       "org": "moca-system",
@@ -1944,7 +2236,7 @@
       "summary": "삼성증권이 고객의 소리(VOC) 서비스에서 일부 첨부파일이 유출된 사실을 공개하고 후속 공지를 냈습니다.",
       "occurred": "2026.11.21",
       "published": "2026-11-27",
-      "extent": "12,168명 (11월 27일 발표 기준)",
+      "extent": "고객 13,895명 (12월 4일 발표 기준)",
       "extentLabel": "12,168명",
       "exposed": [
         "계좌번호",
@@ -1963,6 +2255,11 @@
           "date": "2026-11-27",
           "text": "2차 정밀 검증에서 3,927명이 추가 확인돼 전체 유출 고객은 12,168명으로 집계.",
           "kind": "revised"
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "update",
+          "text": "삼성증권이 고객 1,727명의 정보 유출을 추가로 확인해 피해 고객이 13,895명으로 늘었습니다. 회사는 피해 고객 1인당 3만원 지원을 안내했습니다."
         }
       ],
       "sources": [
@@ -1977,6 +2274,10 @@
         {
           "name": "연합인포맥스 · 삼성증권 후속 발표 인용",
           "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447005"
+        },
+        {
+          "name": "데일리시큐 · 회사 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963"
         }
       ],
       "firstPublished": "2026-11-23"
@@ -4032,6 +4333,11 @@
           "date": "2026-10-26",
           "kind": "update",
           "text": "관계기관 신고와 영향 가능 고객사 안내를 발표."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "update",
+          "text": "개발 서버 침해로 새빛회계법인의 위탁 고객사인 욜디벨로프먼트에쓰에이한국지점 임직원 3명의 개인정보 유출이 확인됐다는 현황이 보도됐습니다."
         }
       ],
       "sources": [
@@ -4042,6 +4348,10 @@
         {
           "name": "더존비즈온 후속 발표",
           "url": "https://www.douzone.com/media/media_room_read.jsp?id=3514"
+        },
+        {
+          "name": "보안뉴스 · 12월 4일 현황",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147792"
         }
       ],
       "exposureNote": "회사는 이 사건과 APO 백업 서버 사건의 관련성을 조사 중이라고 밝혔습니다.",
@@ -5237,19 +5547,26 @@
       "occurred": "2026.11.28~11.30 외부 접근, 11.30 유출 확인 및 신고",
       "firstPublished": "2026-12-01",
       "published": "2026-12-01",
-      "extent": "5,102명 (고객 60명, 임직원·협력사 직원 5,042명)",
+      "extent": "7,961명 (고객 2,919명, 임직원·협력사 직원 5,042명)",
       "extentLabel": "5,102명",
       "exposed": [
         "이름",
         "내부 고객관리번호",
         "사번",
-        "부서명"
+        "부서명",
+        "고객 계좌번호",
+        "고객 계좌 종류"
       ],
       "timeline": [
         {
           "date": "2026-12-01",
           "kind": "confirmed",
           "text": "NH투자증권은 비정상적인 외부 접근으로 고객과 임직원·협력사 직원 총 5,102명의 정보가 유출됐다고 밝혔습니다."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "update",
+          "text": "NH투자증권이 고객 2,859명의 성명과 계좌번호 및 계좌 종류 유출을 추가 확인했습니다. 고객 2,919명과 임직원·협력사 직원 5,042명이 확인됐습니다."
         }
       ],
       "sources": [
@@ -5260,6 +5577,10 @@
         {
           "name": "뉴시스 · 유출 규모와 조치",
           "url": "https://www.newsis.com/view/NISX20261201_0003890933"
+        },
+        {
+          "name": "데일리시큐 · 회사 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963"
         }
       ],
       "exposureNote": "고객에게는 이름과 내부 고객관리번호 등이 해당합니다. 회사는 주민등록번호, 계좌번호, 연락처 유출은 확인되지 않았다고 밝혔습니다."
@@ -5459,7 +5780,7 @@
       "occurred": "2026.11.04~11.06 비정상 접근, 11.17 인지",
       "firstPublished": "2026-11-24",
       "published": "2026-11-24",
-      "extent": "결제서비스 이용자 1,326명",
+      "extent": "결제서비스 이용자 1,327명",
       "extentLabel": "1,326명",
       "exposed": [
         "이름",
@@ -5467,13 +5788,19 @@
         "이메일",
         "주문번호",
         "결제 금액",
-        "자동결제 식별정보"
+        "자동결제 식별정보",
+        "일부 마스킹된 카드번호"
       ],
       "timeline": [
         {
           "date": "2026-11-24",
           "kind": "confirmed",
           "text": "웰컴페이먼츠 가맹점 관리자 페이지에서 비정상 접근이 발생해 결제서비스 이용자 1,326명의 개인신용정보가 유출됐습니다."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "update",
+          "text": "회사 4차 공지에서 전체 피해자 1,327명 가운데 35명의 일부 마스킹된 카드번호도 유출된 것으로 확인됐습니다."
         }
       ],
       "sources": [
@@ -5484,6 +5811,10 @@
         {
           "name": "전자신문 · 규모와 항목 보도",
           "url": "https://m.etnews.com/20261124000100"
+        },
+        {
+          "name": "데일리시큐 · 회사 4차 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209952"
         }
       ]
     },
