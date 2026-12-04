@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-04T23:56:41+09:00",
-  "checkedAt": "2026-12-04T23:56:41+09:00",
+  "updatedAt": "2026-12-05T04:57:38+09:00",
+  "checkedAt": "2026-12-05T04:57:38+09:00",
   "items": [
+    {
+      "id": "3ee088c3f7e49686e8e9",
+      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T23:50:18+09:00",
+      "suspected": false,
+      "mentions": [
+        "e9pay"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "82422b5fe6c62f23a2aa",
       "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
@@ -159,20 +175,6 @@
       ]
     },
     {
-      "id": "0b977f26397e8b28ac49",
-      "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWWR0cTU0RXZINmw1UG1ZNGhEVjBhZExrMmxJRDFxUHVnUWQyWVdYX3pGb1VTWmhYdFJONk9aLXV5MjRZX2pVZHNZMHFKTU4yMk5Ra2hSb01nSHNuVHFHUHZoZ2o2cFM2bThKWg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T21:29:23+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "aac41068ba616d348972",
       "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
       "source": "보안뉴스",
@@ -210,7 +212,9 @@
       "topic": "incident",
       "published": "2026-12-03T17:00:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "greatbooks"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
