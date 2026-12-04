@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-04T18:02:00+09:00",
-  "checkedAt": "2026-12-04T18:02:00+09:00",
+  "updatedAt": "2026-12-04T21:01:38+09:00",
+  "checkedAt": "2026-12-04T21:01:38+09:00",
   "items": [
+    {
+      "id": "6f7669ef636f31a706c5",
+      "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZ3RTT1A4RzVRclA0R3JIcmk3Z056alNWWVJFb0x1VTI2emg1bWYyNEFHY0w0Qkk0eUFNUWpUS2Mwd0FadlFLbGFCVlQ1ekJPN1Nzd2h2M2daVkpvNGtJUndRS09lNElSLXU0Vg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T18:07:28+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ]
+    },
+    {
+      "id": "698337215a3a26dba950",
+      "title": "국책은행인 산업은행도 해킹 피해...퇴직연금 가입자 정보 유출 가능성",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbmhSUGtTWEJCWUROdmVtT2ZqTFNJcEVpOWtyZF9TRUJRM1ZGaHlVcEktTmt0enRiZDRrbmI2Q0dlRkQwWGQyTE54NzZfWEgteS15eDVibXJ0aG1OQ1RsZWh4ZDFfVUV0eXhpTVdHRmRrX3BXTVVzTEN0RkF2NzlJUU9xRklEbHJxODdpcW1B?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T18:04:31+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "8f42f655c251fdf25d5a",
       "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
@@ -20,6 +49,23 @@
       ],
       "followup": "피해 규모 정정",
       "relatedIncidentId": "nh-investment-2026"
+    },
+    {
+      "id": "408420739786661f81cc",
+      "title": "삼성증권, 개인정보 유출 고객에 3만원씩 지급…피해자 1만3895명으로 늘어",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFbVAzVEloWW04WU1HYmFvVHZLQWhCZkFmY0xobnZVUmdLcjlWbFAtb1MwNDc4VS0wZUMtbG44Yl82WC1EeUFpV3VJblJwaE1mdzhHLWlvZTZkNUFOZmFlVmlkZzY?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T16:31:02+09:00",
+      "suspected": false,
+      "mentions": [
+        "samsung-securities"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "배상 안내"
     },
     {
       "id": "82d753f0ffb734adf646",
