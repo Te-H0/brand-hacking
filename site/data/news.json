@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-04T08:04:15+09:00",
-  "checkedAt": "2026-12-04T08:04:15+09:00",
+  "updatedAt": "2026-12-04T13:05:40+09:00",
+  "checkedAt": "2026-12-04T13:05:40+09:00",
   "items": [
+    {
+      "id": "82d753f0ffb734adf646",
+      "title": "英, 공공기관·핵심 인프라 랜섬웨어 몸값 지급 금지 추진",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HOWlfdm5EYUkwcnVrUnVNZmtDbWFjU05YOE8weGdhcUF2NzlKZTJWWWhibndBbm1WWkRvTXdlVFowUHMzZE1hMzcxZ2o4Zw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T11:04:39+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "보안 정책"
+      ]
+    },
+    {
+      "id": "78ad83b45cd04b419822",
+      "title": "美 배달앱 도어대시, AI 활용 해킹 당해 고객정보 유출",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xOVBMdDZ0Q3ZhOHdTMFR3X2ZISWVvbWloRU1OWDlPUDBGMHNOeWt2Yko0WmJ1anpVa283YzgzUHJpU3RoQmVSdEZ3WjVtYk85cHYtQmxn?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T09:11:30+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "AI 보안"
+      ]
+    },
     {
       "id": "0b977f26397e8b28ac49",
       "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
@@ -119,24 +149,24 @@
       ]
     },
     {
-      "id": "c91ab2eaae4fdcfb7332",
-      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
+      "id": "4bf6483d7e9f37eab334",
+      "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tWWxQRnF0RjI2QzRpbk5heEtXV1V6RXVCMUNsLTRnQ19xT0tNeldfNFNhbTZVeElIX3ZIX0RQR3dXS3BtOWpmREx2YmYwRVJrN2lrNHZycUFXX2ltQ04xdHJvSHQtWlJqWXJiOQ?oc=5",
       "topic": "incident",
-      "published": "2026-12-02T22:41:00+09:00",
+      "published": "2026-12-03T06:54:29+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "AI 보안"
+        "개인정보 유출"
       ]
     },
     {
-      "id": "25796fd33f444a192b91",
-      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
+      "id": "c91ab2eaae4fdcfb7332",
+      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENWl3bGNuZENGUVFEVzQ5eXV4NnY4Nkg2MmVhSDR4dS13eG5wVTI2eF85UjVlb3hqOGFweXhYNW1LUEI1UXQwQ01SR0tWMk81eXNBWXRXTm5VZTBYOVdFaHk5Q09KTEZpdy1j?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
       "topic": "incident",
       "published": "2026-12-02T22:41:00+09:00",
       "suspected": false,
@@ -279,6 +309,20 @@
       ]
     },
     {
+      "id": "25796fd33f444a192b91",
+      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENWl3bGNuZENGUVFEVzQ5eXV4NnY4Nkg2MmVhSDR4dS13eG5wVTI2eF85UjVlb3hqOGFweXhYNW1LUEI1UXQwQ01SR0tWMk81eXNBWXRXTm5VZTBYOVdFaHk5Q09KTEZpdy1j?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T11:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
+      ]
+    },
+    {
       "id": "a182f44399b008a22457",
       "title": "엑스게이트, 앤트로픽 AI 모델 활용 리눅스 RCE 취약점 발견",
       "source": "데이터넷",
@@ -304,6 +348,37 @@
         "coinone",
         "creverse"
       ],
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "a81cecdcf284060f4099",
+      "title": "몇 달 전 설치 파일에 취약점 그대로... 라즈베리파이, OS 설치 파일 매일 새로 만든다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MZWdvc3NVcXMzMEQ1WWlPYnVGYVVYc3VyVnU5LWFrNjRGTE0zZVZwM0xBb0xTOUdBVmRMUkdTeDFIVTB2TzNKME50am1ibUFabUVjZGs1elJ4MVNvUmhOSGJJNHBTa05GUmJn?oc=5",
+      "topic": "tech",
+      "published": "2026-11-30T23:55:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "취약점"
+      ]
+    },
+    {
+      "id": "6cd2cca54aae7340b4cc",
+      "title": "[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hVEdWOTRXOXZnaV9lcUhnZ1Y1YWZSZmJfbW9ISzZZaGg0MWNxNlIzT0pkTDZ6QUFzcEp1ZWw3QWF5V2xQVDRIdUFXNlVTTmhXSzRVUjVxTFM1TmQ4RUJsS3AwUHc1Z3lYREhsNA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-30T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "kakao"
+      ],
+      "reviewed": true,
       "tags": [
         "개인정보 유출"
       ]
