@@ -1,36 +1,7 @@
 {
-  "updatedAt": "2026-12-06T00:04:55+09:00",
-  "checkedAt": "2026-12-06T00:04:55+09:00",
+  "updatedAt": "2026-12-06T04:57:54+09:00",
+  "checkedAt": "2026-12-06T04:57:54+09:00",
   "items": [
-    {
-      "id": "2f804d14fbc5f06e3895",
-      "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40WmdfVVdmUldoZFR0OG1XaFhneElrZjRiQTMxRDV4b2dHR2hkS1RWbDhnZ0Z5bm9JME05SVJpRExBckNmb0Z1TkNBejFqcVdsYms1bEM4SDk4eXhRYzhRX2hqU1NnVHlj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T20:20:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "35301e350ac0ad314e9f",
-      "title": "웅진씽크빅 해킹에 개인정보 212건 유출… 자녀 이름·생년월일도",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbDBXYzVFRm1ROFRMeENlNkdFRUJxZG5qV1czak1sek1ORnMzdWJnaklFWUZXRWstZWEtZGpsZmpEV0xCaVhaMHhoRU9XR3JHSFJJRlFPWHhacUtzbkttRVR0eWJDNmVwY0U5WW5lUThleXpzYjZ4NVhTZDJGMkhhX3U2S3BmbGF1VUHSAZ4BQVVfeXFMT2NtN1RXa0JTUHlrZmdjUVhUbU1sOTNxQl9EbENYVVkycUc2Rld1WWtrRUVCbUozdHllWmxmc1ZpWHplb19oZTlkWkw0S043eWYtVTlocDd6YWhHRDFNN1V3b2F0SGFfRzZUd0JkMDUwQ1U1T0Vmd2NBS1pCeWJlbm9MQW1ac1huc3BHNjNPaVRFek5NYVJuQ2tGSzV0WGc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T20:10:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개"
-    },
     {
       "id": "0ef44cbdf71bd368e0ea",
       "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
@@ -39,21 +10,9 @@
       "topic": "incident",
       "published": "2026-12-05T19:04:43+09:00",
       "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "cec73c6c7d9feea31579",
-      "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUTVHNGpaWWt5U2NWTXRrVHJzbzMtb1ZLZWhyRWtTdlFaTzVzdVhkYkx4cld0VVNPTnJfNkZqakdNaVBHd0JTWk04U1ctVGNLQW92ZVJpSWdaejFLdHlVQlVsLUkxdUJ4aVRyN0RrbXrSAXRBVV95cUxPMDFlQnNQTkFOdTI5SW91c043ajFhX1JJcjhncXdfTldfeWNRaTB0RzMyY1NDUkwxZmVvcXpLamZmOWhSaThnNktiX3hwOHp0YWFIck1XUDZMeFZkMWx6NW94cEJRbmRNNWNwWkYxLXgyU0JqQw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T17:31:16+09:00",
-      "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "danal-entertainment"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -74,6 +33,21 @@
       ]
     },
     {
+      "id": "a81cecdcf284060f4099",
+      "title": "몇 달 전 설치 파일에 취약점 그대로... 라즈베리파이, OS 설치 파일 매일 새로 만든다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MZWdvc3NVcXMzMEQ1WWlPYnVGYVVYc3VyVnU5LWFrNjRGTE0zZVZwM0xBb0xTOUdBVmRMUkdTeDFIVTB2TzNKME50am1ibUFabUVjZGs1elJ4MVNvUmhOSGJJNHBTa05GUmJn?oc=5",
+      "topic": "tech",
+      "published": "2026-12-05T14:20:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "취약점"
+      ]
+    },
+    {
       "id": "259f3de982cc13e7a101",
       "title": "구글 크롬, 내년 3월 일부 타원곡선 암호 사용 차단…양자내성암호 전환 신호탄",
       "source": "서울경제",
@@ -86,20 +60,6 @@
       "tags": [
         "암호 기술",
         "호환성 변경"
-      ]
-    },
-    {
-      "id": "3fa172cf85bf4387bc95",
-      "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00NVFDOW1LTkM4eVVNSEp0b2dBY2FuRE9ydlRDNlNZT1FMNEpkOFh4Nkxfc0JRUHdyTGhiWmxMWnZXQXlrYzZDdkd2cS1neVZKdWNKZFhCWkw0VGc1Y2xsVjBJR1E5aWFaUXNSRg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T00:32:50+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -439,20 +399,6 @@
       ]
     },
     {
-      "id": "c91ab2eaae4fdcfb7332",
-      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T22:41:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안"
-      ]
-    },
-    {
       "id": "5a81ddb50447ed08adf0",
       "title": "병원 예약관리 플랫폼 ‘굿닥’ 9만3332명 개인정보 유출",
       "source": "보안뉴스",
@@ -629,21 +575,6 @@
       ]
     },
     {
-      "id": "a81cecdcf284060f4099",
-      "title": "몇 달 전 설치 파일에 취약점 그대로... 라즈베리파이, OS 설치 파일 매일 새로 만든다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MZWdvc3NVcXMzMEQ1WWlPYnVGYVVYc3VyVnU5LWFrNjRGTE0zZVZwM0xBb0xTOUdBVmRMUkdTeDFIVTB2TzNKME50am1ibUFabUVjZGs1elJ4MVNvUmhOSGJJNHBTa05GUmJn?oc=5",
-      "topic": "tech",
-      "published": "2026-11-30T23:55:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "취약점"
-      ]
-    },
-    {
       "id": "6cd2cca54aae7340b4cc",
       "title": "[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출",
       "source": "데일리시큐",
@@ -807,6 +738,20 @@
       "mentions": [],
       "tags": [
         "침해 사고"
+      ]
+    },
+    {
+      "id": "c91ab2eaae4fdcfb7332",
+      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
+      "topic": "incident",
+      "published": "2026-11-29T11:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
       ]
     },
     {
