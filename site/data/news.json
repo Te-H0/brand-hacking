@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-05T14:06:13+09:00",
-  "checkedAt": "2026-12-05T14:06:13+09:00",
+  "updatedAt": "2026-12-05T17:56:20+09:00",
+  "checkedAt": "2026-12-05T17:56:20+09:00",
   "items": [
+    {
+      "id": "cec73c6c7d9feea31579",
+      "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUTVHNGpaWWt5U2NWTXRrVHJzbzMtb1ZLZWhyRWtTdlFaTzVzdVhkYkx4cld0VVNPTnJfNkZqakdNaVBHd0JTWk04U1ctVGNLQW92ZVJpSWdaejFLdHlVQlVsLUkxdUJ4aVRyN0RrbXrSAXRBVV95cUxPMDFlQnNQTkFOdTI5SW91c043ajFhX1JJcjhncXdfTldfeWNRaTB0RzMyY1NDUkwxZmVvcXpLamZmOWhSaThnNktiX3hwOHp0YWFIck1XUDZMeFZkMWx6NW94cEJRbmRNNWNwWkYxLXgyU0JqQw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T17:31:16+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "0318105b895106296352",
+      "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXQmVEamNJRi1mOUFuaTRuc1Ywd19RdFk2MjhKSHA5OXhUOW9GdkhRdjRlNUpWdmdBdkNHZDFNVTRlOENwV2I4MEFMMVBiMjJOQm4tQTE5ZHZmYkZ4Zkp6SFVvS2JOWjBNZVdXSA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T17:30:44+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ]
+    },
     {
       "id": "259f3de982cc13e7a101",
       "title": "구글 크롬, 내년 3월 일부 타원곡선 암호 사용 차단…양자내성암호 전환 신호탄",
