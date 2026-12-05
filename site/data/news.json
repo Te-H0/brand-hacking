@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T20:56:56+09:00",
-  "checkedAt": "2026-12-05T20:56:56+09:00",
+  "updatedAt": "2026-12-06T00:04:55+09:00",
+  "checkedAt": "2026-12-06T00:04:55+09:00",
   "items": [
     {
       "id": "2f804d14fbc5f06e3895",
@@ -163,6 +163,23 @@
       ]
     },
     {
+      "id": "25fea2adda7e5dfc1b92",
+      "title": "삼성증권, 해킹 피해 1만 3895명에 지원금 3만원·수수료 면제",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZlIzMFh0SU1IRVZfa2UxdXF1RG8takVQNVA2N0c5ek1JOGFqUFlCdm5BS0oyS3prQnRWT0xIZXhQaFlGVkVmWVhpWW9HUDJXNDk5UEh5UW1LUXQwd0RB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T18:17:36+09:00",
+      "suspected": false,
+      "mentions": [
+        "samsung-securities"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "배상 안내"
+    },
+    {
       "id": "6f7669ef636f31a706c5",
       "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
       "source": "데일리시큐",
@@ -286,6 +303,21 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
+      ]
+    },
+    {
+      "id": "aac41068ba616d348972",
+      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T18:32:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "AI 보안"
       ]
     },
     {
@@ -522,21 +554,6 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
-      ]
-    },
-    {
-      "id": "aac41068ba616d348972",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
-      "topic": "incident",
-      "published": "2026-12-01T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "AI 보안"
       ]
     },
     {
