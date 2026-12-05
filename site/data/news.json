@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-05T17:56:20+09:00",
-  "checkedAt": "2026-12-05T17:56:20+09:00",
+  "updatedAt": "2026-12-05T20:56:56+09:00",
+  "checkedAt": "2026-12-05T20:56:56+09:00",
   "items": [
+    {
+      "id": "2f804d14fbc5f06e3895",
+      "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40WmdfVVdmUldoZFR0OG1XaFhneElrZjRiQTMxRDV4b2dHR2hkS1RWbDhnZ0Z5bm9JME05SVJpRExBckNmb0Z1TkNBejFqcVdsYms1bEM4SDk4eXhRYzhRX2hqU1NnVHlj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T20:20:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "35301e350ac0ad314e9f",
+      "title": "웅진씽크빅 해킹에 개인정보 212건 유출… 자녀 이름·생년월일도",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbDBXYzVFRm1ROFRMeENlNkdFRUJxZG5qV1czak1sek1ORnMzdWJnaklFWUZXRWstZWEtZGpsZmpEV0xCaVhaMHhoRU9XR3JHSFJJRlFPWHhacUtzbkttRVR0eWJDNmVwY0U5WW5lUThleXpzYjZ4NVhTZDJGMkhhX3U2S3BmbGF1VUHSAZ4BQVVfeXFMT2NtN1RXa0JTUHlrZmdjUVhUbU1sOTNxQl9EbENYVVkycUc2Rld1WWtrRUVCbUozdHllWmxmc1ZpWHplb19oZTlkWkw0S043eWYtVTlocDd6YWhHRDFNN1V3b2F0SGFfRzZUd0JkMDUwQ1U1T0Vmd2NBS1pCeWJlbm9MQW1ac1huc3BHNjNPaVRFek5NYVJuQ2tGSzV0WGc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T20:10:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "0ef44cbdf71bd368e0ea",
+      "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WQjc2aTJSRjVpRkhLUWU3UkxWcFVVRG5xNzlPZXNUdi1SdzQ3Y2p1UmlSbVlxdlNOZVpDd3Rwb1hqa0p1eExuNklLY0RfWUJwWmpOZG53?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T19:04:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "cec73c6c7d9feea31579",
       "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
@@ -246,21 +289,6 @@
       ]
     },
     {
-      "id": "aac41068ba616d348972",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T18:32:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "AI 보안"
-      ]
-    },
-    {
       "id": "e739d0ae69a0995943e4",
       "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
       "source": "보안뉴스",
@@ -494,6 +522,21 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
+      ]
+    },
+    {
+      "id": "aac41068ba616d348972",
+      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "AI 보안"
       ]
     },
     {
