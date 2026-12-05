@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-06T04:57:54+09:00",
-  "checkedAt": "2026-12-06T04:57:54+09:00",
+  "updatedAt": "2026-12-06T08:01:59+09:00",
+  "checkedAt": "2026-12-06T08:01:59+09:00",
   "items": [
+    {
+      "id": "66252c707cff327caccd",
+      "title": "오픈AI·앤스로픽, '양자내성암호' 내년 상반기 조기 전환…AI 보안 위협 고조",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81RVlzZzNQeEdMeGllUnkySUVrNThQYk5XZjhTcndIalVtMHNBWDBQY0ZENXhUTnlaenNwSUhScE51TENFMms3dXhNNU1nTW1kdlZwM09CVE4wUQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-06T06:30:25+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
     {
       "id": "0ef44cbdf71bd368e0ea",
       "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
@@ -25,6 +39,20 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXQmVEamNJRi1mOUFuaTRuc1Ywd19RdFk2MjhKSHA5OXhUOW9GdkhRdjRlNUpWdmdBdkNHZDFNVTRlOENwV2I4MEFMMVBiMjJOQm4tQTE5ZHZmYkZ4Zkp6SFVvS2JOWjBNZVdXSA?oc=5",
       "topic": "incident",
       "published": "2026-12-05T17:30:44+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ]
+    },
+    {
+      "id": "28efcddbda75b8714298",
+      "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KSmdBU1JjMmRGUnd4LXZEZ2xQVzdSVEF2QXpGcDRJUXdyMzFzbjFhV2ZPMmh2MVNLQkRZZDB3cUFGS1lyb1VRci13OXF3SU1uVktSazdnZVlTZl9xNmw2bngwTzRIU1Z6cHAtNw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T17:10:12+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
