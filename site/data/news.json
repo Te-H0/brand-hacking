@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T07:58:43+09:00",
-  "checkedAt": "2026-12-05T10:58:42+09:00",
+  "updatedAt": "2026-12-05T14:06:13+09:00",
+  "checkedAt": "2026-12-05T14:06:13+09:00",
   "items": [
     {
       "id": "259f3de982cc13e7a101",
@@ -75,6 +75,20 @@
       "tags": [
         "개인정보 유출",
         "공급망"
+      ]
+    },
+    {
+      "id": "c2ee0be002ac01816632",
+      "title": "'개인정보 유출' 1년도 안 지났는데 ..언더아머 또 털렸다",
+      "source": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6S2hOS0ZWcVYwZ3d2RzVlci1MMkpvMVI2Y2lZRzE3VUhpd1VEZm83Q0NaekhOZlBzRnBCbkxpNVhIN2lXQ294ellnQWJUcktqSXdZVW1kejLSAVhBVV95cUxQektoTktGVnFWMGd3dkc1ZXItTDJKbzFSNmNpWUcxN1VIaXdVRGZvN0NDWnpITmZQc0ZwQm5MaTVYSDdpV0NveHpZZ0FiVHJLakl3WVVtZHoy?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T18:19:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -724,7 +738,7 @@
       "id": "f75ffe8efb319f199a4f",
       "title": "[AI위클리] 랜섬웨어 주요 표적 된 한국…AI보험제 제안도",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OZkpFOXloZEpkZDZ3T1ZnUmtDTGxwdlRPMUdTRlc5RS1QaHZLQ09FVVliczJZblA4dklVeGpsVUZYX3EwWURBMmxuM0hBYUdXSVFZVWZDSnAtRmdaNTJjeNIBYEFVX3lxTE5OZkpFOXloZEpkZDZ3T1ZnUmtDTGxwdlRPMUdTRlc5RS1QaHZLQ09FVVliczJZblA4dklVeGpsVUZYX3EwWURBMmxuM0hBYUdXSVFZVWZDSnAtRmdaNTJjeA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aTDJlcWEtN2RRXzRtNWpnWG51djA4WV9ZdUduT3JNVGhHVk55Nl95WW5oSlJ2RS0zUDVzMFpVak15U3RYYk1ZR3V3UGhDTE5sazhGaTR4VndwMVXSAWBBVV95cUxOTmZKRTl5aGRKZGQ2d09WZ1JrQ0xscHZUTzFHU0ZXOUUtUGh2S0NPRVVZYnMyWW5QOHZJVXhqbFVGWF9xMFlEQTJsbjNIQWFHV0lRWVVmQ0pwLUZnWjUyY3g?oc=5",
       "topic": "incident",
       "published": "2026-11-29T09:30:00+09:00",
       "suspected": false,
