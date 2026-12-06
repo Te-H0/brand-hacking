@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-06T11:01:59+09:00",
-  "checkedAt": "2026-12-06T13:59:32+09:00",
+  "updatedAt": "2026-12-06T17:59:11+09:00",
+  "checkedAt": "2026-12-06T17:59:11+09:00",
   "items": [
+    {
+      "id": "28d603da348c8a6554c1",
+      "title": "검사도 털렸다…공소청 복지사이트 1.4만명 개인정보 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVDk5OGUwc2oxeFEwaU1EaFh5ZmI3aU5CblZRQWl3eGdJLTlUNW53WkNqVDU4TktwcEZFSnM0UHo0b2ZKNWhQV3dfZ0F3emVtM3lBeVpKUnB4dzjSAWBBVV95cUxPQnVONXJEN185UzlrUnphVnZTbUdfOUk3LTNPcFY1UWZYTjNtTlU3bWdHVHQzenhXZjdhajB1a3BROHRSdjl6NWFkeWJNM29VdmtoS1JkTVpxaXltTEw5M24?oc=5",
+      "topic": "incident",
+      "published": "2026-12-06T15:30:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "131a934f2002cb5b4d72",
+      "title": "회계 클라우드와 공급망 관리 서비스 동시 중단…일본 B-EN-G 고객 4곳 랜섬웨어 피해",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ubFN3RHFtZHlZU1lubE5tOWl2c1RXWkRuRXplVGhQSllXT01ueG04M09aT3NQOU90SjNCR2xBUFJtcENFMHBZYjdBZWlLOHF1Wjl6bnJBdlBoSGR0aGY3XzVCN0hkUExDRGEtTQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-06T13:54:09+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "서비스 장애"
+      ]
+    },
     {
       "id": "66252c707cff327caccd",
       "title": "오픈AI·앤스로픽, '양자내성암호' 내년 상반기 조기 전환…AI 보안 위협 고조",
@@ -309,18 +338,17 @@
       ]
     },
     {
-      "id": "aac41068ba616d348972",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "id": "de8a4b60f093fb9505e0",
+      "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Yd0RDUl94X3BfWmNiT3kwc2hkZTNIOGZVRk1mZ0RlOXRfVTZTMU5fOWxHUXVEcDRLNkFGWlFvM3g1b0ZmWFBWd2xZMnZ0cUhLLU1vc1J2aklkLUNJMEx0aW5TUTR3QWFWUnM0UQ?oc=5",
       "topic": "incident",
-      "published": "2026-12-03T18:32:00+09:00",
+      "published": "2026-12-03T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "랜섬웨어",
-        "AI 보안"
+        "개인정보 유출"
       ]
     },
     {
@@ -396,6 +424,21 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
+      ]
+    },
+    {
+      "id": "a7c75c6b7a5109350767",
+      "title": "오픈SSL 취약점 11건 공개, 최신 버전 업데이트 서둘러야",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNlE1cTgxVUpUZzdJSG5YMkRxVnAxeEFhenl2RmxGcEdhM2NVamI2dE40cUJsUk96WUxXekV1d09RYkJma28xUjE3cW5FTEltMTBsT2J3?oc=5",
+      "topic": "tech",
+      "published": "2026-12-03T11:37:53+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
       ]
     },
     {
@@ -528,6 +571,21 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
+      ]
+    },
+    {
+      "id": "aac41068ba616d348972",
+      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "topic": "incident",
+      "published": "2026-12-01T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "AI 보안"
       ]
     },
     {
