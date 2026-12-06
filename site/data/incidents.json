@@ -1,9 +1,44 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-05",
-  "updatedAt": "2026-12-06T00:07:37+09:00",
+  "reviewedOn": "2026-12-06",
+  "updatedAt": "2026-12-07T00:01:58+09:00",
   "organizations": [
+    {
+      "id": "public-prosecution-service",
+      "name": "공소청",
+      "category": "public",
+      "mark": "공소청",
+      "color": "blue",
+      "aliases": [
+        "공소청"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "pyungkang-church",
+      "name": "평강제일교회",
+      "category": "service",
+      "mark": "평강",
+      "color": "blue",
+      "aliases": [
+        "평강제일교회",
+        "평강"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "linkhub",
+      "name": "링크허브",
+      "category": "platform",
+      "mark": "아만다",
+      "color": "blue",
+      "aliases": [
+        "링크허브",
+        "아만다"
+      ],
+      "country": "KR"
+    },
     {
       "id": "11st",
       "name": "11번가",
@@ -1891,6 +1926,111 @@
   ],
   "incidents": [
     {
+      "id": "public-prosecution-service-2026-12",
+      "org": "public-prosecution-service",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "공소청 복지사이트 전·현직 직원 개인정보 유출",
+      "summary": "공소청은 직원 전용 복지사이트에서 외부 비정상 접근으로 개인정보가 유출됐다고 12월 6일 밝혔습니다. 외부 접속을 차단하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.04 비정상 접근",
+      "firstPublished": "2026-12-06",
+      "published": "2026-12-06",
+      "extent": "전·현직 직원 13,927명",
+      "exposed": [
+        "이름·소속·직급·전현직 여부"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "kind": "disclosed",
+          "text": "공소청은 직원 전용 복지사이트에서 외부 비정상 접근으로 개인정보가 유출됐다고 12월 6일 밝혔습니다. 외부 접속을 차단하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 공소청 발표",
+          "url": "https://www.yna.co.kr/view/AKR20261206035500004"
+        },
+        {
+          "name": "YTN · 공소청 발표",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612061548076408"
+        }
+      ]
+    },
+    {
+      "id": "pyungkang-church-2026-12",
+      "org": "pyungkang-church",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "평강제일교회 위탁업체 보관 문서에서 교인 정보 유출",
+      "summary": "교회는 교적·헌금 시스템 위탁업체의 작업 문서에서 교인 정보가 유출됐다고 12월 4일 공지했습니다.",
+      "occurred": "2026.10.06 위탁업체 작업 문서 유출",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "교인 4,788명",
+      "exposed": [
+        "교적번호·이름 등 교적 정보",
+        "일부 연락처·주소·생년월일·이메일",
+        "일부 신앙 관련 정보와 헌금 기록"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "교회는 교적·헌금 시스템 위탁업체의 작업 문서에서 교인 정보가 유출됐다고 12월 4일 공지했습니다."
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "update",
+          "text": "교회가 헌금 기록 유출 대상자를 10명에서 20명으로 정정했습니다. 20명은 전체 피해 인원에 포함됩니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "평강제일교회 공식 공지",
+          "url": "https://www.pyungkang.com/news_01/195463?order_type=desc&sort_index=regdate"
+        },
+        {
+          "name": "데일리시큐 · 교회 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210006"
+        }
+      ]
+    },
+    {
+      "id": "linkhub-2026-12",
+      "org": "linkhub",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "아만다 회원 개인정보 유출",
+      "summary": "아만다 운영사 링크허브가 회원 개인정보 유출을 12월 1일 공지했습니다.",
+      "occurred": "발생일 미공개",
+      "firstPublished": "2026-12-01",
+      "published": "2026-12-01",
+      "extent": "전체 피해 인원 미공개",
+      "exposed": [
+        "회원 계정·프로필·익명 게시판 기록",
+        "본인인증 사진·등록된 지인 연락처·채팅 메시지·만남 약속 기록"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "kind": "disclosed",
+          "text": "아만다 운영사 링크허브가 회원 개인정보 유출을 12월 1일 공지했습니다."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "update",
+          "text": "운영사가 본인인증 사진, 지인 연락처, 채팅 메시지, 만남 약속 기록 등 추가 유출 항목을 알렸습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 운영사 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210007"
+        }
+      ]
+    },
+    {
       "id": "11st-2026-12",
       "org": "11st",
       "status": "confirmed",
@@ -1942,12 +2082,21 @@
           "date": "2026-12-05",
           "kind": "disclosed",
           "text": "회사가 회원정보를 열람할 수 있는 상태였다고 회원에게 안내했습니다. 추가 유출과 외부 반출 여부를 조사 중입니다."
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "update",
+          "text": "해비치호텔앤드리조트, 롤링힐스 호텔, 해비치컨트리클럽 서울·제주 등 4개 사업장의 안내문이 확인됐습니다. 피해 인원과 실제 외부 반출 여부는 확인되지 않았습니다."
         }
       ],
       "sources": [
         {
           "name": "경인매일 · 회사 안내 인용",
           "url": "https://www.kmaeil.com/news/articleView.html?idxno=661152"
+        },
+        {
+          "name": "데일리시큐 · 사업장별 공지 확인",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210002"
         }
       ]
     },
@@ -5426,13 +5575,20 @@
       "occurred": "2026.11.29 비정상 접근 확인",
       "firstPublished": "2026-11-30",
       "published": "2026-11-30",
-      "extent": "일부 회원 (유출 항목과 규모 조사 중)",
-      "exposed": [],
+      "extent": "일부 고객 (전체 인원 미공개)",
+      "exposed": [
+        "휴대전화번호"
+      ],
       "timeline": [
         {
           "date": "2026-11-30",
           "kind": "disclosed",
           "text": "회사가 회원 유출과 영향받은 서비스를 안내했습니다."
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "update",
+          "text": "고객에게 보낸 후속 안내에서 서비스 이용이나 문의 과정에 제공한 휴대전화번호가 유출됐다고 밝혔습니다. 전체 피해 인원은 공개하지 않았습니다."
         }
       ],
       "sources": [
@@ -5443,6 +5599,10 @@
         {
           "name": "머니투데이방송 · 영향받은 서비스",
           "url": "https://news.mtn.co.kr/article/2026113017330081252"
+        },
+        {
+          "name": "데일리시큐 · 고객 통지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210008"
         }
       ]
     },
