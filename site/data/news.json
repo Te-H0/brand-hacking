@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T17:59:11+09:00",
-  "checkedAt": "2026-12-06T17:59:11+09:00",
+  "updatedAt": "2026-12-06T20:57:44+09:00",
+  "checkedAt": "2026-12-06T20:57:44+09:00",
   "items": [
     {
       "id": "28d603da348c8a6554c1",
@@ -15,6 +15,37 @@
       "tags": [
         "개인정보 유출"
       ]
+    },
+    {
+      "id": "e739d0ae69a0995943e4",
+      "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
+      "topic": "tech",
+      "published": "2026-12-06T14:43:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
+      ]
+    },
+    {
+      "id": "7750af4168570f5d6eea",
+      "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVHhLd3J3WHRjNExyU1lObVFaZmxhM1AzOGR1aFhxeGxPRWR0c2JhdldvWlR3TmFveDVEQ0FLeFByOFI5ME1Fd1hMQmh2OVBET1MzWWlUM1g5d01jNXJJdTJCTlV2cnNELXhWVg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-06T13:59:47+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "followup": "피해 규모 정정"
     },
     {
       "id": "131a934f2002cb5b4d72",
@@ -86,21 +117,6 @@
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "보안 정책"
-      ]
-    },
-    {
-      "id": "e739d0ae69a0995943e4",
-      "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
-      "topic": "tech",
-      "published": "2026-12-05T14:20:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
         "보안 정책"
       ]
     },
@@ -280,7 +296,7 @@
       "id": "408420739786661f81cc",
       "title": "삼성증권, 개인정보 유출 고객에 3만원씩 지급…피해자 1만3895명으로 늘어",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFbVAzVEloWW04WU1HYmFvVHZLQWhCZkFmY0xobnZVUmdLcjlWbFAtb1MwNDc4VS0wZUMtbG44Yl82WC1EeUFpV3VJblJwaE1mdzhHLWlvZTZkNUFOZmFlVmlkZzY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GUlFBbDA4bDF1UFlmZmFWX0V5QndQcjk2S1hmS0VmZEJOX3cwRkdQWG9EYnRmS293TXJ2ZmhySmNuX3FUbWQ2WlR3TVdyVUNhNUY4N1VHMUlIa0l3ZW4zeGpB?oc=5",
       "topic": "incident",
       "published": "2026-12-04T16:31:02+09:00",
       "suspected": false,
