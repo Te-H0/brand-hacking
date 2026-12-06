@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T23:59:42+09:00",
-  "checkedAt": "2026-12-06T23:59:42+09:00",
+  "updatedAt": "2026-12-07T04:58:13+09:00",
+  "checkedAt": "2026-12-07T04:58:13+09:00",
   "items": [
     {
       "id": "e739d0ae69a0995943e4",
@@ -18,35 +18,6 @@
       ]
     },
     {
-      "id": "1de003f7092ca4dc95eb",
-      "title": "공소청 직원 1만 3천여 명 개인정보 유출…“사건 처리 시스템과는 분리”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfZzA0akgxVDh4cVpZY2NIRXh1Zmp0bUgwU3VVMzR3RkxjcUM3VXFTMzI2ZWVWU01XaXM3eE1Uc1VCMXBvdVNwSVJkRmdEZmF3XzBhSGlrWWtXcWc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-06T15:31:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "조사 결과"
-    },
-    {
-      "id": "28d603da348c8a6554c1",
-      "title": "검사도 털렸다…공소청 복지사이트 1.4만명 개인정보 유출",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVDk5OGUwc2oxeFEwaU1EaFh5ZmI3aU5CblZRQWl3eGdJLTlUNW53WkNqVDU4TktwcEZFSnM0UHo0b2ZKNWhQV3dfZ0F3emVtM3lBeVpKUnB4dzjSAWBBVV95cUxPQnVONXJEN185UzlrUnphVnZTbUdfOUk3LTNPcFY1UWZYTjNtTlU3bWdHVHQzenhXZjdhajB1a3BROHRSdjl6NWFkeWJNM29VdmtoS1JkTVpxaXltTEw5M24?oc=5",
-      "topic": "incident",
-      "published": "2026-12-06T15:30:21+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "7750af4168570f5d6eea",
       "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
       "source": "데일리시큐",
@@ -54,7 +25,9 @@
       "topic": "incident",
       "published": "2026-12-06T13:59:47+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "pyungkang-church"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
@@ -376,7 +349,9 @@
       "topic": "incident",
       "published": "2026-12-03T17:00:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "linkhub"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -905,7 +880,9 @@
       "topic": "incident",
       "published": "2026-11-29T05:12:25+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "pyungkang-church"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
