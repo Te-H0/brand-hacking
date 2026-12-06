@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-07T04:58:13+09:00",
-  "checkedAt": "2026-12-07T04:58:13+09:00",
+  "updatedAt": "2026-12-07T07:58:46+09:00",
+  "checkedAt": "2026-12-07T07:58:46+09:00",
   "items": [
+    {
+      "id": "86661da6b29e11681826",
+      "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qUUpDV2VEWEFSU2VTcjVSMEt6SHY0a2NlOGF3TDJfRmJrVXNOUzVPTmR5MDVaMGRUclZZNDJxRi1BSmdtaWhTMG9lQUJjZEctWnplSklZRzVoXy1BUHM3Xzk3b3hDdlcxbzJfMg?oc=5",
+      "topic": "tech",
+      "published": "2026-12-07T07:43:24+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
+      ]
+    },
     {
       "id": "e739d0ae69a0995943e4",
       "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
