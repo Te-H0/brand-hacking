@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T23:55:38+09:00",
-  "checkedAt": "2026-12-07T23:55:38+09:00",
+  "updatedAt": "2026-12-08T05:02:30+09:00",
+  "checkedAt": "2026-12-08T05:02:30+09:00",
   "items": [
     {
       "id": "a237841f0fb36c330d60",
@@ -10,42 +10,15 @@
       "topic": "tech",
       "published": "2026-12-07T23:44:49+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "nhn-cloud"
+      ],
       "reviewed": true,
       "tags": [
         "취약점",
         "보안 업데이트"
       ],
       "followup": "대응 안내"
-    },
-    {
-      "id": "0143671e46bd0a944f49",
-      "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UN2I3RnppUXl6bzgzMllaMXFoVVlwUkcwOUVpYWI3eWVxbmRkMlVoUTgzRU5acDhVd2t1NF9hZkUxOHJJT1V1UWNZaEgzOEx2RHR1OUZKSXpzRUowX2c0SE84QlhXNnJoVFNSVw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T23:29:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "b1335561a180ebdd740a",
-      "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSkNqQzhrcUlQUm9hcmhhcnMxTzJManFzTFhHdy11NkdWd0ctZXdTeENFcmQwUXMwbHR6dTVTU0xXQmd4MFNoaDJXZDZXRl9idGFIS1BXZDRWeHR5SVRWdUVXT3pZdHpaUDVwYg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T22:40:12+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "서비스 장애"
-      ]
     },
     {
       "id": "894e06c5195d17c9fd38",
@@ -62,21 +35,6 @@
       ]
     },
     {
-      "id": "85c43e33101d60e1b0ab",
-      "title": "행복ICT 서버 해킹…세종로컬푸드 회원·생산자 개인정보 유출 우려",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XZGd5MnA4MmFzRDkydzducVFnc3JzTDJmWGFRZ0xMNU9UOGtrcVVvYW5hR1NVaEhjV3FxMDBfaTRWclIxYUFwWTJTc2h3OXUxVGdTV1YtRmJZblBRbHdmWnRlOTU1TmlqdWEzWg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T22:16:42+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ]
-    },
-    {
       "id": "46d4724ab724da190459",
       "title": "미 NSA, AI 암호학 연구에 규제 “안보 위협…보안 인가자만 허용”",
       "source": "경향신문",
@@ -89,22 +47,6 @@
       "tags": [
         "보안 정책",
         "암호 기술"
-      ]
-    },
-    {
-      "id": "e5d78b37f3b3893de5c8",
-      "title": "파르나스호텔 해킹…식음 예약 고객 이름·전화번호 유출",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAycmFpWU5jMURKNDJaWkoxbnNqRmxjVjZxWnhadS12WVVkQjB3VW40aHpIdVBoWjhNRm1vc1V0b1VyOHBVSzJTWTlBaktLUU85M2tlZFh3?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T19:45:49+09:00",
-      "suspected": false,
-      "mentions": [
-        "parnas"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -146,6 +88,7 @@
       "published": "2026-12-07T17:13:48+09:00",
       "suspected": false,
       "mentions": [
+        "metam",
         "coinone"
       ],
       "reviewed": true,
@@ -198,50 +141,6 @@
       "tags": [
         "개인정보 유출"
       ]
-    },
-    {
-      "id": "6961cdcdf9ec828b394b",
-      "title": "NHN클라우드 해킹 피해…외부인 무단 접속·악성코드 설치 확인",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNVQ4RVJQVDFLMmxnMVowaVBYSnRta3hBUGhCM1N1MVZIQVllQzFjYzRDVkRhdF9QZnd1LWhPUzBwYUxMYWxMRXFJNXFEcmhWcVh2WHdCRlhzdVE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T14:17:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안"
-      ],
-      "followup": "조사 결과"
-    },
-    {
-      "id": "7573256a7797cec0e440",
-      "title": "LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BVEJKSVdJdnBwak9RSDVPRU5DcERXSDdLWkdIWDlXV3B6NVp1a00zeV9oZHN4VnN3XzkwV3ZYalBFblVQaTFJVmhzbG84UnNGam5OYml5UGdHTGF3R21iNERnYV94eHpENGlB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T13:38:40+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안"
-      ]
-    },
-    {
-      "id": "ef0156d73d8d2e9ff6c3",
-      "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZUE1d090ZnZCZE0xOWx4aU5GZVZXbVFvcXpQS01mbDdBVGFIazF6WE1DUm1NRXRyRXNOeGhzeEVlYmlxMnZfd1Fnc2ZoaVlQVmtIWlNiai1Rdk5VZTRwR09rZUgtUTA2c29B?oc=5",
-      "topic": "tech",
-      "published": "2026-12-07T11:01:35+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "followup": "조사 결과"
     },
     {
       "id": "f90f2086f237eceef909",
@@ -303,20 +202,6 @@
       ],
       "followup": "유출 항목 공개",
       "relatedIncidentId": "haevichi-2026-12"
-    },
-    {
-      "id": "86661da6b29e11681826",
-      "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qUUpDV2VEWEFSU2VTcjVSMEt6SHY0a2NlOGF3TDJfRmJrVXNOUzVPTmR5MDVaMGRUclZZNDJxRi1BSmdtaWhTMG9lQUJjZEctWnplSklZRzVoXy1BUHM3Xzk3b3hDdlcxbzJfMg?oc=5",
-      "topic": "tech",
-      "published": "2026-12-07T07:43:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개발 기술"
-      ]
     },
     {
       "id": "7750af4168570f5d6eea",
@@ -1022,6 +907,7 @@
       "published": "2026-12-01T01:19:21+09:00",
       "suspected": false,
       "mentions": [
+        "metam",
         "coinone",
         "creverse"
       ],
