@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-07T14:02:58+09:00",
-  "checkedAt": "2026-12-07T14:02:58+09:00",
+  "updatedAt": "2026-12-07T18:04:33+09:00",
+  "checkedAt": "2026-12-07T18:04:33+09:00",
   "items": [
+    {
+      "id": "8731644ceeabb45a3d52",
+      "title": "산업은행 해킹으로 216명 개인정보 유출…“주민번호·계좌번호 포함”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvMDI1dy1LWVA1SGEzUzNfRWNlTHlsYnp3TFFUTFVSenplTlpnYktpbGp4LXRQcWJOZGoxRjdvdXpqRTFDU1VMVGJpWlBGZEh5V1dYa2Z6RXBnbFE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T17:21:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "c06e32e8fbbae70a3e90",
+      "title": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZEd0VHBmckJYZDgwWlJGZkV6b3l1V1hZbDRodWRwdXFmSUVSMHBWTnB0Q3ZxWVhBcEpITVVKWnhpT21rWk1xQlFEcjNFb1hlWnQycFNybURJUTZ6RmNmeEV3Q0FKLTBzVS02Wg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T17:13:48+09:00",
+      "suspected": false,
+      "mentions": [
+        "coinone"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "df3b019ab2740a8f527d",
+      "title": "[속보]LG엔솔, 개인정보 유출 정황도…개인정보위 신고 접수",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85dGFFR25MczBXUU1qaGRnamVHUzhiU2pfR245TDNOYkVTQlhyYzVTNGVRMk01TzdlTWhyWnIyLS1nX3pXS1FaQWtJZVBLb3ZiRm93OG93emhqb0syX3lZZ2oxZDBfYms?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T15:59:32+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "조사 결과"
+    },
+    {
+      "id": "af67db51c2ad24d4b7f0",
+      "title": "LF몰 고객 15만여명 개인정보 유출…아이디·휴대전화번호 등 포함",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNGZFZEJyUWdUV1JiQW1PamQ0dXRoYWpoS3JTT01HQldPZ092TTZjc1EzN1E3a19Kck1xd2lHaDlCNXl6VllBS0NNMFJkQlpmNDhDRlM2SWNRdnV0N0Ixd0E1SVg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T15:33:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "6961cdcdf9ec828b394b",
+      "title": "NHN클라우드 해킹 피해…외부인 무단 접속·악성코드 설치 확인",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNVQ4RVJQVDFLMmxnMVowaVBYSnRta3hBUGhCM1N1MVZIQVllQzFjYzRDVkRhdF9QZnd1LWhPUzBwYUxMYWxMRXFJNXFEcmhWcVh2WHdCRlhzdVE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T14:17:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
+      ],
+      "followup": "조사 결과"
+    },
     {
       "id": "7573256a7797cec0e440",
       "title": "LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건",
@@ -1511,19 +1588,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VWDJyUWswZUtqdXhVdEpNRWlKcHp4N2N0UHN0d0JWdlN1cU82ekFUakhpel9KeDlGdHR2anRWUTBVZGdPdEl1X3hQMW9zdVpvZGkxWXMwSVJ1UXJkWFQzQWx5Tl9MbDVTRjBB?oc=5",
       "topic": "tech",
       "published": "2026-11-12T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
-      ]
-    },
-    {
-      "id": "d8d69cab240e247dde9b",
-      "title": "큐냅 NAS 실제 해킹 피해 확인, 'Plex2Shell' 취약점 긴급 패치 권고",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZejdoMER4TnBNRWUwUkItMUpuS2dUQWdrTkV1ZDU3OXdlRGlGSVgtMVIwYnEwTTBKZHB2SDhRZGRrY0hscjgwZWNNU1UtQklxZXltRnVyVy0xSzlxdXFnbEpWakFSY0huQ3JGag?oc=5",
-      "topic": "tech",
-      "published": "2026-11-07T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "tags": [
