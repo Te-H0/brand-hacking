@@ -1,7 +1,53 @@
 {
-  "updatedAt": "2026-12-07T07:58:46+09:00",
-  "checkedAt": "2026-12-07T07:58:46+09:00",
+  "updatedAt": "2026-12-07T11:00:24+09:00",
+  "checkedAt": "2026-12-07T11:00:24+09:00",
   "items": [
+    {
+      "id": "3779196c53ef4d43d58d",
+      "title": "LG엔솔, 글로벌 생산 중단…해킹 피해 확산 방지",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfc2o0M1JRdlBST2lCSVVIUF9KQkJxZVRVY3hxVHNCVnhPYlJ4M3VCaUgtNEJtYldNZlllT2c4Y1U2OFZiTlgtZ2JvYW1DNHVEZE8yVjB3?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T10:28:13+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ]
+    },
+    {
+      "id": "47341ea26765bc41da63",
+      "title": "백업 데이터 노린 해킹 주의보…아크로니스·빔 취약점 악용 확인",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNHlHUTJ4R0FOZUtabktuVjE1VThEaEp4Q2oxSEVZX18xZ0tzZ181RjBwbGRVdzZNbTJIWkI5Q01OV04xNzdhQ2Mxek1HV3NhdHUwaVlpNUVpd19vaXRHNUV5OElIdDEwdEY1VWVoUFrSAXRBVV95cUxOWHdOZWNiY29STTk4cVgxVVliVTZkUmY5UGpqd3JhWTJZVWktUTJvb0kyc1NfVUlQVVo2WnYyNEp1OG1wMl9naU9xYmJDUC1KTzRIUm9zYjdjWW5FOEhyazcyVGUzQWgzdTZVLXdMNWtSOW5vcA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-07T10:13:59+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ]
+    },
+    {
+      "id": "fd899b692a529d34404f",
+      "title": "해비치호텔앤드리조트 해킹 피해…성명·주소·회원번호 노출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiYTJhV3dITmw2OHZON3lKbW8yMUVUZGZtT29mS3hZTUhfRGVYZUI5d1RUTVFsYk84cVlkWEkySFExWE8zRlh0bFQ1Tkd6VTRqVXlQZWpLTDhCeWfSAWBBVV95cUxOMVo4N2pfd2tIWmZWeVNtZWVYWGhLQzZyMU5kbXl5cUE4QlR0TTIwY202V0hVVktiNFMzMmEtMVNFUjl2dHRiSkpETThCZ1h5WnJnaEdrRVJCY1ZTb09rT2g?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T09:46:13+09:00",
+      "suspected": false,
+      "mentions": [
+        "haevichi"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "haevichi-2026-12"
+    },
     {
       "id": "86661da6b29e11681826",
       "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격",
