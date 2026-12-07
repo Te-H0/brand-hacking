@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-07T11:00:24+09:00",
-  "checkedAt": "2026-12-07T11:00:24+09:00",
+  "updatedAt": "2026-12-07T14:02:58+09:00",
+  "checkedAt": "2026-12-07T14:02:58+09:00",
   "items": [
+    {
+      "id": "7573256a7797cec0e440",
+      "title": "LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BVEJKSVdJdnBwak9RSDVPRU5DcERXSDdLWkdIWDlXV3B6NVp1a00zeV9oZHN4VnN3XzkwV3ZYalBFblVQaTFJVmhzbG84UnNGam5OYml5UGdHTGF3R21iNERnYV94eHpENGlB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T13:38:40+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
+      ]
+    },
+    {
+      "id": "ef0156d73d8d2e9ff6c3",
+      "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZUE1d090ZnZCZE0xOWx4aU5GZVZXbVFvcXpQS01mbDdBVGFIazF6WE1DUm1NRXRyRXNOeGhzeEVlYmlxMnZfd1Fnc2ZoaVlQVmtIWlNiai1Rdk5VZTRwR09rZUgtUTA2c29B?oc=5",
+      "topic": "tech",
+      "published": "2026-12-07T11:01:35+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "followup": "조사 결과"
+    },
     {
       "id": "3779196c53ef4d43d58d",
       "title": "LG엔솔, 글로벌 생산 중단…해킹 피해 확산 방지",
@@ -20,7 +49,7 @@
       "id": "47341ea26765bc41da63",
       "title": "백업 데이터 노린 해킹 주의보…아크로니스·빔 취약점 악용 확인",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNHlHUTJ4R0FOZUtabktuVjE1VThEaEp4Q2oxSEVZX18xZ0tzZ181RjBwbGRVdzZNbTJIWkI5Q01OV04xNzdhQ2Mxek1HV3NhdHUwaVlpNUVpd19vaXRHNUV5OElIdDEwdEY1VWVoUFrSAXRBVV95cUxOWHdOZWNiY29STTk4cVgxVVliVTZkUmY5UGpqd3JhWTJZVWktUTJvb0kyc1NfVUlQVVo2WnYyNEp1OG1wMl9naU9xYmJDUC1KTzRIUm9zYjdjWW5FOEhyazcyVGUzQWgzdTZVLXdMNWtSOW5vcA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Yd05lY2Jjb1JNOThxWDFVWWJVNmRSZjlQamp3cmFZMllVaS1RMm9vSTJzU19VSVBVWjZadjI0SnU4bXAyX2dpT3FiYkNQLUpPNEhSb3NiN2NZbkU4SHJrNzJUZTNBaDN1NlUtd0w1a1I5bm9w0gF0QVVfeXFMTlh3TmVjYmNvUk05OHFYMVVZYlU2ZFJmOVBqandyYVkyWVVpLVEyb29JMnNTX1VJUFVaNlp2MjRKdThtcDJfZ2lPcWJiQ1AtSk80SFJvc2I3Y1luRThIcms3MlRlM0FoM3U2VS13TDVrUjlub3A?oc=5",
       "topic": "tech",
       "published": "2026-12-07T10:13:59+09:00",
       "suspected": false,
@@ -34,7 +63,7 @@
       "id": "fd899b692a529d34404f",
       "title": "해비치호텔앤드리조트 해킹 피해…성명·주소·회원번호 노출",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiYTJhV3dITmw2OHZON3lKbW8yMUVUZGZtT29mS3hZTUhfRGVYZUI5d1RUTVFsYk84cVlkWEkySFExWE8zRlh0bFQ1Tkd6VTRqVXlQZWpLTDhCeWfSAWBBVV95cUxOMVo4N2pfd2tIWmZWeVNtZWVYWGhLQzZyMU5kbXl5cUE4QlR0TTIwY202V0hVVktiNFMzMmEtMVNFUjl2dHRiSkpETThCZ1h5WnJnaEdrRVJCY1ZTb09rT2g?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xWjg3al93a0haZlZ5U21lZVhYaEtDNnIxTmRteXlxQThCVHRNMjBjbTZXSFVWS2I0UzMyYS0xU0VSOXZ0dGJKSkRNOEJnWHlacmdoR2tFUkJjVlNvT2tPaNIBYEFVX3lxTE4xWjg3al93a0haZlZ5U21lZVhYaEtDNnIxTmRteXlxQThCVHRNMjBjbTZXSFVWS2I0UzMyYS0xU0VSOXZ0dGJKSkRNOEJnWHlacmdoR2tFUkJjVlNvT2tPaA?oc=5",
       "topic": "incident",
       "published": "2026-12-07T09:46:13+09:00",
       "suspected": false,
@@ -111,6 +140,20 @@
       ]
     },
     {
+      "id": "8a7470465498933c6276",
+      "title": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KOEtweUpqa2FuVGp6NnAtempaY0s4UEljVGxyZ01HMVJPY0lObDVUYkVBbVNvc21zMjU2c0ZtMnIxYUN0LXFoeDBMQ0ZRRW94blRPQlR3?oc=5",
+      "topic": "incident",
+      "published": "2026-12-06T09:42:58+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "66252c707cff327caccd",
       "title": "오픈AI·앤스로픽, '양자내성암호' 내년 상반기 조기 전환…AI 보안 위협 고조",
       "source": "파이낸셜뉴스",
@@ -167,6 +210,24 @@
       "tags": [
         "보안 정책"
       ]
+    },
+    {
+      "id": "aa3d06325ad16164da51",
+      "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbE9CQzE4NFlVN0d6Y2pqOTVQS1BTeTJpUl9paXoyeEdoMDkwSXlqYkVvUVBDai1MOGtBNTloX05hejhlUlppeXNNbkJmQnBZdmVIRU5MZTJSdjVpUHp2eFJmM29GaHpJMWx6cw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-05T16:35:05+09:00",
+      "suspected": false,
+      "mentions": [
+        "simon-global"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "simon-global-2026-12"
     },
     {
       "id": "a81cecdcf284060f4099",
@@ -533,6 +594,20 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
+      ]
+    },
+    {
+      "id": "d8eada60aaa60646d054",
+      "title": "대학 18곳서 계정 6만8644개 유출…주진우 \"해킹 근원지 파악해야\"",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLX2VTQ3B4RURNTG82T3BoSkE3bjZUX3R1X3ZZNkxNaTF2UG5ETDdkcjR3ancxNlRjQkdLLXpWUDJVdnFjRmpXS0V3b2VvcE5ReXlMY0h1cjFLd1k0bGozdNIBeEFVX3lxTFB0M0ZveFpxXzVkY29YY3c3R3JrTE1ZYWRlTmJTMTN0TjdINW1uYlpwQ1hfZVpNaVdDa2hDbjRLNXAySURIOHZvazZSTUViNGlGUGltT2oyWXE1Qy0zSWhTNDktZ1gxd3o1bkJHWkVLQTd3OGR1aFhzRA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-02T15:37:30+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
       ]
     },
     {
