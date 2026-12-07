@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-07T18:04:33+09:00",
-  "checkedAt": "2026-12-07T18:04:33+09:00",
+  "updatedAt": "2026-12-07T20:57:04+09:00",
+  "checkedAt": "2026-12-07T20:57:04+09:00",
   "items": [
+    {
+      "id": "e5d78b37f3b3893de5c8",
+      "title": "파르나스호텔 해킹…식음 예약 고객 이름·전화번호 유출",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAycmFpWU5jMURKNDJaWkoxbnNqRmxjVjZxWnhadS12WVVkQjB3VW40aHpIdVBoWjhNRm1vc1V0b1VyOHBVSzJTWTlBaktLUU85M2tlZFh3?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T19:45:49+09:00",
+      "suspected": false,
+      "mentions": [
+        "parnas"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "8731644ceeabb45a3d52",
       "title": "산업은행 해킹으로 216명 개인정보 유출…“주민번호·계좌번호 포함”",
@@ -34,6 +50,21 @@
         "계정 보안"
       ],
       "followup": "유출 항목 공개"
+    },
+    {
+      "id": "b0da8480fca1f840d0ac",
+      "title": "LG엔솔, 사이버 공격으로 멈춘 글로벌 생산 시설 15곳 중 7곳 재가동",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNmxTUjJDdGRHbEdlZkk0d09fNkZUS0hnczVUNEhHNWV6dlEwS09pelhselI3RmJXWnFiYnh6bWY0TmVmNVFpWXF0VkhWYURWVjZlamhCYTY2ZWpVMG9TZHQwR0h5OEQ1MTRjVF9jY2xBb293ZlktdExjaUJZY0hKdzJjTFFLVFJSYlpyQ1ZyTQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T16:08:44+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "followup": "서비스 복구"
     },
     {
       "id": "df3b019ab2740a8f527d",
@@ -107,6 +138,21 @@
         "취약점"
       ],
       "followup": "조사 결과"
+    },
+    {
+      "id": "f90f2086f237eceef909",
+      "title": "산업은행 해킹으로 고객 주민번호·계좌번호·퇴직연금계약번호 등 털렸다",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JTkVhanViVk9ZVTRXRkw4dEZnQVgzSkVWSF8xWHBNS3UyTnVBazdPRHlvTy1WblRtUTlVRnM0d2ZnVXRwSEVOQ3hqdTBJWnUwSi12T1o3RnRkTkFGdFFMNNIBeEFVX3lxTFB5S0NSeE5UQ29mZTZVdy1CdXZWT2RGbTB2cVg2QTFsOFhZRzgwUFI0cGFQa2ZfRkNLUHpUcF94RzBEQURaSC1iTENkTUUxVmhuVWhtRXlfbnZwTnJ3MXM5Nm1xZDdsbWR1aTE4TENyTGJYZHljWk1OdQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-07T10:44:14+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
     },
     {
       "id": "3779196c53ef4d43d58d",
@@ -460,6 +506,22 @@
       ],
       "followup": "피해 규모 정정",
       "relatedIncidentId": "nh-investment-2026"
+    },
+    {
+      "id": "e03bb4a1c7527b504910",
+      "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LaDI4Rnpqay16U3BaY0VJUm9xR1lVc3pHNkNPMlFSZXpQRHVHdGhoNXNiaFQ1MTl4OG9uTHBwM0NveDdSOWdVSnAxRHJCZXlMT1VIcVRVM1pqazg1OEUzM2NFY19aRjNUOXJ6Ng?oc=5",
+      "topic": "incident",
+      "published": "2026-12-04T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "followup": "유출 항목 공개"
     },
     {
       "id": "606b33ede6d6f31ebc61",
