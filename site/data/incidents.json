@@ -1,9 +1,108 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-06",
-  "updatedAt": "2026-12-07T00:01:58+09:00",
+  "reviewedOn": "2026-12-07",
+  "updatedAt": "2026-12-08T00:00:06+09:00",
   "organizations": [
+    {
+      "id": "busan-infrastructure-corporation",
+      "name": "부산시설공단",
+      "category": "public",
+      "country": "KR",
+      "mark": "부산",
+      "color": "blue",
+      "aliases": [
+        "부산시설공단"
+      ]
+    },
+    {
+      "id": "metam",
+      "name": "메타엠",
+      "category": "service",
+      "country": "KR",
+      "mark": "M",
+      "color": "blue",
+      "aliases": [
+        "메타엠"
+      ]
+    },
+    {
+      "id": "dhl-korea",
+      "name": "DHL코리아",
+      "category": "service",
+      "country": "KR",
+      "mark": "DHL",
+      "color": "blue",
+      "aliases": [
+        "DHL코리아"
+      ]
+    },
+    {
+      "id": "busan-design-center",
+      "name": "부산디자인진흥원",
+      "category": "public",
+      "country": "KR",
+      "mark": "부산",
+      "color": "blue",
+      "aliases": [
+        "부산디자인진흥원"
+      ]
+    },
+    {
+      "id": "nhn-cloud",
+      "name": "NHN클라우드",
+      "category": "platform",
+      "country": "KR",
+      "mark": "NHN",
+      "color": "blue",
+      "aliases": [
+        "NHN클라우드"
+      ]
+    },
+    {
+      "id": "lg-cns",
+      "name": "LG CNS",
+      "category": "service",
+      "country": "KR",
+      "mark": "CNS",
+      "color": "blue",
+      "aliases": [
+        "LG CNS"
+      ]
+    },
+    {
+      "id": "lg-energy-solution",
+      "name": "LG에너지솔루션",
+      "category": "other",
+      "country": "KR",
+      "mark": "LG",
+      "color": "blue",
+      "aliases": [
+        "LG에너지솔루션"
+      ]
+    },
+    {
+      "id": "sejong-local-food",
+      "name": "세종로컬푸드",
+      "category": "service",
+      "country": "KR",
+      "mark": "세종",
+      "color": "blue",
+      "aliases": [
+        "세종로컬푸드"
+      ]
+    },
+    {
+      "id": "lf",
+      "name": "LF",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "LF",
+      "color": "blue",
+      "aliases": [
+        "LF"
+      ]
+    },
     {
       "id": "public-prosecution-service",
       "name": "공소청",
@@ -1926,6 +2025,428 @@
   ],
   "incidents": [
     {
+      "id": "busan-infrastructure-parking-2026-12",
+      "org": "busan-infrastructure-corporation",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "부산시설공단 구형 주차정보시스템 개인정보 유출 정황",
+      "summary": "부산시설공단은 공영주차장 구형 시스템에서 악성코드에 의한 개인정보 유출 의심 정황을 확인했다고 공지했습니다. 해당 시스템을 격리했으며 실제 유출 여부와 범위를 조사 중입니다.",
+      "occurred": "2026.12.04 의심 정황 확인",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "대상 인원 및 반출 여부 조사 중",
+      "exposed": [
+        "이름·차량번호·휴대전화번호·일부 신용카드 번호(유출 가능 항목)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "부산시설공단은 공영주차장 구형 시스템에서 악성코드에 의한 개인정보 유출 의심 정황을 확인했다고 공지했습니다. 해당 시스템을 격리했으며 실제 유출 여부와 범위를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "국제신문 · 부산시설공단 안내문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261207.99099002293"
+        },
+        {
+          "name": "데일리시큐 · 공단 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210046"
+        }
+      ]
+    },
+    {
+      "id": "dhl-korea-training-2026",
+      "org": "dhl-korea",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "DHL코리아 교육관리 시스템 임직원 개인정보 유출",
+      "summary": "DHL 본사의 교육관리 시스템을 운영하는 DHL 인포메이션 서비스에서 침해가 발생해 DHL코리아 임직원 1,031명의 개인정보가 유출됐습니다. 회사는 11월 25일 개인정보보호위원회에 신고하고 26일 사내 통지했습니다.",
+      "occurred": "2026.11.06 및 11.09~10 무단 접근",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "국내 임직원 1,031명",
+      "exposed": [
+        "성명·사번·사용자 ID·업무용 이메일·직책·직급·조직·근무지"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "DHL 본사의 교육관리 시스템을 운영하는 DHL 인포메이션 서비스에서 침해가 발생해 DHL코리아 임직원 1,031명의 개인정보가 유출됐습니다. 회사는 11월 25일 개인정보보호위원회에 신고하고 26일 사내 통지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · DHL코리아 사내 통지 및 개인정보위원회 확인",
+          "url": "https://www.yna.co.kr/view/AKR20261206026600530"
+        }
+      ],
+      "extentLabel": "1,031명"
+    },
+    {
+      "id": "dhl-korea-survey-2026",
+      "org": "dhl-korea",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "DHL코리아 설문조사 수탁업체 침해로 임직원 정보 유출",
+      "summary": "DHL 본사의 임직원 만족도 설문조사 수탁업체 시스템에서 정보가 반출됐고 DHL코리아 임직원 정보가 포함된 사실이 공개됐습니다. DHL코리아는 11월 7일 사내 통지하고 개인정보보호위원회에 신고했습니다.",
+      "occurred": "2026.08.29~10.08 무단 접근",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "국내 임직원 일부, 인원 미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "DHL 본사의 임직원 만족도 설문조사 수탁업체 시스템에서 정보가 반출됐고 DHL코리아 임직원 정보가 포함된 사실이 공개됐습니다. DHL코리아는 11월 7일 사내 통지하고 개인정보보호위원회에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · DHL코리아 사내 통지 및 개인정보위원회 확인",
+          "url": "https://www.yna.co.kr/view/AKR20261206026600530"
+        }
+      ]
+    },
+    {
+      "id": "lg-cns-vdi-2026-12",
+      "org": "lg-cns",
+      "status": "investigating",
+      "type": "사이버 침해 의심",
+      "title": "LG CNS 계열사 클라우드PC 침해 의심 정황",
+      "summary": "LG CNS는 일부 계열사 클라우드PC 환경에서 침해 의심 정황을 확인해 접속을 일시 차단하고 관계기관에 신고했습니다. 과학기술정보통신부가 조사에 착수했으며 개인정보·고객 정보 유출은 확인되지 않았습니다.",
+      "occurred": "2026.12.06 의심 정황 확인",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "일부 계열사 클라우드PC, 영향 범위 조사 중",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "LG CNS는 일부 계열사 클라우드PC 환경에서 침해 의심 정황을 확인해 접속을 일시 차단하고 관계기관에 신고했습니다. 과학기술정보통신부가 조사에 착수했으며 개인정보·고객 정보 유출은 확인되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · LG CNS 입장문",
+          "url": "https://www.yna.co.kr/view/AKR20261207084100017"
+        },
+        {
+          "name": "연합뉴스 · 과학기술정보통신부 조사",
+          "url": "https://www.yna.co.kr/view/AKR20261207130500017"
+        }
+      ]
+    },
+    {
+      "id": "lg-energy-solution-employee-data-2026-12",
+      "org": "lg-energy-solution",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "LG에너지솔루션 고객계좌관리시스템 임직원 정보 유출 정황",
+      "summary": "개인정보보호위원회는 LG에너지솔루션에서 개인정보 유출 신고를 접수한 사실을 밝혔습니다. 회사는 외부인의 고객계좌관리시스템 무단 접근과 관련해 임직원에게 유출 가능성을 안내했습니다.",
+      "occurred": "2026.11.27 무단 접근, 12.02 개인정보위 신고, 12.03 임직원 통지",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "일부 임직원, 인원 미공개",
+      "exposed": [
+        "업무용 이메일 등 임직원 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "개인정보보호위원회는 LG에너지솔루션에서 개인정보 유출 신고를 접수한 사실을 밝혔습니다. 회사는 외부인의 고객계좌관리시스템 무단 접근과 관련해 임직원에게 유출 가능성을 안내했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · 개인정보보호위원회 확인",
+          "url": "https://www.newsis.com/view/NISX20261207_0003899175"
+        },
+        {
+          "name": "뉴스1 · 신고 접수",
+          "url": "https://www.news1.kr/it-science/security-hacking/6378653"
+        }
+      ]
+    },
+    {
+      "id": "lg-energy-solution-disruption-2026-12",
+      "org": "lg-energy-solution",
+      "status": "investigating",
+      "type": "사이버 침해",
+      "title": "LG에너지솔루션 사이버 공격으로 생산시설 가동 중단",
+      "summary": "LG에너지솔루션은 외부 사이버 공격을 확인한 뒤 피해 확산을 막기 위해 국내외 생산시설 가동을 일시 중단했다고 공시했습니다. 과학기술정보통신부와 경찰이 조사에 착수했습니다.",
+      "occurred": "2026.12.06 외부 공격 확인",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "국내외 생산시설 일시 중단, 정보 유출 여부 미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "LG에너지솔루션은 외부 사이버 공격을 확인한 뒤 피해 확산을 막기 위해 국내외 생산시설 가동을 일시 중단했다고 공시했습니다. 과학기술정보통신부와 경찰이 조사에 착수했습니다."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "update",
+          "text": "회사는 오후 10시 기준 생산시설 15곳 중 10곳이 점검을 마치고 재가동했다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 생산중단 공시",
+          "url": "https://www.yna.co.kr/view/AKR20261207056300003"
+        },
+        {
+          "name": "연합뉴스 · 국가수사본부",
+          "url": "https://www.yna.co.kr/view/AKR20261207156300004"
+        },
+        {
+          "name": "AP · 회사의 순차 재가동 발표",
+          "url": "https://apnews.com/article/ec86433b2652a0286e93b670fc0fda2b"
+        }
+      ]
+    },
+    {
+      "id": "sejong-local-food-2026-12",
+      "org": "sejong-local-food",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "행복ICT 위탁 서버 침해로 세종로컬푸드 개인정보 유출 우려",
+      "summary": "세종로컬푸드는 위탁 운영업체 행복ICT 서버에서 회원·생산자 등의 개인정보가 담긴 파일이 생성된 사실을 확인했다고 밝혔습니다. 관계기관이 실제 외부 반출 여부와 범위를 조사 중입니다.",
+      "occurred": "2026.12.04 침해 정황 확인 및 KISA 신고",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "회원·생산자 등, 인원 및 반출 여부 조사 중",
+      "exposed": [
+        "이름·전화번호·주소·생년월일(회원)·정산계좌 정보(생산자)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "세종로컬푸드는 위탁 운영업체 행복ICT 서버에서 회원·생산자 등의 개인정보가 담긴 파일이 생성된 사실을 확인했다고 밝혔습니다. 관계기관이 실제 외부 반출 여부와 범위를 조사 중입니다."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "update",
+          "text": "행복ICT는 같은 서버 침해로 김포로컬푸드의 회원·판매자·관리자 정보도 유출됐을 가능성이 있다고 공지했습니다. 외부 반출 여부는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · 세종로컬푸드 발표",
+          "url": "https://mobile.newsis.com/view/NISX20261207_0003899377"
+        },
+        {
+          "name": "데일리시큐 · 사고 통지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210043"
+        },
+        {
+          "name": "데일리시큐 · 행복ICT 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210044"
+        }
+      ]
+    },
+    {
+      "id": "parnas-dining-2026-12",
+      "org": "parnas",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "파르나스호텔 식음 예약 고객 개인정보 유출",
+      "summary": "파르나스호텔은 식음 예약 시스템의 비인가 접근으로 일부 고객의 개인정보가 유출됐다고 공지했습니다. 접근 경로는 차단했으며 피해 규모는 공개되지 않았습니다.",
+      "occurred": "2026.12.04 비인가 조회 정황 인지",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "일부 식음 예약 고객, 인원 미공개",
+      "exposed": [
+        "이름·전화번호·이메일·성별",
+        "식음료 업장 예약정보·객실 내 식사 이용정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "파르나스호텔은 식음 예약 시스템의 비인가 접근으로 일부 고객의 개인정보가 유출됐다고 공지했습니다. 접근 경로는 차단했으며 피해 규모는 공개되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · 호텔 홈페이지 공지",
+          "url": "https://nwww.newsis.com/view/NISX20261207_0003899348"
+        },
+        {
+          "name": "뉴스1 · 호텔 발표",
+          "url": "https://www.news1.kr/industry/distribution/6378966"
+        }
+      ]
+    },
+    {
+      "id": "lf-mall-2026-12",
+      "org": "lf",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "LF몰 고객 개인정보 유출",
+      "summary": "LF는 외부인의 비인가 접근으로 LF몰 고객 15만 3,376명의 개인정보가 유출됐다고 공개했습니다. 관계기관에 신고하고 대상 고객에게 개별 통지했습니다.",
+      "occurred": "2026.12.04 비인가 접근",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "고객 153,376명",
+      "exposed": [
+        "아이디·암호화된 비밀번호·이름·생년월일·휴대전화번호·성별·이메일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "LF는 외부인의 비인가 접근으로 LF몰 고객 15만 3,376명의 개인정보가 유출됐다고 공개했습니다. 관계기관에 신고하고 대상 고객에게 개별 통지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · LF 발표",
+          "url": "https://www.newsis.com/view/NISX20261207_0003898639"
+        },
+        {
+          "name": "연합뉴스 · LF몰 공지",
+          "url": "https://www.yna.co.kr/view/AKR20261207128000030"
+        }
+      ],
+      "extentLabel": "153,376명"
+    },
+    {
+      "id": "nhn-cloud-gwangju-2026-12",
+      "org": "nhn-cloud",
+      "status": "investigating",
+      "type": "사이버 침해",
+      "title": "NHN클라우드 광주 데이터센터 침해",
+      "summary": "NHN클라우드는 광주 데이터센터 내 일부 환경에 대한 비인가 접근과 악성코드 설치를 확인해 공지했습니다. KISA에 신고했으며 개인정보 유출은 확인되지 않았습니다.",
+      "occurred": "2026.11.29 최초 침입 시도, 12.05 사고 확인",
+      "firstPublished": "2026-12-06",
+      "published": "2026-12-06",
+      "extent": "광주 데이터센터 일부 환경, 피해 범위 조사 중",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "kind": "disclosed",
+          "text": "NHN클라우드는 광주 데이터센터 내 일부 환경에 대한 비인가 접근과 악성코드 설치를 확인해 공지했습니다. KISA에 신고했으며 개인정보 유출은 확인되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 12.06 회사 공지",
+          "url": "https://www.yna.co.kr/view/AKR20261207016800017"
+        },
+        {
+          "name": "YTN · 회사 설명",
+          "url": "https://m.ytn.co.kr/news_view.php?key=202612070326065747"
+        }
+      ]
+    },
+    {
+      "id": "nhn-cloud-pyeongchon-ddos-2026-12",
+      "org": "nhn-cloud",
+      "status": "investigating",
+      "type": "서비스 거부 공격",
+      "title": "NHN클라우드 평촌 리전 공공기관용 서비스 디도스 공격",
+      "summary": "NHN클라우드는 평촌 리전 공공기관용 클라우드 관리 콘솔 접속과 API 통신이 디도스 공격으로 일시 중단됐다고 공지했습니다.",
+      "occurred": "2026.12.05 공격 및 서비스 장애",
+      "firstPublished": "2026-12-05",
+      "published": "2026-12-05",
+      "extent": "평촌 리전 공공기관용 관리 콘솔 및 API 일시 장애",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-05",
+          "kind": "disclosed",
+          "text": "NHN클라우드는 평촌 리전 공공기관용 클라우드 관리 콘솔 접속과 API 통신이 디도스 공격으로 일시 중단됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 12.05 회사 별도 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210011"
+        }
+      ]
+    },
+    {
+      "id": "busan-design-center-adp-2026-12",
+      "org": "busan-design-center",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "부산디자인진흥원 아시아디자인플랫폼 개인정보 유출",
+      "summary": "부산디자인진흥원은 아시아디자인플랫폼에서 일부 첨부파일이 무단으로 내려받아진 사실을 12월 4일 공개했습니다. 서비스를 중단했으며 추가 유출 범위를 조사 중입니다.",
+      "occurred": "2026.12.03 서비스 중단 및 신고",
+      "firstPublished": "2026-12-04",
+      "published": "2026-12-04",
+      "extent": "피해 규모 조사 중",
+      "exposed": [
+        "일부 첨부파일",
+        "회원 정보·계정 인증정보·증빙서류 내 개인정보는 추가 유출 여부 조사 중"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "부산디자인진흥원은 아시아디자인플랫폼에서 일부 첨부파일이 무단으로 내려받아진 사실을 12월 4일 공개했습니다. 서비스를 중단했으며 추가 유출 범위를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "부산디자인진흥원 · 12.04 공고 목록",
+          "url": "https://dcb.or.kr/01_news/?hd=%EA%B3%B5%EA%B3%A0&mcode=0401010000&mode=1"
+        },
+        {
+          "name": "데일리시큐 · 진흥원 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210045"
+        }
+      ]
+    },
+    {
+      "id": "metam-2026-11",
+      "org": "metam",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "메타엠 고객상담 시스템 침해 및 개인정보 유출",
+      "summary": "고객상담 위탁업체 메타엠은 외부인의 불법 접근으로 일부 고객의 전화번호와 상담 대화 등이 무단 조회되거나 반출됐다고 공지했습니다.",
+      "occurred": "2026.11.12 서비스 장애로 인지",
+      "firstPublished": "2026-11-14",
+      "published": "2026-12-07",
+      "extent": "전체 피해 인원 및 고객사 범위 미공개",
+      "exposed": [
+        "전화번호·상담 대화",
+        "메타엠 임직원 로그인 아이디·비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-14",
+          "kind": "disclosed",
+          "text": "고객상담 위탁업체 메타엠은 외부인의 불법 접근으로 일부 고객의 전화번호와 상담 대화 등이 무단 조회되거나 반출됐다고 공지했습니다."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "update",
+          "text": "추가 공지에서 회사는 11월 4일경 최초 침입 정황과 임직원 로그인 아이디·비밀번호의 유출 사실을 공개했습니다. 전체 피해 범위는 공개되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 메타엠 최초 공지",
+          "url": "https://www.yna.co.kr/view/AKR20261114049400017"
+        },
+        {
+          "name": "데일리시큐 · 메타엠 추가 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210041"
+        }
+      ]
+    },
+    {
       "id": "public-prosecution-service-2026-12",
       "org": "public-prosecution-service",
       "status": "confirmed",
@@ -2340,7 +2861,7 @@
       "summary": "효성에프엠에스가 연동 프로그램과 관련된 접근 정보 노출로 시스템에 비정상적인 접근이 발생해 개인정보가 유출됐다고 공지했습니다.",
       "occurred": "2026.11.28 비정상 접근",
       "firstPublished": "2026-12-04",
-      "published": "2026-12-04",
+      "published": "2026-12-07",
       "extent": "인원 미공개",
       "exposed": [
         "성명과 전화번호",
@@ -2352,12 +2873,21 @@
           "date": "2026-12-04",
           "kind": "disclosed",
           "text": "효성에프엠에스가 연동 프로그램과 관련된 접근 정보 노출로 시스템에 비정상적인 접근이 발생해 개인정보가 유출됐다고 공지했습니다."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "update",
+          "text": "청소년 언론 토끼풀은 페이소프트와 연동해 후원 결제를 처리한 효성에프엠에스 사고로 일부 후원자 정보가 유출됐다고 안내했습니다."
         }
       ],
       "sources": [
         {
           "name": "효성에프엠에스 공식 공지",
           "url": "https://www.hyosungfms.com/fo/bbs/noticeView.do?nttId=3170"
+        },
+        {
+          "name": "내외경제TV · 토끼풀 후원자 공지",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028556"
         }
       ]
     },
@@ -2461,27 +2991,38 @@
       "status": "investigating",
       "type": "개인정보 유출 의심",
       "title": "산업은행 퇴직연금·뱅킹 시스템 비정상 접근",
-      "summary": "산업은행이 퇴직연금 및 뱅킹 시스템의 비정상 외부 접근을 확인하고 고객 정보 유출 여부를 조사 중이라고 밝혔습니다.",
+      "summary": "퇴직연금·뱅킹 시스템 침해로 고객 216명의 개인신용정보가 유출된 것으로 잠정 파악됐습니다. 금융당국이 현장점검을 진행 중입니다.",
       "occurred": "2026.12.03 비정상 접근 확인",
       "firstPublished": "2026-12-04",
-      "published": "2026-12-04",
-      "extent": "유출 여부 및 규모 조사 중",
+      "published": "2026-12-07",
+      "extent": "고객 216명(잠정)",
       "exposed": [
-        "퇴직연금 가입정보 등 개인신용정보 유출 가능성"
+        "성명·주민등록번호·연락처·주소",
+        "계좌번호·퇴직연금 계약번호 등 개인신용정보"
       ],
       "timeline": [
         {
           "date": "2026-12-04",
           "kind": "disclosed",
           "text": "산업은행이 퇴직연금 및 뱅킹 시스템의 비정상 외부 접근을 확인하고 고객 정보 유출 여부를 조사 중이라고 밝혔습니다."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "revised",
+          "text": "국회 정무위원회 박대출 의원실은 산업은행이 고객 216명의 개인신용정보 유출을 잠정 파악했다고 밝혔습니다. 금융당국은 사고 경위와 정확한 피해 규모를 조사 중입니다."
         }
       ],
       "sources": [
         {
           "name": "뉴시스 · 산업은행 설명",
           "url": "https://www.newsis.com/view/NISX20261204_0003896725"
+        },
+        {
+          "name": "연합뉴스 · 국회 정무위 박대출 의원실",
+          "url": "https://www.yna.co.kr/view/AKR20261207138200002"
         }
-      ]
+      ],
+      "extentLabel": "216명 잠정"
     },
     {
       "id": "hwasun-cnuh-2026-12",
@@ -4213,7 +4754,7 @@
       "summary": "외부 티켓팅 수탁사의 시스템에서 연간 이용권 고객 정보가 무단 조회된 것으로 파악됐습니다.",
       "occurred": "2026.11.14",
       "firstPublished": "2026-11-17",
-      "published": "2026-11-17",
+      "published": "2026-12-07",
       "extent": "인원 미공개",
       "exposed": [
         "이름",
@@ -4228,12 +4769,21 @@
           "date": "2026-11-17",
           "kind": "disclosed",
           "text": "레고랜드 코리아가 티켓팅 수탁사 사고와 일부 연간이용권 고객 정보 조회 사실을 안내."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "update",
+          "text": "예약 시스템 운영업체가 11월 22일 추가 무단 접근으로 이름·주소 관련 정보·입장권 바코드 등이 노출됐다고 알렸습니다. 레고랜드는 12월 6일 대상 고객에게 이메일을 발송했습니다."
         }
       ],
       "sources": [
         {
           "name": "매일경제 · 레고랜드 코리아 공지 인용",
           "url": "https://www.mk.co.kr/news/society/12210945"
+        },
+        {
+          "name": "레고랜드 코리아 · 12.07 추가 공지",
+          "url": "https://www.legoland.kr/en/plan-your-day/guest-experience/news-notice/update-notice-of-potential-customer-personal-information-leak/"
         }
       ]
     },
