@@ -1,7 +1,80 @@
 {
-  "updatedAt": "2026-12-08T14:01:44+09:00",
-  "checkedAt": "2026-12-08T14:01:44+09:00",
+  "updatedAt": "2026-12-08T18:04:49+09:00",
+  "checkedAt": "2026-12-08T18:04:49+09:00",
   "items": [
+    {
+      "id": "b3f028e098f6db50b077",
+      "title": "“계정 여러 개 동시에” 미끼... 유튜브 영상 1000여 개로 로블록스 이용자 정보 탈취",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNHMzNy1zUjRfTmRMWDZxak9zU0d0V2FlYzRUVHJULV9zZjQzTWZPdjQyX2F0anh2Vm0zc09ydkZiS3p0c1RMcVFxcmpEUTE5WF9velNYYktUYkpCMmxlV2FyQThsbmJzaVZF?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T17:26:17+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안",
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "675033ed01bc16641759",
+      "title": "NHN페이코 해킹으로 600만명 개인정보 유출…계좌·주민번호 포함",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPRHl4MmRGRGkwQ2pEdGNtTW01clpIeENQQkxYdmtMS3pSQi1PRG1CeXk1VDZIdS1tbkZuTXZxbFBlMDVWbF9uOGlEVEttRUNnTmpUWnFDYm5raGI5WXVoNkNScDhWLXYwaldVT1c3WDg5dXY0YVHSAWZBVV95cUxNWDFFN3JRRFhtTF9aYlhXT1dycFEyZ2N6NHNETlRkZ3hSakVENVBUX01aeXN0N2FxZEZiT3BTRkNZeUpwTFdpSjVtdVhqNFk5WXJzWFhSY2p0V0hhQlNqSU5jc21BNGc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T17:17:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "21310af77120fd1c9599",
+      "title": "한국예탁결제원도 해킹 피해…일부 주주 개인정보 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xa1hDc3E3MjBVT3dJMkE4QXE0ODI3NHJ5ZEhqUkFla1ZoUkNmSWdrZzNhckx0NTFtZkRyS2d2THFqczd3Rjg3ZTlDRnZUS1NrYUZYdV9RNUpKYjDSAWBBVV95cUxPN3AtNkNRbTl6cWJ6a2ZQMkZzNFdFOFczU1JCekNiRGZTei1TTlBBc09yY0tHSENvR3ZJUVlTcXdsNld0VE00c0g5anYzZDVqcFFBTHJjN2V1MWVaNjlab2s?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T17:06:10+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "db835b4ab4ec38372cc7",
+      "title": "의료기관 노리는 ‘나이트스파이어’ 랜섬웨어…당국 ‘보안권고문’ 배포",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wS09CMFF6Q3NnSHZSeHhOaGRsbDlsdVlDTndNV08ycEYxY19SU0MwVUVfQVR5SFl6UkFaSU00aFdHUnE4R0hmZ1Y5TUxWclRBaW1KNmliSTVZTnR3UmlHY2lvc3pkZVZIeWdTSXBrSzRqdw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-08T14:38:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ]
+    },
+    {
+      "id": "9f3b4d307a51046cdac6",
+      "title": "큐알챗, 가입·로그인·결제·출금·기기인증에 양자내성암호 적용",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5V0VXclpGcFhKWWk1a2hoZ0VoeUIyMWRYUTJUdDVWVjNMejQ1enA2QUlxa3Z1dDZIOVNEejByWEUzWjNmeDUwZmxZRVEtMS1vR3hNTVRva25OR2Zma1RrNzFxaEpkbEg2aGNGd0g0akJzeTFp0gF0QVVfeXFMUHlXRVdyWkZwWEpZaTVraGhnRWh5QjIxZFhRMlR0NVZWM0x6NDV6cDZBSXFrdnV0Nkg5U0R6MHJYRTNaM2Z4NTBmbFlFUS0xLW9HeE1NVG9rbk5HZmZrVGs3MXFoSmRsSDZoY0Z3SDRqQnN5MWk?oc=5",
+      "topic": "tech",
+      "published": "2026-12-08T14:36:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "계정 보안"
+      ]
+    },
     {
       "id": "bbf8bb9544822f833a22",
       "title": "NHN페이코 회원 570만명 개인정보 유출…\"카드·결제 비밀번호는 미유출\"",
@@ -248,7 +321,7 @@
       "id": "47341ea26765bc41da63",
       "title": "백업 데이터 노린 해킹 주의보…아크로니스·빔 취약점 악용 확인",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNHlHUTJ4R0FOZUtabktuVjE1VThEaEp4Q2oxSEVZX18xZ0tzZ181RjBwbGRVdzZNbTJIWkI5Q01OV04xNzdhQ2Mxek1HV3NhdHUwaVlpNUVpd19vaXRHNUV5OElIdDEwdEY1VWVoUFrSAXRBVV95cUxOWHdOZWNiY29STTk4cVgxVVliVTZkUmY5UGpqd3JhWTJZVWktUTJvb0kyc1NfVUlQVVo2WnYyNEp1OG1wMl9naU9xYmJDUC1KTzRIUm9zYjdjWW5FOEhyazcyVGUzQWgzdTZVLXdMNWtSOW5vcA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Yd05lY2Jjb1JNOThxWDFVWWJVNmRSZjlQamp3cmFZMllVaS1RMm9vSTJzU19VSVBVWjZadjI0SnU4bXAyX2dpT3FiYkNQLUpPNEhSb3NiN2NZbkU4SHJrNzJUZTNBaDN1NlUtd0w1a1I5bm9w0gF0QVVfeXFMTlh3TmVjYmNvUk05OHFYMVVZYlU2ZFJmOVBqandyYVkyWVVpLVEyb29JMnNTX1VJUFVaNlp2MjRKdThtcDJfZ2lPcWJiQ1AtSk80SFJvc2I3Y1luRThIcms3MlRlM0FoM3U2VS13TDVrUjlub3A?oc=5",
       "topic": "tech",
       "published": "2026-12-07T10:13:59+09:00",
       "suspected": false,
