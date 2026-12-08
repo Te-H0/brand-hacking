@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-09T05:02:21+09:00",
-  "checkedAt": "2026-12-09T05:02:21+09:00",
+  "updatedAt": "2026-12-09T07:56:51+09:00",
+  "checkedAt": "2026-12-09T07:56:51+09:00",
   "items": [
+    {
+      "id": "9c62b8ce553f445f96a4",
+      "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbm45WVluMGx1cTVqaUdXbXkyYU13aWp4QzdSZHJ0X0stVHpWcC1tWHdqcnBoUHpuRDJITDQ2MWVEZTNhbTR2akU0Q1JjVG1Idnc?oc=5",
+      "topic": "tech",
+      "published": "2026-12-09T06:32:15+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책",
+        "AI 보안"
+      ]
+    },
     {
       "id": "ce0481bd088b67132008",
       "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
@@ -1786,19 +1801,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yMHl5V0VWeTY1d2k5N0pCanJRcndfOV9sNHRPdnhHS1ZVRUNxY2RUTlYxWURwdFNSeGZKdUxFYmFPY090cVVFSloyYy1JWUdsZ3czN080elVvVEkybFdNZkhnWjJWeGN1UFotOQ?oc=5",
       "topic": "tech",
       "published": "2026-11-13T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
-      ]
-    },
-    {
-      "id": "b3527fb083ca9b1238c8",
-      "title": "비운 메모리 다시 건드리는 결함... 구글, 올해 8번째 크롬 제로데이 긴급 패치",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VWDJyUWswZUtqdXhVdEpNRWlKcHp4N2N0UHN0d0JWdlN1cU82ekFUakhpel9KeDlGdHR2anRWUTBVZGdPdEl1X3hQMW9zdVpvZGkxWXMwSVJ1UXJkWFQzQWx5Tl9MbDVTRjBB?oc=5",
-      "topic": "tech",
-      "published": "2026-11-12T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "tags": [
