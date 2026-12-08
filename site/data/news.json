@@ -1,7 +1,64 @@
 {
-  "updatedAt": "2026-12-08T18:04:49+09:00",
-  "checkedAt": "2026-12-08T18:04:49+09:00",
+  "updatedAt": "2026-12-08T21:03:53+09:00",
+  "checkedAt": "2026-12-08T21:03:53+09:00",
   "items": [
+    {
+      "id": "c2efcbf68ffc442953e0",
+      "title": "경찰, '606만명 개인정보 유출' NHN페이코 해킹 사건 수사",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPaERQMlQ1eWlFa0UzRE42MHdKSG40MjVMVldVN01kaEd4RW1UanlfNzRibkd6NUVNTFlxQnpiVTd2V0dJRG41QzZfUDVqWjNjeXAyNVRBa1U4VlpRNVpPcmQ4MnI3RUNOVTBseC1UZ252OXR2TWpB0gF3QVVfeXFMTjAxX1RDWVhZdFo2YVIwbC1Sd3VVUXh3NWNaemoyMXItQW1BZWh0YUtpWWdOZnZ5eEp5bnhDNTliZnM4SURoZGJ3ZE1mSEQyQTlSMXBTNVduZXNIQ2xDcXE5YjIyY0hRcHFzN3l4RFFtdDBpNHduQVU?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T20:08:27+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "db835b4ab4ec38372cc7",
+      "title": "의료기관 노리는 ‘나이트스파이어’ 랜섬웨어…당국 ‘보안권고문’ 배포",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wS09CMFF6Q3NnSHZSeHhOaGRsbDlsdVlDTndNV08ycEYxY19SU0MwVUVfQVR5SFl6UkFaSU00aFdHUnE4R0hmZ1Y5TUxWclRBaW1KNmliSTVZTnR3UmlHY2lvc3pkZVZIeWdTSXBrSzRqdw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-08T19:56:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ]
+    },
+    {
+      "id": "8cfa880524f3be93cbcf",
+      "title": "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94QTNQSGtxcFlMWExwR1Nremp5QkZJZC1yNHNNTHhOTTN1b2hndUkyNjM3WGNlN3kzVi1hRVphQ3FBN2pCR2pBWnEtbFhNNi1oS2F4V28tNHZDMTRKUmIxRmtDOUE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T18:46:26+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "ce0481bd088b67132008",
+      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T17:41:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "followup": "서비스 복구"
+    },
     {
       "id": "b3f028e098f6db50b077",
       "title": "“계정 여러 개 동시에” 미끼... 유튜브 영상 1000여 개로 로블록스 이용자 정보 탈취",
@@ -16,6 +73,21 @@
         "계정 보안",
         "개인정보 유출"
       ]
+    },
+    {
+      "id": "4806123eaf691572d067",
+      "title": "한국예탁결제원 증권대행 홈페이지 해킹‥\"개인 주주 주소 유출 정황\"",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pV0FaX2VVb2tDWElEdm9uaGNTQV9TdHlTTzV1NWlnaF9wZlVqZVZSVVFUR1poZlpOS05BWTZWNV9EQ1hLaV9zQ2ZOY3Y3ZnN6TFNOZC1oaU50M1BUWG1fa0V3bjFEVkw2SUJaZlFmNmdFWlRC0gF0QVVfeXFMUEFReFNaVWlsNk4xSVFrMkZOblFEY2xjbDFWVlhBcURvVk5mVkc3T3VCdDVfV0RDd01VTDhCX1VzNUdDSVU2WmFTaEVMelZZT1NjV0l2eXAwTkktV0dpdnFwZFN3NlZoMXJNc2JqVjNrbkpfaGg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T17:21:47+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
     },
     {
       "id": "675033ed01bc16641759",
@@ -47,17 +119,48 @@
       ]
     },
     {
-      "id": "db835b4ab4ec38372cc7",
-      "title": "의료기관 노리는 ‘나이트스파이어’ 랜섬웨어…당국 ‘보안권고문’ 배포",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wS09CMFF6Q3NnSHZSeHhOaGRsbDlsdVlDTndNV08ycEYxY19SU0MwVUVfQVR5SFl6UkFaSU00aFdHUnE4R0hmZ1Y5TUxWclRBaW1KNmliSTVZTnR3UmlHY2lvc3pkZVZIeWdTSXBrSzRqdw?oc=5",
-      "topic": "tech",
-      "published": "2026-12-08T14:38:00+09:00",
+      "id": "ac2bb853990d07b669a2",
+      "title": "경찰, NH투자증권·삼성증권 ‘개인정보 유출’ 내사",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3A1SmtlX2Y5ZkxkaHJGX0pGc19vMDdWLUpLTVlFQzliZERET05sMFRVeGZMLUIwaDFFbWFXb1NvMURkVUJaVnAwQkhFY0F0cHVSYy0wYjZmNkVVdWsxY2ltOUZnbDNfOVVuSHU2aktWdDk1dWthLU5heGZqdm5rWFdkYUJwNy1lTXfSAZ4BQVVfeXFMT21abmQ2UUFvZ0ptZUViYzhUQzhZVFZMUG9TRUVQdlpRSGdKZHNkRVRxNFRldUZ0ZlIydUMxcjZKNFd1SWF2VDJvdFlLSFNDajdqNklHTnJSZlJneldqTWhFTVVwQXBfOC1Dcl9uTVVLWE1yMVBhNnU1QnJEV2FnMlB2eEpyeXJVeEtsZXVEMGhQNXRwRktsTzZiWGpDWEE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T16:17:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "samsung-securities",
+        "nh-investment"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "50dd9dcb5346ceab2ca6",
+      "title": "美정부 잇단 해킹 피해…이번엔 국무부 결제망",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUDRaMUZzWjRscU9JaUJ1eXhWZ09Bd2g3cmQ4cVhwSFl3Znl0dmhSNGNEZHVMUEtIdE92X241cHEyRGVOSzIxaFFZODhYVmxDVkF2bUJqRGNiZjMteEhjc282ZjBCMDZpM3hUV1NGZzZUUGhZOHdVUTZBSmIzcDhFLQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T15:12:14+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "랜섬웨어"
+        "침해 사고"
+      ]
+    },
+    {
+      "id": "182a67143c52e4fcc19d",
+      "title": "[단독] \"해킹 정황 1년도 안 돼서 또?\"…투믹스, 외부공격으로 장애",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2WGZ0QXRGa3ZZd2I1QXhsY0JyRkthQzJ6d0o3dWlwODcwT1A0Yjl0Y2ZpOEhGSl9KREhoT1o5SnBqSnR1N0RVa3I4a1VWZHFqby05VTNzdmptUmpMZ3NJTUFUVTM?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T15:10:42+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
       ]
     },
     {
@@ -1490,50 +1593,6 @@
       ]
     },
     {
-      "id": "829e0f4361b659cecdf6",
-      "title": "경남대도 해킹 피해…교직원·학생 개인정보 1천202건 유출",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRR0tHdEpIdllwZmdCS0xJOEdYTl9KcmE2enNFY1ZkSDZESXR0NHJHZjBuQ3otZ212VUZsY2hXUV93VFg4VThKOTZDRzA1UktDOWdMXzNhLTJNN0nSAWBBVV95cUxOb29ncnl4YVBXOEx3YnVQQXgzRWtxUlRsUTQzWGIzV2pOem4xOXVMRmJkQTFVNXY5a3ptbnZiS2J2dHRhT1B0Yy1Nc1MxbE9RclBITHZpS2NOYWVoWDN4cHo?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T08:47:19+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T07:42:59+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "310aafb89bce24c643aa",
-      "title": "[뉴스픽] 빗썸, 해킹 피해 추가 확인‥보름 동안 몰라",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9udkdyVFU1b2RMOXlLS192MU1CaGd2b21fYTNtVlNqOXE0T0sycjhfS0k4THVZcF81bE1xMFBCOVlGeEUweFFHbFVJM3ZGUGNZalpqclhqNmIzREpWYS02V1pBTHBjTUoycVNwTFV3dEtidlBmWjc1YjZn0gF6QVVfeXFMTVUxVkJPRHlMVWZpSFJlVUo2TTVRRlVLZVBjMFFxYnFzX3VDRWhTTXdlVlJQd1BzZWxtX2hRekt6TFdkaVhEM3prTlEtdFV2d1NqNngxUjFha01DT0g0elVkbmo5OGE3SlZ3Q0p3X0VwUUFZc3h2RXQ2ZUE?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T06:54:59+09:00",
-      "suspected": false,
-      "mentions": [
-        "bithumb"
-      ],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
       "id": "83f0f5479637b9447a64",
       "title": "MMORPG ‘다크에덴’서 개인정보 유출... 홈페이지 취약점 악용 공격에 당했다",
       "source": "보안뉴스",
@@ -1546,62 +1605,6 @@
       "tags": [
         "개인정보 유출",
         "취약점"
-      ]
-    },
-    {
-      "id": "4cd3092386d0c2f5875b",
-      "title": "국립순천대 개인정보 유출 가능성... 개인정보 비인가 조회 정황도",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zRVZ0aC13OTl1bGIwc1pzcHZENF9ocktPZWZYNzZVY1NUdWpTQzE0azdmWUVzbEdRdFZWZUROY3BieG1QUTRoWV9pVWUyZGtYR000ZkZZaDBkeF9ESU9EMGZUSDNyRHhjVENZ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T17:32:02+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "10c2a076183733872ad0",
-      "title": "한국투자저축은행, 8만6433명 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kdExkX3JIUkZUQXhZSUpuSnduZ216cXhidzZvVmRTcVFZVm95T1hDUUVnUUNMWFVscWRoR2s1ZWtpeHlFX3RWVmZIdTlfb0lnYjhTU3BYVnJwM0NWSXdkNFFUVWJpNWd6dWl3?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T17:13:25+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "1060c8c0b4873a2a0ff4",
-      "title": "[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0weGtNYm92aFZPbUlMNXRScExmdjhocTBiZ0RfWjdTOTk3YjU2MEhiQmh0V3ZfNzNVdGlYYTZCSGZvVG04ZkMtZUpGbHdGRUlpbmREQWxyTkVjenFFMHZEcVl5TFdyR3JSMkdYLQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T17:00:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "e1f21b90069cd90f36dc",
-      "title": "“개인정보 유출됐습니다” 개인정보위 사칭 악성메일 유포…해킹 피해 불안감 악용 주의",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LR0dvaTZDQkJZNE5FUklWamR0eGl1Qkg3RjQ4VENXQVFTM2pvMHJGaV9RcjJNd1pVZ0pvc3o2eHpBdTBvVnVVYzc0eVkteG5rR052My0zbi1kTU9pTWFJU2VNLVBDSzFqWXdiaQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-25T15:29:37+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
