@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-08T07:56:28+09:00",
-  "checkedAt": "2026-12-08T07:56:28+09:00",
+  "updatedAt": "2026-12-08T10:59:41+09:00",
+  "checkedAt": "2026-12-08T10:59:41+09:00",
   "items": [
+    {
+      "id": "471c05d0a47d56fae0b4",
+      "title": "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGN0d6T21kLXV0ZnQ1eUxKNVZsN2RrMTkzOWdjY2Q2LXB2LUtQWXpPSklQdHl2aDNWbHBWZHk1Y21aYXlCc2JLZ3BVSTRuY2lneE1DdFZqbkFGbkszVTFvMHpKenMtbU4zdEJXdw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T08:23:36+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ]
+    },
     {
       "id": "a237841f0fb36c330d60",
       "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
@@ -175,7 +190,7 @@
       "id": "47341ea26765bc41da63",
       "title": "백업 데이터 노린 해킹 주의보…아크로니스·빔 취약점 악용 확인",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Yd05lY2Jjb1JNOThxWDFVWWJVNmRSZjlQamp3cmFZMllVaS1RMm9vSTJzU19VSVBVWjZadjI0SnU4bXAyX2dpT3FiYkNQLUpPNEhSb3NiN2NZbkU4SHJrNzJUZTNBaDN1NlUtd0w1a1I5bm9w0gF0QVVfeXFMTlh3TmVjYmNvUk05OHFYMVVZYlU2ZFJmOVBqandyYVkyWVVpLVEyb29JMnNTX1VJUFVaNlp2MjRKdThtcDJfZ2lPcWJiQ1AtSk80SFJvc2I3Y1luRThIcms3MlRlM0FoM3U2VS13TDVrUjlub3A?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNHlHUTJ4R0FOZUtabktuVjE1VThEaEp4Q2oxSEVZX18xZ0tzZ181RjBwbGRVdzZNbTJIWkI5Q01OV04xNzdhQ2Mxek1HV3NhdHUwaVlpNUVpd19vaXRHNUV5OElIdDEwdEY1VWVoUFrSAXRBVV95cUxOWHdOZWNiY29STTk4cVgxVVliVTZkUmY5UGpqd3JhWTJZVWktUTJvb0kyc1NfVUlQVVo2WnYyNEp1OG1wMl9naU9xYmJDUC1KTzRIUm9zYjdjWW5FOEhyazcyVGUzQWgzdTZVLXdMNWtSOW5vcA?oc=5",
       "topic": "tech",
       "published": "2026-12-07T10:13:59+09:00",
       "suspected": false,
@@ -234,6 +249,21 @@
       "tags": [
         "랜섬웨어",
         "서비스 장애"
+      ]
+    },
+    {
+      "id": "c1762df32faff0f2347e",
+      "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sdEpyNDRaXzltNm43dFE0TWtYeDgtTWI5d2VrdGllNjAxZlFpVF95ZHNpbzFxeWJ6S3l0TEhtUEJxX3RTNDdySHlIazk2TjdmYUZqRnJnQWFfUjFEYUJJWHhpYlJ0ZU82MlBLQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-06T10:06:24+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
       ]
     },
     {
@@ -576,6 +606,21 @@
       ]
     },
     {
+      "id": "aac41068ba616d348972",
+      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
+      "topic": "incident",
+      "published": "2026-12-03T18:32:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "AI 보안"
+      ]
+    },
+    {
       "id": "de8a4b60f093fb9505e0",
       "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
       "source": "데일리시큐",
@@ -825,21 +870,6 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
-      ]
-    },
-    {
-      "id": "aac41068ba616d348972",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
-      "topic": "incident",
-      "published": "2026-12-01T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "AI 보안"
       ]
     },
     {
