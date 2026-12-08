@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-08T23:59:55+09:00",
-  "checkedAt": "2026-12-08T23:59:55+09:00",
+  "updatedAt": "2026-12-09T05:02:21+09:00",
+  "checkedAt": "2026-12-09T05:02:21+09:00",
   "items": [
+    {
+      "id": "ce0481bd088b67132008",
+      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T23:54:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "followup": "서비스 복구"
+    },
     {
       "id": "4997924484314540a6f4",
       "title": "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
@@ -22,6 +37,22 @@
       "relatedIncidentId": "nhn-cloud-gwangju-2026-12"
     },
     {
+      "id": "bdc5c61e596c689ae651",
+      "title": "호주우체국, 고객 약 500만명 이름·연락처 등 개인정보 유출",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FdnEyWE9tVFRrNUh4V3RNRHFHTy04M0RnVFV1QXc0NkpYNjJ2MVVuV3NxbWhGcjFVcmZyZ3dHYlNuNV9KcWhGZm1neUxWLTQ3V05ZNEhNbFZ2MUdaRmc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T20:59:39+09:00",
+      "suspected": false,
+      "mentions": [
+        "korea-post"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "c2efcbf68ffc442953e0",
       "title": "경찰, '606만명 개인정보 유출' NHN페이코 해킹 사건 수사",
       "source": "MBC 뉴스",
@@ -36,17 +67,18 @@
       ]
     },
     {
-      "id": "db835b4ab4ec38372cc7",
-      "title": "의료기관 노리는 ‘나이트스파이어’ 랜섬웨어…당국 ‘보안권고문’ 배포",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wS09CMFF6Q3NnSHZSeHhOaGRsbDlsdVlDTndNV08ycEYxY19SU0MwVUVfQVR5SFl6UkFaSU00aFdHUnE4R0hmZ1Y5TUxWclRBaW1KNmliSTVZTnR3UmlHY2lvc3pkZVZIeWdTSXBrSzRqdw?oc=5",
+      "id": "e739d0ae69a0995943e4",
+      "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
       "topic": "tech",
-      "published": "2026-12-08T19:56:00+09:00",
+      "published": "2026-12-08T19:53:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "랜섬웨어"
+        "암호 기술",
+        "보안 정책"
       ]
     },
     {
@@ -62,21 +94,6 @@
       "tags": [
         "개인정보 유출"
       ]
-    },
-    {
-      "id": "ce0481bd088b67132008",
-      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T17:41:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "followup": "서비스 복구"
     },
     {
       "id": "b3f028e098f6db50b077",
@@ -136,6 +153,21 @@
       "tags": [
         "개인정보 유출"
       ]
+    },
+    {
+      "id": "d3740ca9bdb72decad0f",
+      "title": "NHN페이코 해킹으로 606만명 개인정보 유출…금감원 현장점검 착수(종합)",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11eHRubkxlT1pmU2ZKX1VxUnNmRGZGeURtZjlFTmRUcXZMd2hzcFJzVlpqOHNPcXpEbUFtNVlpaEhoaFRNbjJYaW1qTHA4Y1Y3ZEgwUGxjbWg4Z3IxMmpaUNIBeEFVX3lxTFBVc3VraDh4cVp4akJFaVpiZ3N0VnJMTVBPMUJOQXNrYjhUOEtCREh2NVNMMXFnUTFucFgwMDREam5fU1ozQVBJdk1RMlcwdXRDTk4tMmxyTXNXZG43dFZ1RkRCOGtZTkpLdm5CYkFTMTlXSzFrbWNWdw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T16:46:16+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "대응 안내"
     },
     {
       "id": "ac2bb853990d07b669a2",
@@ -198,6 +230,20 @@
       ]
     },
     {
+      "id": "db835b4ab4ec38372cc7",
+      "title": "의료기관 노리는 ‘나이트스파이어’ 랜섬웨어…당국 ‘보안권고문’ 배포",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wS09CMFF6Q3NnSHZSeHhOaGRsbDlsdVlDTndNV08ycEYxY19SU0MwVUVfQVR5SFl6UkFaSU00aFdHUnE4R0hmZ1Y5TUxWclRBaW1KNmliSTVZTnR3UmlHY2lvc3pkZVZIeWdTSXBrSzRqdw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-08T14:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ]
+    },
+    {
       "id": "bbf8bb9544822f833a22",
       "title": "NHN페이코 회원 570만명 개인정보 유출…\"카드·결제 비밀번호는 미유출\"",
       "source": "디지털데일리",
@@ -209,6 +255,20 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
+      ]
+    },
+    {
+      "id": "665dea3ce7df5de661f6",
+      "title": "KISA, 랜섬웨어 걸린 의료영상 250만 장 복구…\"163억 원 피해 막아\"",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nTWd4amNpaEhXekYtcVBrRkRHYVo1WnpZVzJDTUstVi1NdDdUN0pJMXV6aFl5ZUY1ZXZTTDhhNmh5Q3h2a01IMUhDRjV6ZFl1cFdaWWhsWkJRVy1jT2pFN3hmNDNsbVk?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T13:56:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
       ]
     },
     {
@@ -331,21 +391,6 @@
       "tags": [
         "보안 정책",
         "암호 기술"
-      ]
-    },
-    {
-      "id": "e739d0ae69a0995943e4",
-      "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
-      "topic": "tech",
-      "published": "2026-12-07T17:59:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "보안 정책"
       ]
     },
     {
@@ -1494,20 +1539,6 @@
       ]
     },
     {
-      "id": "b753a783230442a132d5",
-      "title": "영국 노동연금부, 사이버 공격 감지…서비스 일부 중단",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wdl9nZDdMYXdVVkJXcFhHaElyWVVaRERCMUJmcmxCRnNtMkUtRDNKSUpuanFOM2EzY3RfZmVRbjRuNE5XZFpxWHEtMkxES3JNUFZCb0p3?oc=5",
-      "topic": "incident",
-      "published": "2026-11-27T22:44:56+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ]
-    },
-    {
       "id": "e0fba9883bf43af81c95",
       "title": "Palo Alto Networks 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1541,34 +1572,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "58451d1db281f58a70b4",
-      "title": "FIFA도 해킹피해…\"재무·계약 관련 자료 빼내\"",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wZUcwZW1pTVlDV2pxTVFLdC05VnA5X2k1MWRTUTVteWpjbzg1MnVxRmhaRFhGWHFrOU5PcHA1OG9YUmZNMTREUzlwRmFwbmVmNGt6YmxuMWJWSnRhUHZ5QTBId0ppTjA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-27T05:14:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "28758ce7ea027af7aec9",
-      "title": "자금세탁 감시 기관도 뚫렸다... 미국 FinCEN, 무단 접근에 시스템 일부 오프라인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QVGx0WkFOTmx1c0xUNTVXWDNySkRCOTVNSXZxMS1hSEUtUXNzR00wd2tCeHFnQ3c1bWZfSmJFaExUbnRBbG9ZUjdUWFRwZG9fZXc0cEUyQkI5ZlE4TUk5QjJLZmZrTkFVdm1F?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T15:15:13+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
       ]
     },
     {
