@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-08T21:03:53+09:00",
-  "checkedAt": "2026-12-08T21:03:53+09:00",
+  "updatedAt": "2026-12-08T23:59:55+09:00",
+  "checkedAt": "2026-12-08T23:59:55+09:00",
   "items": [
+    {
+      "id": "4997924484314540a6f4",
+      "title": "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1heG1IYVB1aGgzVHdxR0tERy1qVnl4NElqQ0FaVW4xd3hCOThvM3h1Y3FVWDdvUXVsWGQtZWxmWnJXcnMzRnpOWEs0S1dtZ1h6dHNzRXh5V1NoNDg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T21:12:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "nhn-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "nhn-cloud-gwangju-2026-12"
+    },
     {
       "id": "c2efcbf68ffc442953e0",
       "title": "경찰, '606만명 개인정보 유출' NHN페이코 해킹 사건 수사",
@@ -187,6 +206,22 @@
       "published": "2026-12-08T13:58:06+09:00",
       "suspected": false,
       "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "0faed021b03b36e565e7",
+      "title": "금감원, 삼성증권·제주은행 해킹 사고 현장점검…보안 실태 전방위 조사",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xTFBrVXEwVXdva0JiT0RXWjBYeDVfN2t1Q196cTEySy1jOTFVV2JWR3ZHQTNwLThqQUVNSUFMbkhCal9NZ20wUTIyZFB5MktiNnhSQ1JEbHVXakd1bFQ0T2lYQjc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T13:55:03+09:00",
+      "suspected": false,
+      "mentions": [
+        "samsung-securities"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -438,7 +473,7 @@
       "id": "fd899b692a529d34404f",
       "title": "해비치호텔앤드리조트 해킹 피해…성명·주소·회원번호 노출",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xWjg3al93a0haZlZ5U21lZVhYaEtDNnIxTmRteXlxQThCVHRNMjBjbTZXSFVWS2I0UzMyYS0xU0VSOXZ0dGJKSkRNOEJnWHlacmdoR2tFUkJjVlNvT2tPaNIBYEFVX3lxTE4xWjg3al93a0haZlZ5U21lZVhYaEtDNnIxTmRteXlxQThCVHRNMjBjbTZXSFVWS2I0UzMyYS0xU0VSOXZ0dGJKSkRNOEJnWHlacmdoR2tFUkJjVlNvT2tPaA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiYTJhV3dITmw2OHZON3lKbW8yMUVUZGZtT29mS3hZTUhfRGVYZUI5d1RUTVFsYk84cVlkWEkySFExWE8zRlh0bFQ1Tkd6VTRqVXlQZWpLTDhCeWfSAWBBVV95cUxOMVo4N2pfd2tIWmZWeVNtZWVYWGhLQzZyMU5kbXl5cUE4QlR0TTIwY202V0hVVktiNFMzMmEtMVNFUjl2dHRiSkpETThCZ1h5WnJnaEdrRVJCY1ZTb09rT2g?oc=5",
       "topic": "incident",
       "published": "2026-12-07T09:46:13+09:00",
       "suspected": false,
@@ -1534,34 +1569,6 @@
       "reviewed": true,
       "tags": [
         "서비스 장애"
-      ]
-    },
-    {
-      "id": "30ab3e20bfde05c399d3",
-      "title": "반도체 장비 업체 ‘팸텍’ 랜섬웨어 당했다... 개인정보 유출 가능성 제기",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PLUFyUkFQVW1IUVQycDQ0c09Ob21QOUJRaUtMOXJIWk0xdjcxeFViLWVYTDRQUldZYTFNZWM3SktwSzZJZlVpQzZQdmR2bGdUSDhXcHRieXg5NjNDUWNsd2JSNDhXUnB6MWtr?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T15:03:30+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ]
-    },
-    {
-      "id": "3ee378c6bfb92a8551f4",
-      "title": "국토부 산하 공간정보산업진흥원 개인정보 유출 가능성",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1SU9PTjRkbzV6TmR1ZnJaSllxZ2VGcnZGbFVONlhDZ29iM2NZUE5jZzlBSk01VDI4c1ZobmxtUXlfUmdac3ZCTjd4RXJiandyS3pYMTdWLVJXRDN2UDRpZklMZUE0NDNYR2s4?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T14:57:41+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
