@@ -1,7 +1,65 @@
 {
-  "updatedAt": "2026-12-08T10:59:41+09:00",
-  "checkedAt": "2026-12-08T10:59:41+09:00",
+  "updatedAt": "2026-12-08T14:01:44+09:00",
+  "checkedAt": "2026-12-08T14:01:44+09:00",
   "items": [
+    {
+      "id": "bbf8bb9544822f833a22",
+      "title": "NHN페이코 회원 570만명 개인정보 유출…\"카드·결제 비밀번호는 미유출\"",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CSkRTSzQyblA3b0EydnRMQ2p6ci1XVVZHckMwaWRJcjJobE54RDI0VnJjdkpkNlZkQ1lRRzlRbmxDVWhzb2lSS3VPdFVyLVAyRURqUHpGMG9TRzYweUVZNGsxU0w?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T13:58:06+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "e945a609919426a62c5c",
+      "title": "중소 병의원 노린 신종 랜섬웨어로 휴진까지…136곳 해커 침입",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wd3R1Q3Ftb1dPencwaTVZc0taemNwQ0FHaGtPcmFYNjdLY3VmXzRkQTJqQjdHUGVhbEx3akZfS19zUExuX1I5cmhkTU5yODM0Ym1lczRTOGZaOUtNZmVEekJQLUo?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T12:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "서비스 장애"
+      ]
+    },
+    {
+      "id": "9a9fd3c100bb65223b16",
+      "title": "배달 주소까지 담겼다... 도어대시 해킹 유출 데이터에 이메일 2억7400만 개",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43NXlsWW04dUhGbmhaNG8xUUJUdU44bFlKS1VTOFM1TzZ6d01qNHUtYjdXSGxha1hmNUdpeHlGdVJkckNhckdwaVJBckFfeUEzWnlPNV9mZGZaTDE3YVNjb3cyVDFLTXBYdXRN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T11:40:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "b5a24c9a1665542a56b0",
+      "title": "클라우드플레어, 양자내성암호 전환 2년 앞당긴다… “2027년 완료 목표”",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaW5xTjFDTTFnRmhyczVVVUN4Q2NRZ3ZtenhCLWZEQ3FlZjdTUmxKTmtwd1FPRHBPUjY5bGRheFIwLUtZbzNVblJJUUNsdmU3RXlVM0hJaTJCSlV3RTc2aXp0eXRqQmVqVGgtcFE0dXN3YjVKQ0k3M19SYmg1OVRTTTRTZGVzeFpvb3hUdFpZQmxCWDdmWnfSAZYBQVVfeXFMTmlucU4xQ00xZ0ZocnM1VVVDeENjUWd2bXp4Qi1mRENxZWY3U1JsSk5rcHdRT0RwT1I2OWxkYXhSMC1LWW8zVW5SSVFDbHZlN0V5VTNISWkyQkpVd0U3Nml6dHl0akJlalRoLXBRNHVzd2I1SkNJNzNfUmJoNTlUU000U2Rlc3hab294VHRaWUJsQlg3Zlp3?oc=5",
+      "topic": "tech",
+      "published": "2026-12-08T11:34:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
     {
       "id": "471c05d0a47d56fae0b4",
       "title": "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
