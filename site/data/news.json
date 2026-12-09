@@ -1,7 +1,111 @@
 {
-  "updatedAt": "2026-12-09T13:56:29+09:00",
-  "checkedAt": "2026-12-09T13:56:29+09:00",
+  "updatedAt": "2026-12-09T17:58:38+09:00",
+  "checkedAt": "2026-12-09T17:58:38+09:00",
   "items": [
+    {
+      "id": "d87415728ccdfd91897e",
+      "title": "예탁원 해킹 피해 확대…주소 이어 성명·실명번호도 유출 정황",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDJTVE9sWExvUkdQcm5WSGVILVRDUEtGdTFKRDBkRkJZSE85bHp1MEI0SENuRl95RkJ0dnczdWl2LVlaTkZZdkhTalFXVndTdDhsLTg3WnQ2V3RwV3gwOFFuRmx3MEU0MFpsYmM4YkVyeE1LYWhsMXNRVGxMcE5VS3U1MDFfWW5s0gGcAUFVX3lxTE9UaGw0QUNtMXBUbUhhUVNld2hac2lubEFIYlNrNE5NQjlwQldfbVFaZmd4TU1HczMtUXhyS2xrblN5cXR4dVVSdzkyQ3Fsby1hdGZpc1hDaTZMaGVXNTdtb05ESmlLZHhHSm5UN1pnZ0hKT3M1eTRFTGNCaGVkbENOenFwUGUyVlBrZDhrbWtON2w1NmUxRjUydVRYag?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T17:20:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "ce0481bd088b67132008",
+      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T16:54:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "followup": "서비스 복구"
+    },
+    {
+      "id": "3d23728279737b8ae3f8",
+      "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUWlfTGJ4NGxlX1dYZGRLT2MxYW0xT25jU2N5eldlcDgtV01SWS1NZkxyWTNpdnVfcnJpTjZsYnltVWhJZlh1LTBnTVZlTlBSN0p4SXRGU0IyWll2NU02a2lyWkZyM0ZVZWhLSWNsQWxYOUJ0dlE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T16:36:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "서비스 장애"
+      ],
+      "followup": "서비스 복구"
+    },
+    {
+      "id": "ad230e31bcc844d28287",
+      "title": "NHN페이코 해킹에 탈퇴 회원 개인정보도 유출 확인",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZaDlMWkZKOE1vMjZ0aXV6YnZweVNqczNQdmxRZTUxeTU4NXo5VEh4LUNROTJoSzVJalBEbEFXdnRNTU9WdDR6dlFLZThCdEZBRV9fSWVzZHRXMTTSAWBBVV95cUxPT3Nuc3hxY1hzeVl5cnd0dzhQeVpCVGM3T3pRSlFJa2hiTmtKV01LN3lTemM4WWNDcFMxZHc0YnBPWUM3ZENpWWFRdmFQYkpLSTNKWWpncTlFUVhlWXRXcko?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T16:01:10+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "피해 규모 정정"
+    },
+    {
+      "id": "737d6a0a2cf9e72e6f20",
+      "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xakR2bExuOWlqOXVLUktQZUFwRzdjbDFvMVB3dXZKU1VhSzlYWmFoVktiYnlQN2Utem5ETElUOVF5YjFjUnZJMldwWEdSeEp3TEoxOWFEeWdTX1nSAWBBVV95cUxOc2NQUU5jU0l0c2hBNGZwT1dtUG5TMXA1bFhyd25aWjM2UVJ0eUp4d2hZamNNbkNfMUJXOGs0aWhGRlEwOTRtYWlvaGVRS0NYZHMxQVVxUUlwRVRsTFRfeEo?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T15:49:38+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ]
+    },
+    {
+      "id": "5b47e7b3a5848da5afb6",
+      "title": "순천제일대학교, 개인정보 유출 사고 원인 조사 결과 및 조치 완료 공지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHTW5LcXlNQmVsWW1Yc3Jibk5vOEttU0JrNy00S1NhV3RuMTNKMGhTdm5KaEU5Z3VRcC15Q1ZUMnZqSkdXRkdfc0ZLcXFZRWJDY3RtMzc1ekdRQndVYnIzT2xBcnVxeWRmWF9HdQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T15:29:39+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "e01463bd1273cd7c506d",
+      "title": "웅진프리드라이프, 개인정보 유출 의심 정황…\"비정상 외부 접근 확인\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5R2hUWGZ4SEV5aFpIcTlRUUVTNW5xNWhuU0kzLWRzcExqQVVqMVl0VHpTZ0FZWnNSQUk1SFQ3WC1sQ3dtVzVtS1RNaWlwOHFlSng3RjdUQXh5MlBxWVlqbTY2ZlY?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T15:15:43+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "88f96b95c1b0aef301c3",
       "title": "과기정통부, '양자내성암호 전환' 통신·금융 등 5개분야 확대",
@@ -41,6 +145,22 @@
       "published": "2026-12-09T10:59:55+09:00",
       "suspected": false,
       "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "ab1a773297a38c500918",
+      "title": "에어스메디컬 해킹, 국내외 1만2,997명 개인정보 유출…환자 검사정보·소견까지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzLVFRcFREYnliMjFJTmlTX2I5MXdSeF9TRjJUQ2FRc3VsRlZTSTI4WXptVjVxNlJUNUtzX2NSUGJWQ2IzRHZVcW01QlUxRlB3Um5aMWJJS2IzVlQ2RUJQOGNwYXgyazF4T3BHRw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T10:53:24+09:00",
+      "suspected": false,
+      "mentions": [
+        "airs-medical"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -106,21 +226,6 @@
         "보안 정책",
         "AI 보안"
       ]
-    },
-    {
-      "id": "ce0481bd088b67132008",
-      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T23:54:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "followup": "서비스 복구"
     },
     {
       "id": "4997924484314540a6f4",
@@ -609,7 +714,7 @@
       "id": "47341ea26765bc41da63",
       "title": "백업 데이터 노린 해킹 주의보…아크로니스·빔 취약점 악용 확인",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNHlHUTJ4R0FOZUtabktuVjE1VThEaEp4Q2oxSEVZX18xZ0tzZ181RjBwbGRVdzZNbTJIWkI5Q01OV04xNzdhQ2Mxek1HV3NhdHUwaVlpNUVpd19vaXRHNUV5OElIdDEwdEY1VWVoUFrSAXRBVV95cUxOWHdOZWNiY29STTk4cVgxVVliVTZkUmY5UGpqd3JhWTJZVWktUTJvb0kyc1NfVUlQVVo2WnYyNEp1OG1wMl9naU9xYmJDUC1KTzRIUm9zYjdjWW5FOEhyazcyVGUzQWgzdTZVLXdMNWtSOW5vcA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Yd05lY2Jjb1JNOThxWDFVWWJVNmRSZjlQamp3cmFZMllVaS1RMm9vSTJzU19VSVBVWjZadjI0SnU4bXAyX2dpT3FiYkNQLUpPNEhSb3NiN2NZbkU4SHJrNzJUZTNBaDN1NlUtd0w1a1I5bm9w0gF0QVVfeXFMTlh3TmVjYmNvUk05OHFYMVVZYlU2ZFJmOVBqandyYVkyWVVpLVEyb29JMnNTX1VJUFVaNlp2MjRKdThtcDJfZ2lPcWJiQ1AtSk80SFJvc2I3Y1luRThIcms3MlRlM0FoM3U2VS13TDVrUjlub3A?oc=5",
       "topic": "tech",
       "published": "2026-12-07T10:13:59+09:00",
       "suspected": false,
@@ -1439,38 +1544,6 @@
       ]
     },
     {
-      "id": "f7b2921365ca162e11e5",
-      "title": "다나와 해킹으로 회원 개인정보 유출…서비스 순차 재개",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PdXdzakdIa0sxNlo4RVpFaGEwU1Z1QU55bGM3WmtpX21BVnJVTF9VZGw1T0MwUGs0M2l0NG9oWUpCSHQwSTJVOGh0MlFMZ2dIM0RubHpmUFBEQ3FvWHFBME1Jclc0V0pxbVhLMGwyRlHSAXRBVV95cUxOemRrendnNTh1aVhYTHh5c3lNMzJ2dWpsMXpsMGZ5WTQ5Qlo0VTJvSDduenJGbndKUXdoMnVrc0k4TWw1Qm9FQVN0blgwQzd4ektaeGxkWHZ1WjRFMmtUOHkyRnBnZG5pSHBvNk9hdHFzSXFNZQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T16:49:16+09:00",
-      "suspected": false,
-      "mentions": [
-        "danawa"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "서비스 장애"
-      ],
-      "followup": "서비스 복구",
-      "relatedIncidentId": "danawa-2026"
-    },
-    {
-      "id": "11216df7ae186c528de0",
-      "title": "공공부문 해킹 사고 발생 시 기관장 등 감독자도 징계받는다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rVGhhbG5MTXZUVHlzc25KMWRzR2hWcDlnMTdCSnlMaHNRUzV5U0ZYT3Q2U1ZmVnIwWTJ2WmFDVmd2TDRwa1hoODJsdUNiS1dlUWpNYUs4blVRTm5WcGVPRFd3UmdTd08tWDA4?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T16:47:26+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
       "id": "ecd7ee44af965881a2b5",
       "title": "미국 CISA, 미텔 마이콜랩 등 취약점 10건 악용 경고",
       "source": "보안뉴스",
@@ -1496,78 +1569,6 @@
       "reviewed": true,
       "tags": [
         "오픈소스·릴리스"
-      ]
-    },
-    {
-      "id": "7c2de43b7b6192c4c940",
-      "title": "다나와 해킹으로 정보 유출…사흘 만에 PC 가격 조회만 재개",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVhNYUhoRlRBSGRqVXBLNFpFekRPaVRIVjNmMDdmVlJrQmVLVlZlNVZRNkN1TTZja2h6cG9qUzhlZVg4OWhTXy0yaEMtckxURkFMTk1MN2hBR0FoQ1d3TDUtYnhLcDBEcHB3WVM1aHBUc3ZSVF9jX25nT3luaDFKSUl5MA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T14:24:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "danawa"
-      ],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애",
-        "개인정보 유출"
-      ],
-      "followup": "서비스 복구",
-      "relatedIncidentId": "danawa-2026"
-    },
-    {
-      "id": "e6151b7929e664992c2e",
-      "title": "폭증하는 국내 랜섬웨어 피해...\"해커들, 한국 주요 타깃 삼아\"",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ3RkRUFGMnhpUnJ1a3N0dVdnTDhKT0MwRUZOY1hIT0NSN2tDczBIbWpCc2w4cGtRTUdYZllwMEEwX0R2ZHBfZ1ZkRmI3QVY3ZHhWVnJ2UjBCaS1wejhOekZvQ2dReFRVZTk3RGRMbldpVGpMS05tcERLcFEyTU80R21vZw?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T14:04:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "c91ab2eaae4fdcfb7332",
-      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nejZKQkpOTV9SdUNHMVYxb0xmM0VHRnpMSXhlOVpwYm9CSDlyVWNPSTRUZlNPdFdOeF9TYVZSSDEtUERfWEVGb3F3bnNjWXkyTUQ3NzdSbHF5NHR0WHdPTWhyZ1lmUWNRejFr?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T11:30:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안"
-      ]
-    },
-    {
-      "id": "6f2593dbfca64bb70243",
-      "title": "\"웹사이트 열기만 해도 해킹 위험\" 텔레그램 CEO, 아이폰 이용자에 경고",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IdE9uYnlRMlUxZjJCaDRjVjl1NkRYeTl6WmJzNENudEhnd0tZd2I4ampUbUR5czU0YzVXOHA3d0lWQkNkR2xleTlfVVYzY2xrQk1YNm8yeXNzS3lacl9kMEtFYWZSZVcyTkI1S3pZQUbSAXRBVV95cUxQSkg2cmRQYkxJN1Y4Y2YyRmZabXZVYnFSejdFSXNzVHZIZ09DZUhLNU8wTE53ejJPblNkdlpSRkxBTDE0TEtzRVBEalpfNzB1dmloUUl0am5DT2k4dGRhdFFWZ3pScXdqTnBFLU54VUx6Z2JncQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T10:24:21+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
-      ]
-    },
-    {
-      "id": "f75ffe8efb319f199a4f",
-      "title": "[AI위클리] 랜섬웨어 주요 표적 된 한국…AI보험제 제안도",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aTDJlcWEtN2RRXzRtNWpnWG51djA4WV9ZdUduT3JNVGhHVk55Nl95WW5oSlJ2RS0zUDVzMFpVak15U3RYYk1ZR3V3UGhDTE5sazhGaTR4VndwMVXSAWBBVV95cUxOTmZKRTl5aGRKZGQ2d09WZ1JrQ0xscHZUTzFHU0ZXOUUtUGh2S0NPRVVZYnMyWW5QOHZJVXhqbFVGWF9xMFlEQTJsbjNIQWFHV0lRWVVmQ0pwLUZnWjUyY3g?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T09:30:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "침해 사고"
       ]
     },
     {
