@@ -1,9 +1,86 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-07",
-  "updatedAt": "2026-12-08T00:00:06+09:00",
+  "reviewedOn": "2026-12-09",
+  "updatedAt": "2026-12-10T00:06:12+09:00",
   "organizations": [
+    {
+      "id": "domestic-medical-clinics",
+      "name": "국내 중소형 병·의원",
+      "category": "other",
+      "country": "KR",
+      "mark": "의료",
+      "color": "blue",
+      "aliases": [
+        "국내 중소형 병·의원"
+      ]
+    },
+    {
+      "id": "korea-science-academy",
+      "name": "한국과학영재학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "한과영",
+      "color": "blue",
+      "aliases": [
+        "한국과학영재학교"
+      ]
+    },
+    {
+      "id": "nhn-payco",
+      "name": "NHN페이코",
+      "category": "finance",
+      "country": "KR",
+      "mark": "페이코",
+      "color": "blue",
+      "aliases": [
+        "NHN페이코"
+      ]
+    },
+    {
+      "id": "hyundai-card",
+      "name": "현대카드",
+      "category": "finance",
+      "country": "KR",
+      "mark": "현대",
+      "color": "blue",
+      "aliases": [
+        "현대카드"
+      ]
+    },
+    {
+      "id": "korea-securities-depository",
+      "name": "한국예탁결제원",
+      "category": "finance",
+      "country": "KR",
+      "mark": "예탁",
+      "color": "blue",
+      "aliases": [
+        "한국예탁결제원"
+      ]
+    },
+    {
+      "id": "woongjin-preedlife",
+      "name": "웅진프리드라이프",
+      "category": "service",
+      "country": "KR",
+      "mark": "웅진",
+      "color": "blue",
+      "aliases": [
+        "웅진프리드라이프"
+      ]
+    },
+    {
+      "id": "soop",
+      "name": "SOOP",
+      "category": "platform",
+      "country": "KR",
+      "mark": "숲",
+      "color": "blue",
+      "aliases": [
+        "SOOP"
+      ]
+    },
     {
       "id": "busan-infrastructure-corporation",
       "name": "부산시설공단",
@@ -2025,6 +2102,255 @@
   ],
   "incidents": [
     {
+      "id": "soop-2026-12",
+      "org": "soop",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "SOOP 숲토어 이용자 개인정보 유출",
+      "summary": "SOOP은 숲토어 관련 시스템의 외부 침해로 이용자 668명의 개인정보가 유출됐다고 공지했습니다. 유출된 연동용 토큰은 만료됐거나 사고 당일 무효화됐습니다.",
+      "occurred": "2026.12.06",
+      "firstPublished": "2026-12-09",
+      "published": "2026-12-09",
+      "extent": "중복 제외 668명",
+      "exposed": [
+        "이용자 ID",
+        "일부 이용자의 포인트 및 주문·결제 내역",
+        "외부 서비스 연동용 인증 토큰"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "SOOP은 숲토어 관련 시스템의 외부 침해로 이용자 668명의 개인정보가 유출됐다고 공지했습니다. 유출된 연동용 토큰은 만료됐거나 사고 당일 무효화됐습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · SOOP 공지",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261209109051017"
+        }
+      ]
+    },
+    {
+      "id": "woongjin-preedlife-2026-12",
+      "org": "woongjin-preedlife",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "웅진프리드라이프 정보시스템 외부 침해",
+      "summary": "웅진프리드라이프는 정보시스템의 비정상 외부 접근을 공지하고 관계기관에 신고했습니다. 개인정보 유출 여부와 범위를 조사 중입니다.",
+      "occurred": "발생일 미공개",
+      "firstPublished": "2026-12-09",
+      "published": "2026-12-09",
+      "extent": "조사 중",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "웅진프리드라이프는 정보시스템의 비정상 외부 접근을 공지하고 관계기관에 신고했습니다. 개인정보 유출 여부와 범위를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "웅진프리드라이프 공지",
+          "url": "https://m.preedlife.com/pc/info/news_company/view/30897"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://nwww.newsis.com/view/NISX20261209_0003902537"
+        }
+      ]
+    },
+    {
+      "id": "korea-securities-depository-2026-12",
+      "org": "korea-securities-depository",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한국예탁결제원 증권대행 홈페이지 개인정보 유출",
+      "summary": "한국예탁결제원은 증권대행 홈페이지 외부 침입을 차단하고 개인주주 주소 정보 유출을 공지했습니다. 다음 날 성명과 일부 고객의 암호화된 실명번호 유출도 확인했습니다.",
+      "occurred": "2026.12.08",
+      "firstPublished": "2026-12-08",
+      "published": "2026-12-08",
+      "extent": "유출 인원 조사 중",
+      "exposed": [
+        "주소·우편번호",
+        "성명",
+        "일부 고객의 암호화된 실명번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "한국예탁결제원이 외부 침입을 차단하고 개인주주 주소 정보 유출을 공지했습니다."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "update",
+          "text": "성명과 일부 고객의 암호화된 실명번호 유출이 추가로 확인됐습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스",
+          "url": "https://nwww.newsis.com/view/NISX20261208_0003900709"
+        },
+        {
+          "name": "EBN",
+          "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734226"
+        },
+        {
+          "name": "뉴스핌 · 예탁결제원 추가 공지",
+          "url": "https://www.newspim.com/news/view/20261209001123"
+        }
+      ]
+    },
+    {
+      "id": "hyundai-card-2026-12",
+      "org": "hyundai-card",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "현대카드 가맹점주 개인정보 유출",
+      "summary": "현대카드는 가맹점별 적립률 조회 페이지에서 대량 조회와 개인정보 유출 정황을 확인하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.06 유출 징후 확인",
+      "firstPublished": "2026-12-08",
+      "published": "2026-12-08",
+      "extent": "약 80만 건",
+      "exposed": [
+        "가맹점주 이름·연락처·자택 주소·이메일",
+        "암호화된 계좌번호",
+        "가맹점 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "현대카드는 가맹점별 적립률 조회 페이지에서 대량 조회와 개인정보 유출 정황을 확인하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "한겨레",
+          "url": "https://www.hani.co.kr/arti/economy/finance/1291119.html"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208178900002"
+        }
+      ]
+    },
+    {
+      "id": "nhn-payco-2026-12",
+      "org": "nhn-payco",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "NHN페이코 개인회원·가맹점회원 개인정보 유출",
+      "summary": "NHN페이코는 외부 침해로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 공지했습니다.",
+      "occurred": "2026.12.05",
+      "firstPublished": "2026-12-08",
+      "published": "2026-12-08",
+      "extent": "약 606만 명",
+      "exposed": [
+        "이름·주소·연락처",
+        "생년월일·성별·국적·연계정보(CI)",
+        "일부 암호화된 계좌번호·주민등록번호 등"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "NHN페이코는 외부 침해로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 공지했습니다."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "update",
+          "text": "개인회원 약 570만 명에 일부 탈퇴 회원이 포함돼 있으며 회사는 대상자에게 개별 통지하고 있습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "PAYCO 유출 안내",
+          "url": "https://www.payco.com/noti/personal-info-leakage.nhn"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208112051017"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209140551017"
+        }
+      ]
+    },
+    {
+      "id": "korea-science-academy-2026-12",
+      "org": "korea-science-academy",
+      "status": "confirmed",
+      "type": "정보시스템 침해",
+      "title": "한국과학영재학교 학내 서버 무단 접근",
+      "summary": "학교는 재학생이 학내 서버에 무단 접근해 일부 비공개 성적을 열람하고 다른 학생에게 알린 사실을 확인했습니다.",
+      "occurred": "2026.12.05 학교 인지",
+      "firstPublished": "2026-12-08",
+      "published": "2026-12-08",
+      "extent": "영향을 받은 학생 수 미공개",
+      "exposed": [
+        "일부 비공개 성적"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "학교는 재학생이 학내 서버에 무단 접근해 일부 비공개 성적을 열람하고 다른 학생에게 알린 사실을 확인했습니다."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "update",
+          "text": "추가 보도로 무단 접근이 8월부터 이어진 사실이 공개됐습니다. 입시 자료 등 추가 유출 여부는 확인 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261207152500017"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261209000900017"
+        }
+      ]
+    },
+    {
+      "id": "domestic-medical-clinics-2026-12",
+      "org": "domestic-medical-clinics",
+      "status": "confirmed",
+      "type": "랜섬웨어",
+      "title": "국내 병·의원 136곳 랜섬웨어 피해",
+      "summary": "경찰은 국내 중소형 병·의원 136곳이 랜섬웨어 공격을 받았다고 공개했습니다. 일부 기관은 의료정보에 접근하지 못해 진료를 중단했고, 경찰과 KISA가 복구를 지원했습니다.",
+      "occurred": "2025년 초부터 피해 발생",
+      "firstPublished": "2026-12-08",
+      "published": "2026-12-08",
+      "extent": "국내 병·의원 136곳, 개인정보 유출 인원 미공개",
+      "exposed": [
+        "일부 병·의원 내부 자료, 세부 항목 미공개"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "경찰은 국내 중소형 병·의원 136곳이 랜섬웨어 공격을 받았다고 공개했습니다. 일부 기관은 의료정보에 접근하지 못해 진료를 중단했고, 경찰과 KISA가 복구를 지원했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "경찰청 보도자료",
+          "url": "https://www.police.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1002&q_bbscttSn=20261208131644988"
+        },
+        {
+          "name": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026120813250000189"
+        }
+      ]
+    },
+    {
       "id": "busan-infrastructure-parking-2026-12",
       "org": "busan-infrastructure-corporation",
       "status": "investigating",
@@ -2128,6 +2454,11 @@
           "date": "2026-12-07",
           "kind": "disclosed",
           "text": "LG CNS는 일부 계열사 클라우드PC 환경에서 침해 의심 정황을 확인해 접속을 일시 차단하고 관계기관에 신고했습니다. 과학기술정보통신부가 조사에 착수했으며 개인정보·고객 정보 유출은 확인되지 않았습니다."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "update",
+          "text": "클라우드 서버에서 랜섬웨어 사용 정황이 발견됐으며 LG에너지솔루션 사고와의 연관성을 조사 중이라고 보도됐습니다."
         }
       ],
       "sources": [
@@ -2138,6 +2469,10 @@
         {
           "name": "연합뉴스 · 과학기술정보통신부 조사",
           "url": "https://www.yna.co.kr/view/AKR20261207130500017"
+        },
+        {
+          "name": "YTN",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0102_202612091636183043_005.html"
         }
       ]
     },
@@ -2195,6 +2530,11 @@
           "date": "2026-12-07",
           "kind": "update",
           "text": "회사는 오후 10시 기준 생산시설 15곳 중 10곳이 점검을 마치고 재가동했다고 밝혔습니다."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "update",
+          "text": "한국 시간 오후 10시 기준 6개국 생산시설 15곳이 모두 복구를 마치고 생산을 재개했습니다."
         }
       ],
       "sources": [
@@ -2209,6 +2549,10 @@
         {
           "name": "AP · 회사의 순차 재가동 발표",
           "url": "https://apnews.com/article/ec86433b2652a0286e93b670fc0fda2b"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261209061551003"
         }
       ]
     },
@@ -2648,6 +2992,11 @@
           "date": "2026-12-05",
           "kind": "update",
           "text": "회사가 언론을 통해 고객 90건, 교사 85건, 직원 37건으로 확인된 피해 규모를 밝혔습니다."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "update",
+          "text": "회원 이름과 학년 등 추가 유출을 공개했습니다. AI 스피킹 서비스의 계정 관련 정보 유출도 신고했으며 추가 피해 규모는 공개하지 않았습니다."
         }
       ],
       "sources": [
@@ -2658,6 +3007,10 @@
         {
           "name": "연합뉴스 · 회사 설명",
           "url": "https://www.yna.co.kr/view/AKR20261205049800030"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261209155800030"
         }
       ]
     },
@@ -3307,6 +3660,11 @@
           "date": "2026-12-04",
           "kind": "update",
           "text": "삼성증권이 고객 1,727명의 정보 유출을 추가로 확인해 피해 고객이 13,895명으로 늘었습니다. 회사는 피해 고객 1인당 3만원 지원을 안내했습니다."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "update",
+          "text": "서울경찰청이 개인정보 유출 사건을 입건 전 조사 중이라고 경찰이 밝혔습니다."
         }
       ],
       "sources": [
@@ -3325,6 +3683,10 @@
         {
           "name": "데일리시큐 · 회사 공지 인용",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261208_0003900827"
         }
       ],
       "firstPublished": "2026-11-23"
@@ -6634,6 +6996,11 @@
           "date": "2026-12-04",
           "kind": "update",
           "text": "NH투자증권이 고객 2,859명의 성명과 계좌번호 및 계좌 종류 유출을 추가 확인했습니다. 고객 2,919명과 임직원·협력사 직원 5,042명이 확인됐습니다."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "update",
+          "text": "경기남부경찰청이 개인정보 유출 사건을 입건 전 조사 중이라고 경찰이 밝혔습니다."
         }
       ],
       "sources": [
@@ -6648,6 +7015,10 @@
         {
           "name": "데일리시큐 · 회사 공지 인용",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261208_0003900827"
         }
       ],
       "exposureNote": "고객에게는 이름과 내부 고객관리번호 등이 해당합니다. 회사는 주민등록번호, 계좌번호, 연락처 유출은 확인되지 않았다고 밝혔습니다."
