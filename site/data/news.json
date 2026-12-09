@@ -1,21 +1,35 @@
 {
-  "updatedAt": "2026-12-10T00:03:38+09:00",
-  "checkedAt": "2026-12-10T00:03:38+09:00",
+  "updatedAt": "2026-12-10T04:56:37+09:00",
+  "checkedAt": "2026-12-10T04:56:37+09:00",
   "items": [
     {
-      "id": "8a56988f65421c491581",
-      "title": "한국예탁결제원 해킹 피해 확대, 고객 성명·암호화된 실명번호까지 유출",
+      "id": "6b7d6a96ff443a772970",
+      "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
       "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByNmRhTWlkNGcyX2tMNDNzTXBZMmdqSElQMnVGTjdHOTJyT1duajhDWDh6SWg4QW9Cd1hvbXdNSEZJUVNQR2VEMzYyOHRQcHdDZ1VRYmFCYnI1UGhvZTdmZzFZSEc0b1J4ZU45cw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T18:31:41+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZZ0lkcEpBX0loZkZpTTN2T0w3czRmRmdQdHZqRU12Y0VQUEl5bGg0ZmtWdExqdW93cjJYNE1uVHJMd3BtUGxtWnVoMmU3MUEzZFZfajRjR3pnR1BFSFlZVGF4Y3lTYmt5U3cxQw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-10T01:46:54+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
+        "취약점",
+        "보안 업데이트"
+      ]
+    },
+    {
+      "id": "a26b6c30c2611614271c",
+      "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZkNXblhsNEx1ZVVnb1dQWWdFTXFqLXk2YmVTTlI1NmxhQXN3WF9oQmNmNTV0bm1zM0RYRW95TUY0cW8yM3EzWGdoT1A5TW9tTDVLRUxQYkhTMVgyc0ZxZW5xcXMxOXNXMzV0UQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T01:14:21+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
         "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개"
+      ]
     },
     {
       "id": "d87415728ccdfd91897e",
@@ -49,36 +63,6 @@
       "followup": "서비스 복구"
     },
     {
-      "id": "ad230e31bcc844d28287",
-      "title": "NHN페이코 해킹에 탈퇴 회원 개인정보도 유출 확인",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZaDlMWkZKOE1vMjZ0aXV6YnZweVNqczNQdmxRZTUxeTU4NXo5VEh4LUNROTJoSzVJalBEbEFXdnRNTU9WdDR6dlFLZThCdEZBRV9fSWVzZHRXMTTSAWBBVV95cUxPT3Nuc3hxY1hzeVl5cnd0dzhQeVpCVGM3T3pRSlFJa2hiTmtKV01LN3lTemM4WWNDcFMxZHc0YnBPWUM3ZENpWWFRdmFQYkpLSTNKWWpncTlFUVhlWXRXcko?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T16:01:10+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "피해 규모 정정"
-    },
-    {
-      "id": "737d6a0a2cf9e72e6f20",
-      "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xakR2bExuOWlqOXVLUktQZUFwRzdjbDFvMVB3dXZKU1VhSzlYWmFoVktiYnlQN2Utem5ETElUOVF5YjFjUnZJMldwWEdSeEp3TEoxOWFEeWdTX1nSAWBBVV95cUxOc2NQUU5jU0l0c2hBNGZwT1dtUG5TMXA1bFhyd25aWjM2UVJ0eUp4d2hZamNNbkNfMUJXOGs0aWhGRlEwOTRtYWlvaGVRS0NYZHMxQVVxUUlwRVRsTFRfeEo?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T15:49:38+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ]
-    },
-    {
       "id": "5b47e7b3a5848da5afb6",
       "title": "순천제일대학교, 개인정보 유출 사고 원인 조사 결과 및 조치 완료 공지",
       "source": "데일리시큐",
@@ -86,20 +70,6 @@
       "topic": "incident",
       "published": "2026-12-09T15:29:39+09:00",
       "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "e01463bd1273cd7c506d",
-      "title": "웅진프리드라이프, 개인정보 유출 의심 정황…\"비정상 외부 접근 확인\"",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5R2hUWGZ4SEV5aFpIcTlRUUVTNW5xNWhuU0kzLWRzcExqQVVqMVl0VHpTZ0FZWnNSQUk1SFQ3WC1sQ3dtVzVtS1RNaWlwOHFlSng3RjdUQXh5MlBxWVlqbTY2ZlY?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T15:15:43+09:00",
-      "suspected": true,
       "mentions": [],
       "reviewed": true,
       "tags": [
@@ -197,21 +167,6 @@
       ]
     },
     {
-      "id": "544bc2485a6d9a7af6b6",
-      "title": "현대카드 가맹점주 80만명 정보 뚫렸다…이름·계좌번호·자택주소 유출",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sVnk4RWxhUG90VGtOcENEaTRVQ01pNG45cFF1dVhvWFUxZjF0RXlkS2JlMHd3SVB6OEY3OTBiQjdyRVBrVS0tWHJOY3ZWUXIyemU0VTlVbGlJWXMyMl80ME9tWW8ybU0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T10:26:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개"
-    },
-    {
       "id": "e3c22045e0aeee10a9b1",
       "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
       "source": "보안뉴스",
@@ -266,6 +221,7 @@
       "published": "2026-12-08T21:12:00+09:00",
       "suspected": false,
       "mentions": [
+        "nhn-payco",
         "nhn-cloud"
       ],
       "reviewed": true,
@@ -293,49 +249,6 @@
       ]
     },
     {
-      "id": "c2efcbf68ffc442953e0",
-      "title": "경찰, '606만명 개인정보 유출' NHN페이코 해킹 사건 수사",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPaERQMlQ1eWlFa0UzRE42MHdKSG40MjVMVldVN01kaEd4RW1UanlfNzRibkd6NUVNTFlxQnpiVTd2V0dJRG41QzZfUDVqWjNjeXAyNVRBa1U4VlpRNVpPcmQ4MnI3RUNOVTBseC1UZ252OXR2TWpB0gF3QVVfeXFMTjAxX1RDWVhZdFo2YVIwbC1Sd3VVUXh3NWNaemoyMXItQW1BZWh0YUtpWWdOZnZ5eEp5bnhDNTliZnM4SURoZGJ3ZE1mSEQyQTlSMXBTNVduZXNIQ2xDcXE5YjIyY0hRcHFzN3l4RFFtdDBpNHduQVU?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T20:08:27+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "e739d0ae69a0995943e4",
-      "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
-      "topic": "tech",
-      "published": "2026-12-08T19:53:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "보안 정책"
-      ]
-    },
-    {
-      "id": "8cfa880524f3be93cbcf",
-      "title": "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94QTNQSGtxcFlMWExwR1Nremp5QkZJZC1yNHNNTHhOTTN1b2hndUkyNjM3WGNlN3kzVi1hRVphQ3FBN2pCR2pBWnEtbFhNNi1oS2F4V28tNHZDMTRKUmIxRmtDOUE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T18:46:26+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "b3f028e098f6db50b077",
       "title": "“계정 여러 개 동시에” 미끼... 유튜브 영상 1000여 개로 로블록스 이용자 정보 탈취",
       "source": "보안뉴스",
@@ -349,65 +262,6 @@
         "계정 보안",
         "개인정보 유출"
       ]
-    },
-    {
-      "id": "4806123eaf691572d067",
-      "title": "한국예탁결제원 증권대행 홈페이지 해킹‥\"개인 주주 주소 유출 정황\"",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pV0FaX2VVb2tDWElEdm9uaGNTQV9TdHlTTzV1NWlnaF9wZlVqZVZSVVFUR1poZlpOS05BWTZWNV9EQ1hLaV9zQ2ZOY3Y3ZnN6TFNOZC1oaU50M1BUWG1fa0V3bjFEVkw2SUJaZlFmNmdFWlRC0gF0QVVfeXFMUEFReFNaVWlsNk4xSVFrMkZOblFEY2xjbDFWVlhBcURvVk5mVkc3T3VCdDVfV0RDd01VTDhCX1VzNUdDSVU2WmFTaEVMelZZT1NjV0l2eXAwTkktV0dpdnFwZFN3NlZoMXJNc2JqVjNrbkpfaGg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T17:21:47+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개"
-    },
-    {
-      "id": "675033ed01bc16641759",
-      "title": "NHN페이코 해킹으로 600만명 개인정보 유출…계좌·주민번호 포함",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPRHl4MmRGRGkwQ2pEdGNtTW01clpIeENQQkxYdmtMS3pSQi1PRG1CeXk1VDZIdS1tbkZuTXZxbFBlMDVWbF9uOGlEVEttRUNnTmpUWnFDYm5raGI5WXVoNkNScDhWLXYwaldVT1c3WDg5dXY0YVHSAWZBVV95cUxNWDFFN3JRRFhtTF9aYlhXT1dycFEyZ2N6NHNETlRkZ3hSakVENVBUX01aeXN0N2FxZEZiT3BTRkNZeUpwTFdpSjVtdVhqNFk5WXJzWFhSY2p0V0hhQlNqSU5jc21BNGc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T17:17:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개"
-    },
-    {
-      "id": "21310af77120fd1c9599",
-      "title": "한국예탁결제원도 해킹 피해…일부 주주 개인정보 유출",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xa1hDc3E3MjBVT3dJMkE4QXE0ODI3NHJ5ZEhqUkFla1ZoUkNmSWdrZzNhckx0NTFtZkRyS2d2THFqczd3Rjg3ZTlDRnZUS1NrYUZYdV9RNUpKYjDSAWBBVV95cUxPN3AtNkNRbTl6cWJ6a2ZQMkZzNFdFOFczU1JCekNiRGZTei1TTlBBc09yY0tHSENvR3ZJUVlTcXdsNld0VE00c0g5anYzZDVqcFFBTHJjN2V1MWVaNjlab2s?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T17:06:10+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "d3740ca9bdb72decad0f",
-      "title": "NHN페이코 해킹으로 606만명 개인정보 유출…금감원 현장점검 착수(종합)",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11eHRubkxlT1pmU2ZKX1VxUnNmRGZGeURtZjlFTmRUcXZMd2hzcFJzVlpqOHNPcXpEbUFtNVlpaEhoaFRNbjJYaW1qTHA4Y1Y3ZEgwUGxjbWg4Z3IxMmpaUNIBeEFVX3lxTFBVc3VraDh4cVp4akJFaVpiZ3N0VnJMTVBPMUJOQXNrYjhUOEtCREh2NVNMMXFnUTFucFgwMDREam5fU1ozQVBJdk1RMlcwdXRDTk4tMmxyTXNXZG43dFZ1RkRCOGtZTkpLdm5CYkFTMTlXSzFrbWNWdw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T16:46:16+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "대응 안내"
     },
     {
       "id": "ac2bb853990d07b669a2",
@@ -481,20 +335,6 @@
       "reviewed": true,
       "tags": [
         "랜섬웨어"
-      ]
-    },
-    {
-      "id": "bbf8bb9544822f833a22",
-      "title": "NHN페이코 회원 570만명 개인정보 유출…\"카드·결제 비밀번호는 미유출\"",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CSkRTSzQyblA3b0EydnRMQ2p6ci1XVVZHckMwaWRJcjJobE54RDI0VnJjdkpkNlZkQ1lRRzlRbmxDVWhzb2lSS3VPdFVyLVAyRURqUHpGMG9TRzYweUVZNGsxU0w?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T13:58:06+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -1175,6 +1015,21 @@
       ]
     },
     {
+      "id": "e739d0ae69a0995943e4",
+      "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
+      "topic": "tech",
+      "published": "2026-12-03T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
+      ]
+    },
+    {
       "id": "de8a4b60f093fb9505e0",
       "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
       "source": "데일리시큐",
@@ -1427,6 +1282,20 @@
       ]
     },
     {
+      "id": "4988e030ac2df603c858",
+      "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kMXVoY25IQ1Z6WDZfYmpJQzJmS0s4Y2xRdFhfZHZxTWI4N1F6UUYyVkJYdnNlUW85Mlk4LVYxMGFUQXRUN1dta0VCN3BNVlVRSHZHY08wTlNzOWcwYTJnNXY2RnRYUUlpV0E?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
+    {
       "id": "8366f743f2a7aee6c034",
       "title": "캐나다 정부, AI 사이버 공격 감지…보안 패치 위해 서비스 중단 예고",
       "source": "뉴시스",
@@ -1438,20 +1307,6 @@
       "reviewed": true,
       "tags": [
         "보안 업데이트"
-      ]
-    },
-    {
-      "id": "4988e030ac2df603c858",
-      "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
-      "source": "AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kMXVoY25IQ1Z6WDZfYmpJQzJmS0s4Y2xRdFhfZHZxTWI4N1F6UUYyVkJYdnNlUW85Mlk4LVYxMGFUQXRUN1dta0VCN3BNVlVRSHZHY08wTlNzOWcwYTJnNXY2RnRYUUlpV0E?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T12:03:02+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
       ]
     },
     {
@@ -1669,6 +1524,20 @@
       ]
     },
     {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T07:42:59+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
       "id": "83f0f5479637b9447a64",
       "title": "MMORPG ‘다크에덴’서 개인정보 유출... 홈페이지 취약점 악용 공격에 당했다",
       "source": "보안뉴스",
@@ -1802,19 +1671,6 @@
       "tags": [
         "보안 업데이트",
         "서비스 장애"
-      ]
-    },
-    {
-      "id": "fcc0b02bcc79ae552146",
-      "title": "오라클, 신규 보안 패치 655건 배포…“웹로직·DB 등 로그인 없이 서버 장악 위험”",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfOGRfbHFjVmV1WHN5MGgyZUUxZV91YjA4M0dRbDJoWlo0VDJkT1JVYTVmZ1F5MTFXX0lmUEVZcWl0SjFYTldyWlI2ZEtaa2hPV2hjaktaSWhCY05HUVBWelN3?oc=5",
-      "topic": "tech",
-      "published": "2026-11-18T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
       ]
     }
   ]
