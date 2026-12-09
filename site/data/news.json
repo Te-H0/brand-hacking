@@ -1,7 +1,53 @@
 {
-  "updatedAt": "2026-12-09T07:56:51+09:00",
-  "checkedAt": "2026-12-09T07:56:51+09:00",
+  "updatedAt": "2026-12-09T10:55:58+09:00",
+  "checkedAt": "2026-12-09T10:55:58+09:00",
   "items": [
+    {
+      "id": "f89a8888dd88a3ea0dab",
+      "title": "고객 기록 1400만 건 담긴 DB 뚫렸다... 호주 울워스, 멤버십 앱·웹 접속 막아",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45T204NUNfVF9IWHdOalJpNndKR0xhOVN2YWdoZkF4TXBaVmZ0U2MxY1BXWkJBNW1RWDZMSm5jN1B6NHdKMEs1TGJ0NkNSUWRjOVNEMmEzMC1yZTA5ck9BMHE4UlI3MUF2ZzFJ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T10:38:38+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "서비스 장애"
+      ],
+      "followup": "대응 안내"
+    },
+    {
+      "id": "2aa93343c6b080f619c4",
+      "title": "파수AI, 문서 보안 솔루션에 ‘양자내성암호’ 적용…내년 초부터 전환",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1hvVzRqbWNPdWxCbkJkenBwa0xRTUNyX19HcEVCeF8xSlJnNmFqNzRRb2tsbmFvRDBDTURuY2xPc3NPbWhBZ2tqWnl4eUNhOHhKc1UtZTVpWVo0Yi1SSjM3RE9DSjNHVXMyN1VMZ203bDV6bnI5YVBtWEtmamlybjhB0gGWAUFVX3lxTE80RndyZVlkYkN2WmxFRGc1Q0dleVBNdHJPbnFabmFMQTA1bDBaWlNKQ2RSeDlqYkIwMnZSRGpOdFZYRVNzbGRIb2lhalk4RmxNa3A2UGxqc2NGbDJCMUE2cHBZeEZpV1BraEtjbF9EYWZUekttNHNUMmlHQkU1MUNBd2JsNHQ2amRmT1RNcWh4aEZDaFFEdw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-09T10:36:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
+    {
+      "id": "e3c22045e0aeee10a9b1",
+      "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SlFJb3hOQm5mVmo4akFYN1d5U1RxM1BlR2xKN3RSRnhlNUgtZEpad3dlc01HdVRDRzd5SnNoUEdQQjJCaVJXNjFDVnhkem9SaEhLVzcyYlR0SjJLdnlUZE4yTWFHNWkzdXFn?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T09:52:08+09:00",
+      "suspected": false,
+      "mentions": [
+        "olive-young"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "9c62b8ce553f445f96a4",
       "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
@@ -1497,20 +1543,6 @@
       ]
     },
     {
-      "id": "f9d4698949de4de0fd93",
-      "title": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4WlQxWFpCa2lFYlhlQTBGUEUxenJQRHJ3b2hxdkpOWmRmMnJZV3BIQXlRc3ZMMXpUWlVKdDljZlR1UHpNaVpOUkdCb2ppRVgwc09Cczdxa2Q4eHFpVFBnVXVMTXVvZDVFS00zeQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T04:37:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "66cc5f07516b611dbe39",
       "title": "네트워크 관리 솔루션 Cacti 제로데이 공개…패치 전 긴급 보안조치 필요",
       "source": "데일리시큐",
@@ -1536,21 +1568,6 @@
       "tags": [
         "취약점",
         "보안 업데이트"
-      ]
-    },
-    {
-      "id": "e7976a21bf4a88960daf",
-      "title": "75만명 개인정보 유출 '동행복권'…법원 \"5억원 과징금 적법\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzdUxxdkhjMzZCVi1KNWZlT1ZMNGxfUG1HVHE2S05Qc0VFLXBRanc1VG00LWMxX1NxZmJNTC0tMHNCV2Z6WVB0dzEyMXNtVEluS21mXzZjTkRWNHfSAWBBVV95cUxOdE9OcGRRbUpPZklHTDVHelRIdUVOM3VndU5KOTNQQ0tsTUVNMk80WUc5enl2VG5DYk11Ul9tSUtUMjJxZU5ZYk9sZWpleW9zOWR1UnBPVFhvcGVadDhjcWM?oc=5",
-      "topic": "incident",
-      "published": "2026-11-28T07:00:02+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "보안 정책"
       ]
     },
     {
@@ -1792,19 +1809,6 @@
       "tags": [
         "AI 보안",
         "취약점"
-      ]
-    },
-    {
-      "id": "7695e64dbac7e284f351",
-      "title": "엔에이블 원격관리 서버, 긴급 패치 후 추가 취약점 공개…레거시 API 점검 필요",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yMHl5V0VWeTY1d2k5N0pCanJRcndfOV9sNHRPdnhHS1ZVRUNxY2RUTlYxWURwdFNSeGZKdUxFYmFPY090cVVFSloyYy1JWUdsZ3czN080elVvVEkybFdNZkhnWjJWeGN1UFotOQ?oc=5",
-      "topic": "tech",
-      "published": "2026-11-13T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
       ]
     }
   ]
