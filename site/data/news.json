@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-09T17:58:38+09:00",
-  "checkedAt": "2026-12-09T17:58:38+09:00",
+  "updatedAt": "2026-12-09T21:00:36+09:00",
+  "checkedAt": "2026-12-09T21:00:36+09:00",
   "items": [
+    {
+      "id": "8a56988f65421c491581",
+      "title": "한국예탁결제원 해킹 피해 확대, 고객 성명·암호화된 실명번호까지 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByNmRhTWlkNGcyX2tMNDNzTXBZMmdqSElQMnVGTjdHOTJyT1duajhDWDh6SWg4QW9Cd1hvbXdNSEZJUVNQR2VEMzYyOHRQcHdDZ1VRYmFCYnI1UGhvZTdmZzFZSEc0b1J4ZU45cw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T18:31:41+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
+    },
     {
       "id": "d87415728ccdfd91897e",
       "title": "예탁원 해킹 피해 확대…주소 이어 성명·실명번호도 유출 정황",
@@ -18,25 +33,10 @@
       "followup": "유출 항목 공개"
     },
     {
-      "id": "ce0481bd088b67132008",
-      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T16:54:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "followup": "서비스 복구"
-    },
-    {
       "id": "3d23728279737b8ae3f8",
       "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUWlfTGJ4NGxlX1dYZGRLT2MxYW0xT25jU2N5eldlcDgtV01SWS1NZkxyWTNpdnVfcnJpTjZsYnltVWhJZlh1LTBnTVZlTlBSN0p4SXRGU0IyWll2NU02a2lyWkZyM0ZVZWhLSWNsQWxYOUJ0dlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
       "topic": "incident",
       "published": "2026-12-09T16:36:00+09:00",
       "suspected": false,
@@ -197,6 +197,21 @@
       ]
     },
     {
+      "id": "544bc2485a6d9a7af6b6",
+      "title": "현대카드 가맹점주 80만명 정보 뚫렸다…이름·계좌번호·자택주소 유출",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sVnk4RWxhUG90VGtOcENEaTRVQ01pNG45cFF1dVhvWFUxZjF0RXlkS2JlMHd3SVB6OEY3OTBiQjdyRVBrVS0tWHJOY3ZWUXIyemU0VTlVbGlJWXMyMl80ME9tWW8ybU0?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T10:26:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "유출 항목 공개"
+    },
+    {
       "id": "e3c22045e0aeee10a9b1",
       "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
       "source": "보안뉴스",
@@ -226,6 +241,21 @@
         "보안 정책",
         "AI 보안"
       ]
+    },
+    {
+      "id": "ce0481bd088b67132008",
+      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T23:54:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "followup": "서비스 복구"
     },
     {
       "id": "4997924484314540a6f4",
@@ -1501,18 +1531,6 @@
       ]
     },
     {
-      "id": "4830027cd6a32309118a",
-      "title": "개인정보 유출에 놀란 이커머스…장기 미이용 계정 임의 정리",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xTVJiQ21QcXFFSVktNFh1QXoyUGdFRnhkZXMyVVZiVEg5anB6eHU5X1UzODBPcC14V05pd1V6SEtpLUhmMFFOcHRaMmJURUl1aHRPRlRlOUJMWW1YQTAwbtIBeEFVX3lxTE1tNUZMV2ZOMklYSWRTM2ZWRk5YeW9KaGU1WXE3a2JLR3ZvOTFlTmZtNzV0V19BLXY1Z25RemxlYlR6emRBWDVscWVWWXR5NW1KckVhbUp0OTNBZ0JVYTVwQzBJekpPTHZKRE5vcWJCRTZmR2w2T29oeQ?oc=5",
-      "published": "2026-11-30T15:15:29+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "4d62fb7795d966b95ac7",
       "title": "SolarWinds 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1528,19 +1546,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "6a30ab27ad9fec02c334",
-      "title": "미 공군 ‘클라우드 원’도 해킹 피해…전술·군수 데이터 유출됐나",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1ZPUXZiT1Q4dV9uWkVBbjRqbEpMUkdaZEkzUXE3THBaNGNwU21rVlVYYzAwakt2QmtVVU8yeF9wRzFobENMaWVGX3hFX21PU3Q1S05HOThEenNHWEl1blFrckFMdTJaVmlQUld4ZTFhX0l6MWhpSGFDOFRmb0sxVVdB?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T18:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
