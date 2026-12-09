@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-09T10:55:58+09:00",
-  "checkedAt": "2026-12-09T10:55:58+09:00",
+  "updatedAt": "2026-12-09T13:56:29+09:00",
+  "checkedAt": "2026-12-09T13:56:29+09:00",
   "items": [
+    {
+      "id": "88f96b95c1b0aef301c3",
+      "title": "과기정통부, '양자내성암호 전환' 통신·금융 등 5개분야 확대",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUbTBCbkNWOHVQT1pxQ19XRGlRS3ZpX29BUlR0eWxoQm9rWU5PTmNrR1ZwdTVIZTdtS3M1aEdrUzVKdnYxYXpQR1ZmeTNoM3V5M0s0YXp3NThOQQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-09T11:31:24+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
+      ]
+    },
+    {
+      "id": "b7b67b94147076d14b81",
+      "title": "국민대 연구팀, 20년간 못 찾았던 국제 오픈소스 VPN 취약점 찾았다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RRktfcGV1VE1vdFBiSTFNMUNobXExYnRtVEIzcjZmZk9PUkpidXpfT25UdlFpRmg0Skc4U1JJYXRyR1laZldfVnJ3N3VpZWtjWmNTUktUSEwwVXV1T0RqZkJBY3lEcDRvVUQ4?oc=5",
+      "topic": "tech",
+      "published": "2026-12-09T11:13:42+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "오픈소스"
+      ]
+    },
+    {
+      "id": "f7ef45aa6e0d0a94fe8b",
+      "title": "네슬레, 킷캣 초콜릿 대량 절도에 이어 이번에는 직원 정보 해킹 피해",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BTFc5cnpVTk5EeDJYM001a2h4VDM5X1l2TlY1YlB4NktqdGtDRlIyWFJKSEJRb2VpRDRSV0xFTFN4cEhNdDNPWnRwanRIQzJkdHpEMVhaQUpsQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T10:59:55+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "f89a8888dd88a3ea0dab",
       "title": "고객 기록 1400만 건 담긴 DB 뚫렸다... 호주 울워스, 멤버십 앱·웹 접속 막아",
@@ -565,7 +609,7 @@
       "id": "47341ea26765bc41da63",
       "title": "백업 데이터 노린 해킹 주의보…아크로니스·빔 취약점 악용 확인",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Yd05lY2Jjb1JNOThxWDFVWWJVNmRSZjlQamp3cmFZMllVaS1RMm9vSTJzU19VSVBVWjZadjI0SnU4bXAyX2dpT3FiYkNQLUpPNEhSb3NiN2NZbkU4SHJrNzJUZTNBaDN1NlUtd0w1a1I5bm9w0gF0QVVfeXFMTlh3TmVjYmNvUk05OHFYMVVZYlU2ZFJmOVBqandyYVkyWVVpLVEyb29JMnNTX1VJUFVaNlp2MjRKdThtcDJfZ2lPcWJiQ1AtSk80SFJvc2I3Y1luRThIcms3MlRlM0FoM3U2VS13TDVrUjlub3A?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNHlHUTJ4R0FOZUtabktuVjE1VThEaEp4Q2oxSEVZX18xZ0tzZ181RjBwbGRVdzZNbTJIWkI5Q01OV04xNzdhQ2Mxek1HV3NhdHUwaVlpNUVpd19vaXRHNUV5OElIdDEwdEY1VWVoUFrSAXRBVV95cUxOWHdOZWNiY29STTk4cVgxVVliVTZkUmY5UGpqd3JhWTJZVWktUTJvb0kyc1NfVUlQVVo2WnYyNEp1OG1wMl9naU9xYmJDUC1KTzRIUm9zYjdjWW5FOEhyazcyVGUzQWgzdTZVLXdMNWtSOW5vcA?oc=5",
       "topic": "tech",
       "published": "2026-12-07T10:13:59+09:00",
       "suspected": false,
@@ -1527,22 +1571,6 @@
       ]
     },
     {
-      "id": "1b4259a2b3e535a7a67c",
-      "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fS0ZBU0hRRl9IQWpWbGdfalItUERaVVR0eENBOW9oT2JlT2xOVkhmUGRqekFHM3dCY05ZRTRONnRZNTlWeFBlZ3EwNkdqX3UwTlJQcnpEcUwwS0VPZFh6d2ZCTFBsdHIxcUNwUg?oc=5",
-      "topic": "incident",
-      "published": "2026-11-29T05:12:25+09:00",
-      "suspected": false,
-      "mentions": [
-        "pyungkang-church"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "66cc5f07516b611dbe39",
       "title": "네트워크 관리 솔루션 Cacti 제로데이 공개…패치 전 긴급 보안조치 필요",
       "source": "데일리시큐",
@@ -1781,34 +1809,6 @@
       "mentions": [],
       "tags": [
         "보안 업데이트"
-      ]
-    },
-    {
-      "id": "afb9d9486cb005300a77",
-      "title": "AI로 사이버 공격 빨라진다… F5 “단일 모델 의존도 낮추고 보안 패치 자동화해야”",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORHJBVEoxSEVRM2dfTFdfaXN1YVBuNUkyZGR0bldNTnA1TlRRN1lBVzF1OVNwRmxJR1hWUzE1WHgzSjVrTWo2Z0Y2bkw4bnhCTm5EN0ctMkRFdWdVeDdoNklaQ05KSFREaTdkWTFqQUFCUy1hZFZsSnU2NkoyaUt1M0NR0gGWAUFVX3lxTE9TX3gxcDJ1cnhtT2oxM2tIMS1GTXNwcUYzSjJDcTJ2RlhzRnpJQ3ZRcEtWYlltN0k3NDhwQkxOZlVDVlpGYmRoNVZERUVNZHdFUDREUlFsdmowUDF1bmh1U01pekRHem9hNWdhMDQ3WGZ4bzdMVFNvaVA0MmhFZ1UtX2l2RVI5Um5jZU0zcUhLam04MDNjdw?oc=5",
-      "topic": "tech",
-      "published": "2026-11-18T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
-      ]
-    },
-    {
-      "id": "930974a641f9de457bba",
-      "title": "AI 에이전트 확산에 클라우드 보안 비상…기업 40% “AI 행동 추적 불가능”, 보안 취약점 수정에 평균 18.4일",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ubjB4UjE3a2RJRENERkFDLVplVFhoUm5TMFg1LWVSeG1pUGtTTFBsSVA0d1pFUmYxMjVxbzE0WEh4MmdHZ2QwZE42SC16OWFhZmwwSkRudm1GRHR0OTVSdkdFYmh3Z0JFcVdGZw?oc=5",
-      "topic": "tech",
-      "published": "2026-11-18T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안",
-        "취약점"
       ]
     }
   ]
