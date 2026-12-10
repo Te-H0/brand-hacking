@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-10T23:58:22+09:00",
-  "checkedAt": "2026-12-10T23:58:22+09:00",
+  "updatedAt": "2026-12-11T05:02:58+09:00",
+  "checkedAt": "2026-12-11T05:02:58+09:00",
   "items": [
-    {
-      "id": "7870f1460061a3e23e9e",
-      "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5seWVia1NrR3NXSW9oUElCa3BEenJQaUx2dWw4OUs3SFV0M2NzT0RIYVpBaUJudW5XcXRucTlTc2docTdfbS1yeWZwSkJfZUtfV3pKYmprN0xjX3Brc3hkZ3FJQ2N3eWktYWpVUw?oc=5",
-      "topic": "tech",
-      "published": "2026-12-10T16:43:46+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "취약점"
-      ]
-    },
     {
       "id": "1a33a697c653b6bd2474",
       "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
@@ -25,21 +10,9 @@
       "topic": "incident",
       "published": "2026-12-10T15:55:27+09:00",
       "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "611f523a17af93c05369",
-      "title": "롯데온, 회원 714만명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nMzNYRWFFS0N2cHRISGRDeUJvVGVNYmJZYmZISXdUc005cEw5elJKMGVkTGowVmNKcHd3S0NHUks1MjM5TWFxYTdIOFRGSVRGRjNGZEstVDU5ZTQ5Skt3NXZ6b0dGMnc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T15:45:00+09:00",
-      "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "icecream-media"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -75,25 +48,6 @@
       "tags": [
         "보안 정책"
       ]
-    },
-    {
-      "id": "aada10f1e26a2107f2bb",
-      "title": "NHN클라우드 해킹 여파에 인크로스 위탁운영 ‘티딜’ 고객 정보 유출",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTE1WWV8yY04tekFaVFM2WU5UZUFKSTFtdk9qNHlOZUlOWm1PQ2pNWlF3OWVySkRhRTR6NlVxWThScm5DbzZLdzBmUXljdnNYMU5sMWFnV01hbVpLSHVmVS1icWZTMmhGR0E1WUdWXzAtY0pUNGZFbW9YVUJPQXp5Rzdn0gGWAUFVX3lxTE50bzdXYU9idDhyRGpfQThFSGpFd1d4Y202M09lOURjeGVPNjBEV3NqbEl0bS0wazQwcEhaaXJoNWFhVkVHdnYxNkhWbElWYVNHQlNJMDB0X0FfdVd6QXMxcnZWYkhaNldxVi1xcURDa0VPN0NtUllDR21Ya0wtdzNHcktvZUxVVFpla1ppWmhGMmxkRWZFdw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T11:59:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "nhn-cloud"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "nhn-cloud-gwangju-2026-12"
     },
     {
       "id": "180a5f78f098de800f63",
@@ -157,22 +111,6 @@
       "relatedIncidentId": "nhn-payco-2026-12"
     },
     {
-      "id": "967597df0386abd0ada2",
-      "title": "삼성화재, 외부 침해 정황 확인…\"개인정보 유출 없어\"",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rSEZueUFDVTlIRTJjOG9SMWZ0cXI3WC0zWnVMQUtGN3llTjRGYWJnenhDUzJhMERYVW5jREh5YURzdmZrNlQ2ZkZ3Z3RrRmJCQkM3UFdlSHlHbkpsYkNyZ3BMNGowcEROZ19rNEtNa0RzQzNw0gF0QVVfeXFMTWtIRm55QUNVOUhFMmM4b1IxZnRxcjdYLTNadUxBS0Y3eWVONEZhYmd6eENTMmEwRFhVbmNESHlhRHN2Zms2VDZmRndndGtGYkJCQzdQV2VIeUduSmxiQ3JncEw0ajBwRE5nX2s0S01rRHNDM3A?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T10:31:55+09:00",
-      "suspected": true,
-      "mentions": [
-        "samsung-fire"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "7dcd891b05b4a72b8373",
       "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성",
       "source": "데일리시큐",
@@ -180,7 +118,9 @@
       "topic": "incident",
       "published": "2026-12-10T10:08:18+09:00",
       "suspected": true,
-      "mentions": [],
+      "mentions": [
+        "jumpoline"
+      ],
       "reviewed": true,
       "tags": [
         "랜섬웨어",
@@ -191,7 +131,7 @@
       "id": "37b69b51c1bd7cb33c48",
       "title": "산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출(종합)",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkczQ4OHhPN2xGZGh6QXg1Ujhtd1E1M0tWYTROSmx1OVNiQnYtcFFDbFE4NXA2cmNCT3BzLUxNSFVfNkVneHE1eFM1aWYxQVRROVZIYXJpUjh3dXfSAWBBVV95cUxPcEhzNWd4YzYwSlhEUXRpcVA5VUNzWUFOaWRWa0VPbHk0ellxYzd6NTJSYTJoeFk4M3gxM2xUVGptVXczb0pHM29fMWd0ZDJXMWw2R2tVWGhyOHAtendaZWo?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1platIBYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1plag?oc=5",
       "topic": "incident",
       "published": "2026-12-10T09:36:45+09:00",
       "suspected": false,
@@ -215,20 +155,6 @@
       "tags": [
         "취약점",
         "보안 업데이트"
-      ]
-    },
-    {
-      "id": "a26b6c30c2611614271c",
-      "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZkNXblhsNEx1ZVVnb1dQWWdFTXFqLXk2YmVTTlI1NmxhQXN3WF9oQmNmNTV0bm1zM0RYRW95TUY0cW8yM3EzWGdoT1A5TW9tTDVLRUxQYkhTMVgyc0ZxZW5xcXMxOXNXMzV0UQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T01:14:21+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -264,7 +190,7 @@
       "id": "3d23728279737b8ae3f8",
       "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUWlfTGJ4NGxlX1dYZGRLT2MxYW0xT25jU2N5eldlcDgtV01SWS1NZkxyWTNpdnVfcnJpTjZsYnltVWhJZlh1LTBnTVZlTlBSN0p4SXRGU0IyWll2NU02a2lyWkZyM0ZVZWhLSWNsQWxYOUJ0dlE?oc=5",
       "topic": "incident",
       "published": "2026-12-09T16:36:00+09:00",
       "suspected": false,
@@ -425,26 +351,6 @@
         "서비스 장애"
       ],
       "followup": "서비스 복구"
-    },
-    {
-      "id": "4997924484314540a6f4",
-      "title": "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1heG1IYVB1aGgzVHdxR0tERy1qVnl4NElqQ0FaVW4xd3hCOThvM3h1Y3FVWDdvUXVsWGQtZWxmWnJXcnMzRnpOWEs0S1dtZ1h6dHNzRXh5V1NoNDg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T21:12:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "nhn-payco",
-        "nhn-cloud"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "nhn-cloud-gwangju-2026-12"
     },
     {
       "id": "bdc5c61e596c689ae651",
@@ -615,9 +521,9 @@
       "id": "b5a24c9a1665542a56b0",
       "title": "클라우드플레어, 양자내성암호 전환 2년 앞당긴다… “2027년 완료 목표”",
       "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaW5xTjFDTTFnRmhyczVVVUN4Q2NRZ3ZtenhCLWZEQ3FlZjdTUmxKTmtwd1FPRHBPUjY5bGRheFIwLUtZbzNVblJJUUNsdmU3RXlVM0hJaTJCSlV3RTc2aXp0eXRqQmVqVGgtcFE0dXN3YjVKQ0k3M19SYmg1OVRTTTRTZGVzeFpvb3hUdFpZQmxCWDdmWnfSAZYBQVVfeXFMTmlucU4xQ00xZ0ZocnM1VVVDeENjUWd2bXp4Qi1mRENxZWY3U1JsSk5rcHdRT0RwT1I2OWxkYXhSMC1LWW8zVW5SSVFDbHZlN0V5VTNISWkyQkpVd0U3Nml6dHl0akJlalRoLXBRNHVzd2I1SkNJNzNfUmJoNTlUU000U2Rlc3hab294VHRaWUJsQlg3Zlp3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnNERjFXdVc0cFowNnFpTlNLYWdyWWc3MEJyZC1raldwUGtnOUpHRGdZbktkVHJnZm96cmFaNm5KQWVYYUdSNFUyM0FpWnpPb1dIRkRBdnJtRWlFMVBmVjBwUUxSbGVoTk1SRzQyQ2ZJY0dJUmpnd3RRcU14ZTUtQ1J30gGWAUFVX3lxTE5pbnFOMUNNMWdGaHJzNVVVQ3hDY1Fndm16eEItZkRDcWVmN1NSbEpOa3B3UU9EcE9SNjlsZGF4UjAtS1lvM1VuUklRQ2x2ZTdFeVUzSElpMkJKVXdFNzZpenR5dGpCZWpUaC1wUTR1c3diNUpDSTczX1JiaDU5VFNNNFNkZXN4Wm9veFR0WllCbEJYN2Zadw?oc=5",
       "topic": "tech",
-      "published": "2026-12-08T11:34:11+09:00",
+      "published": "2026-12-08T11:30:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1467,21 +1373,6 @@
       ]
     },
     {
-      "id": "ee01ad3b4b5e9cc786be",
-      "title": "독일, ‘AI 암호체계 해독설’ 검토 착수...보안 책임자 “그런 증거 없어”",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdGZ2ZWhtOUh1b0VSZHhCejJyQlcwSUZRUElOaGhiam1GcGV6b0tFWEE0MEJ6ejQwSl9ZNG5rWXVsNTZjd0szMEVCT2JwZFV5MVJrVTI0Qk9OdWQyZU1fQVoyNHdZX0FobWFjQldxOA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T19:51:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "AI 보안"
-      ]
-    },
-    {
       "id": "a316ef29b2403a04ccd6",
       "title": "삼성 기술 유출에 로펌 대표까지 연루…K반도체 보안 비상",
       "source": "이데일리",
@@ -1493,6 +1384,21 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
+      ]
+    },
+    {
+      "id": "ee01ad3b4b5e9cc786be",
+      "title": "독일, ‘AI 암호체계 해독설’ 검토 착수...보안 책임자 “그런 증거 없어”",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdGZ2ZWhtOUh1b0VSZHhCejJyQlcwSUZRUElOaGhiam1GcGV6b0tFWEE0MEJ6ejQwSl9ZNG5rWXVsNTZjd0szMEVCT2JwZFV5MVJrVTI0Qk9OdWQyZU1fQVoyNHdZX0FobWFjQldxOA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T17:00:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "AI 보안"
       ]
     },
     {
@@ -1738,6 +1644,20 @@
       ]
     },
     {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T07:42:59+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
       "id": "83f0f5479637b9447a64",
       "title": "MMORPG ‘다크에덴’서 개인정보 유출... 홈페이지 취약점 악용 공격에 당했다",
       "source": "보안뉴스",
@@ -1829,6 +1749,21 @@
       "tags": [
         "보안 업데이트",
         "서비스 장애"
+      ]
+    },
+    {
+      "id": "1b2d2c7446f9d3371d9e",
+      "title": "브로드컴, VM웨어 v센터 인증 우회 취약점 긴급 패치",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzcUVQYmZjSW1GLWJDa2gxeldlTjk3eUdnSDJYcFBjMFhodnBibVhseXJhcUYwc0FRZmxHQ2hFcG81ZHJ4MDV6VmgtRThmTVNhUERXYVNHOWNlcDU2LUotOTdn?oc=5",
+      "topic": "tech",
+      "published": "2026-11-21T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
       ]
     }
   ]
