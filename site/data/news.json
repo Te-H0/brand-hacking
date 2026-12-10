@@ -1,7 +1,82 @@
 {
-  "updatedAt": "2026-12-10T11:03:13+09:00",
-  "checkedAt": "2026-12-10T11:03:13+09:00",
+  "updatedAt": "2026-12-10T13:57:50+09:00",
+  "checkedAt": "2026-12-10T13:57:50+09:00",
   "items": [
+    {
+      "id": "afcf1fc2e95bedef636c",
+      "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yejdLZE5DNWIzaFh4dldhcmN2R2F1NC1MZmlyX3JLMXdBdG5zM0RaYTVUWjYyS0FiMklkRjkwNXBJU3lFZDF2NnNGd3BadW80NnRiaHY1NkZJN01yby1IOG1aTXp4aU9rSEJF?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T13:23:49+09:00",
+      "suspected": false,
+      "mentions": [
+        "fsec"
+      ],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ]
+    },
+    {
+      "id": "180a5f78f098de800f63",
+      "title": "수이, 양자컴퓨터 위협 선제 대응…메인넷에 양자내성암호 도입",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SV1pkRnNKNVNtLTZoNWpSVjUzaWZFVmRVSVpyVE9ISWJSUDlxNzBERG8wdUNVbkVRT1l4N3VFSE5pS1VvdXNnZ0o1RE1wQQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-10T11:09:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
+    {
+      "id": "c85a12c2022e3b8e1193",
+      "title": "美 실업급여 시스템 대규모 해킹에 최소 17개 주 피해…7개 주 운영 중단",
+      "source": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CamtFdWF0ZFdLU1JTdURfdUw5Nzd2V3lxd2xXdVl2dG1HTWtaaVVZb2l2WVh1eDBjbUFTai0zbHFZVHRUTlY5QmlKN1Y5c2lJYzJDVG9n?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T11:04:31+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ]
+    },
+    {
+      "id": "473675cd386512793b64",
+      "title": "랜섬웨어 지급 금지, 레드팀 면책... 영국, 수차례 미룬 국가 사이버 행동계획 공개",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xTTJIbkRCTjA0cGJ5QnN3VS00Q3Y5OXVTcmppbTViX3JoWmVzR3h2c3IxVW1xcWVTNXBPWnhFREZJOGVhM29fSmFfNE1LazZDZlBERnExR0U5NGNXUnB1MmNnSkoxSUdja3M0?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T11:04:24+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책",
+        "랜섬웨어"
+      ]
+    },
+    {
+      "id": "967597df0386abd0ada2",
+      "title": "삼성화재, 외부 침해 정황 확인…\"개인정보 유출 없어\"",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rSEZueUFDVTlIRTJjOG9SMWZ0cXI3WC0zWnVMQUtGN3llTjRGYWJnenhDUzJhMERYVW5jREh5YURzdmZrNlQ2ZkZ3Z3RrRmJCQkM3UFdlSHlHbkpsYkNyZ3BMNGowcEROZ19rNEtNa0RzQzNw0gF0QVVfeXFMTWtIRm55QUNVOUhFMmM4b1IxZnRxcjdYLTNadUxBS0Y3eWVONEZhYmd6eENTMmEwRFhVbmNESHlhRHN2Zms2VDZmRndndGtGYkJCQzdQV2VIeUduSmxiQ3JncEw0ajBwRE5nX2s0S01rRHNDM3A?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T10:31:55+09:00",
+      "suspected": true,
+      "mentions": [
+        "samsung-fire"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "7dcd891b05b4a72b8373",
       "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성",
@@ -16,6 +91,21 @@
         "랜섬웨어",
         "개인정보 유출"
       ]
+    },
+    {
+      "id": "37b69b51c1bd7cb33c48",
+      "title": "산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1platIBYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1plag?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T09:36:45+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "조사 결과"
     },
     {
       "id": "6b7d6a96ff443a772970",
@@ -1671,21 +1761,6 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
-      ]
-    },
-    {
-      "id": "12f5336649ed68ce6ba2",
-      "title": "美 연쇄 전산망 장애…\"사이버 공격 아닌 AI發 보안 패치 대란\"",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaGh2bVl5TFB0MUJ5NWZCNUtyQ1dYR1FldWhUSlZrV3ZZcGRYb0N2TUZqaURQZzZURFN3SnBKX2tRMFFhQVdZVDRsS0o5RUUyUGUzLVVVUUJzMzJvRm9LUtIBeEFVX3lxTE1TTzVIN0RrMzEyMUtBZ2tJV0lSSFJJZmR3THlLRkFKX1U0TUZJUWpZTXVPT2RlN1I1ekZNQWFxVFBPZUlieVBBd2ZaSUpoWXZGWTlBdFZuRjFzY000aDBHaUJZci0tVEpBNU5CdWVpbzFyZHBIb1BPSQ?oc=5",
-      "topic": "tech",
-      "published": "2026-11-19T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "서비스 장애"
       ]
     }
   ]
