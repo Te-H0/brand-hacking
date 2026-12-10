@@ -1,7 +1,65 @@
 {
-  "updatedAt": "2026-12-10T13:57:50+09:00",
-  "checkedAt": "2026-12-10T13:57:50+09:00",
+  "updatedAt": "2026-12-10T18:00:57+09:00",
+  "checkedAt": "2026-12-10T18:00:57+09:00",
   "items": [
+    {
+      "id": "7870f1460061a3e23e9e",
+      "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5seWVia1NrR3NXSW9oUElCa3BEenJQaUx2dWw4OUs3SFV0M2NzT0RIYVpBaUJudW5XcXRucTlTc2docTdfbS1yeWZwSkJfZUtfV3pKYmprN0xjX3Brc3hkZ3FJQ2N3eWktYWpVUw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-10T16:43:46+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "취약점"
+      ]
+    },
+    {
+      "id": "1a33a697c653b6bd2474",
+      "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVdHckYzRU01Zm1lQXIwaUEwU25RMHA1VkExUTdGdURURTdDZF96RFgySXpwNFZLaV84Q0R1d0dMbnJQa2VEczFTZWVFenI2SjVhMFhOcVpqdEtocTN1d0hGaU5DbXljOW5N?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T15:55:27+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "611f523a17af93c05369",
+      "title": "롯데온, 회원 714만명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nMzNYRWFFS0N2cHRISGRDeUJvVGVNYmJZYmZISXdUc005cEw5elJKMGVkTGowVmNKcHd3S0NHUks1MjM5TWFxYTdIOFRGSVRGRjNGZEstVDU5ZTQ5Skt3NXZ6b0dGMnc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T15:45:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "5a5851cd57970f80d91b",
+      "title": "인증 없이 데이터 읽고 바꿀 수도... SAP, 위험도 만점 결함 2개 등 12월 보안 패치",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tY0NDaG1aN0hTUzdEdzJPZ0gxOEhFQzFDQjNkdHBGYk4wNkVTUDlEel9VUUh5azY1QjlfbnRCLXlmMW82VjlUMFZvNS04dmVaaVY3WFhUMGhvM0gwMUN0S0V3ZVRneDhhcmNr?oc=5",
+      "topic": "tech",
+      "published": "2026-12-10T14:34:32+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ]
+    },
     {
       "id": "afcf1fc2e95bedef636c",
       "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
@@ -96,7 +154,7 @@
       "id": "37b69b51c1bd7cb33c48",
       "title": "산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출(종합)",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1platIBYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1plag?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkczQ4OHhPN2xGZGh6QXg1Ujhtd1E1M0tWYTROSmx1OVNiQnYtcFFDbFE4NXA2cmNCT3BzLUxNSFVfNkVneHE1eFM1aWYxQVRROVZIYXJpUjh3dXfSAWBBVV95cUxPcEhzNWd4YzYwSlhEUXRpcVA5VUNzWUFOaWRWa0VPbHk0ellxYzd6NTJSYTJoeFk4M3gxM2xUVGptVXczb0pHM29fMWd0ZDJXMWw2R2tVWGhyOHAtendaZWo?oc=5",
       "topic": "incident",
       "published": "2026-12-10T09:36:45+09:00",
       "suspected": false,
@@ -130,6 +188,20 @@
       "topic": "incident",
       "published": "2026-12-10T01:14:21+09:00",
       "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "7367a626bd2841f097f7",
+      "title": "이동약자 접근성 정보 플랫폼 ‘계단뿌셔클럽’ 해킹…회원 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrZlVFVzRPNWZPRThfR2tDRDFSRFcyWVAwUlFGb0p6dENibDNacnJJT25JWFVVWXBCOXhveE1rWVZaR1QyUmhGNUl2V2NsN1UxZHdMS2I4NnRMS29VZDlKMGVpYU9VTEZQYVFyeg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T18:43:17+09:00",
+      "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
@@ -1734,33 +1806,6 @@
       "tags": [
         "보안 업데이트",
         "서비스 장애"
-      ]
-    },
-    {
-      "id": "1b2d2c7446f9d3371d9e",
-      "title": "브로드컴, VM웨어 v센터 인증 우회 취약점 긴급 패치",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzcUVQYmZjSW1GLWJDa2gxeldlTjk3eUdnSDJYcFBjMFhodnBibVhseXJhcUYwc0FRZmxHQ2hFcG81ZHJ4MDV6VmgtRThmTVNhUERXYVNHOWNlcDU2LUotOTdn?oc=5",
-      "topic": "tech",
-      "published": "2026-11-21T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
-      ]
-    },
-    {
-      "id": "539ccc21ee39fa401e5d",
-      "title": "AI 해킹 도구로 韓 대학 공격 정황…공통 업무시스템 보안 비상",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VM1BBUXRCdWxxUGhGeTNKaEdJODhwLWRPZjRGcHFVUEhiUDZXcU1jU0xfTUYxd0tBcHVjLWtteFFuUUVqMzcyd2gtNzJxdw?oc=5",
-      "topic": "tech",
-      "published": "2026-11-19T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개발 기술"
       ]
     }
   ]
