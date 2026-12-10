@@ -1,9 +1,75 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-09",
-  "updatedAt": "2026-12-10T00:06:12+09:00",
+  "reviewedOn": "2026-12-10",
+  "updatedAt": "2026-12-11T00:02:42+09:00",
   "organizations": [
+    {
+      "id": "icecream-media",
+      "name": "아이스크림미디어",
+      "category": "education",
+      "country": "KR",
+      "mark": "아이스크",
+      "color": "blue",
+      "aliases": [
+        "아이스크림미디어"
+      ]
+    },
+    {
+      "id": "jumpoline",
+      "name": "점포라인",
+      "category": "platform",
+      "country": "KR",
+      "mark": "점포라인",
+      "color": "blue",
+      "aliases": [
+        "점포라인"
+      ]
+    },
+    {
+      "id": "far-east-university",
+      "name": "극동대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "극동대학",
+      "color": "blue",
+      "aliases": [
+        "극동대학교"
+      ]
+    },
+    {
+      "id": "incross",
+      "name": "인크로스",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "인크로스",
+      "color": "blue",
+      "aliases": [
+        "인크로스"
+      ]
+    },
+    {
+      "id": "coway",
+      "name": "코웨이",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "코웨이",
+      "color": "blue",
+      "aliases": [
+        "코웨이"
+      ]
+    },
+    {
+      "id": "lotte-on",
+      "name": "롯데온",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "롯데온",
+      "color": "blue",
+      "aliases": [
+        "롯데온"
+      ]
+    },
     {
       "id": "domestic-medical-clinics",
       "name": "국내 중소형 병·의원",
@@ -2102,6 +2168,179 @@
   ],
   "incidents": [
     {
+      "id": "incross-tdeal-2026-12",
+      "org": "incross",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "인크로스 위탁운영 티딜 고객정보 유출",
+      "summary": "인크로스는 NHN클라우드 침해 안내 후 운영 서버를 점검해 티딜 고객정보의 외부 반출을 확인했습니다. 7일 KISA에 침해사고를, 9일 개인정보보호위원회에 유출을 신고했습니다.",
+      "occurred": "2026.12.04~12.05 비인가 활동",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "고객 수 미공개",
+      "exposed": [
+        "고객 내부 식별값",
+        "포인트 적립·사용 내역"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "인크로스는 NHN클라우드 침해 안내 후 운영 서버를 점검해 티딜 고객정보의 외부 반출을 확인했습니다. 7일 KISA에 침해사고를, 9일 개인정보보호위원회에 유출을 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "조선비즈 · 인크로스 안내",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/10/M2OK57OTNJGPHEKDCLD46JYORI/"
+        },
+        {
+          "name": "굿모닝경제 · 인크로스 안내문",
+          "url": "https://www.goodkyung.com/news/articleView.html?idxno=294370"
+        }
+      ]
+    },
+    {
+      "id": "samsung-fire-vdi-2026-12",
+      "org": "samsung-fire",
+      "status": "confirmed",
+      "type": "사이버 침해",
+      "title": "삼성화재 임직원 업무용 가상데스크톱 비정상 접근",
+      "summary": "삼성화재는 업무용 가상데스크톱에서 비정상적인 외부 접근 정황을 확인하고 금융당국에 신고했습니다. 정밀조사 결과 개인정보 유출은 없었다고 밝혔습니다.",
+      "occurred": "2026.12.08 정황 인지",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "회사 정밀조사 결과 개인정보 유출 없음",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "삼성화재는 업무용 가상데스크톱에서 비정상적인 외부 접근 정황을 확인하고 금융당국에 신고했습니다. 정밀조사 결과 개인정보 유출은 없었다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 삼성화재 설명",
+          "url": "https://www.yna.co.kr/view/AKR20261210054300002"
+        }
+      ]
+    },
+    {
+      "id": "coway-2026-12",
+      "org": "coway",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "코웨이 판매인용 주문 시스템 고객정보 유출",
+      "summary": "코웨이는 판매인용 모바일 주문 시스템 침해로 고객 약 7만 8천 명의 개인정보가 유출됐다고 공지했습니다. 약 900명의 추가 항목이 포함됐으며 회사는 접근을 차단하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.08~12.09",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "약 7만 8천 명",
+      "exposed": [
+        "이름·휴대전화번호·주소 일부·주문정보",
+        "일부 고객의 생년월일·성별·카드사명·은행명·카드 유효기간"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "코웨이는 판매인용 모바일 주문 시스템 침해로 고객 약 7만 8천 명의 개인정보가 유출됐다고 공지했습니다. 약 900명의 추가 항목이 포함됐으며 회사는 접근을 차단하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 코웨이 공지",
+          "url": "https://www.yna.co.kr/view/AKR20261210140400030"
+        }
+      ]
+    },
+    {
+      "id": "lotte-on-2026-12",
+      "org": "lotte-on",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "롯데온 개인회원 개인정보 유출",
+      "summary": "롯데온은 외부 비인가 접속으로 개인회원 약 714만 명의 정보가 유출됐다고 밝혔습니다. 약 336만 명은 연계정보(CI)만, 약 378만 명은 다른 회원정보도 유출됐습니다. 회사는 고객별 세부 항목을 특정하기 어려워 유출 가능 항목을 안내했습니다.",
+      "occurred": "2026.12.05",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "약 714만 명",
+      "exposed": [
+        "연계정보(CI)",
+        "회원 정보",
+        "배송지·환불계좌·공동현관 비밀번호 등 유출 가능 항목"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "롯데온은 외부 비인가 접속으로 개인회원 약 714만 명의 정보가 유출됐다고 밝혔습니다. 약 336만 명은 연계정보(CI)만, 약 378만 명은 다른 회원정보도 유출됐습니다. 회사는 고객별 세부 항목을 특정하기 어려워 유출 가능 항목을 안내했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 롯데온 공지",
+          "url": "https://www.yna.co.kr/view/AKR20261210140051030"
+        }
+      ]
+    },
+    {
+      "id": "far-east-university-2026-12",
+      "org": "far-east-university",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "극동대학교 학생역량강화시스템 무단 접근",
+      "summary": "극동대학교는 학생역량강화시스템에 대한 외부 비인가 접근과 사용자 목록 생성 정황을 공지했습니다. 실제 외부 반출 여부는 조사 중입니다.",
+      "occurred": "2026.11.22 침해 정황, 12.08 확인",
+      "firstPublished": "2026-12-09",
+      "published": "2026-12-09",
+      "extent": "외부 반출 여부 조사 중",
+      "exposed": [
+        "아이디·암호화된 비밀번호·성명·소속",
+        "이메일·휴대전화번호·사용자 구분"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "극동대학교는 학생역량강화시스템에 대한 외부 비인가 접근과 사용자 목록 생성 정황을 공지했습니다. 실제 외부 반출 여부는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "극동대학교 공지",
+          "url": "https://www.kdu.ac.kr/home/sub.do?mncd=177&mode=view&no=544163538"
+        }
+      ]
+    },
+    {
+      "id": "jumpoline-2026-12",
+      "org": "jumpoline",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "점포라인 서버 침해 및 개인정보 유출 가능성",
+      "summary": "데일리시큐에 따르면 점포라인은 서버 침해와 데이터베이스 암호화를 확인하고 12월 8일 회원 및 공인중개사 정보의 유출 가능성을 공지했습니다. 실제 외부 반출 여부는 확인되지 않았습니다.",
+      "occurred": "2026.12.04 침해 확인",
+      "firstPublished": "2026-12-08",
+      "published": "2026-12-08",
+      "extent": "외부 반출 및 규모 미확인",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "데일리시큐에 따르면 점포라인은 서버 침해와 데이터베이스 암호화를 확인하고 12월 8일 회원 및 공인중개사 정보의 유출 가능성을 공지했습니다. 실제 외부 반출 여부는 확인되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 12월 8일 회사 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126"
+        }
+      ]
+    },
+    {
       "id": "soop-2026-12",
       "org": "soop",
       "status": "confirmed",
@@ -2247,7 +2486,7 @@
       "summary": "NHN페이코는 외부 침해로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 공지했습니다.",
       "occurred": "2026.12.05",
       "firstPublished": "2026-12-08",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "extent": "약 606만 명",
       "exposed": [
         "이름·주소·연락처",
@@ -2264,6 +2503,11 @@
           "date": "2026-12-09",
           "kind": "update",
           "text": "개인회원 약 570만 명에 일부 탈퇴 회원이 포함돼 있으며 회사는 대상자에게 개별 통지하고 있습니다."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "update",
+          "text": "법무법인 엘케이파트너스가 민사 손해배상 공동소송 참여 신청을 받기 시작했습니다."
         }
       ],
       "sources": [
@@ -2278,6 +2522,10 @@
         {
           "name": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261209140551017"
+        },
+        {
+          "name": "데일리시큐 · 법무법인 설명",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210128"
         }
       ]
     },
@@ -2672,7 +2920,7 @@
       "summary": "NHN클라우드는 광주 데이터센터 내 일부 환경에 대한 비인가 접근과 악성코드 설치를 확인해 공지했습니다. KISA에 신고했으며 개인정보 유출은 확인되지 않았습니다.",
       "occurred": "2026.11.29 최초 침입 시도, 12.05 사고 확인",
       "firstPublished": "2026-12-06",
-      "published": "2026-12-06",
+      "published": "2026-12-10",
       "extent": "광주 데이터센터 일부 환경, 피해 범위 조사 중",
       "exposed": [],
       "timeline": [
@@ -2680,6 +2928,11 @@
           "date": "2026-12-06",
           "kind": "disclosed",
           "text": "NHN클라우드는 광주 데이터센터 내 일부 환경에 대한 비인가 접근과 악성코드 설치를 확인해 공지했습니다. KISA에 신고했으며 개인정보 유출은 확인되지 않았습니다."
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "update",
+          "text": "클라우드 고객사 인크로스는 자체 점검에서 위탁운영 서비스 티딜의 고객 식별값과 포인트 내역 반출을 확인했다고 밝혔습니다."
         }
       ],
       "sources": [
@@ -2690,6 +2943,10 @@
         {
           "name": "YTN · 회사 설명",
           "url": "https://m.ytn.co.kr/news_view.php?key=202612070326065747"
+        },
+        {
+          "name": "조선비즈 · 인크로스 안내",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/10/M2OK57OTNJGPHEKDCLD46JYORI/"
         }
       ]
     },
@@ -3341,14 +3598,14 @@
     {
       "id": "korea-development-bank-2026-12",
       "org": "korea-development-bank",
-      "status": "investigating",
-      "type": "개인정보 유출 의심",
+      "status": "confirmed",
+      "type": "개인정보 유출",
       "title": "산업은행 퇴직연금·뱅킹 시스템 비정상 접근",
-      "summary": "퇴직연금·뱅킹 시스템 침해로 고객 216명의 개인신용정보가 유출된 것으로 잠정 파악됐습니다. 금융당국이 현장점검을 진행 중입니다.",
+      "summary": "퇴직연금·뱅킹 시스템 침해로 고객 216명의 개인신용정보가 유출됐습니다. 금융당국 합동조사는 12월 9일 종료됐으며 금전 피해는 확인되지 않았습니다.",
       "occurred": "2026.12.03 비정상 접근 확인",
       "firstPublished": "2026-12-04",
-      "published": "2026-12-07",
-      "extent": "고객 216명(잠정)",
+      "published": "2026-12-10",
+      "extent": "고객 216명",
       "exposed": [
         "성명·주민등록번호·연락처·주소",
         "계좌번호·퇴직연금 계약번호 등 개인신용정보"
@@ -3363,6 +3620,11 @@
           "date": "2026-12-07",
           "kind": "revised",
           "text": "국회 정무위원회 박대출 의원실은 산업은행이 고객 216명의 개인신용정보 유출을 잠정 파악했다고 밝혔습니다. 금융당국은 사고 경위와 정확한 피해 규모를 조사 중입니다."
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "confirmed",
+          "text": "퇴직연금·뱅킹 시스템 침해로 고객 216명의 개인신용정보가 유출됐습니다. 금융당국 합동조사는 12월 9일 종료됐으며 금전 피해는 확인되지 않았습니다."
         }
       ],
       "sources": [
@@ -3373,9 +3635,13 @@
         {
           "name": "연합뉴스 · 국회 정무위 박대출 의원실",
           "url": "https://www.yna.co.kr/view/AKR20261207138200002"
+        },
+        {
+          "name": "연합뉴스 · 산업은행 제출 자료 및 합동조사",
+          "url": "https://www.yna.co.kr/view/AKR20261210036851002"
         }
       ],
-      "extentLabel": "216명 잠정"
+      "extentLabel": "216명"
     },
     {
       "id": "hwasun-cnuh-2026-12",
@@ -8918,6 +9184,48 @@
         }
       ],
       "exposureNote": "외부 반출 사실이 확인된 정보에 개인정보가 들어 있었는지는 확인되지 않았습니다."
+    },
+    {
+      "id": "icecream-media-2026-03",
+      "org": "icecream-media",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "아이스크림S 교사 등 회원 개인정보 유출",
+      "summary": "아이스크림미디어는 3월 11일 아이스크림S 회원 개인정보 유출을 공지했습니다. 개인정보보호위원회는 약 45만 건의 유출을 확인하고 과징금 17억 2,200만 원과 시정명령 및 처분사실 공표명령을 의결했다고 발표했습니다.",
+      "occurred": "2025.06",
+      "firstPublished": "2026-03-11",
+      "published": "2026-12-10",
+      "extent": "약 45만 건(개인정보위 확인)",
+      "exposed": [
+        "이름·생년월일·연락처",
+        "소속 학교·담당 학년 및 학급 등"
+      ],
+      "timeline": [
+        {
+          "date": "2026-03-11",
+          "kind": "disclosed",
+          "text": "아이스크림미디어는 3월 11일 아이스크림S 회원 개인정보 유출을 공지했습니다."
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "sanctioned",
+          "text": "개인정보보호위원회는 약 45만 건의 유출을 확인하고 과징금 17억 2,200만 원과 시정명령 및 처분사실 공표명령을 의결했다고 발표했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "아이스크림미디어 공지",
+          "url": "https://www.i-screammedia.com/layer_pop/popup_20260311.html"
+        },
+        {
+          "name": "전자신문 · 3월 11일 보도",
+          "url": "https://www.etnews.com/20260311000461"
+        },
+        {
+          "name": "개인정보보호위원회 제재 브리핑",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156793080&pageIndex=1&repCode="
+        }
+      ]
     }
   ],
   "briefings": [
