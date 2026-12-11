@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-11T10:56:04+09:00",
-  "checkedAt": "2026-12-11T10:56:04+09:00",
+  "updatedAt": "2026-12-11T14:04:35+09:00",
+  "checkedAt": "2026-12-11T14:04:35+09:00",
   "items": [
+    {
+      "id": "8f1a92441c65056599c9",
+      "title": "美 의원, “FBI 해킹에 판사·백악관 직원 신원조사 자료도 유출”... 파텔 국장 출석 요구",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdlVmLXlxdTNiWG54S2lTM25hTEpWbmx1Yzg2TEs2NlVSUnUtMFBZNUxjZUItWTl2NDM1Vmp2YnM0eEpTRFZnUmJXY29mcEZXNHBCdnEyalE3QklqM2NhNE4ydXluajRLU19R?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T13:46:05+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "ab1c260647eea9019817",
+      "title": "예탁결제원 해킹 피해 확인…주주 63명 이름·주소 유출",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wd0ozVE1WSUxtYU5vMElVVnZrYTRPcXlPQmZiZVVEMG9MN1o4ZGRGNjVTOWpIVzhZU0dNd3lhRDVkV2tQZWVQZVBYMjZwWFZMQkxkVm80cGVhdw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T11:20:25+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "followup": "피해 규모 정정"
+    },
     {
       "id": "f983f845350d9cdc4a91",
       "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
@@ -47,6 +76,20 @@
       ]
     },
     {
+      "id": "f7ba190b4b53d668949f",
+      "title": "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdVREQ0FXZ0JpUXp5YThpclhBM3dVM1plb0tIMkI4ek9EdGg0RlFhNlhhRFRROWI1MENRZzJna053SVRnS0V2eDBYRm80d25na2NnMWo1Nl9Zc21NMExERlM2UlFMSmZVc0dBOE1RR2x6TFXSAWZBVV95cUxPM0FNLUI1STY3aHF6aDhuTkRhcXBMM0NPbWt1ZkN6TGRHZkJxcjZhTWhsbVVMaC15ZHFMalhRVmtfV1ZqaWYxRnlLV0dZOE5nMDQ5UW9yUTFvRnljZnVpRDJfR0ZDdEE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T09:49:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
       "id": "38222e65e578eb262619",
       "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
       "source": "데일리시큐",
@@ -58,6 +101,38 @@
       "reviewed": true,
       "tags": [
         "랜섬웨어"
+      ]
+    },
+    {
+      "id": "e0fba9883bf43af81c95",
+      "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
+      "topic": "tech",
+      "published": "2026-12-11T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
+    },
+    {
+      "id": "369846883a3ffc4ded43",
+      "title": "알뜰폰 티플러스, 고객 1234명 개인정보 유출",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PTGpRbTR3ZEFsc0gtMXNmeERLeHVvcXItZDhhX2hsU0hZZm0xVXdhZTlWUm1pc3FVLXBhQXo1bVdaY2VuLXg2TzYtZjZOQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T17:29:54+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -1516,54 +1591,6 @@
       ]
     },
     {
-      "id": "3109d319571ecbde371c",
-      "title": "크레버스, 고객상담 위탁업체 메타엠 해킹으로 개인정보 유출…교육업계까지 피해 확산",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uTWxzc05jZTZZbTlFa0xvTXBqN2FTanNsVjNlTFlGckdEcE03NTREMjBRcVBJUHBQaDBCVEd5Tk94UkhvQzk5M0JFQU93dXlkZGVscGxSRTZvbFF1TEFKU3M3bkNfTlpDMnlWRA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-01T01:19:21+09:00",
-      "suspected": false,
-      "mentions": [
-        "metam",
-        "coinone",
-        "creverse"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "6cd2cca54aae7340b4cc",
-      "title": "[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hVEdWOTRXOXZnaV9lcUhnZ1Y1YWZSZmJfbW9ISzZZaGg0MWNxNlIzT0pkTDZ6QUFzcEp1ZWw3QWF5V2xQVDRIdUFXNlVTTmhXSzRVUjVxTFM1TmQ4RUJsS3AwUHc1Z3lYREhsNA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "kakao"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "8d13b7ed0ade31b844c3",
-      "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
-      "source": "SBS Biz",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44eXdqX2dyeUpnYjZVNE5lUzdzUU84ODFNMVR3VkZJZ2ItV2VHbUNxY1M0YzJsR1VJcVJFeFNDUXNOUVZTY3ZwWnZ0dkdmT3RjTFlN0gFYQVVfeXFMTzJJTGo0UW5CMGFYWTlSUDEtYjVrdnJBNGxOTm1BZmV2eXI4U01LY1UtWDdDbEYzRVQyUldIYk82VHYzaDdsTzBJZjZHTnFrYUJoMVduVXNJTg?oc=5",
-      "topic": "incident",
-      "published": "2026-11-30T16:56:00+09:00",
-      "suspected": true,
-      "mentions": [
-        "coinone"
-      ],
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "4d62fb7795d966b95ac7",
       "title": "SolarWinds 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1638,24 +1665,6 @@
       ]
     },
     {
-      "id": "e0fba9883bf43af81c95",
-      "title": "Palo Alto Networks 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
-      "topic": "tech",
-      "published": "2026-11-27T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR",
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "보안 권고"
-      ]
-    },
-    {
       "id": "87e1d30dc22a92b0d0b6",
       "title": "Synology 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1699,20 +1708,6 @@
       "tags": [
         "보안 업데이트",
         "서비스 장애"
-      ]
-    },
-    {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T07:42:59+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
       ]
     },
     {
