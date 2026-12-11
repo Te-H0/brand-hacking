@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T17:55:37+09:00",
-  "checkedAt": "2026-12-11T17:55:37+09:00",
+  "updatedAt": "2026-12-11T20:59:36+09:00",
+  "checkedAt": "2026-12-11T20:59:36+09:00",
   "items": [
     {
       "id": "d2ee6783384c0be36fe6",
@@ -25,6 +25,22 @@
       "published": "2026-12-11T15:52:00+09:00",
       "suspected": false,
       "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "7630ef7f15ae273811ea",
+      "title": "강남언니, 7월에도 172만명 정보 유출...수술정보·사진 등",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iZW85c1l1WkNrYTNIMWRlVW5tRmtfZ0N1Y3pNQ2JUS29vVVM5dTJtQk9TUmloeW9ZbnRWdnliZXlEVUpnVC1xd0JmSnlld256bV9zSWxR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T15:33:37+09:00",
+      "suspected": false,
+      "mentions": [
+        "gangnamunni"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -1519,20 +1535,6 @@
         "개인정보 유출"
       ],
       "followup": "피해 규모 정정"
-    },
-    {
-      "id": "d28fde5295d18b6804a8",
-      "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xamR5V1pxSUkwWmswV1hVSDVBVFBBbGM0X0toT2NXQW53Zi1wMERzbklKNW9ZUWlYeXduWkQtQXFEcmdZVGo4bXBmUDg3VHNBQnJ5RGZaMGxnUWFTWkR6ZlZwNjlnV1VyTjdnWA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T00:06:21+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
     },
     {
       "id": "a316ef29b2403a04ccd6",
