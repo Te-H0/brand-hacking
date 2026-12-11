@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-10",
-  "updatedAt": "2026-12-11T00:02:42+09:00",
+  "reviewedOn": "2026-12-11",
+  "updatedAt": "2026-12-12T00:06:05+09:00",
   "organizations": [
     {
       "id": "icecream-media",
@@ -2164,9 +2164,239 @@
         "스펙트라"
       ],
       "country": "KR"
+    },
+    {
+      "id": "paysoft",
+      "name": "페이소프트",
+      "category": "finance",
+      "country": "KR",
+      "mark": "페이",
+      "color": "blue",
+      "aliases": [
+        "페이소프트"
+      ]
+    },
+    {
+      "id": "court-administration",
+      "name": "법원행정처",
+      "category": "public",
+      "country": "KR",
+      "mark": "법원",
+      "color": "blue",
+      "aliases": [
+        "법원행정처"
+      ]
+    },
+    {
+      "id": "soongsil-university",
+      "name": "숭실대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "숭실대",
+      "color": "blue",
+      "aliases": [
+        "숭실대학교"
+      ]
+    },
+    {
+      "id": "bgf-retail",
+      "name": "BGF리테일",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "CU",
+      "color": "blue",
+      "aliases": [
+        "BGF리테일"
+      ]
+    },
+    {
+      "id": "global-financial-sales",
+      "name": "글로벌금융판매",
+      "category": "finance",
+      "country": "KR",
+      "mark": "글로벌",
+      "color": "blue",
+      "aliases": [
+        "글로벌금융판매"
+      ]
     }
   ],
   "incidents": [
+    {
+      "id": "global-financial-sales-2026-12",
+      "org": "global-financial-sales",
+      "status": "suspected",
+      "type": "사이버 침해",
+      "title": "글로벌금융판매 영업지원시스템 침해 및 정보 유출 정황",
+      "summary": "글로벌금융판매는 외부인이 영업지원시스템의 고객·임직원 관련 정보를 조회한 정황을 공지했습니다. 실제 유출 항목과 피해 인원은 조사 중입니다.",
+      "occurred": "2026.12.08 비인가 접근",
+      "firstPublished": "2026-12-11",
+      "published": "2026-12-11",
+      "extent": "피해 항목과 인원 조사 중",
+      "exposed": [
+        "고객 연락처·보험계약 정보(의심)",
+        "임직원·설계사 식별정보·계좌정보(의심)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "글로벌금융판매는 외부인이 영업지원시스템의 고객·임직원 관련 정보를 조회한 정황을 공지했습니다. 실제 유출 항목과 피해 인원은 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 글로벌금융판매 안내문",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210192"
+        }
+      ]
+    },
+    {
+      "id": "gangnamunni-2026-07",
+      "org": "gangnamunni",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "강남언니 7월 상담·시술 정보 유출",
+      "summary": "힐링페이퍼는 9월 사고에 대한 개인정보보호위원회 조사 과정에서 7월에도 별도의 비정상 접근으로 개인정보가 유출된 사실을 확인해 공개했습니다.",
+      "occurred": "2026.07.02~07.06",
+      "firstPublished": "2026-12-11",
+      "published": "2026-12-11",
+      "extent": "약 172만 명(국내 약 125만 명, 해외 약 47만 명)",
+      "exposed": [
+        "성명·연락처",
+        "상담·시술 정보",
+        "상담 사진·메모",
+        "결제 관련 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "힐링페이퍼는 9월 사고에 대한 개인정보보호위원회 조사 과정에서 7월에도 별도의 비정상 접근으로 개인정보가 유출된 사실을 확인해 공개했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "조선비즈 · 힐링페이퍼 공지",
+          "url": "https://biz.chosun.com/topics/topics_social/2026/12/11/XNQ3RXI3SBGEVGIAM4BGZFJBPE/"
+        }
+      ]
+    },
+    {
+      "id": "bgf-cu-2026-12",
+      "org": "bgf-retail",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "CU 고객센터 상담 고객 개인정보 유출",
+      "summary": "BGF리테일은 외부 침입으로 CU 고객센터에 문의한 일부 고객의 개인정보가 유출됐다고 공지했습니다.",
+      "occurred": "2026.12.02경 유출 추정",
+      "firstPublished": "2026-12-11",
+      "published": "2026-12-11",
+      "extent": "497건",
+      "exposed": [
+        "성명",
+        "휴대전화번호",
+        "이메일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "BGF리테일은 외부 침입으로 CU 고객센터에 문의한 일부 고객의 개인정보가 유출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · BGF리테일 공지",
+          "url": "https://www.yna.co.kr/view/AKR20261211127100030"
+        }
+      ]
+    },
+    {
+      "id": "soongsil-university-2026-12",
+      "org": "soongsil-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "숭실대학교 클라우드 서비스 개인정보 유출",
+      "summary": "숭실대는 이용 중인 클라우드 인프라가 공격을 받아 연구실 안전관리시스템과 메타어드바이저에서 개인정보가 유출됐다고 공지했습니다.",
+      "occurred": "2026.12.05",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "31,718명",
+      "exposed": [
+        "학생·교직원·졸업생 개인정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "숭실대는 이용 중인 클라우드 인프라가 공격을 받아 연구실 안전관리시스템과 메타어드바이저에서 개인정보가 유출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "숭실대학교 공식 공지",
+          "url": "https://scatch.ssu.ac.kr/공지사항/?category=&f=all&keyword=&slug=개인정보-유출-안내-및-사과-말씀-드립니다"
+        }
+      ]
+    },
+    {
+      "id": "court-precedent-disclosure-dec2026",
+      "org": "court-administration",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "사법정보공개포털 비공개 판례 개인정보 유출",
+      "summary": "법원행정처는 비공개 대상 대법원 판례 21건이 비정상 경로로 열람돼 개인정보가 유출됐다고 공지했습니다.",
+      "occurred": "2026.12.07 유출 확인",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "판례 21건",
+      "exposed": [
+        "29명의 성명",
+        "1명의 형선고 내역"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "법원행정처는 비공개 대상 대법원 판례 21건이 비정상 경로로 열람돼 개인정보가 유출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "법원행정처 공식 공지",
+          "url": "https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=3&pageIndex=1&searchOption=&searchWord=&seqnum=2921"
+        }
+      ]
+    },
+    {
+      "id": "paysoft-2026-12",
+      "org": "paysoft",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "페이소프트 정기결제 동의서 이미지 유출",
+      "summary": "페이소프트는 외부 침입으로 정기결제 동의서 이미지가 유출됐다고 공지했습니다. 동의서에 따라 결제정보도 포함될 수 있습니다.",
+      "occurred": "2026.11.28~11.29",
+      "firstPublished": "2026-12-01",
+      "published": "2026-12-01",
+      "extent": "납부자 6,694명",
+      "exposed": [
+        "정기결제 동의서 이미지"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "kind": "disclosed",
+          "text": "페이소프트는 외부 침입으로 정기결제 동의서 이미지가 유출됐다고 공지했습니다. 동의서에 따라 결제정보도 포함될 수 있습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV · 페이소프트 통지",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028555"
+        }
+      ]
+    },
     {
       "id": "incross-tdeal-2026-12",
       "org": "incross",
@@ -2276,12 +2506,21 @@
           "date": "2026-12-10",
           "kind": "disclosed",
           "text": "롯데온은 외부 비인가 접속으로 개인회원 약 714만 명의 정보가 유출됐다고 밝혔습니다. 약 336만 명은 연계정보(CI)만, 약 378만 명은 다른 회원정보도 유출됐습니다. 회사는 고객별 세부 항목을 특정하기 어려워 유출 가능 항목을 안내했습니다."
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "update",
+          "text": "롯데온이 유출 가능성이 있는 항목을 고객에게 문자로 통지했습니다. 개인통관고유부호, 배송지 정보, 주문상품 내역 등이 안내 항목에 포함됐습니다."
         }
       ],
       "sources": [
         {
           "name": "연합뉴스 · 롯데온 공지",
           "url": "https://www.yna.co.kr/view/AKR20261210140051030"
+        },
+        {
+          "name": "뉴시스 · 롯데온 개별 통지",
+          "url": "https://files.newsis.com/view/NISX20261211_0003905376"
         }
       ]
     },
@@ -2410,7 +2649,7 @@
       "occurred": "2026.12.08",
       "firstPublished": "2026-12-08",
       "published": "2026-12-08",
-      "extent": "유출 인원 조사 중",
+      "extent": "주주 63명 및 실존 여부가 불분명한 과거 주주 데이터 16,888건",
       "exposed": [
         "주소·우편번호",
         "성명",
@@ -2426,6 +2665,11 @@
           "date": "2026-12-09",
           "kind": "update",
           "text": "성명과 일부 고객의 암호화된 실명번호 유출이 추가로 확인됐습니다."
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "update",
+          "text": "한국예탁결제원은 주주 63명의 개인정보 유출을 확인해 개별 통지했다고 밝혔습니다. 실존 여부를 확인하기 어려운 실명번호 미등록 과거 주주 데이터 16,888건도 포함됐습니다."
         }
       ],
       "sources": [
@@ -2440,6 +2684,10 @@
         {
           "name": "뉴스핌 · 예탁결제원 추가 공지",
           "url": "https://www.newspim.com/news/view/20261209001123"
+        },
+        {
+          "name": "뉴시스 · 한국예탁결제원 조사 결과",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905112"
         }
       ]
     },
