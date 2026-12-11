@@ -1,7 +1,65 @@
 {
-  "updatedAt": "2026-12-11T07:58:24+09:00",
-  "checkedAt": "2026-12-11T07:58:24+09:00",
+  "updatedAt": "2026-12-11T10:56:04+09:00",
+  "checkedAt": "2026-12-11T10:56:04+09:00",
   "items": [
+    {
+      "id": "f983f845350d9cdc4a91",
+      "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBieDFNOVkyaHVPcmFNS05rd0xRZm1jMmNXLWJ0cHAtNzhpTFR1RnlPeGp4V080VF9xZkh3MjJTUmE1bDlFOUJidlkxTTJ6dkFoVjFHbWN2YjJhbHVrVEUxd0ZIMUZ2cS1IOXlISw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T10:24:46+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망",
+        "서비스 장애"
+      ]
+    },
+    {
+      "id": "820e408d0470870b345f",
+      "title": "미국 사이버사령부 내부망 2곳 외국 세력에 뚫려... 국방부는 SW 개발 중단",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KaF9aY2ZWX0pnZ043ZmZOX2lERHhSLUhuZ0tGclNiSVlTb182blE1WVphQ3Z6TzBhN29fdHIxOHItY2UyaFBqU2dpZHpxS1dTY2p5LTJ4TnNZbHZ3QktCZ1dRMUxfUHc1ZzBR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T10:24:35+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ]
+    },
+    {
+      "id": "8c9137a6bff263dd1ae8",
+      "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRFc5RjZBTmx0RjFZRFRkOU5xblpJME5zNm5vc090NTNxakpWQkZHMVBwNS1wSmVJbkYwTWpIVUprbGpaclU2eVJQNGswR2hUNlhIdzA3bmVyWXJsckJ4WFB3ajR5X3Z0RGJzaQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T09:56:35+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ]
+    },
+    {
+      "id": "38222e65e578eb262619",
+      "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaEEwWkJ0VWlLUzJMZWJ4Y2RvNFBXWDl4U0xobzZOVUpXYUk3Y01Wa2I1WG05UmtRaTU1ZGkyU2U2NmtKUUszY1lJLXpMS25DUWthOTMxLTJKRmhDelR1VzNuYWVBOWxSSlZtaQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T09:23:10+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ]
+    },
     {
       "id": "1a33a697c653b6bd2474",
       "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
