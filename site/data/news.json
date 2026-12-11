@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-11T20:59:36+09:00",
-  "checkedAt": "2026-12-12T00:03:37+09:00",
+  "updatedAt": "2026-12-12T04:58:43+09:00",
+  "checkedAt": "2026-12-12T04:58:43+09:00",
   "items": [
+    {
+      "id": "099450c17fd8fb071d9d",
+      "title": "’개인정보 유출’ 현대카드·예탁결제원 현장점검",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxblVMRWs3QVgydWFiOWFpVzgtZ1VmeDJzYkJvM3FRYVdTRGJtU0pveHdDRzRBdldyNENaTFVMYXlSWGozYzVpSXlFVkVGdFJZOUJkVjFTM2QwVm1xTWI1S2QyNUhnSDQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T23:05:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "hyundai-card"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "9f02a02ae5d4ef202ad1",
+      "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZmZsSi10eXljUDl4MzlmN0ZmUjNJclJxU0hHTGJVbFRSbWdWSlRMWnNteVo5UkxPUkU3R2MxMjJhenJLc3FkMWNMRDZVMFBMZUl6dmhheE94dmJQOERnUnJDd2xvbk5LTzVzYg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T21:22:36+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "d2ee6783384c0be36fe6",
       "title": "알뜰폰 업계, KISA 모의해킹 받는다... 전수 체크리스트 점검도",
@@ -20,27 +50,11 @@
       "id": "035670a909e11375d9b3",
       "title": "CU 고객센터 해킹에 이름·전화번호 등 개인정보 497건 유출",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4R3V2V1RiR2VaVHhrS3VnM0tRV2dZV25TaDhCa1JNRExMSnRDVTBiMjRlOXN6WWstajJkSklFdnhxdTh4aS01aXljaGxkV0ljU1lfRG5haXp4Q3J4NWxWVtIBYEFVX3lxTFB4R3V2V1RiR2VaVHhrS3VnM0tRV2dZV25TaDhCa1JNRExMSnRDVTBiMjRlOXN6WWstajJkSklFdnhxdTh4aS01aXljaGxkV0ljU1lfRG5haXp4Q3J4NWxWVg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MQzVLR2tUbGxJcVBVYll1NU9LR2QxTTZRc1R1eEVSMGNFU1lNQXU5dFludVhvOHdJazlCUERFbVIybmRnN3FKZUtvOElGZ3k2WjdqQk14V2lUbHfSAWBBVV95cUxQeEd1dldUYkdlWlR4a0t1ZzNLUVdnWVduU2g4QmtSTURMTEp0Q1UwYjI0ZTlzellrLWoyZEpJRXZ4cXU4eGktNWl5Y2hsZFdJY1NZX0RuYWl6eENyeDVsVlY?oc=5",
       "topic": "incident",
       "published": "2026-12-11T15:52:00+09:00",
       "suspected": false,
       "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "7630ef7f15ae273811ea",
-      "title": "강남언니, 7월에도 172만명 정보 유출...수술정보·사진 등",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iZW85c1l1WkNrYTNIMWRlVW5tRmtfZ0N1Y3pNQ2JUS29vVVM5dTJtQk9TUmloeW9ZbnRWdnliZXlEVUpnVC1xd0JmSnlld256bV9zSWxR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T15:33:37+09:00",
-      "suspected": false,
-      "mentions": [
-        "gangnamunni"
-      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -731,7 +745,9 @@
       "topic": "incident",
       "published": "2026-12-08T08:23:36+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "paysoft"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
@@ -1520,21 +1536,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "72a8abb6dfa80e9fcc49",
-      "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWVhjdmVQdFg5dkM3cWkwbjFzOXRBUS0tbHpaaTBPWHpzTlVXYnE1Uk02N2o4dDFZeGtzYTRGQ3duTnFxQ2h0VEt5SklaaTlmRnVuc2QyS3JkVVkwcXFHRjRGeW8xN0tNTDdTcQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T07:53:33+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "피해 규모 정정"
     },
     {
       "id": "a316ef29b2403a04ccd6",
