@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-12T10:56:49+09:00",
-  "checkedAt": "2026-12-12T10:56:49+09:00",
+  "updatedAt": "2026-12-12T17:10:21+09:00",
+  "checkedAt": "2026-12-12T17:10:21+09:00",
   "items": [
+    {
+      "id": "472bc467e2824a2297ec",
+      "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호 5,800명 털려",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94WDdyUEFRTTNtaUw2VTRpbHBBRFFDWnBVY3lKbHBmYjNuNzdsTno3QTZTdklNUWp1aDJxR1JieXdWYVRVMWh1V2NaaVJpNnlpOXJ4bWlaWkViT0E?oc=5",
+      "topic": "incident",
+      "published": "2026-12-12T15:12:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "b46ab9bcd42b248c0a5d",
+      "title": "기아샵 고객 90만명 차량정보 유출... NHN클라우드 해킹 여파",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2d1R5VXBMb0plYWhtY2RPYjdFYnAwckVya2xaM1hfdkxQS1NXbHVnX2NwTjFMVEJoQ1BmNVFWbFY0c3F2NVZwMkE0Q25nTlJ5TEtReEk0QTdWY25FSm9XUGUwb0dmYzlVZUFv?oc=5",
+      "topic": "incident",
+      "published": "2026-12-12T14:18:16+09:00",
+      "suspected": false,
+      "mentions": [
+        "nhn-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "nhn-cloud-gwangju-2026-12"
+    },
+    {
+      "id": "c741d3d87c56d55ee3c4",
+      "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53OWp5Tm40cHE3Uk1ESFRkbG1hRGtxRGpTX0MtdzVodEM5V3NlbXY2b01ncm9FSFhHdW14Q3ZGTS1BVFZjWmJFUDZ4OWZhUQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-12T14:17:46+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "0784155013cd0fa3e0e4",
+      "title": "웅진씽크빅 해킹 피해 확대…12일 공지서 개인정보 5,441건·교사 및 임직원 인사정보 유출 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pZk9naFBlVHQ5SUJ3bnlvTWgxeFJLcm1FWXN6RnpPV1BXZmhodkZfaGVKR01FNDZzS2Nmc2dwR2JVRU5GWEdMZE05cnVqX0ZyelR3bzZlM25TOWhkZGZsdkJaVDkwcldfWlk1NQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-12T14:03:13+09:00",
+      "suspected": false,
+      "mentions": [
+        "woongjin-thinkbig"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
+    {
+      "id": "a2937be010ff641f9c48",
+      "title": "에어프레미아, 메타엠 이어 믹스패널 해킹으로 개인정보 유출…잇단 공급망 보안사고",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUlJHcGZEc2d1dEJwYWRNVnpBMnRfWVRGQTA2WmdqcUxVWURMSFFrYllKdDBTa01KZ2ZwZDJMUTFENGx6MU1uM3k1Z3pmU2k5c0hCVEZGWm9KbW42QVpybFZSS2FtOTBnMlB2WQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-12T12:10:55+09:00",
+      "suspected": false,
+      "mentions": [
+        "metam",
+        "coinone"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ]
+    },
     {
       "id": "fb3bfc3786824926ba55",
       "title": "‘실업급여망 마비’ 美, 보안 비상... 트럼프 “연방 보안 전면 점검”",
@@ -207,6 +288,20 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
+      ]
+    },
+    {
+      "id": "1f9b5dc54e690f8d9084",
+      "title": "이수시스템 해킹 사고... 고객사 정보 유출 피해",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dUtxRXJQUDhPTHZaa05jcC13akJwenl0c3lmY2lOZzk3QkxLVGhKR2xmN3pHbkxFd0dTQW1Pa25fU2RLOWpQdkhFdXNaYkkycXfSAVNBVV95cUxQZ0tjZkZuV2phMGd2WWNvVzUxT3M5RVdoZ24zbF85UDNZWTlwMXExQUQ5cjdzYzh2ZnFkS2haVXhIOWpHdVJzeEc0UnRibzkweGM1RQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T17:31:46+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
       ]
     },
     {
@@ -1436,34 +1531,6 @@
       ]
     },
     {
-      "id": "3d3c41705f6f4ceb270c",
-      "title": "랜섬웨어 조직 “35GB 빼냈다”... 액센츄어 “단일 환경에 국한” 조사 나서",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BTGF2RFQzbWZTVm5UVWUwUEJ1Q2ZNRldfTW90ZGdUaDVwQkdRbUMxdGFBaFBLV29BOWZMOXRHbl9HRTZGYUdSTWNFU0pvYnRtbmlyZlBwMjBUa2NwZGNrYmx3cWtQWTY0NFRV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T14:10:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ]
-    },
-    {
-      "id": "f2c68d025e06d2008a62",
-      "title": "[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’",
-      "source": "월간조선",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWx5aEpVSDlsWnMwZEJ4LVUxd0ItRXFLNUFydmxPMUw0OUVFa3pLOGpVY3BWLUU5MDVlS3FZMnpXZXhhZExmaVRsQVlpQnV3Ukh6Snl4dFpzQjR5SC03YUhUWW9FR3hDcml4Ng?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T11:39:57+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
       "id": "a7c75c6b7a5109350767",
       "title": "오픈SSL 취약점 11건 공개, 최신 버전 업데이트 서둘러야",
       "source": "지디넷코리아",
@@ -1476,62 +1543,6 @@
       "tags": [
         "취약점",
         "보안 업데이트"
-      ]
-    },
-    {
-      "id": "f8e8cea20c476bf2df17",
-      "title": "프로야구 구단 ‘엔씨다이노스’ 개인정보 유출... 유출 접속 키 악용 공격 탓",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LbmJ5TFNuUWFWNEptWmlMeVRRVmFXdENjYTFxbmowUFppUUdyU2xPa3FhUHh2dHEtMWpQVzFSUEd6aVMwTW9JNXhkYkZRR2dtYk5USDcxa0YwaUpXYXhEWTdxeDFpVjRVRzhR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T10:05:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "4bf6483d7e9f37eab334",
-      "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tWWxQRnF0RjI2QzRpbk5heEtXV1V6RXVCMUNsLTRnQ19xT0tNeldfNFNhbTZVeElIX3ZIX0RQR3dXS3BtOWpmREx2YmYwRVJrN2lrNHZycUFXX2ltQ04xdHJvSHQtWlJqWXJiOQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T06:54:29+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "d8eada60aaa60646d054",
-      "title": "대학 18곳서 계정 6만8644개 유출…주진우 \"해킹 근원지 파악해야\"",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLX2VTQ3B4RURNTG82T3BoSkE3bjZUX3R1X3ZZNkxNaTF2UG5ETDdkcjR3ancxNlRjQkdLLXpWUDJVdnFjRmpXS0V3b2VvcE5ReXlMY0h1cjFLd1k0bGozdNIBeEFVX3lxTFB0M0ZveFpxXzVkY29YY3c3R3JrTE1ZYWRlTmJTMTN0TjdINW1uYlpwQ1hfZVpNaVdDa2hDbjRLNXAySURIOHZvazZSTUViNGlGUGltT2oyWXE1Qy0zSWhTNDktZ1gxd3o1bkJHWkVLQTd3OGR1aFhzRA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T15:37:30+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안"
-      ]
-    },
-    {
-      "id": "5a81ddb50447ed08adf0",
-      "title": "병원 예약관리 플랫폼 ‘굿닥’ 9만3332명 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05U1lOSGlFZUZrSmFxa1EzVVlraGVFa3NkbDBzeHk2ZVcxYWNXaVhmaGJ2aklPZm9kXzRoVklscWNyS1NoMy1vWXZUZmZHN1hPeVQxWmRqWUhvWjlsZ3VjVXN5cUJvYXRlZWtV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-02T11:06:11+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -1596,6 +1607,20 @@
       ]
     },
     {
+      "id": "8366f743f2a7aee6c034",
+      "title": "캐나다 정부, AI 사이버 공격 감지…보안 패치 위해 서비스 중단 예고",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Yb1FJbXZBSXZfa3MtRnhSN0M5UTdiVlc0TF9OaC1SMWJTdGZMWThwVWdGOXUwaDFIekI5Sy1Nc3l3alpMdFd3eXoyU3JFaGM0NmhVMHhfdlNIOFVYU09oZNIBeEFVX3lxTE96SlF1UnI0OHBWOFc5X3JFdmdjcUp1V2U4SnZBUmczQXFYR2lUMS1fdlhTT1QxTmtwanBaSWtvMHVFekY2S3RRVDBTaDNMSWlOTmttV1lSc2hZbWk2YTBmRDJRYmNiMmw2QjE1VHlhbWZCUGRqckFYdQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-01T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트"
+      ]
+    },
+    {
       "id": "4988e030ac2df603c858",
       "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
       "source": "AI타임스",
@@ -1607,20 +1632,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "8366f743f2a7aee6c034",
-      "title": "캐나다 정부, AI 사이버 공격 감지…보안 패치 위해 서비스 중단 예고",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Yb1FJbXZBSXZfa3MtRnhSN0M5UTdiVlc0TF9OaC1SMWJTdGZMWThwVWdGOXUwaDFIekI5Sy1Nc3l3alpMdFd3eXoyU3JFaGM0NmhVMHhfdlNIOFVYU09oZNIBeEFVX3lxTE96SlF1UnI0OHBWOFc5X3JFdmdjcUp1V2U4SnZBUmczQXFYR2lUMS1fdlhTT1QxTmtwanBaSWtvMHVFekY2S3RRVDBTaDNMSWlOTmttV1lSc2hZbWk2YTBmRDJRYmNiMmw2QjE1VHlhbWZCUGRqckFYdQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T15:27:34+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트"
       ]
     },
     {
