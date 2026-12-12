@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-13T04:59:08+09:00",
-  "checkedAt": "2026-12-13T04:59:08+09:00",
+  "updatedAt": "2026-12-13T08:05:11+09:00",
+  "checkedAt": "2026-12-13T08:05:11+09:00",
   "items": [
+    {
+      "id": "0ac90139e636d9324484",
+      "title": "정부 \"고위험시스템부터 양자내성암호로\"…금융·결제 우선 권고",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OTEpOR0J3ZzlEd2c0MDRhUVd4WkZINzZycjVRNEdiemQwQV92MG9Wek1jOVp4X2lKdGxwU2FGM1p4dGh0a2V5dWpuaHJBWjlDcEE?oc=5",
+      "topic": "tech",
+      "published": "2026-12-13T07:00:07+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
+      ]
+    },
     {
       "id": "b4865482595a09848dfa",
       "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
@@ -1802,20 +1817,6 @@
       "reviewed": true,
       "tags": [
         "오픈소스·릴리스"
-      ]
-    },
-    {
-      "id": "54586828bf4ee9235d77",
-      "title": "이번엔 CIA·국가정보국도 뚫렸다…美 정보기관 보안 비상",
-      "source": "중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAydnI2SzJOeWNpUjg1Q0Z5X1BIODVrYnlFQkdxNjlhY3BjOUVDLWY0WFFKV1F6aFNmNzl6aTd3YzExWk11ZGdVZW5UcEE5ejhqU1Vhbm1n?oc=5",
-      "topic": "tech",
-      "published": "2026-11-24T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개발 기술"
       ]
     },
     {
