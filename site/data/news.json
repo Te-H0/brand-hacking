@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-12T04:58:43+09:00",
-  "checkedAt": "2026-12-12T07:58:06+09:00",
+  "updatedAt": "2026-12-12T10:56:49+09:00",
+  "checkedAt": "2026-12-12T10:56:49+09:00",
   "items": [
+    {
+      "id": "fb3bfc3786824926ba55",
+      "title": "‘실업급여망 마비’ 美, 보안 비상... 트럼프 “연방 보안 전면 점검”",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GaG1YVUxZek44Z3AwTGg1SkV4WDlrcDVwMXVjRWRudl9VelhmQ0laRVZ3MnFkaGxPVVo0NDdzQUhpV3BtZU9mSTlCODFiS1k5OUJTdmRaMjhiREM4cGpxQ0dZSEFlMU1lOWxz?oc=5",
+      "topic": "tech",
+      "published": "2026-12-12T10:39:06+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ],
+      "followup": "대응 안내"
+    },
     {
       "id": "099450c17fd8fb071d9d",
       "title": "’개인정보 유출’ 현대카드·예탁결제원 현장점검",
@@ -1805,21 +1820,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "61a2e0d7cef1576f41ca",
-      "title": "美 NSA 기밀 통신망 사흘 넘게 마비됐다 복구…“보안 업데이트 중 장애 추정”",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03dlo3NUs1R3A0aGFZbmJ4UVlHZGJNaWYyLWRZUU83VDdnSHFqNEVQVEdORzgtNWJFWlBVbmVUYjQ1M3ZVR0dxLXJlUVZOQWw5V09EeWhQTzM1aThUVzNKSG1zcGpJTWpzb1V2bzNRQ0NSMzDSAWZBVV95cUxNU0J3Z2M3dTViUGUyZVhxY1VmQkFTZ04taW1udzBtUHBRMV9qdlU2aHJOM2FzaWlydHFmYk9neVFVaFA0UEdaVE1SNm9FcjUwcUJ1YzNJcHBUZnpjM2ppbmU5Y2xna0E?oc=5",
-      "topic": "tech",
-      "published": "2026-11-21T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "서비스 장애"
       ]
     }
   ]
