@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T17:42:12+09:00",
-  "checkedAt": "2026-12-13T13:58:49+09:00",
+  "updatedAt": "2026-12-13T17:56:28+09:00",
+  "checkedAt": "2026-12-13T17:56:28+09:00",
   "items": [
     {
       "id": "0ac90139e636d9324484",
@@ -16,6 +16,26 @@
         "암호 기술",
         "보안 정책"
       ]
+    },
+    {
+      "id": "d70e98474f635daa2186",
+      "title": "식약처 포털서 118명 개인정보 유출…5년 9개월만에 확인",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZnJIZHgyQ2k3Y0xIMVlCbVV2dE96NE9aT2M2dXFUNi12bTQyQ2xEeGt2UnFONXhnR3JtQzMyd2F0cDZTRzB5R2hOZ0hSSmRTcTFocENNRDBvS2M?oc=5",
+      "topic": "incident",
+      "published": "2026-12-13T06:00:01+09:00",
+      "suspected": false,
+      "mentions": [
+        "mfds"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "118명",
+      "followup": "조사 결과",
+      "relatedIncidentId": "mfds-data-portal-2026-12"
     },
     {
       "id": "5f269ca45bffa3375877",
@@ -63,6 +83,21 @@
       "tags": [
         "개인정보 유출"
       ]
+    },
+    {
+      "id": "d10ac88f9a6a9311df1f",
+      "title": "[단독] 삼성도 뚫렸나… 협력사 통해 클라우드 해킹 정황 포착",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcnVSTUszYXpwYU82eUtZeDJzYjdVZHd1bnRPZnNqUmZhODVDZ2o1MGpqUHEzbjZmVjZHanFJUUxQa0VhaW5fbE45V1lKSEpuQzFBYUtLanJVWDd2N2hta2hwSVVBbGlBQ0l3TjlnOHHSAXRBVV95cUxQcTJ5YmlqcEdSWjg5SmJpSU1mR0NmV21PRnZUdTRhRTVFWGZGRERoeEg3QjRMME5ELWNGSXhRRnM1QTdDTjYwMERRWG5CZDlVbUszMXpFaERPMUg1T1JvOHVVOU9hZnVsS2JvNUFJX0h6c0w0Vg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T21:39:49+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": "KR"
     },
     {
       "id": "9f02a02ae5d4ef202ad1",
@@ -1695,6 +1730,21 @@
       "tags": [
         "보안 업데이트"
       ]
+    },
+    {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
+      ],
+      "country": "HK"
     },
     {
       "id": "2ae36adcb896a3c3b7eb",
