@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-13T08:05:11+09:00",
-  "checkedAt": "2026-12-13T11:02:38+09:00",
+  "updatedAt": "2026-12-13T13:58:49+09:00",
+  "checkedAt": "2026-12-13T13:58:49+09:00",
   "items": [
+    {
+      "id": "76b59476542ce01e3023",
+      "title": "식약처 포털서 118명 개인정보 유출…“삭제·비공개 조치”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lbGo4U0Npanc2MU1iVV9ycGdTb2M0Y0g2SlU2dkhMWkFPVFBwcVFsX3Baa3FNYmoxQTA0a3VJNkk5S2NaWkhPOGxkMjZNVm9Vd1BEM0llTURVeEdPVFhuUVlBa3o4Zw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-13T10:17:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "mfds"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
+    },
     {
       "id": "0ac90139e636d9324484",
       "title": "정부 \"고위험시스템부터 양자내성암호로\"…금융·결제 우선 권고",
@@ -32,6 +48,20 @@
       "tags": [
         "개인정보 유출",
         "공급망"
+      ]
+    },
+    {
+      "id": "5f269ca45bffa3375877",
+      "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기관 예약정보·주민등록번호까지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dlR6MVNsZk9icFlNWVI3ZEZzUWIzR2pFX2U2Qmt3YXdHOFhiYWVsTTI0NGl5a2R3R1Bva3N4UXY4S25BZG1TSU1SUUNXVlZrdWFmN0xQaXhuVEg1bDIyN2ZRM0VvRndwd2pHUA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-12T20:01:42+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ]
     },
     {
@@ -231,6 +261,20 @@
         "개인정보 유출"
       ],
       "followup": "피해 규모 정정"
+    },
+    {
+      "id": "e2fc37f5d7d2a8772e65",
+      "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRXA0VFI0MEVmOWFzM0NxUlFtWXdrQmFWZDlkYlZQY1dMd1VuNVJzZ3lDVWJqY0Q5eENoLTNlRlAyWDRpQllYbVhxVXVtd0NSb3JVZWhVVFFfanM5V3JyQXdwc3VMX1cxSEp4LQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T10:44:13+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ]
     },
     {
       "id": "f983f845350d9cdc4a91",
@@ -780,7 +824,7 @@
       "id": "182a67143c52e4fcc19d",
       "title": "[단독] \"해킹 정황 1년도 안 돼서 또?\"…투믹스, 외부공격으로 장애",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2WGZ0QXRGa3ZZd2I1QXhsY0JyRkthQzJ6d0o3dWlwODcwT1A0Yjl0Y2ZpOEhGSl9KREhoT1o5SnBqSnR1N0RVa3I4a1VWZHFqby05VTNzdmptUmpMZ3NJTUFUVTM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MdUtzbnNyYkdPbF9fTGY0WS04N0FHUFAzY1c2WHV0eElaT0RxQ1d5ZXlnaUktWnVlWWstTWNaWkNQSnRNWk9UeEh4VEdTcmxZYVJQMklIa3RXZXR5aDY2ZHhSb1o2S28?oc=5",
       "topic": "incident",
       "published": "2026-12-08T15:10:42+09:00",
       "suspected": true,
@@ -1497,55 +1541,6 @@
       "tags": [
         "암호 기술",
         "보안 정책"
-      ]
-    },
-    {
-      "id": "de8a4b60f093fb9505e0",
-      "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Yd0RDUl94X3BfWmNiT3kwc2hkZTNIOGZVRk1mZ0RlOXRfVTZTMU5fOWxHUXVEcDRLNkFGWlFvM3g1b0ZmWFBWd2xZMnZ0cUhLLU1vc1J2aklkLUNJMEx0aW5TUTR3QWFWUnM0UQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "linkhub"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "36dc892f17ddf4c60448",
-      "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0QUVoRmNycVN6QjEyOXItLUJMcUtkOWRCeTI2anVMSlZfOHN6WTg5cnRNWk1wel9YOTBsQndZSWhZcktfM0owdjVPNGdDa2d6YmdubFVrWjBvU203VjFYSEFxUExtM3YzQXZ0Qw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "greatbooks"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ]
-    },
-    {
-      "id": "9501c46b479179b80d7f",
-      "title": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFQU43Tmh6a1U3T05xV2t6bEJtMEN2bkFrM0NsQldPZHZLSTNBeWRINnZuVHhleUg2dnpiZnp2NkdIMlhCVHBDd2p4eGcxQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T16:43:53+09:00",
-      "suspected": false,
-      "mentions": [
-        "mss-modoo-startup"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
