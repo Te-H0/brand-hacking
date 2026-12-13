@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T17:56:28+09:00",
-  "checkedAt": "2026-12-13T21:00:47+09:00",
+  "updatedAt": "2026-12-14T07:09:40+09:00",
+  "checkedAt": "2026-12-14T07:09:40+09:00",
   "items": [
     {
       "id": "0ac90139e636d9324484",
@@ -21,7 +21,7 @@
       "id": "d70e98474f635daa2186",
       "title": "식약처 포털서 118명 개인정보 유출…5년 9개월만에 확인",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZnJIZHgyQ2k3Y0xIMVlCbVV2dE96NE9aT2M2dXFUNi12bTQyQ2xEeGt2UnFONXhnR3JtQzMyd2F0cDZTRzB5R2hOZ0hSSmRTcTFocENNRDBvS2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZnJIZHgyQ2k3Y0xIMVlCbVV2dE96NE9aT2M2dXFUNi12bTQyQ2xEeGt2UnFONXhnR3JtQzMyd2F0cDZTRzB5R2hOZ0hSSmRTcTFocENNRDBvS2PSAWBBVV95cUxNM1ROb1RwMDBKc2MyUVhudWVSLXBPeW9JUndWeS15cEJxZG5BNXI3RFRRSUN4WnVZWVl2NVN3bWp6djYzUmVmaVdMcEpoR2hUa3dLZTQ2SW9NeGNKSllqRWE?oc=5",
       "topic": "incident",
       "published": "2026-12-13T06:00:01+09:00",
       "suspected": false,
@@ -52,6 +52,22 @@
       ],
       "extentLabel": "약 580만 건 공개 주장",
       "country": "KR"
+    },
+    {
+      "id": "113bd35e3120076856d5",
+      "title": "[단독] 4만명 정보유출 사고 당하고도 내부 접근통제 부실 의혹…한국교육시설안전원 특별감사 요구",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYVA5aS1ab3pReGY4ZlVzYXMyT1RDczNXSWM4M0g1emcxUWJhMXFhaVFyOG9LTFl6S0JjM1U4WXVoLXIzamxHR2pGLXRCU0RHUXBtaDdlZ19GYTRDOC1fbDBqUF92NWpOckNnbw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-12T13:30:02+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "4만명"
     },
     {
       "id": "fb3bfc3786824926ba55",
@@ -126,6 +142,25 @@
       "reviewed": true,
       "tags": [
         "보안 정책"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "57b79678fdcd07725fd9",
+      "title": "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 남아 있었다",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84dk15Y2NUWGRsRGJMY1NZMmZ4SWxhN3dwZXFoeXVlTXkxeW1KaWU2SmRiVkw5NERiY2RlYzR2em1JMkRVSTdCY2EzLWFDeTVDR1dCNVplYVMwd2NWYkl1czZJd3lDb2FWem9VaQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "metam",
+        "coinone"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
       ],
       "country": "KR"
     },
@@ -911,7 +946,7 @@
       "id": "46d4724ab724da190459",
       "title": "미 NSA, AI 암호학 연구에 규제 “안보 위협…보안 인가자만 허용”",
       "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tYkZJZFJMYWtuaG1LajZiUV9GTzZsREw2Yk1JUExDaXk4ZlRKRnBzMGZvX0lPaFNuM3cxb21KQmcyT0tGRDduMEFsbjkxRldDbVhqczJBaXExUdIBX0FVX3lxTFByb2pBRG5hMXRISXdWekZ5d3VqQ19fWXVuYm9EeWd0YVlGY0pQTmx5ZzN1eGpGVlVzQzRsVGJsdlMtQjRHQUcyZlpaVkJTdUo3MTFTTDloU2txb082bjdZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tYkZJZFJMYWtuaG1LajZiUV9GTzZsREw2Yk1JUExDaXk4ZlRKRnBzMGZvX0lPaFNuM3cxb21KQmcyT0tGRDduMEFsbjkxRldDbVhqczJBaXExUQ?oc=5",
       "topic": "tech",
       "published": "2026-12-07T20:50:00+09:00",
       "suspected": false,
