@@ -2,7 +2,7 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-11",
-  "updatedAt": "2026-12-12T00:06:05+09:00",
+  "updatedAt": "2026-12-13T17:23:49+09:00",
   "organizations": [
     {
       "id": "icecream-media",
@@ -2262,6 +2262,7 @@
       "firstPublished": "2026-12-11",
       "published": "2026-12-11",
       "extent": "약 172만 명(국내 약 125만 명, 해외 약 47만 명)",
+      "extentLabel": "약 172만 명",
       "exposed": [
         "성명·연락처",
         "상담·시술 정보",
@@ -2293,6 +2294,7 @@
       "firstPublished": "2026-12-11",
       "published": "2026-12-11",
       "extent": "497건",
+      "extentLabel": "497건",
       "exposed": [
         "성명",
         "휴대전화번호",
@@ -2323,6 +2325,7 @@
       "firstPublished": "2026-12-10",
       "published": "2026-12-10",
       "extent": "31,718명",
+      "extentLabel": "31,718명",
       "exposed": [
         "학생·교직원·졸업생 개인정보"
       ],
@@ -2351,6 +2354,7 @@
       "firstPublished": "2026-12-10",
       "published": "2026-12-10",
       "extent": "판례 21건",
+      "extentLabel": "판례 21건",
       "exposed": [
         "29명의 성명",
         "1명의 형선고 내역"
@@ -2467,6 +2471,7 @@
       "firstPublished": "2026-12-10",
       "published": "2026-12-10",
       "extent": "약 7만 8천 명",
+      "extentLabel": "약 7만 8천 명",
       "exposed": [
         "이름·휴대전화번호·주소 일부·주문정보",
         "일부 고객의 생년월일·성별·카드사명·은행명·카드 유효기간"
@@ -2496,6 +2501,7 @@
       "firstPublished": "2026-12-10",
       "published": "2026-12-10",
       "extent": "약 714만 명",
+      "extentLabel": "약 714만 명",
       "exposed": [
         "연계정보(CI)",
         "회원 정보",
@@ -2590,6 +2596,7 @@
       "firstPublished": "2026-12-09",
       "published": "2026-12-09",
       "extent": "중복 제외 668명",
+      "extentLabel": "중복 제외 668명",
       "exposed": [
         "이용자 ID",
         "일부 이용자의 포인트 및 주문·결제 내역",
@@ -2650,6 +2657,7 @@
       "firstPublished": "2026-12-08",
       "published": "2026-12-08",
       "extent": "주주 63명 및 실존 여부가 불분명한 과거 주주 데이터 16,888건",
+      "extentLabel": "확인된 주주 63명",
       "exposed": [
         "주소·우편번호",
         "성명",
@@ -2702,6 +2710,7 @@
       "firstPublished": "2026-12-08",
       "published": "2026-12-08",
       "extent": "약 80만 건",
+      "extentLabel": "약 80만 건 유출 정황",
       "exposed": [
         "가맹점주 이름·연락처·자택 주소·이메일",
         "암호화된 계좌번호",
@@ -2736,6 +2745,7 @@
       "firstPublished": "2026-12-08",
       "published": "2026-12-09",
       "extent": "약 606만 명",
+      "extentLabel": "약 606만 명",
       "exposed": [
         "이름·주소·연락처",
         "생년월일·성별·국적·연계정보(CI)",
@@ -2825,6 +2835,7 @@
       "firstPublished": "2026-12-08",
       "published": "2026-12-08",
       "extent": "국내 병·의원 136곳, 개인정보 유출 인원 미공개",
+      "extentLabel": "병·의원 136곳",
       "exposed": [
         "일부 병·의원 내부 자료, 세부 항목 미공개"
       ],
