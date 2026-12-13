@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T07:09:40+09:00",
-  "checkedAt": "2026-12-14T07:09:40+09:00",
+  "updatedAt": "2026-12-14T08:04:26+09:00",
+  "checkedAt": "2026-12-14T08:04:26+09:00",
   "items": [
     {
       "id": "0ac90139e636d9324484",
@@ -112,21 +112,6 @@
       "reviewed": true,
       "tags": [
         "공급망"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "9f02a02ae5d4ef202ad1",
-      "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZmZsSi10eXljUDl4MzlmN0ZmUjNJclJxU0hHTGJVbFRSbWdWSlRMWnNteVo5UkxPUkU3R2MxMjJhenJLc3FkMWNMRDZVMFBMZUl6dmhheE94dmJQOERnUnJDd2xvbk5LTzVzYg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T21:22:36+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ],
       "country": "KR"
     },
