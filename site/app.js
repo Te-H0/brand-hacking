@@ -455,6 +455,7 @@ function newsRow(item) {
   const href = sourceURL(item.url);
   if (!href) return '';
   const topic = item.topic ?? 'incident';
+  const extent = topic === 'incident' && item.extentLabel;
   const fallback = item.label && item.label !== newsTopics[topic] ? [item.label] : [];
   const followup = item.followup;
   const tags = followup ? [...new Set([followup, ...(item.tags ?? fallback)])] : (item.tags ?? fallback);
@@ -468,7 +469,8 @@ function newsRow(item) {
       ${item.language === 'en' ? '<span>영문 원문</span>' : ''}${attribution}${item.suspected ? badge({ status: 'suspected' }) : ''}</div>
     <h3><a class="story-link" href="${href}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.title)} <span aria-hidden="true">↗</span></a></h3>
     ${item.summary ? `<p class="news-summary">${escapeHTML(item.summary)}</p>` : ''}
-    ${tags.length ? `<ul class="exposure-tags tech-tags" aria-label="소식 태그">
+    ${tags.length || extent ? `<ul class="exposure-tags tech-tags" aria-label="소식 태그">
+      ${extent ? `<li class="exposure-tag exposure-size">${escapeHTML(extent)}</li>` : ''}
       ${followup ? '<li class="exposure-tag followup-tag">후속</li>' : ''}
       ${tags.map((tag) => `<li class="exposure-tag">${escapeHTML(tag)}</li>`).join('')}
     </ul>` : ''}

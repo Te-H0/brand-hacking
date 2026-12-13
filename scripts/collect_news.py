@@ -114,6 +114,7 @@ BROAD_OUTAGE = re.compile(r"전국|전세계|글로벌|광범위|대규모|한�
 URGENT = re.compile(r"긴급|치명적|악용\s*확인|제로\s*데이|critical|actively exploited", re.I)
 OPEN_SOURCE = re.compile(r"오픈\s*소스|open.source|릴리스|\brelease\b|deprecated|지원\s*종료", re.I)
 SUPPLY_CHAIN = re.compile(r"공급망|패키지\s*저장소|supply chain|package registry|dependency", re.I)
+NEWS_EXTENT = re.compile(r"(?:(?:약|최소|최대)\s*)?\d[\d,.만억천백십여\s]*(?:명|건|곳|대|개)")
 
 
 def news_tags(item):
@@ -361,8 +362,9 @@ def review_with_codex(candidates, published, catalog):
                 "tags": {"type": "array", "items": {"type": "string", "enum": list(REVIEW_TAGS)}},
                 "followup": {"type": ["string", "null"], "enum": [None, *FOLLOWUP_TAGS]},
                 "relatedIncidentId": {"type": ["string", "null"]},
+                "extentLabel": {"type": ["string", "null"]},
             },
-            "required": ["id", "tags", "followup", "relatedIncidentId"],
+            "required": ["id", "tags", "followup", "relatedIncidentId", "extentLabel"],
             "additionalProperties": False,
         }}},
         "required": ["include"],
@@ -378,6 +380,11 @@ article, assign up to two specific tags. Set followup to the tag describing the 
 only when you can identify the earlier published story and the new fact from the supplied text.
 Use relatedIncidentId only for a clear match to one of the listed incidents about an organization
 explicitly mentioned in the headline. Use null when uncertain.
+For incident headlines, optionally copy one exact quantity phrase for confirmed impact into
+extentLabel, including qualifiers such as 약 or 최소 and the source unit. Use null for technology
+news, unverified claims, conflicting numbers or ambiguous scopes, and quantities unrelated to
+the actual impact, such as dates, prices, years, CVEs, and counts of exposed field types.
+Do not convert units or sum quantities. Leave it null unless the headline directly supports it.
 
 Publish only when the supplied text shows a concrete reason for Korean readers to care:
 - A specific organization's new security incident, leak, or credible investigation. Retain uncertainty.
@@ -449,6 +456,10 @@ Publication batch:
             continue
         tags = list(dict.fromkeys(tag for tag in entry["tags"] if tag in REVIEW_TAGS))[:2]
         metadata = {"tags": tags or news_tags(item)}
+        extent = (entry.get("extentLabel") or "").strip()
+        if (item.get("topic", "incident") == "incident" and not item.get("suspected")
+                and extent in NEWS_EXTENT.findall(item["title"])):
+            metadata["extentLabel"] = extent
         if entry["followup"] in FOLLOWUP_TAGS:
             metadata["followup"] = entry["followup"]
             incident = incidents.get(entry["relatedIncidentId"])
@@ -555,7 +566,7 @@ def main():
         keep_days = PRIMARY_MAX_AGE if item.get("official") else PRESS_MAX_AGE
         if date and in_range(date, now, keep_days):
             current = items.setdefault(item["id"], dict(item))
-            for field in ("reviewed", "tags", "followup", "relatedIncidentId"):
+            for field in ("reviewed", "tags", "followup", "relatedIncidentId", "extentLabel"):
                 if field in item:
                     current[field] = item[field]
     cases_by_org = {}

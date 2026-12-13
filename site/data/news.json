@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-13T13:58:49+09:00",
+  "updatedAt": "2026-12-13T17:32:24+09:00",
   "checkedAt": "2026-12-13T13:58:49+09:00",
   "items": [
-    {
-      "id": "76b59476542ce01e3023",
-      "title": "식약처 포털서 118명 개인정보 유출…“삭제·비공개 조치”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lbGo4U0Npanc2MU1iVV9ycGdTb2M0Y0g2SlU2dkhMWkFPVFBwcVFsX3Baa3FNYmoxQTA0a3VJNkk5S2NaWkhPOGxkMjZNVm9Vd1BEM0llTURVeEdPVFhuUVlBa3o4Zw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-13T10:17:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "mfds"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
     {
       "id": "0ac90139e636d9324484",
       "title": "정부 \"고위험시스템부터 양자내성암호로\"…금융·결제 우선 권고",
@@ -62,88 +46,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
-    },
-    {
-      "id": "472bc467e2824a2297ec",
-      "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호 5,800명 털려",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94WDdyUEFRTTNtaUw2VTRpbHBBRFFDWnBVY3lKbHBmYjNuNzdsTno3QTZTdklNUWp1aDJxR1JieXdWYVRVMWh1V2NaaVJpNnlpOXJ4bWlaWkViT0E?oc=5",
-      "topic": "incident",
-      "published": "2026-12-12T15:12:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "b46ab9bcd42b248c0a5d",
-      "title": "기아샵 고객 90만명 차량정보 유출... NHN클라우드 해킹 여파",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2d1R5VXBMb0plYWhtY2RPYjdFYnAwckVya2xaM1hfdkxQS1NXbHVnX2NwTjFMVEJoQ1BmNVFWbFY0c3F2NVZwMkE0Q25nTlJ5TEtReEk0QTdWY25FSm9XUGUwb0dmYzlVZUFv?oc=5",
-      "topic": "incident",
-      "published": "2026-12-12T14:18:16+09:00",
-      "suspected": false,
-      "mentions": [
-        "nhn-cloud"
       ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "nhn-cloud-gwangju-2026-12"
-    },
-    {
-      "id": "c741d3d87c56d55ee3c4",
-      "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53OWp5Tm40cHE3Uk1ESFRkbG1hRGtxRGpTX0MtdzVodEM5V3NlbXY2b01ncm9FSFhHdW14Q3ZGTS1BVFZjWmJFUDZ4OWZhUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-12T14:17:46+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "0784155013cd0fa3e0e4",
-      "title": "웅진씽크빅 해킹 피해 확대…12일 공지서 개인정보 5,441건·교사 및 임직원 인사정보 유출 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pZk9naFBlVHQ5SUJ3bnlvTWgxeFJLcm1FWXN6RnpPV1BXZmhodkZfaGVKR01FNDZzS2Nmc2dwR2JVRU5GWEdMZE05cnVqX0ZyelR3bzZlM25TOWhkZGZsdkJaVDkwcldfWlk1NQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-12T14:03:13+09:00",
-      "suspected": false,
-      "mentions": [
-        "woongjin-thinkbig"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "a2937be010ff641f9c48",
-      "title": "에어프레미아, 메타엠 이어 믹스패널 해킹으로 개인정보 유출…잇단 공급망 보안사고",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUlJHcGZEc2d1dEJwYWRNVnpBMnRfWVRGQTA2WmdqcUxVWURMSFFrYllKdDBTa01KZ2ZwZDJMUTFENGx6MU1uM3k1Z3pmU2k5c0hCVEZGWm9KbW42QVpybFZSS2FtOTBnMlB2WQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-12T12:10:55+09:00",
-      "suspected": false,
-      "mentions": [
-        "metam",
-        "coinone"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ]
+      "extentLabel": "약 580만 건 공개 주장"
     },
     {
       "id": "fb3bfc3786824926ba55",
@@ -216,7 +120,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "497건"
     },
     {
       "id": "467a47df97393109f96f",
@@ -260,7 +165,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "followup": "피해 규모 정정"
+      "followup": "피해 규모 정정",
+      "extentLabel": "주주 63명"
     },
     {
       "id": "e2fc37f5d7d2a8772e65",
@@ -303,7 +209,8 @@
       "reviewed": true,
       "tags": [
         "침해 사고"
-      ]
+      ],
+      "extentLabel": "내부망 2곳"
     },
     {
       "id": "8c9137a6bff263dd1ae8",
@@ -318,7 +225,8 @@
       "tags": [
         "개인정보 유출",
         "공급망"
-      ]
+      ],
+      "extentLabel": "31,718명"
     },
     {
       "id": "f7ba190b4b53d668949f",
@@ -332,7 +240,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "170만 명"
     },
     {
       "id": "38222e65e578eb262619",
@@ -346,7 +255,8 @@
       "reviewed": true,
       "tags": [
         "랜섬웨어"
-      ]
+      ],
+      "extentLabel": "웹서버 3,247대"
     },
     {
       "id": "e0fba9883bf43af81c95",
@@ -392,7 +302,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "1,234명"
     },
     {
       "id": "1a33a697c653b6bd2474",
@@ -408,7 +319,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "약 45만 건"
     },
     {
       "id": "5a5851cd57970f80d91b",
@@ -467,7 +379,8 @@
       "reviewed": true,
       "tags": [
         "서비스 장애"
-      ]
+      ],
+      "extentLabel": "최소 17개 주"
     },
     {
       "id": "473675cd386512793b64",
@@ -500,7 +413,8 @@
         "개인정보 유출"
       ],
       "followup": "배상 안내",
-      "relatedIncidentId": "nhn-payco-2026-12"
+      "relatedIncidentId": "nhn-payco-2026-12",
+      "extentLabel": "개인회원 약 570만 명"
     },
     {
       "id": "7dcd891b05b4a72b8373",
@@ -532,7 +446,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "extentLabel": "216명"
     },
     {
       "id": "6b7d6a96ff443a772970",
@@ -666,7 +581,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "1만 2,997명(임직원 제외)"
     },
     {
       "id": "f89a8888dd88a3ea0dab",
@@ -712,7 +628,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "790명(일반 고객 45명)"
     },
     {
       "id": "9c62b8ce553f445f96a4",
@@ -758,7 +675,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "약 500만 명"
     },
     {
       "id": "db835b4ab4ec38372cc7",
@@ -892,7 +810,8 @@
       "tags": [
         "랜섬웨어",
         "서비스 장애"
-      ]
+      ],
+      "extentLabel": "병·의원 136곳"
     },
     {
       "id": "9a9fd3c100bb65223b16",
@@ -938,7 +857,8 @@
       "tags": [
         "개인정보 유출",
         "공급망"
-      ]
+      ],
+      "extentLabel": "6,694명"
     },
     {
       "id": "a237841f0fb36c330d60",
@@ -1000,7 +920,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "followup": "유출 항목 공개"
+      "followup": "유출 항목 공개",
+      "extentLabel": "216명"
     },
     {
       "id": "c06e32e8fbbae70a3e90",
@@ -1063,7 +984,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "153,376명"
     },
     {
       "id": "f90f2086f237eceef909",
@@ -1142,7 +1064,8 @@
         "개인정보 유출",
         "공급망"
       ],
-      "followup": "피해 규모 정정"
+      "followup": "피해 규모 정정",
+      "extentLabel": "4,788명"
     },
     {
       "id": "131a934f2002cb5b4d72",
@@ -1157,7 +1080,8 @@
       "tags": [
         "랜섬웨어",
         "서비스 장애"
-      ]
+      ],
+      "extentLabel": "고객사 4곳"
     },
     {
       "id": "c1762df32faff0f2347e",
@@ -1216,7 +1140,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "약 2,600명"
     },
     {
       "id": "0318105b895106296352",
@@ -1322,7 +1247,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "258명"
     },
     {
       "id": "82422b5fe6c62f23a2aa",
@@ -1369,7 +1295,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "followup": "배상 안내"
+      "followup": "배상 안내",
+      "extentLabel": "1만 3,895명"
     },
     {
       "id": "6f7669ef636f31a706c5",
@@ -1384,7 +1311,8 @@
       "tags": [
         "개인정보 유출",
         "계정 보안"
-      ]
+      ],
+      "extentLabel": "17명"
     },
     {
       "id": "698337215a3a26dba950",
@@ -1417,7 +1345,8 @@
         "개인정보 유출"
       ],
       "followup": "피해 규모 정정",
-      "relatedIncidentId": "nh-investment-2026"
+      "relatedIncidentId": "nh-investment-2026",
+      "extentLabel": "추가 NH 2,859명 · 삼성 1,727명"
     },
     {
       "id": "e03bb4a1c7527b504910",
@@ -1467,7 +1396,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "followup": "배상 안내"
+      "followup": "배상 안내",
+      "extentLabel": "1만 3,895명"
     },
     {
       "id": "82d753f0ffb734adf646",
@@ -1511,7 +1441,8 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ]
+      ],
+      "extentLabel": "4,000여 건"
     },
     {
       "id": "aac41068ba616d348972",

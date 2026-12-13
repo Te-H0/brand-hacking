@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-11",
-  "updatedAt": "2026-12-13T17:25:07+09:00",
+  "reviewedOn": "2026-12-12",
+  "updatedAt": "2026-12-13T17:32:24+09:00",
   "organizations": [
     {
       "id": "icecream-media",
@@ -2219,9 +2219,219 @@
       "aliases": [
         "글로벌금융판매"
       ]
+    },
+    {
+      "id": "pulmuone",
+      "name": "풀무원",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "풀무원",
+      "color": "blue",
+      "aliases": [
+        "풀무원",
+        "샵풀무원"
+      ]
+    },
+    {
+      "id": "nice-information",
+      "name": "나이스정보통신",
+      "category": "finance",
+      "country": "KR",
+      "mark": "나이스",
+      "color": "blue",
+      "aliases": [
+        "나이스정보통신",
+        "머니플러스",
+        "NICE정보통신"
+      ]
+    },
+    {
+      "id": "kia-shop",
+      "name": "기아샵",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "기아샵",
+      "color": "blue",
+      "aliases": [
+        "기아샵"
+      ]
+    },
+    {
+      "id": "air-premia",
+      "name": "에어프레미아",
+      "category": "other",
+      "country": "KR",
+      "mark": "에어프",
+      "color": "blue",
+      "aliases": [
+        "에어프레미아",
+        "Air Premia"
+      ]
     }
   ],
   "incidents": [
+    {
+      "id": "air-premia-mixpanel-2026-12",
+      "org": "air-premia",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "에어프레미아 분석 서비스 수탁사 데이터 유출",
+      "summary": "에어프레미아는 웹사이트 이용 분석 서비스 믹스패널에서 자사 관련 데이터가 반출됐다는 통보를 받았다고 공지했습니다.",
+      "occurred": "2026.11.26 수탁사 비인가 접근 시작",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "피해 규모 미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "에어프레미아는 웹사이트 이용 분석 서비스 믹스패널에서 자사 관련 데이터가 반출됐다는 통보를 받았다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "에어프레미아 공식 공지",
+          "url": "https://www.airpremia.com/a/ko/customer/notice/828"
+        }
+      ]
+    },
+    {
+      "id": "mfds-data-portal-2026-12",
+      "org": "mfds",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "식약처 행정처분 공개 데이터 개인정보 노출",
+      "summary": "식약처는 식의약 데이터포털에서 제공한 의료제품 행정처분 정보에 개인정보가 포함돼 민간 플랫폼에서 노출됐다고 밝혔습니다.",
+      "occurred": "2026.12.08 노출 확인",
+      "firstPublished": "2026-12-11",
+      "published": "2026-12-11",
+      "extent": "의료인 등 118명",
+      "extentLabel": "118명",
+      "exposed": [
+        "일부 의료인 이름",
+        "근무 보건지소"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "식약처는 식의약 데이터포털에서 제공한 의료제품 행정처분 정보에 개인정보가 포함돼 민간 플랫폼에서 노출됐다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 식약처 사과문 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261212028400017"
+        },
+        {
+          "name": "SBS · 식약처 조치 보도",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890504"
+        }
+      ]
+    },
+    {
+      "id": "kia-shop-2026-12",
+      "org": "kia-shop",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "기아샵 고객 개인정보 유출",
+      "summary": "기아샵 운영사 NHN커머스는 클라우드 환경을 거친 외부 접근으로 기아샵 고객 정보가 반출됐다고 알렸습니다.",
+      "occurred": "2026.12.04–05",
+      "firstPublished": "2026-12-11",
+      "published": "2026-12-11",
+      "extent": "고객 약 90만 명",
+      "extentLabel": "약 90만 명",
+      "exposed": [
+        "차량번호",
+        "차대번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "기아샵 운영사 NHN커머스는 클라우드 환경을 거친 외부 접근으로 기아샵 고객 정보가 반출됐다고 알렸습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · 회사 공지 인용",
+          "url": "https://nwww.newsis.com/view/NISX20261211_0003906068"
+        },
+        {
+          "name": "머니투데이 · 피해 규모 보도",
+          "url": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822"
+        }
+      ]
+    },
+    {
+      "id": "nice-information-2026-12",
+      "org": "nice-information",
+      "status": "investigating",
+      "type": "개인정보 유출",
+      "title": "나이스정보통신 머니플러스 가맹점 정보 유출 보도",
+      "summary": "전자신문은 머니플러스 서비스에 대한 공격으로 가맹점 정보가 유출됐다고 보도했습니다. 회사는 감독당국에 신고했다고 밝혔으며, 피해 항목과 규모는 보도 당시 공개되지 않았습니다.",
+      "occurred": "2026.12.10",
+      "firstPublished": "2026-12-12",
+      "published": "2026-12-12",
+      "extent": "피해 규모 미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-12",
+          "kind": "disclosed",
+          "text": "전자신문은 머니플러스 서비스에 대한 공격으로 가맹점 정보가 유출됐다고 보도했습니다. 회사는 감독당국에 신고했다고 밝혔으며, 피해 항목과 규모는 보도 당시 공개되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "전자신문 · 사고 보도",
+          "url": "https://m.etnews.com/20261212000034"
+        },
+        {
+          "name": "뉴스토마토 · 회사 답변 인용",
+          "url": "https://www3.newstomato.com/ReadNews.aspx?no=1323929"
+        }
+      ]
+    },
+    {
+      "id": "pulmuone-2026-12",
+      "org": "pulmuone",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "샵풀무원 고객 개인정보 유출",
+      "summary": "풀무원은 온라인몰 샵풀무원의 고객 정보를 외부인이 무단으로 조회해 개인정보가 유출됐다고 밝혔습니다. 고객별 유출 가능 항목은 다릅니다.",
+      "occurred": "2026.12.09",
+      "firstPublished": "2026-12-12",
+      "published": "2026-12-12",
+      "extent": "고객 약 57만 명",
+      "extentLabel": "약 57만 명",
+      "exposed": [
+        "아이디",
+        "암호화된 비밀번호",
+        "이름",
+        "연락처",
+        "주소",
+        "일부 배송정보의 공동현관 비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-12",
+          "kind": "disclosed",
+          "text": "풀무원은 온라인몰 샵풀무원의 고객 정보를 외부인이 무단으로 조회해 개인정보가 유출됐다고 밝혔습니다. 고객별 유출 가능 항목은 다릅니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 회사 공지 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261212033451030"
+        },
+        {
+          "name": "SBS · 피해 범위 보도",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889926"
+        }
+      ]
+    },
     {
       "id": "global-financial-sales-2026-12",
       "org": "global-financial-sales",
@@ -3494,8 +3704,8 @@
       "summary": "웅진씽크빅이 외부 공격으로 회원 개인정보가 유출됐다고 12월 4일 공지했습니다.",
       "occurred": "2026.12.03 외부 공격 및 인지",
       "firstPublished": "2026-12-04",
-      "published": "2026-12-04",
-      "extent": "총 212건(고객 90건, 교사 85건, 직원 37건)",
+      "published": "2026-12-12",
+      "extent": "12월 12일 보도 기준 약 5,400건. 초기 발표는 212건.",
       "exposed": [
         "보호자 이름과 고객 아이디·회원코드",
         "자녀 이름·생년월일과 수학 진단평가 응시 이력",
@@ -3517,6 +3727,11 @@
           "date": "2026-12-09",
           "kind": "update",
           "text": "회원 이름과 학년 등 추가 유출을 공개했습니다. AI 스피킹 서비스의 계정 관련 정보 유출도 신고했으며 추가 피해 규모는 공개하지 않았습니다."
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "revised",
+          "text": "후속 공지에서 추가 서비스와 교사·임직원 정보의 유출이 확인됐으며, 보도된 유출 규모는 약 5,400건입니다."
         }
       ],
       "sources": [
@@ -3531,8 +3746,13 @@
         {
           "name": "연합뉴스",
           "url": "https://www.yna.co.kr/amp/view/AKR20261209155800030"
+        },
+        {
+          "name": "뉴시스 · 후속 공지 인용",
+          "url": "https://nwww.newsis.com/view/NISX20261212_0003906346"
         }
-      ]
+      ],
+      "extentLabel": "약 5,400건"
     },
     {
       "id": "freetelecom-2026-12",
