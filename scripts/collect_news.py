@@ -566,7 +566,7 @@ def main():
         keep_days = PRIMARY_MAX_AGE if item.get("official") else PRESS_MAX_AGE
         if date and in_range(date, now, keep_days):
             current = items.setdefault(item["id"], dict(item))
-            for field in ("reviewed", "tags", "followup", "relatedIncidentId", "extentLabel"):
+            for field in ("reviewed", "tags", "followup", "relatedIncidentId", "extentLabel", "references"):
                 if field in item:
                     current[field] = item[field]
     cases_by_org = {}
