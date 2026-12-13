@@ -242,6 +242,13 @@ function newsIncident(item) {
   return item.relatedIncidentId && data.incidents.find((incident) => incident.id === item.relatedIncidentId);
 }
 
+function newsCountry(item) {
+  if (Object.hasOwn(item, 'country')) return item.country;
+  const linkedCountry = organizations.get(newsIncident(item)?.org)?.country;
+  const mentionedCountries = new Set(item.mentions.map((id) => organizations.get(id)?.country).filter(Boolean));
+  return linkedCountry ?? (mentionedCountries.size === 1 ? mentionedCountries.values().next().value : undefined);
+}
+
 function updateIncidents() {
   const { category, query, sort, status, topic, limit } = states.incidents;
   const incidents = topic !== 'tech' ? scopedIncidents().filter((incident) => {
@@ -253,10 +260,7 @@ function updateIncidents() {
   }) : [];
   const incidentSources = new Set(data.incidents.flatMap((incident) => incident.sources.map((source) => sourceURL(source.url))));
   const briefings = newsItems({ dashboard: true }).filter((item) => {
-    const mentionedCountries = new Set(item.mentions.map((id) => organizations.get(id)?.country).filter(Boolean));
-    const country = item.country ?? organizations.get(newsIncident(item)?.org)?.country ??
-      (mentionedCountries.size === 1 ? mentionedCountries.values().next().value : undefined);
-    return !incidentSources.has(sourceURL(item.url)) && inRegion(country) && matchingNews(item, query);
+    return !incidentSources.has(sourceURL(item.url)) && inRegion(newsCountry(item)) && matchingNews(item, query);
   });
   const tech = topic !== 'incident' ? briefings.filter((item) => item.topic === 'tech') : [];
   const incidentNews = topic !== 'tech' ? briefings.filter((item) => item.topic !== 'tech' &&
@@ -472,6 +476,8 @@ function newsRow(item) {
   const href = sourceURL(item.url);
   if (!href) return '';
   const topic = item.topic ?? 'incident';
+  const country = newsCountry(item);
+  const region = country ? `<span class="country-label">${escapeHTML(countryLabel({ country }))}</span>` : '';
   const extent = topic === 'incident' && item.extentLabel;
   const fallback = item.label && item.label !== newsTopics[topic] ? [item.label] : [];
   const followup = item.followup;
@@ -483,7 +489,7 @@ function newsRow(item) {
   });
   return `<li data-feed-kind="${topic === 'tech' ? 'tech' : 'incident-news'}"><article class="feed-entry news-link">
     <div><div class="incident-meta"><strong>${escapeHTML(item.source)}</strong><time datetime="${escapeHTML(item.published)}">${dateLabel(item.published)}</time>
-      ${item.language === 'en' ? '<span>영문 원문</span>' : ''}${attribution}${item.suspected ? badge({ status: 'suspected' }) : ''}</div>
+      ${region}${item.language === 'en' ? '<span>영문 원문</span>' : ''}${attribution}${item.suspected ? badge({ status: 'suspected' }) : ''}</div>
     <h3><a class="story-link" href="${href}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.title)} <span aria-hidden="true">↗</span></a></h3>
     ${item.summary ? `<p class="news-summary">${escapeHTML(item.summary)}</p>` : ''}
     ${tags.length || extent ? `<ul class="exposure-tags tech-tags" aria-label="소식 태그">
