@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:34:34+09:00",
+  "updatedAt": "2026-12-13T17:38:23+09:00",
   "checkedAt": "2026-12-13T13:58:49+09:00",
   "items": [
     {
@@ -15,23 +15,6 @@
       "tags": [
         "암호 기술",
         "보안 정책"
-      ]
-    },
-    {
-      "id": "b4865482595a09848dfa",
-      "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTTlHTWVJcEg2M0ZQN0N1ZWRKbzJtVFFsS0hNX1NxS0RmNmZtam5uaEppellRbVNNUVIyRllqWEJndm9qZ1p5TlFJU1VyTWxuLWpuRVJMaWpSMWF3b1kyVGNsbzNBa05DNW1vMA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-13T01:50:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "sejong-local-food"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
       ]
     },
     {
@@ -109,21 +92,6 @@
       ]
     },
     {
-      "id": "035670a909e11375d9b3",
-      "title": "CU 고객센터 해킹에 이름·전화번호 등 개인정보 497건 유출",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MQzVLR2tUbGxJcVBVYll1NU9LR2QxTTZRc1R1eEVSMGNFU1lNQXU5dFludVhvOHdJazlCUERFbVIybmRnN3FKZUtvOElGZ3k2WjdqQk14V2lUbHfSAWBBVV95cUxQeEd1dldUYkdlWlR4a0t1ZzNLUVdnWVduU2g4QmtSTURMTEp0Q1UwYjI0ZTlzellrLWoyZEpJRXZ4cXU4eGktNWl5Y2hsZFdJY1NZX0RuYWl6eENyeDVsVlY?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T15:52:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "497건"
-    },
-    {
       "id": "467a47df97393109f96f",
       "title": "마이크로소프트 웹서버 취약점 2건 긴급 보안 업데이트 배포",
       "source": "바이라인네트워크",
@@ -151,22 +119,6 @@
       "tags": [
         "개인정보 유출"
       ]
-    },
-    {
-      "id": "ab1c260647eea9019817",
-      "title": "예탁결제원 해킹 피해 확인…주주 63명 이름·주소 유출",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wd0ozVE1WSUxtYU5vMElVVnZrYTRPcXlPQmZiZVVEMG9MN1o4ZGRGNjVTOWpIVzhZU0dNd3lhRDVkV2tQZWVQZVBYMjZwWFZMQkxkVm80cGVhdw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T11:20:25+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "피해 규모 정정",
-      "extentLabel": "주주 63명"
     },
     {
       "id": "e2fc37f5d7d2a8772e65",
@@ -211,22 +163,6 @@
         "침해 사고"
       ],
       "extentLabel": "내부망 2곳"
-    },
-    {
-      "id": "8c9137a6bff263dd1ae8",
-      "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRFc5RjZBTmx0RjFZRFRkOU5xblpJME5zNm5vc090NTNxakpWQkZHMVBwNS1wSmVJbkYwTWpIVUprbGpaclU2eVJQNGswR2hUNlhIdzA3bmVyWXJsckJ4WFB3ajR5X3Z0RGJzaQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T09:56:35+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "extentLabel": "31,718명"
     },
     {
       "id": "f7ba190b4b53d668949f",

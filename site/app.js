@@ -11,9 +11,9 @@ const categories = {
 };
 
 const statuses = {
-  suspected: '의심',
+  suspected: '의심 정황',
   investigating: '조사 착수',
-  confirmed: '유출 확인',
+  confirmed: '침해·유출 확인',
   sanctioned: '제재 발표',
 };
 
@@ -102,24 +102,41 @@ function logo(org) {
   return '<span class="org-mark" data-color="' + escapeHTML(org.color) + '" aria-hidden="true">' + escapeHTML(org.mark) + '</span>';
 }
 
+function possibleExposure(incident) {
+  return incident.status === 'suspected' || incident.exposureStatus === 'possible' ||
+    incident.type?.endsWith('유출 의심');
+}
+
+function exposureHeading(incident) {
+  if (possibleExposure(incident)) return '유출 가능 항목';
+  return incident.type?.endsWith('유출') ? '공개된 유출 항목' : '공개된 관련 항목';
+}
+
 function badge(incident) {
-  return '<span class="status ' + escapeHTML(incident.status) + '">' + escapeHTML(statuses[incident.status]) + '</span>';
+  let label = statuses[incident.status];
+  if (incident.status === 'confirmed') {
+    label = incident.type?.endsWith('유출') && !possibleExposure(incident) ? '유출 확인' : '침해 확인';
+  } else if (incident.status === 'suspected' && incident.exposed?.length) {
+    label = '유출 의심';
+  }
+  return '<span class="status ' + escapeHTML(incident.status) + '">' + escapeHTML(label) + '</span>';
 }
 
 function exposureTags(incident, limit = incident.exposed.length, showExtent = false) {
   const extent = showExtent && incident.extentLabel;
   if (!incident.exposed.length && !extent) return '';
-  const suspected = incident.status === 'suspected' || incident.exposureStatus === 'possible';
+  const suspected = possibleExposure(incident);
   const remaining = incident.exposed.slice(limit);
   const extraId = 'extra-' + escapeHTML(incident.id);
-  const label = suspected ? '유출 가능성이 안내된 항목' : '공개된 유출 항목';
+  const label = exposureHeading(incident);
+  const tag = (item) => `<li class="exposure-tag">${escapeHTML(suspected
+    ? item.replace(/\s*\((?:의심|유출 가능 항목)\)$/, '') : item)}</li>`;
   return `<ul class="exposure-tags${suspected ? ' is-suspected' : ''}" aria-label="${extent ? '피해 규모 및 ' : ''}${label}">
     ${extent ? `<li class="exposure-tag exposure-size" title="${escapeHTML(incident.extent)}">${escapeHTML(extent)}</li>` : ''}
-    ${suspected && incident.exposed.length ? '<li class="exposure-label">유출 가능성</li>' : ''}
-    ${incident.exposed.slice(0, limit).map((item) => `<li class="exposure-tag">${escapeHTML(item)}</li>`).join('')}
+    ${incident.exposed.slice(0, limit).map(tag).join('')}
     ${remaining.length ? `<li class="tag-overflow">
       <button type="button" class="exposure-tag more-tags" aria-expanded="false" aria-controls="${extraId}">외 ${remaining.length}개</button>
-      <ul class="remaining-tags" id="${extraId}" aria-label="추가 유출 항목">${remaining.map((item) => `<li class="exposure-tag">${escapeHTML(item)}</li>`).join('')}</ul>
+      <ul class="remaining-tags" id="${extraId}" aria-label="추가 ${label}">${remaining.map(tag).join('')}</ul>
     </li>` : ''}
   </ul>`;
 }
@@ -521,7 +538,7 @@ function incidentPage(incident) {
     <header class="detail-head"><div class="detail-label">${badge(incident)}<span>${escapeHTML(incident.type)}</span></div>
       <h1 data-page-heading tabindex="-1">${escapeHTML(incident.title)}</h1><p>${escapeHTML(incident.summary)}</p></header>
     <section class="panel detail-section" aria-label="사건 정보"><dl class="facts">${facts.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></section>
-    <section class="panel detail-section"><h2>${incident.status === 'suspected' || incident.exposureStatus === 'possible' ? '유출 가능성이 안내된 항목' : '공개된 유출 항목'}</h2>
+    <section class="panel detail-section"><h2>${exposureHeading(incident)}</h2>
       ${exposureTags(incident) || '<p class="exposure-note">구체 항목 미공개</p>'}
       ${incident.exposureNote ? `<p class="exposure-note">${escapeHTML(incident.exposureNote)}</p>` : ''}
     </section>

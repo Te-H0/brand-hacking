@@ -2,7 +2,7 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-12",
-  "updatedAt": "2026-12-13T17:34:34+09:00",
+  "updatedAt": "2026-12-13T17:38:23+09:00",
   "organizations": [
     {
       "id": "icecream-media",
@@ -3278,16 +3278,21 @@
     {
       "id": "sejong-local-food-2026-12",
       "org": "sejong-local-food",
-      "status": "investigating",
-      "type": "개인정보 유출 의심",
-      "title": "행복ICT 위탁 서버 침해로 세종로컬푸드 개인정보 유출 우려",
-      "summary": "세종로컬푸드는 위탁 운영업체 행복ICT 서버에서 회원·생산자 등의 개인정보가 담긴 파일이 생성된 사실을 확인했다고 밝혔습니다. 관계기관이 실제 외부 반출 여부와 범위를 조사 중입니다.",
+      "status": "confirmed",
+      "type": "공급망 개인정보 유출",
+      "title": "행복ICT 위탁 시스템 침해로 세종로컬푸드 생산자 정보 유출",
+      "summary": "세종로컬푸드와 수탁사 행복ICT는 추가 공지에서 생산자 개인정보와 정산계좌 정보가 유출됐다고 밝혔습니다. 일반 회원과 시스템 관리자의 유출 여부는 확인이 필요합니다.",
       "occurred": "2026.12.04 침해 정황 확인 및 KISA 신고",
       "firstPublished": "2026-12-07",
-      "published": "2026-12-07",
-      "extent": "회원·생산자 등, 인원 및 반출 여부 조사 중",
+      "published": "2026-12-13",
+      "extent": "피해 농가 수와 전체 유출 건수 미공개",
       "exposed": [
-        "이름·전화번호·주소·생년월일(회원)·정산계좌 정보(생산자)"
+        "농가 대표자·담당자 이름",
+        "생년월일",
+        "전화번호",
+        "주소",
+        "정산계좌 정보",
+        "사업자번호"
       ],
       "timeline": [
         {
@@ -3299,6 +3304,11 @@
           "date": "2026-12-07",
           "kind": "update",
           "text": "행복ICT는 같은 서버 침해로 김포로컬푸드의 회원·판매자·관리자 정보도 유출됐을 가능성이 있다고 공지했습니다. 외부 반출 여부는 조사 중입니다."
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "confirmed",
+          "text": "두 기관의 공동 추가 공지에서 생산자 개인정보와 정산계좌 정보 유출이 확인됐습니다."
         }
       ],
       "sources": [
@@ -3313,6 +3323,10 @@
         {
           "name": "데일리시큐 · 행복ICT 공지",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=210044"
+        },
+        {
+          "name": "데일리시큐 · 12월 11일 공동 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210203"
         }
       ]
     },
