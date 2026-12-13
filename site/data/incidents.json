@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-12",
-  "updatedAt": "2026-12-13T17:38:23+09:00",
+  "reviewedOn": "2026-12-13",
+  "updatedAt": "2026-12-14T07:12:31+09:00",
   "organizations": [
     {
       "id": "icecream-media",
@@ -2267,9 +2267,186 @@
         "에어프레미아",
         "Air Premia"
       ]
+    },
+    {
+      "id": "qesg",
+      "name": "퀀티파이드이에스지",
+      "category": "service",
+      "country": "KR",
+      "mark": "퀀티파이",
+      "color": "blue",
+      "aliases": [
+        "퀀티파이드이에스지"
+      ]
+    },
+    {
+      "id": "voyagerx",
+      "name": "보이저엑스",
+      "category": "service",
+      "country": "KR",
+      "mark": "보이저엑",
+      "color": "blue",
+      "aliases": [
+        "보이저엑스"
+      ]
+    },
+    {
+      "id": "mustit",
+      "name": "머스트잇",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "머스트잇",
+      "color": "blue",
+      "aliases": [
+        "머스트잇"
+      ]
+    },
+    {
+      "id": "press-arbitration-commission",
+      "name": "언론중재위원회",
+      "category": "public",
+      "country": "KR",
+      "mark": "언론중재",
+      "color": "blue",
+      "aliases": [
+        "언론중재위원회"
+      ]
     }
   ],
   "incidents": [
+    {
+      "id": "press-arbitration-commission-2026-12",
+      "org": "press-arbitration-commission",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "언론중재위원회 전자신청시스템 침해 및 개인정보 유출 가능성",
+      "summary": "위원회는 전자신청시스템 무단 접근과 데이터베이스 조회 정황을 확인했다고 공지했습니다. 실제 유출 여부는 조사 중입니다.",
+      "occurred": "2026.12.10 무단 접속 의심",
+      "firstPublished": "2026-12-13",
+      "published": "2026-12-13",
+      "extent": "피해 규모 미공개",
+      "exposed": [
+        "조정신청서에 기재된 개인정보",
+        "일부 신청 건의 신분확인 서류 사본"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-13",
+          "kind": "disclosed",
+          "text": "위원회는 전자신청시스템 무단 접근과 데이터베이스 조회 정황을 확인했다고 공지했습니다. 실제 유출 여부는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 공식 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210204"
+        },
+        {
+          "name": "콕스뉴스 · 공식 공지 인용",
+          "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7333"
+        }
+      ]
+    },
+    {
+      "id": "mustit-2026-12",
+      "org": "mustit",
+      "status": "investigating",
+      "type": "개인정보 노출",
+      "title": "머스트잇 개인 판매자 정보 노출 가능성",
+      "summary": "개인 판매자의 주민등록번호와 일부 대표자 휴대전화 번호가 다른 이용자에게 노출될 수 있었다고 회사가 공지했습니다. 실제 조회 여부를 조사 중입니다.",
+      "occurred": "2022.06.20~2026.12.08 조회 가능 기간",
+      "firstPublished": "2026-12-11",
+      "published": "2026-12-11",
+      "extent": "피해 규모 미공개",
+      "exposed": [
+        "주민등록번호",
+        "일부 대표자 휴대전화 번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "개인 판매자의 주민등록번호와 일부 대표자 휴대전화 번호가 다른 이용자에게 노출될 수 있었다고 회사가 공지했습니다. 실제 조회 여부를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "머스트잇 공식 판매자 공지",
+          "url": "https://mustit.co.kr/m/board/notice_read_seller?number=481"
+        }
+      ]
+    },
+    {
+      "id": "voyagerx-2026-12",
+      "org": "voyagerx",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "보이저엑스 온글잎 글꼴 제작자 개인정보 유출",
+      "summary": "보이저엑스는 일부 글꼴 제작자의 개인정보가 유출됐거나 유출됐을 가능성이 있다고 공지했습니다.",
+      "occurred": "유출 시점 미공개",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "피해 규모 미공개",
+      "exposed": [
+        "이름",
+        "이메일 주소",
+        "전화번호",
+        "생년월일",
+        "현금영수증 발급정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "보이저엑스는 일부 글꼴 제작자의 개인정보가 유출됐거나 유출됐을 가능성이 있다고 공지했습니다."
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "update",
+          "text": "갤럭시 S23 출시 행사와 와디즈 펀딩에 참여한 일부 글꼴 제작자가 피해 가능 대상에 추가됐고, 현금영수증 발급정보도 유출됐거나 유출됐을 수 있다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "온글잎 최초 및 추가 공지",
+          "url": "https://www.ownglyph.com/notice/privacy-incident"
+        },
+        {
+          "name": "데일리시큐 · 후속 보도",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210211"
+        }
+      ]
+    },
+    {
+      "id": "qesg-2026-12",
+      "org": "qesg",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "퀀티파이드이에스지 ESG 보고서 서비스 회원정보 유출",
+      "summary": "외부인이 서비스의 회원 목록을 무단 조회해 개인정보가 유출됐다고 회사가 공지했습니다.",
+      "occurred": "2026.12.08 회원 목록 무단 조회",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-10",
+      "extent": "피해 규모 미공개",
+      "exposed": [
+        "이름",
+        "이메일 주소",
+        "회원 번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "외부인이 서비스의 회원 목록을 무단 조회해 개인정보가 유출됐다고 회사가 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "퀀티파이드이에스지 공식 공지",
+          "url": "https://qesg.co.kr/notice/privacy-incident-20261210"
+        }
+      ]
+    },
     {
       "id": "air-premia-mixpanel-2026-12",
       "org": "air-premia",
@@ -2367,20 +2544,30 @@
     {
       "id": "nice-information-2026-12",
       "org": "nice-information",
-      "status": "investigating",
+      "status": "confirmed",
       "type": "개인정보 유출",
-      "title": "나이스정보통신 머니플러스 가맹점 정보 유출 보도",
-      "summary": "전자신문은 머니플러스 서비스에 대한 공격으로 가맹점 정보가 유출됐다고 보도했습니다. 회사는 감독당국에 신고했다고 밝혔으며, 피해 항목과 규모는 보도 당시 공개되지 않았습니다.",
+      "title": "나이스정보통신 가맹점·임직원 개인정보 유출",
+      "summary": "나이스정보통신은 머니플러스와 단말기 출고관리 시스템에 대한 비정상 접근으로 가맹점과 본사·대리점 임직원 개인정보 45,980건이 유출됐다고 밝혔습니다.",
       "occurred": "2026.12.10",
       "firstPublished": "2026-12-12",
       "published": "2026-12-12",
-      "extent": "피해 규모 미공개",
-      "exposed": [],
+      "extent": "총 45,980건(가맹점 임직원 45,460건, 본사·대리점 임직원 520건). 이 중 이름만 유출된 사례는 9,899건.",
+      "exposed": [
+        "이름",
+        "연락처",
+        "이메일",
+        "일부 임직원 계정 정보"
+      ],
       "timeline": [
         {
           "date": "2026-12-12",
           "kind": "disclosed",
           "text": "전자신문은 머니플러스 서비스에 대한 공격으로 가맹점 정보가 유출됐다고 보도했습니다. 회사는 감독당국에 신고했다고 밝혔으며, 피해 항목과 규모는 보도 당시 공개되지 않았습니다."
+        },
+        {
+          "date": "2026-12-13",
+          "kind": "confirmed",
+          "text": "나이스정보통신은 머니플러스와 단말기 출고관리 시스템에 대한 비정상 접근으로 가맹점과 본사·대리점 임직원 개인정보 45,980건이 유출됐다고 밝혔습니다."
         }
       ],
       "sources": [
@@ -2391,8 +2578,13 @@
         {
           "name": "뉴스토마토 · 회사 답변 인용",
           "url": "https://www3.newstomato.com/ReadNews.aspx?no=1323929"
+        },
+        {
+          "name": "디지털투데이 · 회사 발표 인용",
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282"
         }
-      ]
+      ],
+      "extentLabel": "45,980건"
     },
     {
       "id": "pulmuone-2026-12",
@@ -2761,12 +2953,21 @@
           "date": "2026-12-09",
           "kind": "disclosed",
           "text": "극동대학교는 학생역량강화시스템에 대한 외부 비인가 접근과 사용자 목록 생성 정황을 공지했습니다. 실제 외부 반출 여부는 조사 중입니다."
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "update",
+          "text": "극동대학교는 보안 조치 및 시스템 점검 과정에서 교내 인터넷과 일부 서비스 접속이 불안정하거나 일시 중단됐다고 공지했습니다."
         }
       ],
       "sources": [
         {
           "name": "극동대학교 공지",
           "url": "https://www.kdu.ac.kr/home/sub.do?mncd=177&mode=view&no=544163538"
+        },
+        {
+          "name": "극동대학교 · 후속 공지",
+          "url": "https://www.kdu.ac.kr/home/sub.do?code1=20251001&mncd=177&mode=view&no=544268920"
         }
       ]
     },
