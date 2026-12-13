@@ -2,7 +2,7 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-11",
-  "updatedAt": "2026-12-13T17:23:49+09:00",
+  "updatedAt": "2026-12-13T17:25:07+09:00",
   "organizations": [
     {
       "id": "icecream-media",
@@ -2384,6 +2384,7 @@
       "firstPublished": "2026-12-01",
       "published": "2026-12-01",
       "extent": "납부자 6,694명",
+      "extentLabel": "6,694명",
       "exposed": [
         "정기결제 동의서 이미지"
       ],
@@ -3317,6 +3318,7 @@
       "firstPublished": "2026-12-06",
       "published": "2026-12-06",
       "extent": "전·현직 직원 13,927명",
+      "extentLabel": "13,927명",
       "exposed": [
         "이름·소속·직급·전현직 여부"
       ],
@@ -3349,6 +3351,7 @@
       "firstPublished": "2026-12-04",
       "published": "2026-12-04",
       "extent": "교인 4,788명",
+      "extentLabel": "4,788명",
       "exposed": [
         "교적번호·이름 등 교적 정보",
         "일부 연락처·주소·생년월일·이메일",
@@ -3422,6 +3425,7 @@
       "firstPublished": "2026-12-05",
       "published": "2026-12-05",
       "extent": "판매자와 고객 7,485명",
+      "extentLabel": "7,485명",
       "exposed": [
         "일부 판매자 이름·전화번호·이메일 등",
         "고객 전화번호 등, 이름과 전화번호가 함께 유출된 61건"
@@ -3541,6 +3545,7 @@
       "firstPublished": "2026-12-04",
       "published": "2026-12-04",
       "extent": "고객 57,731명",
+      "extentLabel": "57,731명",
       "exposed": [
         "홈페이지 회원정보",
         "일부 고객의 요금 납부정보와 셀프개통 주문정보",
@@ -3629,6 +3634,7 @@
       "firstPublished": "2026-12-03",
       "published": "2026-12-03",
       "extent": "회원 2,625명",
+      "extentLabel": "2,625명",
       "exposed": [
         "이름·연락처·주소·주민등록번호",
         "예금주·계좌번호·사업자 정보"
@@ -3981,6 +3987,7 @@
       "firstPublished": "2026-12-03",
       "published": "2026-12-03",
       "extent": "임직원 제외 1만 2,997명(국내 589명 포함)",
+      "extentLabel": "1만 2,997명(임직원 제외)",
       "exposed": [
         "고객·협력사 담당자 연락처",
         "일부 채용 지원자 정보",
@@ -4015,6 +4022,7 @@
       "firstPublished": "2026-12-03",
       "published": "2026-12-03",
       "extent": "생년월일·이메일 포함 정보 약 324만 건, 고객 문의 내역 약 4만 9,000건",
+      "extentLabel": "가입 정보 약 324만 건",
       "exposed": [
         "회원 ID",
         "생년월일",
@@ -5140,6 +5148,7 @@
       "firstPublished": "2026-09-01",
       "published": "2026-09-28",
       "extent": "임직원 등 최대 1만 9천 건, 외부 관계자 최대 3만 6천 건 (가능 범위)",
+      "extentLabel": "최대 1만 9천 건·3만 6천 건(유출 가능)",
       "exposed": [
         "이름",
         "이메일",
@@ -5685,6 +5694,7 @@
       "firstPublished": "2026-11-13",
       "published": "2026-11-20",
       "extent": "ZOZOTOWN 약 1,518만 명, WEAR 약 1,393만 명 (서비스별 집계)",
+      "extentLabel": "ZOZOTOWN 약 1,518만 명 · WEAR 약 1,393만 명",
       "exposed": [
         "회원 ID",
         "나이",
@@ -5839,6 +5849,7 @@
       "firstPublished": "2026-11-07",
       "published": "2026-11-07",
       "extent": "고객 약 3,800명, 임직원 등 35,255명",
+      "extentLabel": "고객 약 3,800명 · 임직원 등 35,255명",
       "exposed": [
         "계좌번호",
         "이름",
@@ -6188,6 +6199,7 @@
       "firstPublished": "2026-10-22",
       "published": "2026-10-22",
       "extent": "직원 이메일 계정 2개 및 일부 파일, 영향 인원 미공개",
+      "extentLabel": "직원 이메일 계정 2개",
       "exposed": [
         "일부 파일 내 개인 식별 정보"
       ],
@@ -9455,6 +9467,7 @@
       "firstPublished": "2026-03-11",
       "published": "2026-12-10",
       "extent": "약 45만 건(개인정보위 확인)",
+      "extentLabel": "약 45만 건",
       "exposed": [
         "이름·생년월일·연락처",
         "소속 학교·담당 학년 및 학급 등"
