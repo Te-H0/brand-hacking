@@ -596,7 +596,7 @@ async function getJSON(path, options) {
 
 async function start() {
   [data, news] = await Promise.all([
-    getJSON('data/incidents.json?v=edition-31'),
+    getJSON('data/incidents.json?v=edition-31', { cache: 'no-cache' }),
     getJSON('data/news.json?v=edition-37', { cache: 'no-cache' }).catch(() => ({ items: [] })),
   ]);
   data.incidents.sort(byCaseDate);
