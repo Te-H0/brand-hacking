@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-13T17:56:28+09:00",
-  "checkedAt": "2026-12-13T17:56:28+09:00",
+  "checkedAt": "2026-12-13T21:00:47+09:00",
   "items": [
     {
       "id": "0ac90139e636d9324484",
@@ -32,10 +32,10 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "118명",
       "followup": "조사 결과",
-      "relatedIncidentId": "mfds-data-portal-2026-12"
+      "relatedIncidentId": "mfds-data-portal-2026-12",
+      "extentLabel": "118명",
+      "country": "KR"
     },
     {
       "id": "5f269ca45bffa3375877",
