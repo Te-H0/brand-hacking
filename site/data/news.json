@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T21:01:19+09:00",
-  "checkedAt": "2026-12-14T21:01:19+09:00",
+  "updatedAt": "2026-12-15T00:01:44+09:00",
+  "checkedAt": "2026-12-15T00:01:44+09:00",
   "items": [
     {
       "id": "6e99ea54629a19de83b0",
@@ -31,8 +31,24 @@
       "tags": [
         "개인정보 유출"
       ],
+      "extentLabel": "1만2000명",
+      "country": "KR"
+    },
+    {
+      "id": "f71dc984ac4728705d17",
+      "title": "한미약품그룹 해킹에 개인정보 유출…주주·임직원 정보도",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoQmc2cWt4U2NHVWhoVjJWWElvTmo4NDU4UlE2WDF2Y1VlWUFDcGdub0NjQlVkVlczcWMwamFXVTdJR3oyNVpzNmVIUnhtWDIyYWNRQnZIbWdya1BiYnBhbC14eG9CQ2s?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T19:47:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
       "country": "KR",
-      "extentLabel": "1만2000명"
+      "followup": "유출 항목 공개"
     },
     {
       "id": "d672a142f0d7d900f73d",
@@ -115,6 +131,25 @@
       "country": null
     },
     {
+      "id": "16cad5e742a4c7fc4c34",
+      "title": "롯데온 개인정보 유출 사태…엘케이파트너스, 손해배상 공동소송 추진",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZY0xGazFBSTNHVC1KLTZRSVhvdmR4VHYtWkhVelBhaW10U1Q3YklFaFM1TUhFS0lqeTRPdXNTaDBZMlpIallCQ1BNZTdPWmhKZ083M3lkTnZDMnNRNjViYXVXNUZGdm14cm44ZHM5VUhrZVlDcWfSAWZBVV95cUxNdlY4MHI1aTlYX0JPRWVrWjZYQUFDeUdaRllwTDN3SnpKcWVLTWJDRWM4bVlhNWN0aDJVZXh0NXBkWnBGRUxhVHRaYnhNSHpHQ2kxS0pUbHMwWmNiR2k4OWNKNTNhbVE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T14:29:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "lotte-on"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "배상 안내",
+      "relatedIncidentId": "lotte-on-2026-12"
+    },
+    {
       "id": "fd46bf2a2120abe68107",
       "title": "DGIST, 美 차세대 양자내성암호 'HQC' 실전 보안 허점 세계 첫 규명",
       "source": "전자신문",
@@ -175,6 +210,21 @@
       "reviewed": true,
       "tags": [
         "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "1d0dc4e5d947a8033939",
+      "title": "라라스윗 개인정보 유출…배송지 주소·공동현관 출입 비밀번호까지 노출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NLXNHa3d2UDBMSzNmWHM4UDEwdXBvNkRaYWJNVWZiU0FoaDBsT0JmLTVYSjkzNUprQTg1QWZzbzZDS25temZqRUtCX0RJNnVramNWQnNRcExhaXEycEdGZVVpa0sxUVZrU2c3Qg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T09:34:49+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ],
       "country": "KR"
     },
@@ -686,7 +736,7 @@
       "id": "37b69b51c1bd7cb33c48",
       "title": "산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출(종합)",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1platIBYEFVX3lxTE9wSHM1Z3hjNjBKWERRdGlxUDlVQ3NZQU5pZFZrRU9seTR6WXFjN3o1MlJhMmh4WTgzeDEzbFRUam1VdzNvSkczb18xZ3RkMlcxbDZHa1VYaHI4cC16d1plag?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkczQ4OHhPN2xGZGh6QXg1Ujhtd1E1M0tWYTROSmx1OVNiQnYtcFFDbFE4NXA2cmNCT3BzLUxNSFVfNkVneHE1eFM1aWYxQVRROVZIYXJpUjh3dXfSAWBBVV95cUxPcEhzNWd4YzYwSlhEUXRpcVA5VUNzWUFOaWRWa0VPbHk0ellxYzd6NTJSYTJoeFk4M3gxM2xUVGptVXczb0pHM29fMWd0ZDJXMWw2R2tVWGhyOHAtendaZWo?oc=5",
       "topic": "incident",
       "published": "2026-12-10T09:36:45+09:00",
       "suspected": false,
@@ -749,7 +799,7 @@
       "id": "3d23728279737b8ae3f8",
       "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Ul9lWGF6MzJINkVnSllIU25iX09BemN4WU1BRnl0Ni1UTGFzSFJ5Y3dpTVlRVDViSS10cmhGaDE2QmFyWlBsYm9CeDB0WnVsb2ZRcTNvYnBaWGpKVGg0WGNlNUFQT0Q3cGt2cVRlaw?oc=5",
       "topic": "incident",
       "published": "2026-12-09T16:36:00+09:00",
       "suspected": false,
@@ -1688,58 +1738,6 @@
       "followup": "유출 항목 공개",
       "extentLabel": "153,376명",
       "country": "KR"
-    },
-    {
-      "id": "606b33ede6d6f31ebc61",
-      "title": "삼성증권, 정보유출 고객 3만원 지원금·보상보험 제공",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sQVVmdzJ6dVdPSHlrV1JfVUJkNl96aXc5bFVmR0laOFBKcXowRmVqMmlvRGtsYjNQY05OVDlReHllREIzWkR5dGFYb19scHZ1bkk4ZVVGVW5sVXl6cDhsVjVpd0VoQjBjWU1EdnBVbjHSAXRBVV95cUxOVUdoTFJPQ2NfejFlT1VUaUNCVHNaaXk1STNNeGEteWo2Rk02eWcwbzRUU3NNcjNwWWpkYU9mek15ODBWaDZaQlA5dnpjVGpuT1VZbW5ubkJFbnc4VlZPQS1BQ20yQjM5WEdjRF9NVHp5VXhKQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T16:43:03+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "배상 안내",
-      "extentLabel": "지원 대상 1만 3,895명"
-    },
-    {
-      "id": "408420739786661f81cc",
-      "title": "삼성증권, 개인정보 유출 고객에 3만원씩 지급…피해자 1만3895명으로 늘어",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GUlFBbDA4bDF1UFlmZmFWX0V5QndQcjk2S1hmS0VmZEJOX3cwRkdQWG9EYnRmS293TXJ2ZmhySmNuX3FUbWQ2WlR3TVdyVUNhNUY4N1VHMUlIa0l3ZW4zeGpB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T16:31:02+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "배상 안내",
-      "extentLabel": "1만 3,895명"
-    },
-    {
-      "id": "82d753f0ffb734adf646",
-      "title": "英, 공공기관·핵심 인프라 랜섬웨어 몸값 지급 금지 추진",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HOWlfdm5EYUkwcnVrUnVNZmtDbWFjU05YOE8weGdhcUF2NzlKZTJWWWhibndBbm1WWkRvTXdlVFowUHMzZE1hMzcxZ2o4Zw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T11:04:39+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "보안 정책"
-      ],
-      "country": "GB"
     },
     {
       "id": "e739d0ae69a0995943e4",
