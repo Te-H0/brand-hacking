@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T00:01:44+09:00",
-  "checkedAt": "2026-12-15T00:01:44+09:00",
+  "updatedAt": "2026-12-15T05:02:11+09:00",
+  "checkedAt": "2026-12-15T05:02:11+09:00",
   "items": [
     {
       "id": "6e99ea54629a19de83b0",
@@ -19,38 +19,6 @@
       "country": "US"
     },
     {
-      "id": "0d164c68d2606c5e9c5a",
-      "title": "법무부 전자여행허가 홈페이지 해킹… 외국인 1만2000명 정보 유출",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXVCNmZmcVhieXJGZENON2phVm5jamtySjd2Y3N3MGpKWmJaOUJWTUhneDFXVENFbERXOHFqZEVHWjkwMWlHcVBUZUpBLUNkLTlpUVRSNDNvd2NiNUZfblgyZEF5bHpLUnQzS0MtcXo0M2VIYTVwY2tDUmM0SFhDcjFkVU5hREU?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T20:05:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "1만2000명",
-      "country": "KR"
-    },
-    {
-      "id": "f71dc984ac4728705d17",
-      "title": "한미약품그룹 해킹에 개인정보 유출…주주·임직원 정보도",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoQmc2cWt4U2NHVWhoVjJWWElvTmo4NDU4UlE2WDF2Y1VlWUFDcGdub0NjQlVkVlczcWMwamFXVTdJR3oyNVpzNmVIUnhtWDIyYWNRQnZIbWdya1BiYnBhbC14eG9CQ2s?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T19:47:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
-    },
-    {
       "id": "d672a142f0d7d900f73d",
       "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
       "source": "보안뉴스",
@@ -58,7 +26,9 @@
       "topic": "incident",
       "published": "2026-12-14T18:41:09+09:00",
       "suspected": true,
-      "mentions": [],
+      "mentions": [
+        "emro"
+      ],
       "reviewed": true,
       "tags": [
         "공급망",
@@ -85,21 +55,6 @@
       "country": "KR"
     },
     {
-      "id": "c065d35c85df67d927d5",
-      "title": "한미약품, 개인정보 유출…주민번호·의사 면허번호까지 털려",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqRnp5Z2phcXNiVzgtMTctZGFJUlhhQTdzel81YW1FVE9vWHdZU0E2ZEk0RTFna0ZmLWF1ci00d0lJQWlreFBvZ1BhT2xkX3lmRDRkUUw4eTNXZVdVWTl6ZFVVTDBObTRqMFRRWmFaNnA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T16:34:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "257dbf51869bc9803249",
       "title": "MS 클라우드 장애 복구 수순…서울·부산 등 국내도 정상화(종합)",
       "source": "뉴스1",
@@ -112,8 +67,8 @@
       "tags": [
         "서비스 장애"
       ],
-      "country": "KR",
-      "followup": "서비스 복구"
+      "followup": "서비스 복구",
+      "country": "KR"
     },
     {
       "id": "0fc244c73466448c45eb",
@@ -145,9 +100,9 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
       "followup": "배상 안내",
-      "relatedIncidentId": "lotte-on-2026-12"
+      "relatedIncidentId": "lotte-on-2026-12",
+      "country": "KR"
     },
     {
       "id": "fd46bf2a2120abe68107",
@@ -166,22 +121,6 @@
       "country": null
     },
     {
-      "id": "e8439671bffd9e804d3d",
-      "title": "'본죽' 본그룹, 랜섬웨어 공격…주문 중단·일부 매장 결제 차질",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdUFYOEpORG5Vdlp0WTdaeW05aXA4a3hnVWRUQUUwVUFZRk5jX2lfaElZSGxhX1VuOElKRmRkRE1SOVhvWWNxbkNYaDkxYlBMZ2NNdnNEX2I0RHRxT0lz?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T11:34:25+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "서비스 장애"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "b9a2ac00825e3ef8ad6c",
       "title": "LG CNS, 개인정보 유출 가능성... VM 관련 정보 유출 의심",
       "source": "보안뉴스",
@@ -195,21 +134,6 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "f44c50907c0a8a5ffd59",
-      "title": "[단독]'본죽' 본아이에프, 랜섬웨어 공격…\"관련 서버 모두 차단 조치\"",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EVjJWX2ZRSGdXR25uUGdqSW9jZ3FQcGpXX2VSUmJkeS1FS3plLTg4YkFkMTV3d05MWDljNDFNWVZOeHFvRGlCSWVvOGdjV2wydVlmbWtRQXBBamVKUE5FZ9IBeEFVX3lxTE1nV2Q2ZjlGbmlobmd6ZXBUN0Zjci1fM2ptdVg3NElOcW04NG54bER5c1U0WlVsb1VWem9ZQ2FEWW5mZ0tGTXhyanRhODVIQ29fbHRaNTB4TFFfeWRpSGNDZ25MeGZwWEFWTWJ0ZmNZbE1fbzduOTNlcw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T10:01:49+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
       ],
       "country": "KR"
     },
@@ -292,10 +216,10 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "118명",
       "followup": "대응 안내",
-      "relatedIncidentId": "mfds-data-portal-2026-12"
+      "relatedIncidentId": "mfds-data-portal-2026-12",
+      "extentLabel": "118명",
+      "country": "KR"
     },
     {
       "id": "0ac90139e636d9324484",
@@ -799,7 +723,7 @@
       "id": "3d23728279737b8ae3f8",
       "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Ul9lWGF6MzJINkVnSllIU25iX09BemN4WU1BRnl0Ni1UTGFzSFJ5Y3dpTVlRVDViSS10cmhGaDE2QmFyWlBsYm9CeDB0WnVsb2ZRcTNvYnBaWGpKVGg0WGNlNUFQT0Q3cGt2cVRlaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
       "topic": "incident",
       "published": "2026-12-09T16:36:00+09:00",
       "suspected": false,
@@ -1091,7 +1015,7 @@
       "id": "9f3b4d307a51046cdac6",
       "title": "큐알챗, 가입·로그인·결제·출금·기기인증에 양자내성암호 적용",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5V0VXclpGcFhKWWk1a2hoZ0VoeUIyMWRYUTJUdDVWVjNMejQ1enA2QUlxa3Z1dDZIOVNEejByWEUzWjNmeDUwZmxZRVEtMS1vR3hNTVRva25OR2Zma1RrNzFxaEpkbEg2aGNGd0g0akJzeTFp0gF0QVVfeXFMUHlXRVdyWkZwWEpZaTVraGhnRWh5QjIxZFhRMlR0NVZWM0x6NDV6cDZBSXFrdnV0Nkg5U0R6MHJYRTNaM2Z4NTBmbFlFUS0xLW9HeE1NVG9rbk5HZmZrVGs3MXFoSmRsSDZoY0Z3SDRqQnN5MWk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yNjlhNGdtd0hNWWdRS2U2NkdxZHRaWGFmeFNfRm1MdGFQOHJHZ3FBclRGVnItbjRzOFpYRnp1VDR3VDdNZlBLcGpXR2NteUxFaTJtalZ5d2tkeTZUcnVXeFBsY09IVHhMSzZDM2xLSkLSAXRBVV95cUxQeVdFV3JaRnBYSllpNWtoaGdFaHlCMjFkWFEyVHQ1VlYzTHo0NXpwNkFJcWt2dXQ2SDlTRHowclhFM1ozZng1MGZsWUVRLTEtb0d4TU1Ub2tuTkdmZmtUazcxcWhKZGxINmhjRndINGpCc3kxaQ?oc=5",
       "topic": "tech",
       "published": "2026-12-08T14:36:11+09:00",
       "suspected": false,
@@ -1916,6 +1840,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
