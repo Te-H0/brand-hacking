@@ -1,7 +1,56 @@
 {
-  "updatedAt": "2026-12-14T14:04:08+09:00",
-  "checkedAt": "2026-12-14T14:04:08+09:00",
+  "updatedAt": "2026-12-14T18:04:10+09:00",
+  "checkedAt": "2026-12-14T18:04:10+09:00",
   "items": [
+    {
+      "id": "a923136d1eeea6476845",
+      "title": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrYVdUU3J2bVo2ZW9XdEJaRy1pMWlzRG5aRGsxUU9JWFJId1NaV0lyUFVLOUZtWFVvckx5Z1djUXhsd3ZDaFZUY1Y4X1RBdDUzVVYwRVBJRFktTU83MGdDZFRpa3JaV19EcXc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T17:21:33+09:00",
+      "suspected": true,
+      "mentions": [
+        "lg-cns"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
+    },
+    {
+      "id": "c065d35c85df67d927d5",
+      "title": "한미약품, 개인정보 유출…주민번호·의사 면허번호까지 털려",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqRnp5Z2phcXNiVzgtMTctZGFJUlhhQTdzel81YW1FVE9vWHdZU0E2ZEk0RTFna0ZmLWF1ci00d0lJQWlreFBvZ1BhT2xkX3lmRDRkUUw4eTNXZVdVWTl6ZFVVTDBObTRqMFRRWmFaNnA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T16:34:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "fd46bf2a2120abe68107",
+      "title": "DGIST, 美 차세대 양자내성암호 'HQC' 실전 보안 허점 세계 첫 규명",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82TXpTTDV2a2RPWDRIVFNiWUdkM3B2el9LbzIzeExjX3lnYzlnOEdWcEwyUFMxSHNfUk5qMVpOejBCbzhrNE1ZTHgwSmZDUQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T13:40:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "취약점"
+      ],
+      "country": null
+    },
     {
       "id": "e8439671bffd9e804d3d",
       "title": "'본죽' 본그룹, 랜섬웨어 공격…주문 중단·일부 매장 결제 차질",
@@ -65,6 +114,24 @@
       ],
       "extentLabel": "최대 924명",
       "country": "JP"
+    },
+    {
+      "id": "4d62fb7795d966b95ac7",
+      "title": "SolarWinds 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
+      "topic": "tech",
+      "published": "2026-12-14T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
     },
     {
       "id": "07fe457fd9fd835f7629",
@@ -1628,22 +1695,6 @@
       "country": "KR"
     },
     {
-      "id": "aac41068ba616d348972",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcVVDVVJQX3lEcTJIanVOeXU2ZXdoUUtWcUZRVy1ITjRRWGF2QnR5XzJPNFNScEtKN3lvZkE3ZXZvbWZPMURqRDNkVk9lUkVoTGZDR044Wl9IYnI3bjFpb2lnRlFfNnJwU013?oc=5",
-      "topic": "incident",
-      "published": "2026-12-03T18:32:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "AI 보안"
-      ],
-      "country": null
-    },
-    {
       "id": "e739d0ae69a0995943e4",
       "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
       "source": "보안뉴스",
@@ -1763,24 +1814,6 @@
       ]
     },
     {
-      "id": "4d62fb7795d966b95ac7",
-      "title": "SolarWinds 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
-      "topic": "tech",
-      "published": "2026-11-30T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR",
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "보안 권고"
-      ]
-    },
-    {
       "id": "ecd7ee44af965881a2b5",
       "title": "미국 CISA, 미텔 마이콜랩 등 취약점 10건 악용 경고",
       "source": "보안뉴스",
@@ -1868,21 +1901,6 @@
       ]
     },
     {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안"
-      ],
-      "country": "HK"
-    },
-    {
       "id": "2ae36adcb896a3c3b7eb",
       "title": "美 은행들 AI 보안 패치 속도내다 과부하로 먹통",
       "source": "연합뉴스",
@@ -1895,21 +1913,6 @@
       "tags": [
         "보안 업데이트",
         "서비스 장애"
-      ]
-    },
-    {
-      "id": "83f0f5479637b9447a64",
-      "title": "MMORPG ‘다크에덴’서 개인정보 유출... 홈페이지 취약점 악용 공격에 당했다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NUXA5X245Rl84S1FGZmNfMlBQNGQ2X3haOVNHLXNHLUFXVG9HaUtQQ0NVSHRsVDdxNVRJWk1qeVVDUVFrZ2VpRnJVb3hSNUF2WWV1RUI3dzA5d0llcjRMVGkwanJEOFRwZXUw?oc=5",
-      "topic": "tech",
-      "published": "2026-11-25T17:49:13+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "취약점"
       ]
     },
     {
