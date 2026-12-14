@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-14T08:04:26+09:00",
-  "checkedAt": "2026-12-14T08:04:26+09:00",
+  "updatedAt": "2026-12-14T11:03:38+09:00",
+  "checkedAt": "2026-12-14T11:03:38+09:00",
   "items": [
+    {
+      "id": "f44c50907c0a8a5ffd59",
+      "title": "[단독]'본죽' 본아이에프, 랜섬웨어 공격…\"관련 서버 모두 차단 조치\"",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EVjJWX2ZRSGdXR25uUGdqSW9jZ3FQcGpXX2VSUmJkeS1FS3plLTg4YkFkMTV3d05MWDljNDFNWVZOeHFvRGlCSWVvOGdjV2wydVlmbWtRQXBBamVKUE5FZ9IBeEFVX3lxTE1nV2Q2ZjlGbmlobmd6ZXBUN0Zjci1fM2ptdVg3NElOcW04NG54bER5c1U0WlVsb1VWem9ZQ2FEWW5mZ0tGTXhyanRhODVIQ29fbHRaNTB4TFFfeWRpSGNDZ25MeGZwWEFWTWJ0ZmNZbE1fbzduOTNlcw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T10:01:49+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "68ae93b4150aa905ed16",
+      "title": "사흘간 이어진 공격에 접수 양식 뚫려... 일본 국민민주당, 최대 924명 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jdnkwMmRnMjVMbXY5cXlYeENLSzIzZ3FmYVFtVVNKQ1o3ZDBzSUdLUER3U2wzRkEzRGZlelltdVlYV2ZOUUlLd2FxSTFtSk1nR1lKQUhvaG5XVzhrdGoybHFfbVQ0Vi02bndN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T09:10:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "JP",
+      "extentLabel": "최대 924명"
+    },
+    {
+      "id": "07fe457fd9fd835f7629",
+      "title": "MS 클라우드 '애저' 글로벌 장애…서울·부산 리전에도 경고",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcjlpMlBfVzRaejJOdkd1YnhZVm12MjJyQzdjdTJMbHRJU241aGhDSzZ4ZTE1aUc5Z2phWS1Kanh3LTY3S1VFRU5iWmxCc0FOQVVyODZrV0RGaERxQ0ZCcA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T08:58:19+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": null
+    },
+    {
+      "id": "76b59476542ce01e3023",
+      "title": "식약처 포털서 118명 개인정보 유출…“삭제·비공개 조치”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DMnA5cmpqVUcwVEtsa0pXTlpnZmVQV3luY21pZXRIMXdqdVV2OWRpbnpwRUNmdE1Vd29FMHN5NlRlX0dfMHd3TUxmMmdWUzZrRDh2RGJMSW5Bajg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-13T10:17:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "mfds"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "118명",
+      "followup": "대응 안내",
+      "relatedIncidentId": "mfds-data-portal-2026-12"
+    },
     {
       "id": "0ac90139e636d9324484",
       "title": "정부 \"고위험시스템부터 양자내성암호로\"…금융·결제 우선 권고",
@@ -66,8 +132,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "4만명"
+      "extentLabel": "4만명",
+      "country": "KR"
     },
     {
       "id": "fb3bfc3786824926ba55",
@@ -504,7 +570,7 @@
       "id": "3d23728279737b8ae3f8",
       "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUWlfTGJ4NGxlX1dYZGRLT2MxYW0xT25jU2N5eldlcDgtV01SWS1NZkxyWTNpdnVfcnJpTjZsYnltVWhJZlh1LTBnTVZlTlBSN0p4SXRGU0IyWll2NU02a2lyWkZyM0ZVZWhLSWNsQWxYOUJ0dlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
       "topic": "incident",
       "published": "2026-12-09T16:36:00+09:00",
       "suspected": false,
@@ -648,6 +714,23 @@
         "개인정보 유출"
       ],
       "extentLabel": "790명(일반 고객 45명)"
+    },
+    {
+      "id": "ffe6561bb6bd93f6e35d",
+      "title": "[단독] LG CNS 해킹 직후 못 보던 파일…협박글 남겼다",
+      "source": "SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaGItdXlqNC05TXVKbHZLUnJyZUotdUN2d0dEeVFibTBiRG9ibE9sSXhxVTAyZW1Mal81VGIyWTB2Mi1XNWwzR2lQZ3pCX1ZtOGV4UWl2SGx5Mkk3MllmTG9Ycm5iUXh6a0HSAWZBVV95cUxOQ05ORWtDTUtjVnRPRzZQZnBZdDhuY19VU0dtWkZoNjVrMFJodnlZdjFzMVFIbmpQMTBnUUVJTnFsbk93bmN1N2U0czVPckQ2TENLWWlTakhIYVVpbFNQVVJwWHBTUUE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-09T09:29:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "lg-cns"
+      ],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "KR"
     },
     {
       "id": "9c62b8ce553f445f96a4",
@@ -1812,20 +1895,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "fd0c0540beafca7f0463",
-      "title": "패치 나올 때까지 AI가 방패…오픈AI·시스코, 오픈소스 `시루도` 공개",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PZ1ZXbG9oN0YtVThVSnp2MTFYZWNUUjFYM2ZoeTBIN1E2bUxIZDhrRGowTzRZeXFXeHVNQjVSODZPY2hPdGp0V2xxWjc4andLeGlJZUFYNmE1QjNvcGIzZEp3?oc=5",
-      "topic": "tech",
-      "published": "2026-11-25T06:04:16+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "오픈소스·릴리스"
       ]
     },
     {
