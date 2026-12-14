@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-14T11:03:38+09:00",
-  "checkedAt": "2026-12-14T11:03:38+09:00",
+  "updatedAt": "2026-12-14T14:04:08+09:00",
+  "checkedAt": "2026-12-14T14:04:08+09:00",
   "items": [
+    {
+      "id": "e8439671bffd9e804d3d",
+      "title": "'본죽' 본그룹, 랜섬웨어 공격…주문 중단·일부 매장 결제 차질",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdUFYOEpORG5Vdlp0WTdaeW05aXA4a3hnVWRUQUUwVUFZRk5jX2lfaElZSGxhX1VuOElKRmRkRE1SOVhvWWNxbkNYaDkxYlBMZ2NNdnNEX2I0RHRxT0lz?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T11:34:25+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "서비스 장애"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "b9a2ac00825e3ef8ad6c",
+      "title": "LG CNS, 개인정보 유출 가능성... VM 관련 정보 유출 의심",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBERC1YcHdDbEtHc1ZJNVJwT2duU2JnQlJTWWJtTmw2bWwtU2NxdmZSUUV6QWpEQm5Qd0lDc0JPUk43N0o1UVZmVURTZ21aSmRQNlV3emZIWm81X2tRM01GUGxiZjhVZVp2d2hR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T11:31:56+09:00",
+      "suspected": true,
+      "mentions": [
+        "lg-cns"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "f44c50907c0a8a5ffd59",
       "title": "[단독]'본죽' 본아이에프, 랜섬웨어 공격…\"관련 서버 모두 차단 조치\"",
@@ -30,8 +63,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "JP",
-      "extentLabel": "최대 924명"
+      "extentLabel": "최대 924명",
+      "country": "JP"
     },
     {
       "id": "07fe457fd9fd835f7629",
