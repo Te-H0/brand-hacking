@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-13",
-  "updatedAt": "2026-12-14T07:12:31+09:00",
+  "reviewedOn": "2026-12-14",
+  "updatedAt": "2026-12-15T00:03:30+09:00",
   "organizations": [
     {
       "id": "icecream-media",
@@ -2311,9 +2311,205 @@
       "aliases": [
         "언론중재위원회"
       ]
+    },
+    {
+      "id": "moj-keta",
+      "name": "법무부",
+      "category": "public",
+      "country": "KR",
+      "mark": "법무부",
+      "color": "blue",
+      "aliases": [
+        "법무부",
+        "K-ETA",
+        "전자여행허가"
+      ]
+    },
+    {
+      "id": "hanmi-group",
+      "name": "한미약품그룹",
+      "category": "other",
+      "country": "KR",
+      "mark": "한미",
+      "color": "blue",
+      "aliases": [
+        "한미약품그룹",
+        "한미약품",
+        "한미사이언스",
+        "온라인팜",
+        "HMP몰"
+      ]
+    },
+    {
+      "id": "jeju-city-gas",
+      "name": "제주도시가스",
+      "category": "service",
+      "country": "KR",
+      "mark": "제주가스",
+      "color": "blue",
+      "aliases": [
+        "제주도시가스"
+      ]
+    },
+    {
+      "id": "bonif",
+      "name": "본아이에프",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "본아이",
+      "color": "blue",
+      "aliases": [
+        "본아이에프",
+        "본그룹",
+        "본죽",
+        "본도시락",
+        "본오더"
+      ]
+    },
+    {
+      "id": "emro",
+      "name": "엠로",
+      "category": "service",
+      "country": "KR",
+      "mark": "엠로",
+      "color": "blue",
+      "aliases": [
+        "엠로",
+        "엠로클라우드",
+        "emroCloud"
+      ]
     }
   ],
   "incidents": [
+    {
+      "id": "moj-keta-2026-12",
+      "org": "moj-keta",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "법무부 전자여행허가(K-ETA) 신청 정보 유출",
+      "summary": "법무부는 전자여행허가 홈페이지 공격으로 신청자 개인정보가 유출됐다고 밝혔습니다. 비자포털과 하이코리아에서도 공격이 확인됐으며, 두 사이트의 유출 여부는 조사 중입니다.",
+      "occurred": "2026.12.13 K-ETA 유출 확인",
+      "firstPublished": "2026-12-14",
+      "published": "2026-12-14",
+      "extent": "법무부는 외국인 약 1만 2천 명의 신청 정보가 유출된 것으로 추정했습니다. 정확한 유출 규모는 조사 중입니다.",
+      "extentLabel": "약 1만 2천 명 추정",
+      "exposed": [
+        "전자여행허가 신청 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "법무부는 전자여행허가 홈페이지 공격으로 신청자 개인정보가 유출됐다고 밝혔습니다. 비자포털과 하이코리아에서도 공격이 확인됐으며, 두 사이트의 유출 여부는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "법무부 공식 공지",
+          "url": "https://moj.go.kr/bbs/moj/183/613244/artclView.do"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261214170600004"
+        }
+      ]
+    },
+    {
+      "id": "hanmi-group-2026-12",
+      "org": "hanmi-group",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한미약품그룹 고객·주주 개인정보 유출",
+      "summary": "한미약품, 한미사이언스, 온라인팜은 외부 공격으로 개인정보가 담긴 문서가 유출됐다고 각각 공지했습니다. 회사별 유출 가능 항목과 개인별 피해 범위를 확인 중입니다.",
+      "occurred": "2026.12.10 무단 접근, 12.11 유출 확인",
+      "firstPublished": "2026-12-14",
+      "published": "2026-12-14",
+      "extent": "피해 인원 및 규모 미공개",
+      "exposed": [
+        "고객·주주의 이름, 연락처 및 주소",
+        "일부 문서의 주민등록번호, 면허번호, 계좌번호, 보유주식수, 건강·의료정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "한미약품, 한미사이언스, 온라인팜은 외부 공격으로 개인정보가 담긴 문서가 유출됐다고 각각 공지했습니다. 회사별 유출 가능 항목과 개인별 피해 범위를 확인 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 3사 공지 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261214169700017"
+        },
+        {
+          "name": "연합인포맥스 · 한미약품 공지 인용",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449494"
+        }
+      ]
+    },
+    {
+      "id": "jeju-city-gas-2026-12",
+      "org": "jeju-city-gas",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "제주도시가스 정보시스템 침해 및 고객정보 유출 가능성",
+      "summary": "제주도시가스는 외부 인프라에서 운영하는 정보시스템에 무단 접근이 발생해 고객정보 유출 가능성을 안내했습니다. 실제 외부 반출 여부와 피해 범위는 조사 중입니다.",
+      "occurred": "2026.12.10 무단 접근",
+      "firstPublished": "2026-12-14",
+      "published": "2026-12-14",
+      "extent": "피해 규모 미확인",
+      "exposed": [
+        "고객 이름, 생년월일, 연락처, 주소, 고객번호",
+        "자동이체 고객의 은행명, 계좌번호 및 예금주 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "제주도시가스는 외부 인프라에서 운영하는 정보시스템에 무단 접근이 발생해 고객정보 유출 가능성을 안내했습니다. 실제 외부 반출 여부와 피해 범위는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "제민일보 · 고객 안내문 인용",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=851846"
+        },
+        {
+          "name": "제주매일 · 회사 설명 인용",
+          "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407735"
+        }
+      ]
+    },
+    {
+      "id": "bonif-2026-12",
+      "org": "bonif",
+      "status": "confirmed",
+      "type": "랜섬웨어",
+      "title": "본아이에프 랜섬웨어 공격으로 본오더·일부 매장 운영 차질",
+      "summary": "본그룹은 랜섬웨어 공격을 확인해 관련 서버를 차단하고 관계기관에 신고했습니다. 본오더 주문과 일부 매장의 주문·결제에 차질이 생겨 복구 작업을 진행했습니다.",
+      "occurred": "2026.12.12 공격 확인",
+      "firstPublished": "2026-12-14",
+      "published": "2026-12-14",
+      "extent": "본오더 및 일부 매장 운영 차질, 영향 매장 수 미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "본그룹은 랜섬웨어 공격을 확인해 관련 서버를 차단하고 관계기관에 신고했습니다. 본오더 주문과 일부 매장의 주문·결제에 차질이 생겨 복구 작업을 진행했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 본그룹 발표 및 공지 인용",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261214076300030"
+        },
+        {
+          "name": "뉴스1",
+          "url": "https://www.news1.kr/industry/distribution/6385860"
+        }
+      ]
+    },
     {
       "id": "press-arbitration-commission-2026-12",
       "org": "press-arbitration-commission",
@@ -2772,6 +2968,40 @@
         {
           "name": "법원행정처 공식 공지",
           "url": "https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=3&pageIndex=1&searchOption=&searchWord=&seqnum=2921"
+        }
+      ]
+    },
+    {
+      "id": "emro-2026-12",
+      "org": "emro",
+      "status": "investigating",
+      "type": "정보 유출 의심",
+      "title": "엠로클라우드 무단 접근 및 공급사 정보 유출 정황",
+      "summary": "엠로는 운영 포털에서 비인가 접근 이력을 확인해 차단하고 개인정보 유출 가능성을 공지했습니다. 공급사 정보의 실제 유출 범위는 조사 중입니다.",
+      "occurred": "2026.12.08 무단 접근 확인",
+      "firstPublished": "2026-12-09",
+      "published": "2026-12-09",
+      "extent": "피해 공급사 수 및 유출 규모 미공개",
+      "exposed": [
+        "공급사 정보",
+        "문자 발송 조회 내역"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "엠로는 운영 포털에서 비인가 접근 이력을 확인해 차단하고 개인정보 유출 가능성을 공지했습니다. 공급사 정보의 실제 유출 범위는 조사 중입니다."
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "update",
+          "text": "보안뉴스는 회사 공지와 취재를 바탕으로 공급사 정보 유출 정황과 서비스 중단 경과를 보도했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "보안뉴스 · 12월 9일 회사 공지 인용",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147994"
         }
       ]
     },
@@ -3361,13 +3591,15 @@
       "org": "lg-cns",
       "status": "investigating",
       "type": "사이버 침해 의심",
-      "title": "LG CNS 계열사 클라우드PC 침해 의심 정황",
-      "summary": "LG CNS는 일부 계열사 클라우드PC 환경에서 침해 의심 정황을 확인해 접속을 일시 차단하고 관계기관에 신고했습니다. 과학기술정보통신부가 조사에 착수했으며 개인정보·고객 정보 유출은 확인되지 않았습니다.",
+      "title": "LG CNS 계열사 클라우드PC 침해 및 개인정보 유출 가능성",
+      "summary": "LG CNS는 계열사 클라우드PC 침해 조사 중 일부 전·현직 구성원과 협력사 직원의 개인정보가 유출됐을 가능성을 확인했습니다. 실제 유출 여부와 범위는 조사 중입니다.",
       "occurred": "2026.12.06 의심 정황 확인",
       "firstPublished": "2026-12-07",
       "published": "2026-12-07",
-      "extent": "일부 계열사 클라우드PC, 영향 범위 조사 중",
-      "exposed": [],
+      "extent": "일부 전·현직 구성원과 협력사 직원의 유출 가능성, 피해 인원 미공개",
+      "exposed": [
+        "이름, 사번, 가상머신 관련 정보"
+      ],
       "timeline": [
         {
           "date": "2026-12-07",
@@ -3378,6 +3610,11 @@
           "date": "2026-12-09",
           "kind": "update",
           "text": "클라우드 서버에서 랜섬웨어 사용 정황이 발견됐으며 LG에너지솔루션 사고와의 연관성을 조사 중이라고 보도됐습니다."
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "update",
+          "text": "LG CNS는 계열사 클라우드PC 침해 조사 중 일부 전·현직 구성원과 협력사 직원의 개인정보가 유출됐을 가능성을 확인했습니다. 실제 유출 여부와 범위는 조사 중입니다."
         }
       ],
       "sources": [
@@ -3392,6 +3629,14 @@
         {
           "name": "YTN",
           "url": "https://www.ytn.co.kr/_cs/_ln_0102_202612091636183043_005.html"
+        },
+        {
+          "name": "LG CNS 공식 안내",
+          "url": "https://connect.lgcns.com/kr/footer/privay-leak-notice"
+        },
+        {
+          "name": "뉴스핌 · 회사 설명 인용",
+          "url": "https://search.newspim.com/news/view/20261214000059"
         }
       ]
     },
