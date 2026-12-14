@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-14T18:04:10+09:00",
-  "checkedAt": "2026-12-14T18:04:10+09:00",
+  "updatedAt": "2026-12-14T21:01:19+09:00",
+  "checkedAt": "2026-12-14T21:01:19+09:00",
   "items": [
+    {
+      "id": "6e99ea54629a19de83b0",
+      "title": "NASA·에너지부까지 뚫렸다…MS 취약점 노린 'AI 해킹' 확산",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xcC1CdTJqMTZzTmJ5aFRjeUpTa2pXWS05d0VvdVJwVjhxZlM2OThDczNYS3d4d3VkT0ZEM2lhd0M5MFRNM3R5OWV1Y2wzN1hxb0c5ZV9qNHJKdm9ERUFCUWk1VnhpZ3NKdkFnSFd1aG04aHc?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T20:54:28+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "AI 보안"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "0d164c68d2606c5e9c5a",
+      "title": "법무부 전자여행허가 홈페이지 해킹… 외국인 1만2000명 정보 유출",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXVCNmZmcVhieXJGZENON2phVm5jamtySjd2Y3N3MGpKWmJaOUJWTUhneDFXVENFbERXOHFqZEVHWjkwMWlHcVBUZUpBLUNkLTlpUVRSNDNvd2NiNUZfblgyZEF5bHpLUnQzS0MtcXo0M2VIYTVwY2tDUmM0SFhDcjFkVU5hREU?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T20:05:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "1만2000명"
+    },
+    {
+      "id": "d672a142f0d7d900f73d",
+      "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVEpiYkdyMzRVT1pSWHRvV1NsTEtEdXNjbmFIb25LMGwzN0h4azBFbENVazJaZzh4TkttTkg4c3RVbUc5N3JfSjdSV2w0MWtqUFl5T2JTUnh4WFJBc2k4STAyWlNhMENPdTFF?oc=5",
+      "topic": "incident",
+      "published": "2026-12-14T18:41:09+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망",
+        "서비스 장애"
+      ],
+      "country": "KR"
+    },
     {
       "id": "a923136d1eeea6476845",
       "title": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
@@ -17,8 +65,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "country": "KR"
     },
     {
       "id": "c065d35c85df67d927d5",
@@ -34,6 +82,37 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "257dbf51869bc9803249",
+      "title": "MS 클라우드 장애 복구 수순…서울·부산 등 국내도 정상화(종합)",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OR3Y3NmVLMW5YZlB5OGd0RkdjRG9vZFVUU2w0dV9IYlloNGZUZ1B4bUdscUllNmZ2QnoxS0tfYllkSHlVR0pqdGdzUF9nNWRJYnI1aXZtR2JZSVl5OV96RzZ6dWh3REk?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T16:13:05+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "KR",
+      "followup": "서비스 복구"
+    },
+    {
+      "id": "0fc244c73466448c45eb",
+      "title": "메타 서비스 장애…인스타·페북·뮤즈 접속 차질",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xU2NWREFTcjV3UmhDZXBLQmJRQ2xiLVFfTlUxdDdLTUFiS3JKOHFnWUlhbEpkT2NLLWJQc3dpVEFzZkNHMGRoOUwyQ3c5ZUNISHg3S1J3ejZxdw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T15:35:51+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": null
     },
     {
       "id": "fd46bf2a2120abe68107",
@@ -1663,38 +1742,6 @@
       "country": "GB"
     },
     {
-      "id": "78ad83b45cd04b419822",
-      "title": "美 배달앱 도어대시, AI 활용 해킹 당해 고객정보 유출",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xOVBMdDZ0Q3ZhOHdTMFR3X2ZISWVvbWloRU1OWDlPUDBGMHNOeWt2Yko0WmJ1anpVa283YzgzUHJpU3RoQmVSdEZ3WjVtYk85cHYtQmxn?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T09:11:30+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "AI 보안"
-      ],
-      "country": "US"
-    },
-    {
-      "id": "3435e11c2d1d1e8b5280",
-      "title": "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CeFpuOHdLamRXMW0wVzZ3TTg2ZGRmMTBENmhOdENmRDhlTU5ScXdwUHE4LWZHTzl0V1l2ME01X25oQVhneTdmbGh0bTl0QVNOdFVQUklsQUdNQjFreUthWWIzcmdpd1pSWkkxUw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T08:05:34+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "4,000여 건",
-      "country": "KR"
-    },
-    {
       "id": "e739d0ae69a0995943e4",
       "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
       "source": "보안뉴스",
@@ -1855,21 +1902,6 @@
       ]
     },
     {
-      "id": "58304bf0e1c832bdb9a7",
-      "title": "다른 사람의 로그인 상태를 가로챌 수 있었다…깃랩, 자체 구축판 보안 패치",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ba1cyVnQtRDFHdjNTNzNfeUItQ0xKUUk0T2xCeFJMdHp6MURmb2VtaHIwU1JYTFRUOFFCV0htaXJwU1FXb0I2SExCeTV2ZnZUeTBvUmRybE1BYmZXTDJrRUZmcDhlLTltX2h0cA?oc=5",
-      "topic": "tech",
-      "published": "2026-11-28T11:45:08+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "보안 업데이트"
-      ]
-    },
-    {
       "id": "87e1d30dc22a92b0d0b6",
       "title": "Synology 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1885,34 +1917,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "a7d58be15c13ffed4fab",
-      "title": "유럽 슈퍼마켓 냉장고 해킹 잇따르는데... 댄포스 냉장 제어기에 치명적 결함, 보안 패치는 아직",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHVOTlVqZEswaW9Da0JlYTR1WTMyYkJDWmxraE5RU0RBSTBaaUpoMGNfcE8zN1o4RWlIczlQX0oxV2dYTi1xMHFlaXJMN3hlU2hsSDhwVGNnUXhKWmFwM29qamVWNXRZU0tB?oc=5",
-      "topic": "tech",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "tags": [
-        "보안 업데이트"
-      ]
-    },
-    {
-      "id": "2ae36adcb896a3c3b7eb",
-      "title": "美 은행들 AI 보안 패치 속도내다 과부하로 먹통",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfSjRLdWxOdGtZeUdLaE9NcG9xTUlCcFFBdTdtV0pPSUtrSkdfODQyYjdhOENVSml0M1dRWnY1cWV4eGRHZnd6Rlk0ZV9EbkhuTEJsTW1MVnMwR3fSAWBBVV95cUxNVks1X3lNalg3cVVSRVJvWlNON0xwc2tGMkdiT1Bzd3ltTlBVRlJRVXpFYVB3NFJ6XzlRRlllTGhHTTBmY3JqdzQ0MXVsMFNkUVBtZlBVTG9lcWZoNlI0dnY?oc=5",
-      "topic": "tech",
-      "published": "2026-11-26T11:11:19+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "서비스 장애"
       ]
     },
     {
