@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-15T17:55:56+09:00",
-  "checkedAt": "2026-12-15T17:55:56+09:00",
+  "updatedAt": "2026-12-15T20:56:47+09:00",
+  "checkedAt": "2026-12-15T20:56:47+09:00",
   "items": [
+    {
+      "id": "d2ef8f166cc5c48a206c",
+      "title": "[단독] ‘국가중요시설’ 공항 지키는 곳도 뚫렸다…‘보안’ 비상",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T19:54:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "KR"
+    },
     {
       "id": "c18de227df4d7ae8b3b4",
       "title": "[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요",
@@ -1715,22 +1730,6 @@
       "tags": [
         "랜섬웨어",
         "서비스 장애"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "72feac4d413d4009ecc5",
-      "title": "네이트, 외주 상담망 침해…\"개인정보 유출 여부 조사 중\"",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNTlKcVlhV3NvZndmaFVhb2NzUVZsckhiNzUzbkVWaTdFbk9FbGRTWThRVTNYYUNGVEVLUFlvX281RkI4NUxzOGFHNjFtcXJGX0VCV2I3OUNXcEhySzBlTkcyS1A?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T19:02:02+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
       ],
       "country": "KR"
     },
