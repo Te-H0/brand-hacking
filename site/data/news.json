@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-15T13:57:49+09:00",
-  "checkedAt": "2026-12-15T13:57:49+09:00",
+  "updatedAt": "2026-12-15T17:55:56+09:00",
+  "checkedAt": "2026-12-15T17:55:56+09:00",
   "items": [
+    {
+      "id": "c18de227df4d7ae8b3b4",
+      "title": "[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xNHBaNnE3UE5rRUE2VlFvNG5tUVFGMFBjSzl6b1FJaXIyT3FZZE1NMVRDX3pkakRqdEN4UDVJM3RTdXJMTHlMOHFsUG1STjVuNld6MmhZa0pnaFEycV9nZUpBSlYyNkp5SHg4dg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T16:10:51+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "6a60a30df392eeb05443",
+      "title": "러시아 국가 차원 대영국 사이버 공격 첫 확인... 영국, 에너지 부문 노린 FSB 16센터 제재",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOYWlRMjN6M3ZrTDlncWlPaVRqUW9nTTBDYnEyejd6NlBuQ1ZkQVk1RFpxV01OLUdFbGZRUkEyQnM3RHFJa25mYVdlTGZJZHhTRkZLTGl5dGF3TVN2SUh0NDhHNVczR3diQjhR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T16:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ],
+      "country": "GB"
+    },
+    {
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T14:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": "US"
+    },
     {
       "id": "4eae49e06b9abcb4d03c",
       "title": "日경찰, EU 공조로 랜섬웨어 해킹조직 '아키라' 서버 무력화",
@@ -619,9 +664,9 @@
         "랜섬웨어",
         "개인정보 유출"
       ],
-      "country": "KR",
       "followup": "유출 항목 공개",
-      "relatedIncidentId": "jeju-city-gas-2026-12"
+      "relatedIncidentId": "jeju-city-gas-2026-12",
+      "country": "KR"
     },
     {
       "id": "1a33a697c653b6bd2474",
@@ -1686,56 +1731,6 @@
       "tags": [
         "개인정보 유출",
         "공급망"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "25fea2adda7e5dfc1b92",
-      "title": "삼성증권, 해킹 피해 1만 3895명에 지원금 3만원·수수료 면제",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZlIzMFh0SU1IRVZfa2UxdXF1RG8takVQNVA2N0c5ek1JOGFqUFlCdm5BS0oyS3prQnRWT0xIZXhQaFlGVkVmWVhpWW9HUDJXNDk5UEh5UW1LUXQwd0RB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T18:17:36+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "배상 안내",
-      "extentLabel": "1만 3,895명"
-    },
-    {
-      "id": "6f7669ef636f31a706c5",
-      "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZ3RTT1A4RzVRclA0R3JIcmk3Z056alNWWVJFb0x1VTI2emg1bWYyNEFHY0w0Qkk0eUFNUWpUS2Mwd0FadlFLbGFCVlQ1ekJPN1Nzd2h2M2daVkpvNGtJUndRS09lNElSLXU0Vg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T18:07:28+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "extentLabel": "17명",
-      "country": "KR"
-    },
-    {
-      "id": "698337215a3a26dba950",
-      "title": "국책은행인 산업은행도 해킹 피해...퇴직연금 가입자 정보 유출 가능성",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbmhSUGtTWEJCWUROdmVtT2ZqTFNJcEVpOWtyZF9TRUJRM1ZGaHlVcEktTmt0enRiZDRrbmI2Q0dlRkQwWGQyTE54NzZfWEgteS15eDVibXJ0aG1OQ1RsZWh4ZDFfVUV0eXhpTVdHRmRrX3BXTVVzTEN0RkF2NzlJUU9xRklEbHJxODdpcW1B?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T18:04:31+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ],
       "country": "KR"
     },
