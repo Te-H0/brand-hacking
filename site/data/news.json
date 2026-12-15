@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-15T11:04:14+09:00",
-  "checkedAt": "2026-12-15T11:04:14+09:00",
+  "updatedAt": "2026-12-15T13:57:49+09:00",
+  "checkedAt": "2026-12-15T13:57:49+09:00",
   "items": [
+    {
+      "id": "4eae49e06b9abcb4d03c",
+      "title": "日경찰, EU 공조로 랜섬웨어 해킹조직 '아키라' 서버 무력화",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sQkROZlB5dndXMjFBcjJ2M1IxZ0Vid3pxNV92QjY2U1RyNk1nVEtrZW93c01zNFNTMTRKS2RkSDhWb3pMUENndFlTYUE1dmRDWWNkQWkwMHF3emfSAWBBVV95cUxQd0N5RGFHT2cwbWFPQW9SLW5tYzRRZFJENjFULTlBTW9GR3BuY0NjNG9zMnd5SFpJOThUM2xKUVcyaVpTNzUwcDZscHhONkF2TGVxdjNsVFR6MnBudmNLUEk?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T11:49:08+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "JP"
+    },
     {
       "id": "93654914fa19e3d89046",
       "title": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장",
@@ -46,8 +61,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "4만 6천명"
+      "extentLabel": "4만 6천명",
+      "country": "KR"
     },
     {
       "id": "6e99ea54629a19de83b0",
@@ -589,6 +604,26 @@
       "country": "KR"
     },
     {
+      "id": "fee8b389d5bd1d285eed",
+      "title": "제주도시가스 랜섬웨어 공격 피해…고객 개인정보·자동이체 계좌정보 유출 가능성",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ITmdMeVRlSFF4ZFEwQ2l0Y2hlS1lXXzNzcUhKeWI0WFpIZVpMRWN2TEpMMmVIQUZBYVZiVHZxdXNMNXB6eFd3V2laTkNET2cyVHp0a2J5dDJ0NFh4OWtxZ3VYMklWTHR6aTZGRQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-10T17:00:00+09:00",
+      "suspected": true,
+      "mentions": [
+        "jeju-city-gas"
+      ],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "jeju-city-gas-2026-12"
+    },
+    {
       "id": "1a33a697c653b6bd2474",
       "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
       "source": "보안뉴스",
@@ -1042,6 +1077,23 @@
       "tags": [
         "개인정보 유출"
       ]
+    },
+    {
+      "id": "f889ff6fab7bb32c5287",
+      "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMd19GbG9CdTFRVzRrWG9kcUNjTllSWlRWb04zbDFIcHBPOTVsa1J5WnhrRmtNTVBhV0NYeHhnR2JZaGEtVmRSYlBCZTFBeTh1T0VRMFU1QmtYcWfSAWBBVV95cUxQa0xyVHlLeUJaZDNwRnloeXpZUEZJS3lzQmp6cnlfVHZrYjdDa0NlMEVPeHJ3ek9sQVEtbnJ5bWNkTDFMdjR1RFcyWndQcTlfOEpFU3Z2V0xXYjFCZDl2OEw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-08T15:31:14+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
     },
     {
       "id": "50dd9dcb5346ceab2ca6",
@@ -1688,44 +1740,6 @@
       "country": "KR"
     },
     {
-      "id": "8f42f655c251fdf25d5a",
-      "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpNFVnM2hfbmJXMjFaOFpOb3NWam01ajE2VkpJbm9odlZsU3ZEbGlFUDZSU0xqaWJWa0ZtZjViNVlHV09Bcm5STUoxMGs4SnJfUURlSEZkQzhFTVY1RHBFYk4tNDNDZ09fc0JuUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T17:50:40+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities",
-        "nh-investment"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "피해 규모 정정",
-      "relatedIncidentId": "nh-investment-2026",
-      "extentLabel": "추가 NH 2,859명 · 삼성 1,727명"
-    },
-    {
-      "id": "e03bb4a1c7527b504910",
-      "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LaDI4Rnpqay16U3BaY0VJUm9xR1lVc3pHNkNPMlFSZXpQRHVHdGhoNXNiaFQ1MTl4OG9uTHBwM0NveDdSOWdVSnAxRHJCZXlMT1VIcVRVM1pqazg1OEUzM2NFY19aRjNUOXJ6Ng?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "followup": "유출 항목 공개",
-      "extentLabel": "153,376명",
-      "country": "KR"
-    },
-    {
       "id": "e739d0ae69a0995943e4",
       "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
       "source": "보안뉴스",
@@ -1902,21 +1916,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
