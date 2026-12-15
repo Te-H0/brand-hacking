@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T20:56:47+09:00",
-  "checkedAt": "2026-12-16T00:03:21+09:00",
+  "updatedAt": "2026-12-16T04:58:21+09:00",
+  "checkedAt": "2026-12-16T04:58:21+09:00",
   "items": [
     {
       "id": "d2ef8f166cc5c48a206c",
@@ -78,21 +78,6 @@
       "country": "JP"
     },
     {
-      "id": "93654914fa19e3d89046",
-      "title": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rOVF0dVdFSTZlSXRWTnQzS3Y0MkVXTWphcDFkUWFxemNwczE3ZWotMS1VckVuSVhxUjNudmJRNFJ2VUNHZUlybU8zcEdIcFNDWHhHbjh1MWtlTnBSZWdDWVBCdkhSREt0bDE0Tg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T10:57:38+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "b64416482d8090a68eeb",
       "title": "글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’",
       "source": "보안뉴스",
@@ -116,7 +101,9 @@
       "topic": "incident",
       "published": "2026-12-15T09:23:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "artbox-poom"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -1341,7 +1328,7 @@
       "id": "46d4724ab724da190459",
       "title": "미 NSA, AI 암호학 연구에 규제 “안보 위협…보안 인가자만 허용”",
       "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tYkZJZFJMYWtuaG1LajZiUV9GTzZsREw2Yk1JUExDaXk4ZlRKRnBzMGZvX0lPaFNuM3cxb21KQmcyT0tGRDduMEFsbjkxRldDbVhqczJBaXExUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tYkZJZFJMYWtuaG1LajZiUV9GTzZsREw2Yk1JUExDaXk4ZlRKRnBzMGZvX0lPaFNuM3cxb21KQmcyT0tGRDduMEFsbjkxRldDbVhqczJBaXExUdIBX0FVX3lxTFByb2pBRG5hMXRISXdWekZ5d3VqQ19fWXVuYm9EeWd0YVlGY0pQTmx5ZzN1eGpGVlVzQzRsVGJsdlMtQjRHQUcyZlpaVkJTdUo3MTFTTDloU2txb082bjdZ?oc=5",
       "topic": "tech",
       "published": "2026-12-07T20:50:00+09:00",
       "suspected": false,
@@ -1910,6 +1897,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
