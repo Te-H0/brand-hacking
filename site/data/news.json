@@ -1,7 +1,76 @@
 {
-  "updatedAt": "2026-12-16T08:02:26+09:00",
-  "checkedAt": "2026-12-16T08:02:26+09:00",
+  "updatedAt": "2026-12-16T10:58:08+09:00",
+  "checkedAt": "2026-12-16T10:58:08+09:00",
   "items": [
+    {
+      "id": "e67ba2719e0a5ec233ed",
+      "title": "OK저축은행, 해킹 피해 500여명 전원 보상보험 제공",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10aFZIdzRqWW1MUWM4QkN3bUNnb0VDa1E4djlrZkNFbWpLeTNMXzNZV3FBZmdrSjBsak5VQlhKX2V0WV9pSllpTDVkY28tcEZldnR3UHpTY2Njdw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T09:51:08+09:00",
+      "suspected": false,
+      "mentions": [
+        "ok-savings"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "500여명"
+    },
+    {
+      "id": "d9b350a5ae366372ddfc",
+      "title": "보안 기업 트렌드마이크로 해킹 피해... 日 협력사 포털 이름·이메일·비밀번호 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lYndTYW9YcW5Fel9UdmN4OVJ0ei01RHFzWkJ3dDNXSFZ5VGkyTXd1VzBCbDN4MFNHWnlLUnFReVBnTzlyZTFMS3dwZVNBVmw4blpDZmRsNHFfeXhpOFotLVE4LVVRUm5hZW5z?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T09:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "JP"
+    },
+    {
+      "id": "b67ba5b8f36d4bf0a937",
+      "title": "[단독] ‘랜섬웨어 피해’ 본죽…임직원 이름·연락처·주소도 털렸다",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQ0c5WmNIVzZWem8zbnQ4NjhhRm0zWEtPOFo3SzdtVF9rMWI5UUlSbHlUYlVyMzkzWWhIMmZRUVRsTzd2VFZhTnZIa1QxM1FYbHd4WEFn?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T08:38:07+09:00",
+      "suspected": false,
+      "mentions": [
+        "bonif"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "bonif-2026-12"
+    },
+    {
+      "id": "c3b7211761c115acf13e",
+      "title": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DaTZxNmhWWEhJY2szbkFkU1hJVUg4eWRpdXNmVUFoMFZBX2ExZEJVRUt6MVZ1OWFnS1p6cmU0SGViUThldENSS25oWW13Zl9QMTBmak1wY1Jxbzd4UFZtM3RHRktrSjJlNVhONw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T08:29:34+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "d2ef8f166cc5c48a206c",
       "title": "[단독] ‘국가중요시설’ 공항 지키는 곳도 뚫렸다…‘보안’ 비상",
@@ -867,7 +936,7 @@
       "id": "3d23728279737b8ae3f8",
       "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Ul9lWGF6MzJINkVnSllIU25iX09BemN4WU1BRnl0Ni1UTGFzSFJ5Y3dpTVlRVDViSS10cmhGaDE2QmFyWlBsYm9CeDB0WnVsb2ZRcTNvYnBaWGpKVGg0WGNlNUFQT0Q3cGt2cVRlaw?oc=5",
       "topic": "incident",
       "published": "2026-12-09T16:36:00+09:00",
       "suspected": false,
@@ -1658,21 +1727,6 @@
       ]
     },
     {
-      "id": "c2ee0be002ac01816632",
-      "title": "'개인정보 유출' 1년도 안 지났는데…언더아머 또 털렸다",
-      "source": "SBS Biz",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxODltTUxndlFVaDJOamJVRTFOd2RLcVE3emtzdW4zMEdtN0NBT05nN3VERk1zUVYyaXJtMVBzSDAtdlRqRl9sUzJLb21SR3VYMVBF0gFYQVVfeXFMUHpLaE5LRlZxVjBnd3ZHNWVyLUwySm8xUjZjaVlHMTdVSGl3VURmbzdDQ1p6SE5mUHNGcEJuTGk1WEg3aVdDb3h6WWdBYlRyS2pJd1lVbWR6Mg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T06:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": null
-    },
-    {
       "id": "259f3de982cc13e7a101",
       "title": "구글 크롬, 내년 3월 일부 타원곡선 암호 사용 차단…양자내성암호 전환 신호탄",
       "source": "서울경제",
@@ -1686,39 +1740,6 @@
         "암호 기술",
         "호환성 변경"
       ]
-    },
-    {
-      "id": "3ee088c3f7e49686e8e9",
-      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T23:50:18+09:00",
-      "suspected": false,
-      "mentions": [
-        "e9pay"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "258명"
-    },
-    {
-      "id": "82422b5fe6c62f23a2aa",
-      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvaER2aTNmZWItaHBLRG9wMXFrSjhuRTlsX1ZtT1B6SnFvWTRFQktGQkFWOWNfazV0cXpwQjJiN0Q2ZGZTQk11VE5HMmdRX0NtQmc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-04T22:33:34+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "서비스 장애"
-      ],
-      "country": "KR"
     },
     {
       "id": "e739d0ae69a0995943e4",
@@ -1897,21 +1918,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
