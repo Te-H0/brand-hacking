@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-17T05:02:42+09:00",
-  "checkedAt": "2026-12-17T05:02:42+09:00",
+  "updatedAt": "2026-12-17T08:04:15+09:00",
+  "checkedAt": "2026-12-17T08:04:15+09:00",
   "items": [
+    {
+      "id": "27f175df641a0a3b16f2",
+      "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kd19QQTIzOHZfZFJhSFgyYlZRWGZWZVMwdW1hZTNaR1hfM3dhMDFybU5hdWNlSHRKejloRTJwWUtqbmhkOV9GRGthaVdNQkRJVHJEeHBRUlpwczFLR1l6bEpxU1ktSmx6UnFsZQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-17T07:34:49+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ],
+      "country": null
+    },
     {
       "id": "81e46015295c8d959824",
       "title": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
@@ -162,6 +178,22 @@
         "계정 보안"
       ],
       "country": "JP"
+    },
+    {
+      "id": "dce0049db94a2fc8bae6",
+      "title": "솔트웨어 핏클라우드 해킹…고객사 AWS 계정 무단 접근·개인정보 유출 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PNzBaMVg2ajlac1FLZE5IZ3RSOC1relhvVEpWai1ZTEFMOHJyazNJbW9uVmRZdHJOaU5Fcms1V3Z6RzV4cHBrOFlBNTFPV3NYRnhobkphXzdmbFFQRUdYUUVKNExPekJFU1pubg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T08:21:32+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": null
     },
     {
       "id": "d2ef8f166cc5c48a206c",
@@ -1792,20 +1824,6 @@
       "reviewed": true,
       "tags": [
         "취약점"
-      ]
-    },
-    {
-      "id": "96ba0d9b06028e92d875",
-      "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
-      "source": "AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLS15cWlCd2RjZm1oR3FvaHBjQzBDZVZoYkZTZk01Ml9OV0ljOHpuV3hLQUZ0MEpRb3Jwd2h5Z1lXLUJoRnBDS1ZqQWR6Vk1uT1lTOUNzdWRzN21GMEhqdXUyNllSVG5LRkE?oc=5",
-      "topic": "tech",
-      "published": "2026-11-29T15:35:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "오픈소스·릴리스"
       ]
     },
     {
