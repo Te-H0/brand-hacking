@@ -1,7 +1,53 @@
 {
-  "updatedAt": "2026-12-16T18:04:10+09:00",
-  "checkedAt": "2026-12-16T18:04:10+09:00",
+  "updatedAt": "2026-12-16T20:56:44+09:00",
+  "checkedAt": "2026-12-16T20:56:44+09:00",
   "items": [
+    {
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T17:28:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "4e8690423da2da298c5b",
+      "title": "NHN 日 계열사 해킹 일파만파…고객사 34곳 넘어 재위탁 피해까지",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hakVib2wwS3hoMGZzQnk3Vjg3NkYxTUdYMG9xdnA1VUdDWEV3bWNaaFN0dWxVd3IwVTFFY2tuQWFibDhQalRVX2VTM0Z1bVBJSUHSAVNBVV95cUxQZEo1SG82RndhX0x1SFNtT1BLUEpjYVFqdXQ4UzhtZlhiT2tZVHBGSmZUTGRqM09pNnRfQnFsUUZSb2JvNXc3YV9qNjM4NWJXMlVCWQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T17:15:05+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": "JP",
+      "followup": "피해 규모 정정"
+    },
+    {
+      "id": "b0e680058cbca43bdf99",
+      "title": "바이버, 해외 IP 공격에 고객 615명 개인정보 유출…172명 추가 유출 가능성도",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kVzJlSGN5c1ppRjgtdVVoWF9xYy1CcmZTN09CU0xKVkFxUlI3eFJEWGxseWdJZGx1MVQxQnUxbmlSTFBwQmkxd3p6R01rQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T16:00:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": null
+    },
     {
       "id": "4572166f1b87c72c6875",
       "title": "24년간 잠복한 오라클 DB 취약점…\"보안 패치 즉시 적용\"",
@@ -32,6 +78,21 @@
         "개인정보 유출"
       ],
       "country": "ES"
+    },
+    {
+      "id": "67b6a4f908094aada001",
+      "title": "스마일게이트, 13일 개인정보 유출사고 발생…이메일·회원번호",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fX3p0ZkVLMFQwaGVaZVcydGUyelJhOGJ4VU1hWVY4VTdCR2plb0JKRHE2RUV3eV9SNXktdEpDU0l1X01vamdtWWh5aGU0SDlUS3lLSTFKVDNFZTQtOTJkOTJvc3U?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T14:06:42+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
     },
     {
       "id": "f1536ab1efa9568f63fa",
@@ -83,8 +144,8 @@
         "개인정보 유출",
         "랜섬웨어"
       ],
-      "country": "KR",
-      "followup": "피해 규모 정정"
+      "followup": "피해 규모 정정",
+      "country": "KR"
     },
     {
       "id": "c43783bd354369a969f1",
@@ -102,8 +163,8 @@
         "개인정보 유출",
         "계정 보안"
       ],
-      "country": "KR",
-      "followup": "대응 안내"
+      "followup": "대응 안내",
+      "country": "KR"
     },
     {
       "id": "e67ba2719e0a5ec233ed",
@@ -218,21 +279,6 @@
         "보안 정책"
       ],
       "country": "GB"
-    },
-    {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T14:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "country": "US"
     },
     {
       "id": "4eae49e06b9abcb4d03c",
@@ -1660,58 +1706,6 @@
       ],
       "followup": "유출 항목 공개",
       "relatedIncidentId": "haevichi-2026-12"
-    },
-    {
-      "id": "7750af4168570f5d6eea",
-      "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVHhLd3J3WHRjNExyU1lObVFaZmxhM1AzOGR1aFhxeGxPRWR0c2JhdldvWlR3TmFveDVEQ0FLeFByOFI5ME1Fd1hMQmh2OVBET1MzWWlUM1g5d01jNXJJdTJCTlV2cnNELXhWVg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-06T13:59:47+09:00",
-      "suspected": false,
-      "mentions": [
-        "pyungkang-church"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "followup": "피해 규모 정정",
-      "extentLabel": "4,788명"
-    },
-    {
-      "id": "131a934f2002cb5b4d72",
-      "title": "회계 클라우드와 공급망 관리 서비스 동시 중단…일본 B-EN-G 고객 4곳 랜섬웨어 피해",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ubFN3RHFtZHlZU1lubE5tOWl2c1RXWkRuRXplVGhQSllXT01ueG04M09aT3NQOU90SjNCR2xBUFJtcENFMHBZYjdBZWlLOHF1Wjl6bnJBdlBoSGR0aGY3XzVCN0hkUExDRGEtTQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-06T13:54:09+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "서비스 장애"
-      ],
-      "extentLabel": "고객사 4곳",
-      "country": "JP"
-    },
-    {
-      "id": "c1762df32faff0f2347e",
-      "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sdEpyNDRaXzltNm43dFE0TWtYeDgtTWI5d2VrdGllNjAxZlFpVF95ZHNpbzFxeWJ6S3l0TEhtUEJxX3RTNDdySHlIazk2TjdmYUZqRnJnQWFfUjFEYUJJWHhpYlJ0ZU82MlBLQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-06T10:06:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": "KR"
     },
     {
       "id": "66252c707cff327caccd",
