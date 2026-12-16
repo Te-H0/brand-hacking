@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T00:05:13+09:00",
-  "checkedAt": "2026-12-17T00:05:13+09:00",
+  "updatedAt": "2026-12-17T05:02:42+09:00",
+  "checkedAt": "2026-12-17T05:02:42+09:00",
   "items": [
     {
       "id": "81e46015295c8d959824",
@@ -56,7 +56,9 @@
       "topic": "incident",
       "published": "2026-12-16T16:00:00+09:00",
       "suspected": true,
-      "mentions": [],
+      "mentions": [
+        "viver"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -95,21 +97,6 @@
       "country": "ES"
     },
     {
-      "id": "67b6a4f908094aada001",
-      "title": "스마일게이트, 13일 개인정보 유출사고 발생…이메일·회원번호",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fX3p0ZkVLMFQwaGVaZVcydGUyelJhOGJ4VU1hWVY4VTdCR2plb0JKRHE2RUV3eV9SNXktdEpDU0l1X01vamdtWWh5aGU0SDlUS3lLSTFKVDNFZTQtOTJkOTJvc3U?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T14:06:42+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "f1536ab1efa9568f63fa",
       "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹",
       "source": "보안뉴스",
@@ -126,26 +113,6 @@
       "country": "US"
     },
     {
-      "id": "b3d8fbf8d445fa6e0816",
-      "title": "본그룹 “랜섬웨어 공격으로 고객·임직원 개인정보 유출 가능성”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSSW1RbHZpN0JWWkJ5aWpCel9idmpjSGU5Y1RUbXV5M2xFZFFLU2NuWEQwRE5IU3AxeHQ4cE5KQl90WkFmclpESW5OMkFsTWtUejVoWTNsUC1KVmM?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T11:04:00+09:00",
-      "suspected": true,
-      "mentions": [
-        "bonif"
-      ],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "개인정보 유출"
-      ],
-      "followup": "피해 규모 정정",
-      "relatedIncidentId": "bonif-2026-12",
-      "country": "KR"
-    },
-    {
       "id": "50c05cfab123de3eaa46",
       "title": "인천공항 자회사 2곳 개인정보 유출 가능성…\"여객 피해 없어\"",
       "source": "연합뉴스",
@@ -160,25 +127,6 @@
         "랜섬웨어"
       ],
       "followup": "피해 규모 정정",
-      "country": "KR"
-    },
-    {
-      "id": "c43783bd354369a969f1",
-      "title": "OK저축은행, 개인정보 유출 고객에 명의보호 1년 무상 지원",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KYUxkMzN4ZkVqTVh6YW5WOU9sMlprdEtMSVJ2amYzbEVBUU0yU285b1VDdU5Xb2lUZzlxcW5TcXZSWVNXYmdxbHNSbUU0cjg5ZUU2YnYzR1p5bmZoM29rRTdwMV8?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T10:48:28+09:00",
-      "suspected": false,
-      "mentions": [
-        "ok-savings"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "followup": "대응 안내",
       "country": "KR"
     },
     {
@@ -214,41 +162,6 @@
         "계정 보안"
       ],
       "country": "JP"
-    },
-    {
-      "id": "b67ba5b8f36d4bf0a937",
-      "title": "[단독] ‘랜섬웨어 피해’ 본죽…임직원 이름·연락처·주소도 털렸다",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQ0c5WmNIVzZWem8zbnQ4NjhhRm0zWEtPOFo3SzdtVF9rMWI5UUlSbHlUYlVyMzkzWWhIMmZRUVRsTzd2VFZhTnZIa1QxM1FYbHd4WEFn?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T08:38:07+09:00",
-      "suspected": false,
-      "mentions": [
-        "bonif"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "랜섬웨어"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "bonif-2026-12",
-      "country": "KR"
-    },
-    {
-      "id": "c3b7211761c115acf13e",
-      "title": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DaTZxNmhWWEhJY2szbkFkU1hJVUg4eWRpdXNmVUFoMFZBX2ExZEJVRUt6MVZ1OWFnS1p6cmU0SGViUThldENSS25oWW13Zl9QMTBmak1wY1Jxbzd4UFZtM3RHRktrSjJlNVhONw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T08:29:34+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
     },
     {
       "id": "d2ef8f166cc5c48a206c",
@@ -1342,6 +1255,20 @@
       "country": null
     },
     {
+      "id": "b5a24c9a1665542a56b0",
+      "title": "클라우드플레어, 양자내성암호 전환 2년 앞당긴다… “2027년 완료 목표”",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnNERjFXdVc0cFowNnFpTlNLYWdyWWc3MEJyZC1raldwUGtnOUpHRGdZbktkVHJnZm96cmFaNm5KQWVYYUdSNFUyM0FpWnpPb1dIRkRBdnJtRWlFMVBmVjBwUUxSbGVoTk1SRzQyQ2ZJY0dJUmpnd3RRcU14ZTUtQ1J30gGWAUFVX3lxTE5pbnFOMUNNMWdGaHJzNVVVQ3hDY1Fndm16eEItZkRDcWVmN1NSbEpOa3B3UU9EcE9SNjlsZGF4UjAtS1lvM1VuUklRQ2x2ZTdFeVUzSElpMkJKVXdFNzZpenR5dGpCZWpUaC1wUTR1c3diNUpDSTczX1JiaDU5VFNNNFNkZXN4Wm9veFR0WllCbEJYN2Zadw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-08T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
+    {
       "id": "ac2bb853990d07b669a2",
       "title": "경찰, NH투자증권·삼성증권 ‘개인정보 유출’ 내사",
       "source": "Chosunbiz",
@@ -1491,20 +1418,6 @@
         }
       ],
       "country": "US"
-    },
-    {
-      "id": "b5a24c9a1665542a56b0",
-      "title": "클라우드플레어, 양자내성암호 전환 2년 앞당긴다… “2027년 완료 목표”",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnNERjFXdVc0cFowNnFpTlNLYWdyWWc3MEJyZC1raldwUGtnOUpHRGdZbktkVHJnZm96cmFaNm5KQWVYYUdSNFUyM0FpWnpPb1dIRkRBdnJtRWlFMVBmVjBwUUxSbGVoTk1SRzQyQ2ZJY0dJUmpnd3RRcU14ZTUtQ1J30gGWAUFVX3lxTE5pbnFOMUNNMWdGaHJzNVVVQ3hDY1Fndm16eEItZkRDcWVmN1NSbEpOa3B3UU9EcE9SNjlsZGF4UjAtS1lvM1VuUklRQ2x2ZTdFeVUzSElpMkJKVXdFNzZpenR5dGpCZWpUaC1wUTR1c3diNUpDSTczX1JiaDU5VFNNNFNkZXN4Wm9veFR0WllCbEJYN2Zadw?oc=5",
-      "topic": "tech",
-      "published": "2026-12-08T11:30:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
-      ]
     },
     {
       "id": "471c05d0a47d56fae0b4",
@@ -1912,6 +1825,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
