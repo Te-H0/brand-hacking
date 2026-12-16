@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-16T10:58:08+09:00",
-  "checkedAt": "2026-12-16T10:58:08+09:00",
+  "updatedAt": "2026-12-16T13:57:09+09:00",
+  "checkedAt": "2026-12-16T13:57:09+09:00",
   "items": [
+    {
+      "id": "f1536ab1efa9568f63fa",
+      "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKbGNodEhRMWlNcmxuaGR1MXdFWHh1a3BFUGdFYkw2N3hmVVpoUGFwMEVUc0FPUWtIY2ZJa0J3aGIyM2hmZm5yMU1iLTBLOGhELWZJRHpJQXNkMFVnc2NXa1hFSlhoNVlySWhV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T12:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "b3d8fbf8d445fa6e0816",
+      "title": "본그룹 “랜섬웨어 공격으로 고객·임직원 개인정보 유출 가능성”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSSW1RbHZpN0JWWkJ5aWpCel9idmpjSGU5Y1RUbXV5M2xFZFFLU2NuWEQwRE5IU3AxeHQ4cE5KQl90WkFmclpESW5OMkFsTWtUejVoWTNsUC1KVmM?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T11:04:00+09:00",
+      "suspected": true,
+      "mentions": [
+        "bonif"
+      ],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "피해 규모 정정",
+      "relatedIncidentId": "bonif-2026-12"
+    },
+    {
+      "id": "50c05cfab123de3eaa46",
+      "title": "인천공항 자회사 2곳 개인정보 유출 가능성…\"여객 피해 없어\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ucDVvNVZNX1ZPUElfZXJGTVpfeVlCTWFrTGlDSXJFZTVwM0Y4YlRTNkJtSDVhX1hUa1JHU0o3Vmt4Yl9qSm1PMEJXaU0tVS11QmdaQTJXVVpnRjDSAWBBVV95cUxQWHIzMEpScVVUSzlmNDJacjlQYmVYSjRRNzVIaEQxQzFSS2hoZTM5RzQxODBualJCUkptTWU1clJWYXQ1SEZBZ2pDNDhIZWdGTmMzc0RvUllGWDR1dWstczU?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T11:02:26+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR",
+      "followup": "피해 규모 정정"
+    },
+    {
+      "id": "c43783bd354369a969f1",
+      "title": "OK저축은행, 개인정보 유출 고객에 명의보호 1년 무상 지원",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KYUxkMzN4ZkVqTVh6YW5WOU9sMlprdEtMSVJ2amYzbEVBUU0yU285b1VDdU5Xb2lUZzlxcW5TcXZSWVNXYmdxbHNSbUU0cjg5ZUU2YnYzR1p5bmZoM29rRTdwMV8?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T10:48:28+09:00",
+      "suspected": false,
+      "mentions": [
+        "ok-savings"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR",
+      "followup": "대응 안내"
+    },
     {
       "id": "e67ba2719e0a5ec233ed",
       "title": "OK저축은행, 해킹 피해 500여명 전원 보상보험 제공",
@@ -17,8 +89,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "500여명"
+      "extentLabel": "500여명",
+      "country": "KR"
     },
     {
       "id": "d9b350a5ae366372ddfc",
@@ -52,9 +124,9 @@
         "개인정보 유출",
         "랜섬웨어"
       ],
-      "country": "KR",
       "followup": "유출 항목 공개",
-      "relatedIncidentId": "bonif-2026-12"
+      "relatedIncidentId": "bonif-2026-12",
+      "country": "KR"
     },
     {
       "id": "c3b7211761c115acf13e",
@@ -936,7 +1008,7 @@
       "id": "3d23728279737b8ae3f8",
       "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
       "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Ul9lWGF6MzJINkVnSllIU25iX09BemN4WU1BRnl0Ni1UTGFzSFJ5Y3dpTVlRVDViSS10cmhGaDE2QmFyWlBsYm9CeDB0WnVsb2ZRcTNvYnBaWGpKVGg0WGNlNUFQT0Q3cGt2cVRlaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
       "topic": "incident",
       "published": "2026-12-09T16:36:00+09:00",
       "suspected": false,
@@ -1645,71 +1717,6 @@
       "tags": [
         "암호 기술"
       ]
-    },
-    {
-      "id": "0ef44cbdf71bd368e0ea",
-      "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WQjc2aTJSRjVpRkhLUWU3UkxWcFVVRG5xNzlPZXNUdi1SdzQ3Y2p1UmlSbVlxdlNOZVpDd3Rwb1hqa0p1eExuNklLY0RfWUJwWmpOZG53?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T19:04:43+09:00",
-      "suspected": false,
-      "mentions": [
-        "danal-entertainment"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "약 2,600명"
-    },
-    {
-      "id": "0318105b895106296352",
-      "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXQmVEamNJRi1mOUFuaTRuc1Ywd19RdFk2MjhKSHA5OXhUOW9GdkhRdjRlNUpWdmdBdkNHZDFNVTRlOENwV2I4MEFMMVBiMjJOQm4tQTE5ZHZmYkZ4Zkp6SFVvS2JOWjBNZVdXSA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T17:30:44+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "28efcddbda75b8714298",
-      "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KSmdBU1JjMmRGUnd4LXZEZ2xQVzdSVEF2QXpGcDRJUXdyMzFzbjFhV2ZPMmh2MVNLQkRZZDB3cUFGS1lyb1VRci13OXF3SU1uVktSazdnZVlTZl9xNmw2bngwTzRIU1Z6cHAtNw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T17:10:12+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "aa3d06325ad16164da51",
-      "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbE9CQzE4NFlVN0d6Y2pqOTVQS1BTeTJpUl9paXoyeEdoMDkwSXlqYkVvUVBDai1MOGtBNTloX05hejhlUlppeXNNbkJmQnBZdmVIRU5MZTJSdjVpUHp2eFJmM29GaHpJMWx6cw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-05T16:35:05+09:00",
-      "suspected": false,
-      "mentions": [
-        "simon-global"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "simon-global-2026-12"
     },
     {
       "id": "a81cecdcf284060f4099",
