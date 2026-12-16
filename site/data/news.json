@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-16T20:56:44+09:00",
-  "checkedAt": "2026-12-16T20:56:44+09:00",
+  "updatedAt": "2026-12-17T00:05:13+09:00",
+  "checkedAt": "2026-12-17T00:05:13+09:00",
   "items": [
+    {
+      "id": "81e46015295c8d959824",
+      "title": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KaUgzemdGN0FJbG1HeEdiRjgxd1oyQUUxcVZmaWk2N2JNN0VWTGYyamYydkNjOUhEUnRNdW9WT2NfSlpHcFRzcGtON1pDeDNEWlRoWmU1b1ktZw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T23:45:35+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "0eed5da38b10151a1ea0",
       "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
@@ -30,8 +45,8 @@
       "tags": [
         "공급망"
       ],
-      "country": "JP",
-      "followup": "피해 규모 정정"
+      "followup": "피해 규모 정정",
+      "country": "JP"
     },
     {
       "id": "b0e680058cbca43bdf99",
@@ -1688,24 +1703,6 @@
       "tags": [
         "취약점"
       ]
-    },
-    {
-      "id": "fd899b692a529d34404f",
-      "title": "해비치호텔앤드리조트 해킹 피해…성명·주소·회원번호 노출",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiYTJhV3dITmw2OHZON3lKbW8yMUVUZGZtT29mS3hZTUhfRGVYZUI5d1RUTVFsYk84cVlkWEkySFExWE8zRlh0bFQ1Tkd6VTRqVXlQZWpLTDhCeWfSAWBBVV95cUxOMVo4N2pfd2tIWmZWeVNtZWVYWGhLQzZyMU5kbXl5cUE4QlR0TTIwY202V0hVVktiNFMzMmEtMVNFUjl2dHRiSkpETThCZ1h5WnJnaEdrRVJCY1ZTb09rT2g?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T09:46:13+09:00",
-      "suspected": false,
-      "mentions": [
-        "haevichi"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "haevichi-2026-12"
     },
     {
       "id": "66252c707cff327caccd",
