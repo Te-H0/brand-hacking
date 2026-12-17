@@ -1,7 +1,56 @@
 {
-  "updatedAt": "2026-12-17T17:57:00+09:00",
-  "checkedAt": "2026-12-17T17:57:00+09:00",
+  "updatedAt": "2026-12-17T21:04:59+09:00",
+  "checkedAt": "2026-12-17T21:04:59+09:00",
   "items": [
+    {
+      "id": "44671d2e8030e4e4ca21",
+      "title": "골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Oamh4NXNOMGpxUC1GUlhaVnBWcDZuUTNia0dmSFpLd0VOb296a1ZZaldSQ0lvbFdzUkNQVlVmNEtKLVEzMEZfZ0Vvai1wZw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T20:13:49+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "56e46957c5394b5d0790",
+      "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Hb0JsMmhSNVpobVJpbTBxSTdzbkJFcXlhOGtDZ21peTd2b0QxZFhIMXk4Z1hGdjRFWlk3dk5HMDRyUWdUUXE5UEd6WVlhQnNXWmZjS3g4Zmp6M21HcGhkUlpWTS1aOGJESjFn?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T18:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "17eb4efb0ac0ad5e2fb3",
+      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T17:47:08+09:00",
+      "suspected": false,
+      "mentions": [
+        "woori-bank"
+      ],
+      "reviewed": true,
+      "tags": [
+        "계정 보안",
+        "AI 보안"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
+    },
     {
       "id": "e43db439492ab9b74750",
       "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
@@ -16,8 +65,8 @@
         "개인정보 유출",
         "AI 보안"
       ],
-      "country": "KR",
-      "extentLabel": "9,490명"
+      "extentLabel": "9,490명",
+      "country": "KR"
     },
     {
       "id": "de236170e5bc3c0ff9b2",
@@ -32,8 +81,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "8만 6천여 건"
+      "extentLabel": "8만 6천여 건",
+      "country": "KR"
     },
     {
       "id": "739b6e41ae979abbc258",
@@ -66,8 +115,8 @@
       "tags": [
         "AI 보안"
       ],
-      "country": "US",
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "country": "US"
     },
     {
       "id": "00a74e86efde5f39fe96",
@@ -1632,57 +1681,6 @@
         "공급망"
       ],
       "extentLabel": "6,694명"
-    },
-    {
-      "id": "894e06c5195d17c9fd38",
-      "title": "국수본, LG엔솔 사이버 공격 내사 착수",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xUUw0WFBPNjZuZldra01sTDA4X2hUQ3h0S1lxYUlVYWZEYjZ4enRQdlJEbzU3bjB1cjViYmdLQkFHaDVtMndjcndwZzJ5T0xLdnc4Z09R?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T22:39:46+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "8731644ceeabb45a3d52",
-      "title": "산업은행 해킹으로 216명 개인정보 유출…“주민번호·계좌번호 포함”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvMDI1dy1LWVA1SGEzUzNfRWNlTHlsYnp3TFFUTFVSenplTlpnYktpbGp4LXRQcWJOZGoxRjdvdXpqRTFDU1VMVGJpWlBGZEh5V1dYa2Z6RXBnbFE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T17:21:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "extentLabel": "216명",
-      "country": "KR"
-    },
-    {
-      "id": "c06e32e8fbbae70a3e90",
-      "title": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZEd0VHBmckJYZDgwWlJGZkV6b3l1V1hZbDRodWRwdXFmSUVSMHBWTnB0Q3ZxWVhBcEpITVVKWnhpT21rWk1xQlFEcjNFb1hlWnQycFNybURJUTZ6RmNmeEV3Q0FKLTBzVS02Wg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T17:13:48+09:00",
-      "suspected": false,
-      "mentions": [
-        "metam",
-        "coinone"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "followup": "유출 항목 공개"
     },
     {
       "id": "a237841f0fb36c330d60",
