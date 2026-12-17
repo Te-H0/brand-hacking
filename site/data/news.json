@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-17T23:57:01+09:00",
-  "checkedAt": "2026-12-17T23:57:01+09:00",
+  "updatedAt": "2026-12-18T04:59:00+09:00",
+  "checkedAt": "2026-12-18T04:59:00+09:00",
   "items": [
+    {
+      "id": "8b5704112a4ec68d8d1e",
+      "title": "국내 송금업체 해킹으로 25억원 피해…금감원 현장점검 착수",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NU5td3ltZS1JQTNtcVhRR3c0ZEpxdnRQck02TWkzbmE5YU0ybXpvRkhteDcyVXg4XzhRTnJIYWU5dVRBMU1hSjIzWVpOcnZ6MXc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T23:56:17+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "KR"
+    },
     {
       "id": "c0887b4b48182e413fb8",
       "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
@@ -35,19 +50,34 @@
       "country": null
     },
     {
-      "id": "44671d2e8030e4e4ca21",
-      "title": "골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Oamh4NXNOMGpxUC1GUlhaVnBWcDZuUTNia0dmSFpLd0VOb296a1ZZaldSQ0lvbFdzUkNQVlVmNEtKLVEzMEZfZ0Vvai1wZw?oc=5",
+      "id": "d3f39db1ed3ec31fa8a3",
+      "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KZmJyN0NhdGM1NU52VUY0RDZBZUhWZGl1dEVmQ25pZXBaWUNsQ0pzMm42WVVlclJxRXFNSW8yQjhfeVpKdldIdzBvSXhYWEpQUUdKZDlUY3dBOFZXdXVKTm1pNWhHZnJNR25uUw?oc=5",
       "topic": "incident",
-      "published": "2026-12-17T20:13:49+09:00",
-      "suspected": true,
+      "published": "2026-12-17T22:07:16+09:00",
+      "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR"
+      "country": null
+    },
+    {
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T18:38:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": "US"
     },
     {
       "id": "56e46957c5394b5d0790",
@@ -63,25 +93,6 @@
         "서비스 장애"
       ],
       "country": "US"
-    },
-    {
-      "id": "17eb4efb0ac0ad5e2fb3",
-      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T17:47:08+09:00",
-      "suspected": false,
-      "mentions": [
-        "woori-bank"
-      ],
-      "reviewed": true,
-      "tags": [
-        "계정 보안",
-        "AI 보안"
-      ],
-      "followup": "조사 결과",
-      "country": "KR"
     },
     {
       "id": "e43db439492ab9b74750",
@@ -101,38 +112,6 @@
       "country": "KR"
     },
     {
-      "id": "de236170e5bc3c0ff9b2",
-      "title": "티머니모빌리티 결제 서비스에서 개인정보 유출‥결제 내역 8만 6천여 건",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kblFwQUNIaUdmZ2Y2QTFiR3lOWUVjcUFVdXNJLXBtMWx5S1YwQS1PRnl3bWhzQUdKTG10Z1FKTlF1ZVVWZ1JxWDNHT252bUxpSjFnZnRvY2llaVo3Qk01ZHh6RTctb3h1RVhfS0ZIYnRRbGxDYXfSAXZBVV95cUxOZ2NnaUVjRGRyYkxwZTNHMkxYcFNZUlB2ckFiRE5OX3pZQl9WWkhBZzVJRm1Xc0JkRkdGSThaYVhBZm15TTdHeE9iOWttcHJrMEVWSVkySEpLS2lyd04wLWQtZVBxSG5jX0NoUlBmMjg4N3hPV19R?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T16:53:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "8만 6천여 건",
-      "country": "KR"
-    },
-    {
-      "id": "739b6e41ae979abbc258",
-      "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVb2Fvd0NndG51OHhzUUgyX3pnUEEwMGE3cnVzYkpBY21nbmVCaU1TRzg3eG1ULVZweklEOGQ4OVlxNTA5SUsyNjh4bXpKV29POWZlRktLLWF0SjYtVWR3WHVuQy1jX0JsMm5J?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T15:55:02+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "country": null
-    },
-    {
       "id": "db523193bcf13606d07d",
       "title": "美법무부까지 AI 해킹 피해…비상경보 시스템 공격",
       "source": "뉴시스",
@@ -149,40 +128,6 @@
       ],
       "followup": "조사 결과",
       "country": "US"
-    },
-    {
-      "id": "00a74e86efde5f39fe96",
-      "title": "SC제일은행, 고객 236명 개인정보 유출…입출금 계좌번호 포함",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45dFNOMzJNN1JFVDFrTzhfRXZidUxrc3pYRG1kNDlMVlBQS3p3R2xPYVlQQl9LemNOaUhLVklQRDZTenhaVE53dE5saVZKWHpDREZvNGZQdkl5LVRkQ2FRNDZ4eWJXNHR5VzNpRnM0UFo?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T13:40:27+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "236명",
-      "country": "KR"
-    },
-    {
-      "id": "1777eccaa07c178daa38",
-      "title": "우리은행도 AI 해킹당했다… 직원 등 개인정보 1만4175건 유출",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOW94ZTVtRkp1VjlZdEdhY2FqS2I0a2xSRjNlaVRpWmdpY2Y0Sy1KV0U2V2lIRzdTMm95ZFM3bXMtUDN5WHR6dFQ1THZrdTl4a2MyNW1oZUNvUDRrREZtVlVvSElfZDhmMmN5MkZIVkNkSkZRbGpaaE5hNi1zS1A1NktTeXhPc0JvRThOXzZ3?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T13:18:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "woori-bank"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "extentLabel": "1만4175건"
     },
     {
       "id": "9b47c5dbc828b77b95f2",
@@ -429,9 +374,9 @@
       "id": "d2ef8f166cc5c48a206c",
       "title": "[단독] ‘국가중요시설’ 공항 지키는 곳도 뚫렸다…‘보안’ 비상",
       "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeUhxQkQ5TXFEQ0tXWFlsSk0zRkF4VUhYc2ZpYjE4bXhaWU1oNmp1VV9Ed3BKQVpIcnY4VW1XaFRpOFFFRFphQVV5cTdmajRQVGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T20:41:46+09:00",
+      "published": "2026-12-15T19:54:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -469,21 +414,6 @@
         "보안 정책"
       ],
       "country": "GB"
-    },
-    {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T14:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "country": "US"
     },
     {
       "id": "4eae49e06b9abcb4d03c",
