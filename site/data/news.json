@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-17T08:04:15+09:00",
-  "checkedAt": "2026-12-17T08:04:15+09:00",
+  "updatedAt": "2026-12-17T11:04:49+09:00",
+  "checkedAt": "2026-12-17T11:04:49+09:00",
   "items": [
+    {
+      "id": "39ea003f5b0b94a86f8c",
+      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T10:30:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "moj-keta"
+      ],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "38d1baa6e804b11e26e5",
+      "title": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRTRYZmhDbUVENjJ4TGlGcDV4V3hEbEtwaHQybllGYkxZTGZMMnV6VUhfeTd4VFBxYVlJMERUd1dfYlUxOFhOQVl2X3BNal9BZzlzdlBzUVJ6M03SAWBBVV95cUxQeC1nY1JUSmg0MUJhMkpscDh3Vi1TaV9yeXFPYy1vM3Y2cV9Cdzdvcl9PQk1iMDNhWnhKRVprRmdxWGZ5eXJlMnJ6VmdyZEwwWG5iTXZlczZ1REk2ZTFEUEQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T10:28:05+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "5270f866357db8791830",
+      "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYUExY0ZFZUF0ZXhwMzBoNnBsMWJ5WnVvOUtpRE9sUFUzVzJTU2JDLUJFV3R3bUVyRUxkT1ZfMmN4R3oweUw0T3BEY1JLd2I2NnFzY21wUXE2WlY5TGJ2UzV0RXMwZEtPUjhnWg?oc=5",
+      "topic": "tech",
+      "published": "2026-12-17T09:47:37+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "랜섬웨어"
+      ],
+      "country": null
+    },
     {
       "id": "27f175df641a0a3b16f2",
       "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
@@ -1810,20 +1858,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "ecd7ee44af965881a2b5",
-      "title": "미국 CISA, 미텔 마이콜랩 등 취약점 10건 악용 경고",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcmctOU02a2daS3dvT2NFTEgxdHp4clJJZm41ZmlyaGRKdWt2UGYybzBTZG90NTJtMTY0YVZtckgteTVQZzhOZzlsUGV3RkFpOXdkWDNITldjeXlfZDJkdTRYM1MtYjZaaERz?oc=5",
-      "topic": "tech",
-      "published": "2026-11-29T16:47:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
       ]
     },
     {
