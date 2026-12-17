@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-17T21:04:59+09:00",
-  "checkedAt": "2026-12-17T21:04:59+09:00",
+  "updatedAt": "2026-12-17T23:57:01+09:00",
+  "checkedAt": "2026-12-17T23:57:01+09:00",
   "items": [
+    {
+      "id": "c0887b4b48182e413fb8",
+      "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92bmpIcjFuMkdyU291MHY0a3hSQjhCWEdxS3l4MzB2SW9EbXlPNGdSOFVfUEM1ZkJLRFZzQzBHNm5YeERYQnBvT28yUG1JTmttOTVJWGV4TE51R2Z4d1FOYmNKXzZFY19WWHZyOQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-17T23:00:59+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ],
+      "country": null
+    },
+    {
+      "id": "bdaa871a8f194450eeb5",
+      "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96T0tuaFBOWklIZEttdEVUZXZpaDJtajFRSnphaGJXZlloNGlJUE5TaXRvbVR3cVJ6Y1RkbkllQnJvWlVsNFRmVHZHdnRYTklFYkltT0hxdDg4ZWpibmFsR0tiSTIwaGhlNmE3LQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-17T22:48:49+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ],
+      "country": null
+    },
     {
       "id": "44671d2e8030e4e4ca21",
       "title": "골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등",
@@ -48,8 +80,8 @@
         "계정 보안",
         "AI 보안"
       ],
-      "country": "KR",
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "country": "KR"
     },
     {
       "id": "e43db439492ab9b74750",
@@ -397,9 +429,9 @@
       "id": "d2ef8f166cc5c48a206c",
       "title": "[단독] ‘국가중요시설’ 공항 지키는 곳도 뚫렸다…‘보안’ 비상",
       "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeUhxQkQ5TXFEQ0tXWFlsSk0zRkF4VUhYc2ZpYjE4bXhaWU1oNmp1VV9Ed3BKQVpIcnY4VW1XaFRpOFFFRFphQVV5cTdmajRQVGc?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T20:01:24+09:00",
+      "published": "2026-12-15T20:41:46+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1862,34 +1894,6 @@
       "reviewed": true,
       "tags": [
         "취약점"
-      ]
-    },
-    {
-      "id": "8366f743f2a7aee6c034",
-      "title": "캐나다 정부, AI 사이버 공격 감지…보안 패치 위해 서비스 중단 예고",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Yb1FJbXZBSXZfa3MtRnhSN0M5UTdiVlc0TF9OaC1SMWJTdGZMWThwVWdGOXUwaDFIekI5Sy1Nc3l3alpMdFd3eXoyU3JFaGM0NmhVMHhfdlNIOFVYU09oZNIBeEFVX3lxTE96SlF1UnI0OHBWOFc5X3JFdmdjcUp1V2U4SnZBUmczQXFYR2lUMS1fdlhTT1QxTmtwanBaSWtvMHVFekY2S3RRVDBTaDNMSWlOTmttV1lSc2hZbWk2YTBmRDJRYmNiMmw2QjE1VHlhbWZCUGRqckFYdQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트"
-      ]
-    },
-    {
-      "id": "4988e030ac2df603c858",
-      "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
-      "source": "AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kMXVoY25IQ1Z6WDZfYmpJQzJmS0s4Y2xRdFhfZHZxTWI4N1F6UUYyVkJYdnNlUW85Mlk4LVYxMGFUQXRUN1dta0VCN3BNVlVRSHZHY08wTlNzOWcwYTJnNXY2RnRYUUlpV0E?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
       ]
     },
     {
