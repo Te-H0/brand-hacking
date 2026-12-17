@@ -1,7 +1,74 @@
 {
-  "updatedAt": "2026-12-17T13:57:22+09:00",
-  "checkedAt": "2026-12-17T13:57:22+09:00",
+  "updatedAt": "2026-12-17T17:57:00+09:00",
+  "checkedAt": "2026-12-17T17:57:00+09:00",
   "items": [
+    {
+      "id": "e43db439492ab9b74750",
+      "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HblhQeHI4Z3BKVjJncHQ1a2QtM2w1R2ZQZGNWeWVGaG5BTDA3RTg2cFZGREtOVmduUUFIOHlXOUxXamZtaURhXzExWTNvdjZZQWlCcGVWM2cxZG9RYUU1T2IyZGNYVnZ5dzZZVg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T17:12:58+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "AI 보안"
+      ],
+      "country": "KR",
+      "extentLabel": "9,490명"
+    },
+    {
+      "id": "de236170e5bc3c0ff9b2",
+      "title": "티머니모빌리티 결제 서비스에서 개인정보 유출‥결제 내역 8만 6천여 건",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kblFwQUNIaUdmZ2Y2QTFiR3lOWUVjcUFVdXNJLXBtMWx5S1YwQS1PRnl3bWhzQUdKTG10Z1FKTlF1ZVVWZ1JxWDNHT252bUxpSjFnZnRvY2llaVo3Qk01ZHh6RTctb3h1RVhfS0ZIYnRRbGxDYXfSAXZBVV95cUxOZ2NnaUVjRGRyYkxwZTNHMkxYcFNZUlB2ckFiRE5OX3pZQl9WWkhBZzVJRm1Xc0JkRkdGSThaYVhBZm15TTdHeE9iOWttcHJrMEVWSVkySEpLS2lyd04wLWQtZVBxSG5jX0NoUlBmMjg4N3hPV19R?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T16:53:24+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "8만 6천여 건"
+    },
+    {
+      "id": "739b6e41ae979abbc258",
+      "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVb2Fvd0NndG51OHhzUUgyX3pnUEEwMGE3cnVzYkpBY21nbmVCaU1TRzg3eG1ULVZweklEOGQ4OVlxNTA5SUsyNjh4bXpKV29POWZlRktLLWF0SjYtVWR3WHVuQy1jX0JsMm5J?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T15:55:02+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": null
+    },
+    {
+      "id": "db523193bcf13606d07d",
+      "title": "美법무부까지 AI 해킹 피해…비상경보 시스템 공격",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZtIBeEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T14:42:34+09:00",
+      "suspected": false,
+      "mentions": [
+        "moj-keta"
+      ],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
+      ],
+      "country": "US",
+      "followup": "조사 결과"
+    },
     {
       "id": "00a74e86efde5f39fe96",
       "title": "SC제일은행, 고객 236명 개인정보 유출…입출금 계좌번호 포함",
@@ -15,8 +82,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "236명"
+      "extentLabel": "236명",
+      "country": "KR"
     },
     {
       "id": "1777eccaa07c178daa38",
@@ -129,21 +196,6 @@
         "개인정보 유출"
       ],
       "country": "KR"
-    },
-    {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T17:28:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "country": "US"
     },
     {
       "id": "4e8690423da2da298c5b",
@@ -298,7 +350,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T19:54:00+09:00",
+      "published": "2026-12-15T20:01:24+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -336,6 +388,21 @@
         "보안 정책"
       ],
       "country": "GB"
+    },
+    {
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T14:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": "US"
     },
     {
       "id": "4eae49e06b9abcb4d03c",
@@ -1649,72 +1716,6 @@
         "보안 정책",
         "암호 기술"
       ]
-    },
-    {
-      "id": "b0da8480fca1f840d0ac",
-      "title": "LG엔솔, 사이버 공격으로 멈춘 글로벌 생산 시설 15곳 중 7곳 재가동",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNmxTUjJDdGRHbEdlZkk0d09fNkZUS0hnczVUNEhHNWV6dlEwS09pelhselI3RmJXWnFiYnh6bWY0TmVmNVFpWXF0VkhWYURWVjZlamhCYTY2ZWpVMG9TZHQwR0h5OEQ1MTRjVF9jY2xBb293ZlktdExjaUJZY0hKdzJjTFFLVFJSYlpyQ1ZyTQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T16:08:44+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "followup": "서비스 복구",
-      "extentLabel": "생산시설 7곳 재가동",
-      "country": "KR"
-    },
-    {
-      "id": "df3b019ab2740a8f527d",
-      "title": "[속보]LG엔솔, 개인정보 유출 정황도…개인정보위 신고 접수",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85dGFFR25MczBXUU1qaGRnamVHUzhiU2pfR245TDNOYkVTQlhyYzVTNGVRMk01TzdlTWhyWnIyLS1nX3pXS1FaQWtJZVBLb3ZiRm93OG93emhqb0syX3lZZ2oxZDBfYms?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T15:59:32+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "조사 결과",
-      "country": "KR"
-    },
-    {
-      "id": "af67db51c2ad24d4b7f0",
-      "title": "LF몰 고객 15만여명 개인정보 유출…아이디·휴대전화번호 등 포함",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNGZFZEJyUWdUV1JiQW1PamQ0dXRoYWpoS3JTT01HQldPZ092TTZjc1EzN1E3a19Kck1xd2lHaDlCNXl6VllBS0NNMFJkQlpmNDhDRlM2SWNRdnV0N0Ixd0E1SVg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T15:33:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "153,376명",
-      "country": "KR"
-    },
-    {
-      "id": "f90f2086f237eceef909",
-      "title": "산업은행 해킹으로 고객 주민번호·계좌번호·퇴직연금계약번호 등 털렸다",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JTkVhanViVk9ZVTRXRkw4dEZnQVgzSkVWSF8xWHBNS3UyTnVBazdPRHlvTy1WblRtUTlVRnM0d2ZnVXRwSEVOQ3hqdTBJWnUwSi12T1o3RnRkTkFGdFFMNNIBeEFVX3lxTFB5S0NSeE5UQ29mZTZVdy1CdXZWT2RGbTB2cVg2QTFsOFhZRzgwUFI0cGFQa2ZfRkNLUHpUcF94RzBEQURaSC1iTENkTUUxVmhuVWhtRXlfbnZwTnJ3MXM5Nm1xZDdsbWR1aTE4TENyTGJYZHljWk1OdQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-07T10:44:14+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "extentLabel": "216명",
-      "country": "KR"
     },
     {
       "id": "47341ea26765bc41da63",
