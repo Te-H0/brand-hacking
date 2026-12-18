@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-18T07:58:24+09:00",
-  "checkedAt": "2026-12-18T07:58:24+09:00",
+  "updatedAt": "2026-12-18T11:01:24+09:00",
+  "checkedAt": "2026-12-18T11:01:24+09:00",
   "items": [
+    {
+      "id": "235fb5315d05a125dca6",
+      "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbXRkSms4STg4X3c0bXk1MnJBTjA0YklZY3RZd3d3RU9zRjFsbDk3Rm94TERkNHhQd25yUjM5QTdrUFNScFhZY2J6LVdKMi1TNFRNYXZzc2JUUGNITWJfUkRSOWpCdndsR1RB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T10:53:49+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "f71ef5c3f3c2d8f5c609",
+      "title": "美이통사 AT&T, 개인정보 유출에 합의금 790억원 납부키로",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpdnFyT0VwMF9kM3VWOXQyd0poRmZZYUdZWGtwRTVwa0hoR0JkN3JRbnZocWp4c0NrajdCSzY2NVJ3UDZ1UExWRFFfdEhiTS04WGVNMWdfUUdhWG_SAWBBVV95cUxPR3pEVVRzTERmbl9UNHlLajRtc1huNEtvSXpMQ2tpcnZDbnZhc2JUV2d5RFpqQUxxa094WHJZX2pVQXI4aXhMVUR0TGJzdDlGaENuWFlLZWFqRjBfWDZIRFE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T09:17:31+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "f6da0ca9908115dd26f4",
+      "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNWNPa2RZUzNvd2c3eVhncGZBWjNhQ2pkZV82RzlIQzlOYmF5UkUteHFkdGl5NWZwdXV2X0J1Zk5kaEIxZ0NjRWQwWmtfUkRYN053ZWlSZUgyQ0tWUXJOMDlTQ0p6S1ZzcFB4Yw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T08:32:13+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "8b5704112a4ec68d8d1e",
       "title": "국내 송금업체 해킹으로 25억원 피해…금감원 현장점검 착수",
@@ -64,8 +109,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "8천여명"
+      "extentLabel": "8천여명",
+      "country": "KR"
     },
     {
       "id": "d3f39db1ed3ec31fa8a3",
@@ -1861,21 +1906,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
