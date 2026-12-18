@@ -1,7 +1,57 @@
 {
-  "updatedAt": "2026-12-18T14:05:27+09:00",
-  "checkedAt": "2026-12-18T14:05:27+09:00",
+  "updatedAt": "2026-12-18T18:05:00+09:00",
+  "checkedAt": "2026-12-18T18:05:00+09:00",
   "items": [
+    {
+      "id": "5f3b607c08daecc603f5",
+      "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZHhTd19HN1VLMDFDWHZiYjdsaU5aQUtJdDBua1M2Zkh4WjNFNll0OHpfQUxCRkV2ejhkSmRvS3NLczM0ZzBJQTBVd095YXR0TFVzNFZyZkNlWVBwaXJicExyQTBGUTlOUDRiaA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T17:15:33+09:00",
+      "suspected": false,
+      "mentions": [
+        "gs-enc"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "c405f53bf4827a030026",
+      "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VWdpUUxBTlBNalV5dkdmYzdBM1dKM3hnV2lkM1dvSXlTQWNaUVF3SW95LVEyQUxBWWhzYUV3UjBZTVVlY3dvTW5yN3RuTktnYTI2RTc3TG4wWl9hU1lrUWNFeG9lNnlORGJJ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T15:25:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "서비스 장애"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "a7ea3fb566eade4d1d15",
+      "title": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T15:04:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
     {
       "id": "5c2cb7d6a805a9bd636e",
       "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
@@ -238,6 +288,22 @@
       ],
       "followup": "조사 결과",
       "country": "US"
+    },
+    {
+      "id": "628b7110ef7f48ae4ba7",
+      "title": "손짓 읽고 비밀번호 뚫었다…‘아스트라’에 보안 비상",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DUm4tNHZtYnFIbGRwbmp6UTd4Q0V5OTR4VEp6X1J4VVM1UEI1Y0hvUEZHaTZKcVRSSVZEX2xVTlVlRTYyZHZvaWlFSzU0STRtb1lz?oc=5",
+      "topic": "tech",
+      "published": "2026-12-17T13:10:05+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "계정 보안"
+      ],
+      "country": null
     },
     {
       "id": "9b47c5dbc828b77b95f2",
@@ -1635,21 +1701,6 @@
       "country": "US"
     },
     {
-      "id": "182a67143c52e4fcc19d",
-      "title": "[단독] \"해킹 정황 1년도 안 돼서 또?\"…투믹스, 외부공격으로 장애",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MdUtzbnNyYkdPbF9fTGY0WS04N0FHUFAzY1c2WHV0eElaT0RxQ1d5ZXlnaUktWnVlWWstTWNaWkNQSnRNWk9UeEh4VEdTcmxZYVJQMklIa3RXZXR5aDY2ZHhSb1o2S28?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T15:10:42+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "9f3b4d307a51046cdac6",
       "title": "큐알챗, 가입·로그인·결제·출금·기기인증에 양자내성암호 적용",
       "source": "IT조선",
@@ -1662,38 +1713,6 @@
       "tags": [
         "암호 기술",
         "계정 보안"
-      ]
-    },
-    {
-      "id": "665dea3ce7df5de661f6",
-      "title": "KISA, 랜섬웨어 걸린 의료영상 250만 장 복구…\"163억 원 피해 막아\"",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nTWd4amNpaEhXekYtcVBrRkRHYVo1WnpZVzJDTUstVi1NdDdUN0pJMXV6aFl5ZUY1ZXZTTDhhNmh5Q3h2a01IMUhDRjV6ZFl1cFdaWWhsWkJRVy1jT2pFN3hmNDNsbVk?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T13:56:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "extentLabel": "의료영상 250만 장 복구",
-      "country": "KR"
-    },
-    {
-      "id": "0faed021b03b36e565e7",
-      "title": "금감원, 삼성증권·제주은행 해킹 사고 현장점검…보안 실태 전방위 조사",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xTFBrVXEwVXdva0JiT0RXWjBYeDVfN2t1Q196cTEySy1jOTFVV2JWR3ZHQTNwLThqQUVNSUFMbkhCal9NZ20wUTIyZFB5MktiNnhSQ1JEbHVXakd1bFQ0T2lYQjc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T13:55:03+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -1862,20 +1881,6 @@
       "tags": [
         "암호 기술",
         "AI 보안"
-      ]
-    },
-    {
-      "id": "a182f44399b008a22457",
-      "title": "엑스게이트, 앤트로픽 AI 모델 활용 리눅스 RCE 취약점 발견",
-      "source": "데이터넷",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13OTlLM05JeFdBelNDN0hENlR0eVc5V0tsWlhPUS1POFc4TzBkZ0xsWlVTZVFlOHdxaFVJTEJQWm02M0c1ZnNTMUJ3dTJWWjNLUzJGRVVQZ0JsZDRpMWMzMHZ1akR0cU4tWXktTg?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
       ]
     },
     {
