@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-19T00:01:33+09:00",
-  "checkedAt": "2026-12-19T00:01:33+09:00",
+  "updatedAt": "2026-12-19T05:02:33+09:00",
+  "checkedAt": "2026-12-19T05:02:33+09:00",
   "items": [
+    {
+      "id": "9630977262f819fe6dc7",
+      "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNHR1cnVTOWh6SEt2NzRyNXp0VlZxeTI1ZWtxRklVbHRmcWdzWVdJVktBZ0pnZ3ZQTkpJR3BwRERtUkRocDVYRmlmc25nQmx4cnJpT3BuQ0JuS29MQjE4T1BHRTlweldSOFln?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T00:46:13+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "5d8455243c1490997530",
+      "title": "“AI 해킹, AI로 막는다”…해킹 처벌도 두 배로",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rT19mR1M2QzI0dVRBaUNnMGRLcDZYVjVFbUQ0Ym1UUEs3dWVneVVhRDVfaG5DZFJ3dEkyR3hmWEVXNnNwN2NGRlEwNkJ3VVQxcGR1MlhRa2g0VmhkRjJkeGdFa3ZmUQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T21:41:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책",
+        "AI 보안"
+      ],
+      "country": null
+    },
     {
       "id": "3e8cdc0d784fc80cf288",
       "title": "경희대서 주민번호 등 개인정보 유출… 졸업생·유학생도 포함",
@@ -9,21 +41,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzU3dl9zdE85THV5aDRRbzdDNWE5aVkwQ0hYRlBZaUs5LXdaTEdCZ2hkallFM3ZlMWNlXy1GYXFWRldnWGM1ZHlaeVdJX2huMnhxaFc2aEZNSmpXOWw0MXh5ZzV6ZjFPay1PS2Z3eWM2amNXQmJtTVVPVWRYMUQ2X0VpR3Bzb0t0MGfSAZ4BQVVfeXFMUHc1eHBocDRNV1ZmbGZ2Ny1TZ3lzVVhmdGNHenRSNDVfajdJU0gwbkd2UTlaSGVtTERCREZVUGVrVzQtamJYQnFTRGpQeEVPU1BBN3drWGJWOHZrMTZCMWhnSXRPRjMtT2llQXlRbXdTcDQ3ZVU2TE9qVGdtS2l4YzRvRlBnS0x4NVJGNmJIYl9PTndpSG1TaGtNNzc0elE?oc=5",
       "topic": "incident",
       "published": "2026-12-18T21:28:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "11f2fe1f24fc296474fe",
-      "title": "저축은행중앙회 광고심의시스템도 해킹 피해…개인정보 유출",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkUXcySkpUOUpLQUJZdWVfWXBYbTQ1RERlWDFacWo0cEdXQjFwa2QxWHhhRUxuVXg4WXpzQjdlZWJLdkltNncwb1RSdGN5VV9KRGw4cTlhQ2Y0LWp2aWxGR9IBeEFVX3lxTE9ScU9pa3hGN1YyMFg5cHZrajlFeUUyaDFEOUd1elZsZWFYZTktdThCNmZVcUVLVTlZUWpPVUM0Y3k3WElka2p6ZWNxVFBCZ3hhU1J3b19LQUFDak1SSUhOUmZuSGtKRUp4RkNlU3ZXNDlZOUNIb0hvQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T19:28:22+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -56,6 +73,7 @@
       "published": "2026-12-18T17:15:33+09:00",
       "suspected": false,
       "mentions": [
+        "presbyterian-university",
         "gs-enc"
       ],
       "reviewed": true,
@@ -66,49 +84,18 @@
       "country": "KR"
     },
     {
-      "id": "c405f53bf4827a030026",
-      "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VWdpUUxBTlBNalV5dkdmYzdBM1dKM3hnV2lkM1dvSXlTQWNaUVF3SW95LVEyQUxBWWhzYUV3UjBZTVVlY3dvTW5yN3RuTktnYTI2RTc3TG4wWl9hU1lrUWNFeG9lNnlORGJJ?oc=5",
+      "id": "75a6ffcf9c6e2d200bfe",
+      "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZXlpN29oRW9JYzdKcURMeDFwQ2JYc3Fkb1RVZzdxVE9xMDFScjVwaXZHTkd2NkQ4MjhsTVliWDF2TjhUbkZ1YjlhcG4xaHJHaHROZmNwYVhqcjF5Y210WF95TzFxbWE3eHBZcA?oc=5",
       "topic": "incident",
-      "published": "2026-12-18T15:25:00+09:00",
+      "published": "2026-12-18T15:00:57+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
         "서비스 장애"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "a7ea3fb566eade4d1d15",
-      "title": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR0gGWAUFVX3lxTFBvaVdKQVFrdkJGUW5QT084ODRvU3dKUnJtLTctMlBtUnNwOE5nd2VoODVqR2ZFaFozMUpqZlhtT2xGTXBLRUpEYk5UOGJSRGtlS3BmLUxKOU5yLUFodDFIMW05SEttd3RLSHN5ZUxhS1JTMGx0QXVDRkw4c1dTYVZUTXAzUEhwamVRMzNXYnVlRHFNcDJiUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T15:05:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "299d233e8c37fa5b62e0",
-      "title": "“내부 직원이 권한 넘어 개인정보 열람”... 국립항공박물관 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1waEl3UkNnV0Q5LWdjenBUejZEeVFaa24wTWtCTDZ1UGFLZlN0TEk2WUlpY2FsSnFOZVZfdWEwNm9waU1qT3o3cVU0RUNtWERVQzBXczREWkF2dlo2ekFPUnF1NGI0UWN2bktv?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T12:35:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ],
       "country": "KR"
     },
@@ -155,21 +142,6 @@
       "tags": [
         "개인정보 유출",
         "공급망"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "f6da0ca9908115dd26f4",
-      "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNWNPa2RZUzNvd2c3eVhncGZBWjNhQ2pkZV82RzlIQzlOYmF5UkUteHFkdGl5NWZwdXV2X0J1Zk5kaEIxZ0NjRWQwWmtfUkRYN053ZWlSZUgyQ0tWUXJOMDlTQ0p6S1ZzcFB4Yw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T08:32:13+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ],
       "country": "KR"
     },
@@ -437,7 +409,9 @@
       "topic": "incident",
       "published": "2026-12-16T17:00:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "sangsangin-plus-savings"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
@@ -1230,6 +1204,21 @@
       "country": "KR"
     },
     {
+      "id": "6b7d6a96ff443a772970",
+      "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZZ0lkcEpBX0loZkZpTTN2T0w3czRmRmdQdHZqRU12Y0VQUEl5bGg0ZmtWdExqdW93cjJYNE1uVHJMd3BtUGxtWnVoMmU3MUEzZFZfajRjR3pnR1BFSFlZVGF4Y3lTYmt5U3cxQw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-10T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ]
+    },
+    {
       "id": "180a5f78f098de800f63",
       "title": "수이, 양자컴퓨터 위협 선제 대응…메인넷에 양자내성암호 도입",
       "source": "전자신문",
@@ -1375,21 +1364,6 @@
       "followup": "조사 결과",
       "extentLabel": "216명",
       "country": "KR"
-    },
-    {
-      "id": "6b7d6a96ff443a772970",
-      "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZZ0lkcEpBX0loZkZpTTN2T0w3czRmRmdQdHZqRU12Y0VQUEl5bGg0ZmtWdExqdW93cjJYNE1uVHJMd3BtUGxtWnVoMmU3MUEzZFZfajRjR3pnR1BFSFlZVGF4Y3lTYmt5U3cxQw?oc=5",
-      "topic": "tech",
-      "published": "2026-12-10T01:46:54+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "보안 업데이트"
-      ]
     },
     {
       "id": "7367a626bd2841f097f7",
