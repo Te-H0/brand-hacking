@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-18T20:55:58+09:00",
-  "checkedAt": "2026-12-18T20:55:58+09:00",
+  "updatedAt": "2026-12-19T00:01:33+09:00",
+  "checkedAt": "2026-12-19T00:01:33+09:00",
   "items": [
+    {
+      "id": "3e8cdc0d784fc80cf288",
+      "title": "경희대서 주민번호 등 개인정보 유출… 졸업생·유학생도 포함",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzU3dl9zdE85THV5aDRRbzdDNWE5aVkwQ0hYRlBZaUs5LXdaTEdCZ2hkallFM3ZlMWNlXy1GYXFWRldnWGM1ZHlaeVdJX2huMnhxaFc2aEZNSmpXOWw0MXh5ZzV6ZjFPay1PS2Z3eWM2amNXQmJtTVVPVWRYMUQ2X0VpR3Bzb0t0MGfSAZ4BQVVfeXFMUHc1eHBocDRNV1ZmbGZ2Ny1TZ3lzVVhmdGNHenRSNDVfajdJU0gwbkd2UTlaSGVtTERCREZVUGVrVzQtamJYQnFTRGpQeEVPU1BBN3drWGJWOHZrMTZCMWhnSXRPRjMtT2llQXlRbXdTcDQ3ZVU2TE9qVGdtS2l4YzRvRlBnS0x4NVJGNmJIYl9PTndpSG1TaGtNNzc0elE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T21:28:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "11f2fe1f24fc296474fe",
       "title": "저축은행중앙회 광고심의시스템도 해킹 피해…개인정보 유출",
@@ -16,6 +31,21 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T17:47:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": "US"
     },
     {
       "id": "5f3b607c08daecc603f5",
@@ -222,21 +252,6 @@
         "개인정보 유출"
       ],
       "country": null
-    },
-    {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T18:38:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "country": "US"
     },
     {
       "id": "56e46957c5394b5d0790",
@@ -1682,23 +1697,6 @@
       "tags": [
         "개인정보 유출"
       ]
-    },
-    {
-      "id": "f889ff6fab7bb32c5287",
-      "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMd19GbG9CdTFRVzRrWG9kcUNjTllSWlRWb04zbDFIcHBPOTVsa1J5WnhrRmtNTVBhV0NYeHhnR2JZaGEtVmRSYlBCZTFBeTh1T0VRMFU1QmtYcWfSAWBBVV95cUxQa0xyVHlLeUJaZDNwRnloeXpZUEZJS3lzQmp6cnlfVHZrYjdDa0NlMEVPeHJ3ek9sQVEtbnJ5bWNkTDFMdjR1RFcyWndQcTlfOEpFU3Z2V0xXYjFCZDl2OEw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T15:31:14+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안",
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "followup": "조사 결과"
     },
     {
       "id": "9f3b4d307a51046cdac6",
