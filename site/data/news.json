@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-18T18:05:00+09:00",
-  "checkedAt": "2026-12-18T18:05:00+09:00",
+  "updatedAt": "2026-12-18T20:55:58+09:00",
+  "checkedAt": "2026-12-18T20:55:58+09:00",
   "items": [
+    {
+      "id": "11f2fe1f24fc296474fe",
+      "title": "저축은행중앙회 광고심의시스템도 해킹 피해…개인정보 유출",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkUXcySkpUOUpLQUJZdWVfWXBYbTQ1RERlWDFacWo0cEdXQjFwa2QxWHhhRUxuVXg4WXpzQjdlZWJLdkltNncwb1RSdGN5VV9KRGw4cTlhQ2Y0LWp2aWxGR9IBeEFVX3lxTE9ScU9pa3hGN1YyMFg5cHZrajlFeUUyaDFEOUd1elZsZWFYZTktdThCNmZVcUVLVTlZUWpPVUM0Y3k3WElka2p6ZWNxVFBCZ3hhU1J3b19LQUFDak1SSUhOUmZuSGtKRUp4RkNlU3ZXNDlZOUNIb0hvQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-18T19:28:22+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "5f3b607c08daecc603f5",
       "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
@@ -40,25 +55,9 @@
       "id": "a7ea3fb566eade4d1d15",
       "title": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
       "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR0gGWAUFVX3lxTFBvaVdKQVFrdkJGUW5QT084ODRvU3dKUnJtLTctMlBtUnNwOE5nd2VoODVqR2ZFaFozMUpqZlhtT2xGTXBLRUpEYk5UOGJSRGtlS3BmLUxKOU5yLUFodDFIMW05SEttd3RLSHN5ZUxhS1JTMGx0QXVDRkw4c1dTYVZUTXAzUEhwamVRMzNXYnVlRHFNcDJiUQ?oc=5",
       "topic": "incident",
-      "published": "2026-12-18T15:04:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "5c2cb7d6a805a9bd636e",
-      "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10YmRZaFZCTEhkNTRMeGZyQ2U4THJUek9aeXdyVy1yeVZXZ3g4Vm03YWU2NEJDaGdyT1dMTERpbi0tSXhqUUlLX2lUbjdlWHdQVXJEdHdPek01QjJkN2VOcmpsU2ZadTdDQ0U0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T12:45:34+09:00",
+      "published": "2026-12-18T15:05:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -414,6 +413,22 @@
       ],
       "followup": "피해 규모 정정",
       "country": "JP"
+    },
+    {
+      "id": "5c2cb7d6a805a9bd636e",
+      "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10YmRZaFZCTEhkNTRMeGZyQ2U4THJUek9aeXdyVy1yeVZXZ3g4Vm03YWU2NEJDaGdyT1dMTERpbi0tSXhqUUlLX2lUbjdlWHdQVXJEdHdPek01QjJkN2VOcmpsU2ZadTdDQ0U0?oc=5",
+      "topic": "incident",
+      "published": "2026-12-16T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
     },
     {
       "id": "b0e680058cbca43bdf99",
@@ -1200,6 +1215,20 @@
       "country": "KR"
     },
     {
+      "id": "180a5f78f098de800f63",
+      "title": "수이, 양자컴퓨터 위협 선제 대응…메인넷에 양자내성암호 도입",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SV1pkRnNKNVNtLTZoNWpSVjUzaWZFVmRVSVpyVE9ISWJSUDlxNzBERG8wdUNVbkVRT1l4N3VFSE5pS1VvdXNnZ0o1RE1wQQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-10T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ]
+    },
+    {
       "id": "1a33a697c653b6bd2474",
       "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
       "source": "보안뉴스",
@@ -1245,20 +1274,6 @@
       "reviewed": true,
       "tags": [
         "보안 정책"
-      ]
-    },
-    {
-      "id": "180a5f78f098de800f63",
-      "title": "수이, 양자컴퓨터 위협 선제 대응…메인넷에 양자내성암호 도입",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SV1pkRnNKNVNtLTZoNWpSVjUzaWZFVmRVSVpyVE9ISWJSUDlxNzBERG8wdUNVbkVRT1l4N3VFSE5pS1VvdXNnZ0o1RE1wQQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-10T11:09:11+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
       ]
     },
     {
@@ -1684,21 +1699,6 @@
       ],
       "country": "KR",
       "followup": "조사 결과"
-    },
-    {
-      "id": "50dd9dcb5346ceab2ca6",
-      "title": "美정부 잇단 해킹 피해…이번엔 국무부 결제망",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSV92SGE3Z1NwLVl0alhYaEU4WFdSdThtbVdaYlJhZWU3R1dNS2Z2MFhHRzlXRklWalo4aUZZUk53eDdVSVZsMEtRTG5ybG5nMjBoYnpHU1RuNlQwOE42ZWZDRHFXM1NZdHRBcFhfbzV3Y0NCMS14aVUzWGE2OUJ0UA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T15:12:14+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "US"
     },
     {
       "id": "9f3b4d307a51046cdac6",
