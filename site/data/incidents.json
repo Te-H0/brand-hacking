@@ -1,9 +1,219 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-17",
-  "updatedAt": "2026-12-18T00:00:29+09:00",
+  "reviewedOn": "2026-12-18",
+  "updatedAt": "2026-12-19T00:05:44+09:00",
   "organizations": [
+    {
+      "id": "mois-ai-lab",
+      "name": "행정안전부 AI 정부 실험실",
+      "category": "public",
+      "country": "KR",
+      "mark": "행안부",
+      "color": "blue",
+      "aliases": [
+        "AI 정부 실험실",
+        "공공 깃랩"
+      ]
+    },
+    {
+      "id": "hufs",
+      "name": "한국외국어대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "한국외국어",
+      "color": "blue",
+      "aliases": [
+        "한국외국어대학교"
+      ]
+    },
+    {
+      "id": "hannam-university",
+      "name": "한남대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "한남대학교",
+      "color": "blue",
+      "aliases": [
+        "한남대학교"
+      ]
+    },
+    {
+      "id": "hankyong-university",
+      "name": "한경국립대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "한경국립대",
+      "color": "blue",
+      "aliases": [
+        "한경국립대학교"
+      ]
+    },
+    {
+      "id": "sookmyung-university",
+      "name": "숙명여자대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "숙명여자대",
+      "color": "blue",
+      "aliases": [
+        "숙명여자대학교"
+      ]
+    },
+    {
+      "id": "hallym-university",
+      "name": "한림대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "한림대학교",
+      "color": "blue",
+      "aliases": [
+        "한림대학교"
+      ]
+    },
+    {
+      "id": "top-commerce",
+      "name": "탑커머스(레디몰)",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "탑커머스(",
+      "color": "blue",
+      "aliases": [
+        "탑커머스(레디몰)"
+      ]
+    },
+    {
+      "id": "fastview",
+      "name": "패스트뷰(뷰어스)",
+      "category": "platform",
+      "country": "KR",
+      "mark": "패스트뷰(",
+      "color": "blue",
+      "aliases": [
+        "패스트뷰(뷰어스)"
+      ]
+    },
+    {
+      "id": "nowon-ilc",
+      "name": "노원장애인자립생활센터어울림",
+      "category": "service",
+      "country": "KR",
+      "mark": "노원장애인",
+      "color": "blue",
+      "aliases": [
+        "노원장애인자립생활센터어울림"
+      ]
+    },
+    {
+      "id": "likey",
+      "name": "티피씨(라이키)",
+      "category": "platform",
+      "country": "KR",
+      "mark": "티피씨(라",
+      "color": "blue",
+      "aliases": [
+        "티피씨(라이키)"
+      ]
+    },
+    {
+      "id": "presbyterian-university",
+      "name": "장로회신학대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "장로회신학",
+      "color": "blue",
+      "aliases": [
+        "장로회신학대학교"
+      ]
+    },
+    {
+      "id": "mobile-retail-channel",
+      "name": "이동통신 판매점 유출 의심",
+      "category": "telecom",
+      "country": "KR",
+      "mark": "이동통신 ",
+      "color": "blue",
+      "aliases": [
+        "이동통신 판매점 유출 의심"
+      ]
+    },
+    {
+      "id": "sangsangin-plus-savings",
+      "name": "상상인플러스저축은행",
+      "category": "finance",
+      "country": "KR",
+      "mark": "상상인플러",
+      "color": "blue",
+      "aliases": [
+        "상상인플러스저축은행"
+      ]
+    },
+    {
+      "id": "mobirix",
+      "name": "모비릭스",
+      "category": "service",
+      "country": "KR",
+      "mark": "모비릭스",
+      "color": "blue",
+      "aliases": [
+        "모비릭스"
+      ]
+    },
+    {
+      "id": "national-aviation-museum",
+      "name": "국립항공박물관",
+      "category": "public",
+      "country": "KR",
+      "mark": "국립항공박",
+      "color": "blue",
+      "aliases": [
+        "국립항공박물관"
+      ]
+    },
+    {
+      "id": "daou-tech",
+      "name": "다우기술",
+      "category": "service",
+      "country": "KR",
+      "mark": "다우기술",
+      "color": "blue",
+      "aliases": [
+        "다우기술"
+      ]
+    },
+    {
+      "id": "posco-enc",
+      "name": "포스코이앤씨",
+      "category": "service",
+      "country": "KR",
+      "mark": "포스코이앤",
+      "color": "blue",
+      "aliases": [
+        "포스코이앤씨"
+      ]
+    },
+    {
+      "id": "savings-bank-association",
+      "name": "저축은행중앙회",
+      "category": "finance",
+      "country": "KR",
+      "mark": "저축은행중",
+      "color": "blue",
+      "aliases": [
+        "저축은행중앙회"
+      ]
+    },
+    {
+      "id": "kyunghee-university",
+      "name": "경희대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "경희대학교",
+      "color": "blue",
+      "aliases": [
+        "경희대학교"
+      ]
+    },
     {
       "id": "seoultech",
       "name": "서울과학기술대학교",
@@ -2602,6 +2812,576 @@
   ],
   "incidents": [
     {
+      "id": "mois-ai-lab-2026-12",
+      "org": "mois-ai-lab",
+      "status": "confirmed",
+      "type": "시스템 침해",
+      "title": "행정안전부 공공 깃랩 개발과제 반출 및 개인정보 무단 조회",
+      "summary": "외부인이 공공 깃랩에 관리자 권한으로 접근해 개발과제 69개를 반출하고 이용자 14명의 정보를 무단 조회했습니다. 행안부는 외부 전송 흔적을 확인하지 못했으며 피해자에게 개별 통지하고 관계기관에 신고했습니다.",
+      "occurred": "2026.10.13~10.19 관리자 권한 무단 접근",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "개발과제 69개 반출(외부 공개 25개 포함), 이용자 14명 개인정보 무단 조회. 반출 과제에는 개인정보 없음.",
+      "extentLabel": "14명 무단 조회",
+      "exposed": [
+        "소속 기관·성명·아이디·기관 이메일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "외부인이 공공 깃랩에 관리자 권한으로 접근해 개발과제 69개를 반출하고 이용자 14명의 정보를 무단 조회했습니다. 행안부는 외부 전송 흔적을 확인하지 못했으며 피해자에게 개별 통지하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "행정안전부 · 공식 설명자료",
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978342"
+        },
+        {
+          "name": "뉴스1 · 최초 보도",
+          "url": "https://www.news1.kr/local/moi/6391128"
+        }
+      ]
+    },
+    {
+      "id": "kyunghee-university-2026-12",
+      "org": "kyunghee-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "경희대학교 학사·행정 포털 개인정보 유출",
+      "summary": "경희대는 외부 공격자가 홈페이지와 학사·행정 포털에 접속해 재학생·졸업생·외국인 유학생 정보가 유출됐다고 밝혔습니다. 피해 범위는 조사 중입니다.",
+      "occurred": "2026.12.11 비인가 접근, 12.15 정황 확인",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [
+        "성명·아이디·암호화 비밀번호·신분 ID",
+        "휴대전화·집 전화·주민등록번호·외국인등록번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "경희대는 외부 공격자가 홈페이지와 학사·행정 포털에 접속해 재학생·졸업생·외국인 유학생 정보가 유출됐다고 밝혔습니다. 피해 범위는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "조선비즈 · 대학 발표",
+          "url": "https://biz.chosun.com/topics/topics_social/2026/12/18/ZBE4AHIL5FHVJKVUKIRMAYYEWY/"
+        }
+      ]
+    },
+    {
+      "id": "savings-bank-association-2026-12",
+      "org": "savings-bank-association",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "저축은행중앙회 광고심의시스템 개인정보 유출",
+      "summary": "외주 관리 시스템의 회원 계정이 도용돼 등록 회원 정보가 조회됐습니다. 중앙회는 금융위·금감원에 신고했습니다.",
+      "occurred": "2026.11.28 비인가 접속",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [
+        "소속·성명·부서·직함·ID·이메일·사무실 및 휴대전화 번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "외주 관리 시스템의 회원 계정이 도용돼 등록 회원 정보가 조회됐습니다. 중앙회는 금융위·금감원에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "이데일리 · 중앙회 발표",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04037686645679832"
+        }
+      ]
+    },
+    {
+      "id": "posco-enc-2026-12",
+      "org": "posco-enc",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "포스코이앤씨 더샵 홈페이지 회원정보 유출",
+      "summary": "더샵 회원정보 유출을 확인하고 KISA에 신고했습니다. 외부 해킹이 의심되며 경로와 대상은 조사 중입니다.",
+      "occurred": "2026.12.17 정황 인지",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [
+        "회원 ID·이름·생년월일·휴대전화·암호화 비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "더샵 회원정보 유출을 확인하고 KISA에 신고했습니다. 외부 해킹이 의심되며 경로와 대상은 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "더샵 · 공식 유출 안내",
+          "url": "https://www.thesharp.co.kr/pages/prj/prj_intro.aspx?hPROJECT_ID=P_324"
+        }
+      ]
+    },
+    {
+      "id": "daou-tech-sabangnet-2026-12",
+      "org": "daou-tech",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "다우기술 사방넷 API 인증키 탈취로 주문정보 유출",
+      "summary": "외부 공격자가 사방넷 API 인증키를 탈취해 주문정보를 다운로드했습니다. 회사는 취약 API를 폐기하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.16 공격, 12.17 인지",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [
+        "수취인 이름·전화번호·주소",
+        "송장·주문번호·상품·수량·결제금액·쇼핑몰·주문상태"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "외부 공격자가 사방넷 API 인증키를 탈취해 주문정보를 다운로드했습니다. 회사는 취약 API를 폐기하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "조선비즈 · 회사 공지",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/18/ZGSFXXYPFZHD7L5IR3Z65TVTUY/?outputType=amp"
+        }
+      ]
+    },
+    {
+      "id": "national-aviation-museum-2026-12",
+      "org": "national-aviation-museum",
+      "status": "confirmed",
+      "type": "권한 외 정보 열람",
+      "title": "국립항공박물관 내부 직원의 권한 외 개인정보 열람",
+      "summary": "업무상 열람 권한이 없는 내부 직원이 그룹웨어에서 임직원 정보를 열람한 사실을 확인하고 대상자에게 통지했습니다.",
+      "occurred": "2026.12.14 그룹웨어 열람",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [
+        "성명·직급·기본연봉·근무기간·성과급 지급액"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "업무상 열람 권한이 없는 내부 직원이 그룹웨어에서 임직원 정보를 열람한 사실을 확인하고 대상자에게 통지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "보안뉴스 · 피해자 통지",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148098"
+        }
+      ]
+    },
+    {
+      "id": "mobirix-2026-12",
+      "org": "mobirix",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "모비릭스 시스템 비인가 접근으로 개인정보 유출",
+      "summary": "외부인이 시스템에 접근해 개인정보 유출 및 유출 가능성이 확인됐습니다. 회사는 시스템과 접근 키 사용을 중지하고 조사에 착수했습니다.",
+      "occurred": "2026.12.08경",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [
+        "임직원 이름·회사 이메일",
+        "게임 이용자 식별값"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "외부인이 시스템에 접근해 개인정보 유출 및 유출 가능성이 확인됐습니다. 회사는 시스템과 접근 키 사용을 중지하고 조사에 착수했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "모비릭스 · 공식 공지",
+          "url": "https://mobirix.com/main/main.html"
+        }
+      ]
+    },
+    {
+      "id": "sangsangin-plus-savings-2026-12",
+      "org": "sangsangin-plus-savings",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "상상인플러스저축은행 고객 계좌정보 추가 침해",
+      "summary": "은행은 12월 16일 고객 개인신용정보의 유출을 확인했습니다. 계좌 비밀번호도 유출됐을 가능성이 있어 변경을 안내했습니다.",
+      "occurred": "2026.12.16 유출 확인",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [
+        "성명·사용자 ID·계좌번호",
+        "통장 비밀번호 4자리 유출 가능성"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "은행은 12월 16일 고객 개인신용정보의 유출을 확인했습니다. 계좌 비밀번호도 유출됐을 가능성이 있어 변경을 안내했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "전자신문 · 은행 안내",
+          "url": "https://www.etnews.com/20261218000416"
+        }
+      ]
+    },
+    {
+      "id": "mobile-retail-channel-2026-12",
+      "org": "mobile-retail-channel",
+      "status": "investigating",
+      "type": "개인정보 유출",
+      "title": "다크웹 국내 통신가입자 정보 판매, 경찰 수사",
+      "summary": "KBS가 확보한 자료 일부는 통신사 고객 정보와 일치했습니다. 경찰은 휴대전화 판매점에서 유출됐을 가능성을 수사하고 해외 공조를 요청했습니다.",
+      "occurred": "2026.11 초 판매 게시",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "KBS 확보 자료 11,172건, 일부 정보 일치. 전체 피해 규모 및 유출 경로 조사 중.",
+      "exposed": [
+        "이름·주민등록번호·전화번호·통신사·계약 조건",
+        "일부 추천인 이름·은행·계좌번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "suspected",
+          "text": "KBS가 확보한 자료 일부는 통신사 고객 정보와 일치했습니다. 경찰은 휴대전화 판매점에서 유출됐을 가능성을 수사하고 해외 공조를 요청했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "KBS · 취재 및 경찰 수사",
+          "url": "https://d2.kbs.co.kr/news/view?category=D&newsCode=8742212"
+        }
+      ],
+      "extentLabel": "확보 자료 11,172건"
+    },
+    {
+      "id": "hufs-research-2026-11",
+      "org": "hufs",
+      "status": "investigating",
+      "type": "시스템 침해",
+      "title": "한국외대 연구비관리시스템 침해 및 유출 정황",
+      "summary": "연구산학협력단은 외부 접근과 정보 유출 정황을 확인하고 서버를 차단했습니다. 피해 항목과 규모는 미공개입니다.",
+      "occurred": "2026.11.14 외부 접근 확인 및 서비스 중단",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "suspected",
+          "text": "연구산학협력단은 외부 접근과 정보 유출 정황을 확인하고 서버를 차단했습니다. 피해 항목과 규모는 미공개입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 대학 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209552"
+        }
+      ]
+    },
+    {
+      "id": "fastview-2026-12",
+      "org": "fastview",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "뷰어스 콘텐츠 제공사 관리자 시스템 개인정보 유출",
+      "summary": "외부 비인가 접근으로 CP 관리자 회원정보가 조회됐습니다. 회사는 정산 계좌 변경이나 정산금 지급에 영향이 없었다고 밝혔습니다.",
+      "occurred": "2026.12.08 약 36분간 접근",
+      "firstPublished": "2026-12-17",
+      "published": "2026-12-17",
+      "extent": "미공개",
+      "exposed": [
+        "이메일·회원번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "kind": "disclosed",
+          "text": "외부 비인가 접근으로 CP 관리자 회원정보가 조회됐습니다. 회사는 정산 계좌 변경이나 정산금 지급에 영향이 없었다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV · 회사 발표",
+          "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029280"
+        }
+      ]
+    },
+    {
+      "id": "top-commerce-2026-12",
+      "org": "top-commerce",
+      "status": "suspected",
+      "type": "개인정보 유출",
+      "title": "레디몰 쇼핑몰 회원정보 유출 가능성",
+      "summary": "외부의 비정상 접근과 일부 시스템 파일 다운로드 정황을 파악해 유출 가능성을 공지했습니다. 항목과 규모는 조사 중입니다.",
+      "occurred": "2026.12.10 정황 확인",
+      "firstPublished": "2026-12-17",
+      "published": "2026-12-17",
+      "extent": "미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "kind": "suspected",
+          "text": "외부의 비정상 접근과 일부 시스템 파일 다운로드 정황을 파악해 유출 가능성을 공지했습니다. 항목과 규모는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV · 회사 공지",
+          "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029282"
+        }
+      ]
+    },
+    {
+      "id": "presbyterian-university-2026-12",
+      "org": "presbyterian-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "장로회신학대 자이닉스 콘텐츠관리시스템 개인정보 유출",
+      "summary": "위탁업체 자이닉스 CMS의 취약점을 이용한 데이터베이스 반출이 확인됐습니다. 비밀번호는 해당 시스템에 저장되지 않았습니다.",
+      "occurred": "2026.11.16~12.02 외부 접근, 12.11 확인",
+      "firstPublished": "2026-12-16",
+      "published": "2026-12-16",
+      "extent": "미공개",
+      "exposed": [
+        "성명·아이디·이메일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "kind": "disclosed",
+          "text": "위탁업체 자이닉스 CMS의 취약점을 이용한 데이터베이스 반출이 확인됐습니다. 비밀번호는 해당 시스템에 저장되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 12월 16일 대학 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354"
+        }
+      ]
+    },
+    {
+      "id": "nowon-ilc-2026-12",
+      "org": "nowon-ilc",
+      "status": "investigating",
+      "type": "개인정보 유출",
+      "title": "노원어울림센터 홈페이지 회원정보 유출 정황",
+      "summary": "KISA로부터 해킹 정황을 통보받은 센터는 자료와 회원정보 일치를 확인하고 침해사고를 신고했습니다. 피해 범위를 조사 중입니다.",
+      "occurred": "2026.12.15 통보",
+      "firstPublished": "2026-12-16",
+      "published": "2026-12-16",
+      "extent": "미공개",
+      "exposed": [
+        "성명·이메일·연락처"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "kind": "suspected",
+          "text": "KISA로부터 해킹 정황을 통보받은 센터는 자료와 회원정보 일치를 확인하고 침해사고를 신고했습니다. 피해 범위를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV · 12월 16일 센터 공지",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029284"
+        }
+      ]
+    },
+    {
+      "id": "likey-2026-12",
+      "org": "likey",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "라이키 믹스패널 침해로 이용자 정보 유출",
+      "summary": "위탁 분석 서비스 믹스패널에서 이용자 프로필이 반출됐습니다. 라이키는 인증정보를 정비하고 피해 이용자에게 개별 통지했습니다.",
+      "occurred": "2026.12.01 반출, 12.10 통보",
+      "firstPublished": "2026-12-12",
+      "published": "2026-12-12",
+      "extent": "이용자 60명",
+      "exposed": [
+        "회원 식별번호·닉네임·성별·국가·성인 여부·가입 정보",
+        "광고 유입·추정 접속 지역·마지막 접속·관심 태그"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-12",
+          "kind": "disclosed",
+          "text": "위탁 분석 서비스 믹스패널에서 이용자 프로필이 반출됐습니다. 라이키는 인증정보를 정비하고 피해 이용자에게 개별 통지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 12월 12일 공식 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210335"
+        }
+      ],
+      "extentLabel": "60명"
+    },
+    {
+      "id": "sangsangin-plus-savings-2026-11",
+      "org": "sangsangin-plus-savings",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "상상인플러스저축은행 모바일 전자결재시스템 침해",
+      "summary": "내부 그룹웨어 모바일 전자결재시스템 침해로 장기 연체 대출 고객 관련 개인정보가 유출됐다고 공지했습니다.",
+      "occurred": "2026.11.28 외부 접근",
+      "firstPublished": "2026-11-30",
+      "published": "2026-11-30",
+      "extent": "미공개",
+      "exposed": [
+        "성명·주민등록번호·휴대전화번호·생년월일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "내부 그룹웨어 모바일 전자결재시스템 침해로 장기 연체 대출 고객 관련 개인정보가 유출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴스1 · 11월 30일 공지 인용",
+          "url": "https://www.news1.kr/finance/general-finance/6391572"
+        }
+      ]
+    },
+    {
+      "id": "hallym-university-research-2026-11",
+      "org": "hallym-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한림대학교 산학협력단 연구행정시스템 개인정보 유출",
+      "summary": "한림대학교 산학협력단은 연구관리시스템 침해로 이용자 정보가 유출됐다고 공식 공지했습니다. 시스템 보안조치와 피해 확인을 진행했습니다.",
+      "occurred": "2026.11.14 침해",
+      "firstPublished": "2026-11-16",
+      "published": "2026-11-16",
+      "extent": "947건, 중복 사용자 포함. 생년월일 포함 83건.",
+      "exposed": [
+        "ID·사용자명·소속·생년월일·사용자 및 재직 정보·가입일·최종 로그인"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "kind": "disclosed",
+          "text": "한림대학교 산학협력단은 연구관리시스템 침해로 이용자 정보가 유출됐다고 공식 공지했습니다. 시스템 보안조치와 피해 확인을 진행했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 11월 16일 대학 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209552"
+        }
+      ],
+      "extentLabel": "947건"
+    },
+    {
+      "id": "sookmyung-university-research-2026-11",
+      "org": "sookmyung-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "숙명여자대학교 산학협력단 연구행정시스템 개인정보 유출",
+      "summary": "숙명여자대학교 산학협력단은 연구관리시스템 침해로 이용자 정보가 유출됐다고 공식 공지했습니다. 시스템 보안조치와 피해 확인을 진행했습니다.",
+      "occurred": "2026.11.14 침해",
+      "firstPublished": "2026-11-16",
+      "published": "2026-11-16",
+      "extent": "1,359건(생년월일 포함 1,253건)",
+      "exposed": [
+        "성명·교번 또는 학번·부서·재직·가입 정보·생년월일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "kind": "disclosed",
+          "text": "숙명여자대학교 산학협력단은 연구관리시스템 침해로 이용자 정보가 유출됐다고 공식 공지했습니다. 시스템 보안조치와 피해 확인을 진행했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 11월 16일 대학 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209552"
+        }
+      ],
+      "extentLabel": "1,359건"
+    },
+    {
+      "id": "hankyong-university-research-2026-11",
+      "org": "hankyong-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한경국립대학교 산학협력단 연구행정시스템 개인정보 유출",
+      "summary": "한경국립대학교 산학협력단은 연구관리시스템 침해로 이용자 정보가 유출됐다고 공식 공지했습니다. 시스템 보안조치와 피해 확인을 진행했습니다.",
+      "occurred": "2026.11.14 침해",
+      "firstPublished": "2026-11-16",
+      "published": "2026-11-16",
+      "extent": "772건",
+      "exposed": [
+        "성명·ID·소속 부서·ERP 가입정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "kind": "disclosed",
+          "text": "한경국립대학교 산학협력단은 연구관리시스템 침해로 이용자 정보가 유출됐다고 공식 공지했습니다. 시스템 보안조치와 피해 확인을 진행했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 11월 16일 대학 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209552"
+        }
+      ],
+      "extentLabel": "772건"
+    },
+    {
+      "id": "hannam-university-research-2026-11",
+      "org": "hannam-university",
+      "status": "investigating",
+      "type": "시스템 침해",
+      "title": "한남대 연구비관리시스템 보안 침해",
+      "summary": "산학협력단은 연구비종합관리시스템 침해 및 서비스 중단을 공지했습니다. 개인정보 반출 여부는 확인 중입니다.",
+      "occurred": "2026.11 침해",
+      "firstPublished": "2026-11-16",
+      "published": "2026-11-16",
+      "extent": "미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "kind": "suspected",
+          "text": "산학협력단은 연구비종합관리시스템 침해 및 서비스 중단을 공지했습니다. 개인정보 반출 여부는 확인 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐 · 11월 16일 대학 공지",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209552"
+        }
+      ]
+    },
+    {
       "id": "seoultech-student-portal-2026-12",
       "org": "seoultech",
       "status": "confirmed",
@@ -4750,8 +5530,8 @@
       "summary": "LF는 외부인의 비인가 접근으로 LF몰 고객 15만 3,376명의 개인정보가 유출됐다고 공개했습니다. 관계기관에 신고하고 대상 고객에게 개별 통지했습니다.",
       "occurred": "2026.12.04 비인가 접근",
       "firstPublished": "2026-12-07",
-      "published": "2026-12-07",
-      "extent": "고객 153,376명",
+      "published": "2026-12-18",
+      "extent": "기존 고객 153,376명. 12월 15일 추가 유출 확인, 추가 규모 미공개.",
       "exposed": [
         "아이디·암호화된 비밀번호·이름·생년월일·휴대전화번호·성별·이메일"
       ],
@@ -4760,6 +5540,11 @@
           "date": "2026-12-07",
           "kind": "disclosed",
           "text": "LF는 외부인의 비인가 접근으로 LF몰 고객 15만 3,376명의 개인정보가 유출됐다고 공개했습니다. 관계기관에 신고하고 대상 고객에게 개별 통지했습니다."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "update",
+          "text": "LF는 후속 조사에서 12월 15일 일부 고객의 추가 유출을 확인했다고 밝혔습니다. 추가 피해 규모는 공개하지 않았으며 조사 중입니다."
         }
       ],
       "sources": [
@@ -4770,9 +5555,13 @@
         {
           "name": "연합뉴스 · LF몰 공지",
           "url": "https://www.yna.co.kr/view/AKR20261207128000030"
+        },
+        {
+          "name": "연합뉴스 · LF 추가 공지",
+          "url": "https://www.yna.co.kr/view/AKR20261218132600030"
         }
       ],
-      "extentLabel": "153,376명"
+      "extentLabel": "153,376명 이상"
     },
     {
       "id": "nhn-cloud-gwangju-2026-12",
