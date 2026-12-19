@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-19T13:55:59+09:00",
-  "checkedAt": "2026-12-19T13:55:59+09:00",
+  "updatedAt": "2026-12-19T17:57:02+09:00",
+  "checkedAt": "2026-12-19T17:57:02+09:00",
   "items": [
+    {
+      "id": "892874e57fa2c8ded298",
+      "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T17:39:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "2만6000여건"
+    },
+    {
+      "id": "7dfaec067b2ec3dea1ed",
+      "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yU0J5b2dfYm12cjZTbm5hUFllT1dPd1Y0RW9hb3dBdWJtZVdNNE1QVW9kSDRxeU5UNzFiTkdReWhCV09VelJwZzF1dEFJLXNGTWJxalJtRTRyTklTN2VUYVFUZ1c3Q2pCNEtV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T14:45:32+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "서비스 장애"
+      ],
+      "country": "KR",
+      "followup": "대응 안내"
+    },
+    {
+      "id": "557ff6daefb17131c3b3",
+      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNTNxbnpRX0lZWFNNYlY5SVgxMC1nS2xRekM2RWcwVjE4dDlub0QtUjQ0SzN1aWI1Q1NIdjZxUlY3aUdJS0FfYklfTjc3eXd6Rm80aDBZZDdKdndWOFUta2lMbl84bXVZMXZ5dQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T13:04:18+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "5fd375fa2ff09667ec64",
       "title": "영어시험 텝스 홈페이지 회원 개인정보 유출",
@@ -79,21 +127,6 @@
         "개인정보 유출"
       ],
       "country": "KR"
-    },
-    {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T17:47:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "country": "US"
     },
     {
       "id": "5f3b607c08daecc603f5",
@@ -625,6 +658,21 @@
         "보안 정책"
       ],
       "country": "GB"
+    },
+    {
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T14:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": "US"
     },
     {
       "id": "4eae49e06b9abcb4d03c",
@@ -1657,22 +1705,6 @@
       ]
     },
     {
-      "id": "b3f028e098f6db50b077",
-      "title": "“계정 여러 개 동시에” 미끼... 유튜브 영상 1000여 개로 로블록스 이용자 정보 탈취",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNHMzNy1zUjRfTmRMWDZxak9zU0d0V2FlYzRUVHJULV9zZjQzTWZPdjQyX2F0anh2Vm0zc09ydkZiS3p0c1RMcVFxcmpEUTE5WF9velNYYktUYkpCMmxlV2FyQThsbmJzaVZF?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T17:26:17+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안",
-        "개인정보 유출"
-      ],
-      "country": null
-    },
-    {
       "id": "b5a24c9a1665542a56b0",
       "title": "클라우드플레어, 양자내성암호 전환 2년 앞당긴다… \"2027년 완료 목표\"",
       "source": "Chosunbiz",
@@ -1684,23 +1716,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "ac2bb853990d07b669a2",
-      "title": "경찰, NH투자증권·삼성증권 ‘개인정보 유출’ 내사",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3A1SmtlX2Y5ZkxkaHJGX0pGc19vMDdWLUpLTVlFQzliZERET05sMFRVeGZMLUIwaDFFbWFXb1NvMURkVUJaVnAwQkhFY0F0cHVSYy0wYjZmNkVVdWsxY2ltOUZnbDNfOVVuSHU2aktWdDk1dWthLU5heGZqdm5rWFdkYUJwNy1lTXfSAZ4BQVVfeXFMT21abmQ2UUFvZ0ptZUViYzhUQzhZVFZMUG9TRUVQdlpRSGdKZHNkRVRxNFRldUZ0ZlIydUMxcjZKNFd1SWF2VDJvdFlLSFNDajdqNklHTnJSZlJneldqTWhFTVVwQXBfOC1Dcl9uTVVLWE1yMVBhNnU1QnJEV2FnMlB2eEpyeXJVeEtsZXVEMGhQNXRwRktsTzZiWGpDWEE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T16:17:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities",
-        "nh-investment"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ]
     },
     {
@@ -1888,21 +1903,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
