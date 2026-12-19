@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-19T08:01:54+09:00",
-  "checkedAt": "2026-12-19T08:01:54+09:00",
+  "updatedAt": "2026-12-19T11:03:54+09:00",
+  "checkedAt": "2026-12-19T11:03:54+09:00",
   "items": [
+    {
+      "id": "7a3e43281bdbb7b27de1",
+      "title": "MS, 양자내성암호 전환 2027년 말로 2년 앞당겨…\"AI가 암호 위협 키워\"",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oNG1HMmRNdW9tNi1VNXFWczNGYXU3SVh6VFowSENzUnBMcmw3WWdpa0lLR2VEdmNfUkxhTVhZTTRpRVJaaXdxZmh1ampLZ2pVSnY4cTItOTJBRVZiaUs1SWZrWi0?oc=5",
+      "topic": "tech",
+      "published": "2026-12-19T07:12:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
+      ],
+      "country": null
+    },
     {
       "id": "9630977262f819fe6dc7",
       "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
@@ -1219,6 +1235,21 @@
       ]
     },
     {
+      "id": "5a5851cd57970f80d91b",
+      "title": "인증 없이 데이터 읽고 바꿀 수도... SAP, 위험도 만점 결함 2개 등 12월 보안 패치",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tY0NDaG1aN0hTUzdEdzJPZ0gxOEhFQzFDQjNkdHBGYk4wNkVTUDlEel9VUUh5azY1QjlfbnRCLXlmMW82VjlUMFZvNS04dmVaaVY3WFhUMGhvM0gwMUN0S0V3ZVRneDhhcmNr?oc=5",
+      "topic": "tech",
+      "published": "2026-12-10T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ]
+    },
+    {
       "id": "180a5f78f098de800f63",
       "title": "수이, 양자컴퓨터 위협 선제 대응…메인넷에 양자내성암호 도입",
       "source": "전자신문",
@@ -1248,21 +1279,6 @@
         "개인정보 유출"
       ],
       "extentLabel": "약 45만 건"
-    },
-    {
-      "id": "5a5851cd57970f80d91b",
-      "title": "인증 없이 데이터 읽고 바꿀 수도... SAP, 위험도 만점 결함 2개 등 12월 보안 패치",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tY0NDaG1aN0hTUzdEdzJPZ0gxOEhFQzFDQjNkdHBGYk4wNkVTUDlEel9VUUh5azY1QjlfbnRCLXlmMW82VjlUMFZvNS04dmVaaVY3WFhUMGhvM0gwMUN0S0V3ZVRneDhhcmNr?oc=5",
-      "topic": "tech",
-      "published": "2026-12-10T14:34:32+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "보안 업데이트"
-      ]
     },
     {
       "id": "afcf1fc2e95bedef636c",
@@ -1838,21 +1854,6 @@
       "reviewed": true,
       "tags": [
         "개발 기술"
-      ]
-    },
-    {
-      "id": "ee01ad3b4b5e9cc786be",
-      "title": "독일, ‘AI 암호체계 해독설’ 검토 착수...보안 책임자 “그런 증거 없어”",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdGZ2ZWhtOUh1b0VSZHhCejJyQlcwSUZRUElOaGhiam1GcGV6b0tFWEE0MEJ6ejQwSl9ZNG5rWXVsNTZjd0szMEVCT2JwZFV5MVJrVTI0Qk9OdWQyZU1fQVoyNHdZX0FobWFjQldxOA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T17:00:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "AI 보안"
       ]
     },
     {
