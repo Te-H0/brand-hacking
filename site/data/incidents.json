@@ -1,9 +1,174 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-18",
-  "updatedAt": "2026-12-19T00:05:44+09:00",
+  "reviewedOn": "2026-12-19",
+  "updatedAt": "2026-12-20T00:04:47+09:00",
   "organizations": [
+    {
+      "id": "nc-dinos",
+      "name": "NC 다이노스",
+      "category": "service",
+      "country": "KR",
+      "mark": "NC 다이노",
+      "color": "blue",
+      "aliases": [
+        "NC 다이노스"
+      ]
+    },
+    {
+      "id": "hankan",
+      "name": "한칸",
+      "category": "platform",
+      "country": "KR",
+      "mark": "한칸",
+      "color": "blue",
+      "aliases": [
+        "한칸"
+      ]
+    },
+    {
+      "id": "korea-invention-promotion",
+      "name": "한국발명진흥회",
+      "category": "public",
+      "country": "KR",
+      "mark": "한국발명진흥",
+      "color": "blue",
+      "aliases": [
+        "한국발명진흥회"
+      ]
+    },
+    {
+      "id": "u1-university",
+      "name": "유원대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "유원대학교",
+      "color": "blue",
+      "aliases": [
+        "유원대학교"
+      ]
+    },
+    {
+      "id": "haezoom-kuru",
+      "name": "해줌·쿠루",
+      "category": "service",
+      "country": "KR",
+      "mark": "해줌·쿠루",
+      "color": "blue",
+      "aliases": [
+        "해줌·쿠루"
+      ]
+    },
+    {
+      "id": "myongji-hospital",
+      "name": "명지병원",
+      "category": "service",
+      "country": "KR",
+      "mark": "명지병원",
+      "color": "blue",
+      "aliases": [
+        "명지병원"
+      ]
+    },
+    {
+      "id": "webzen",
+      "name": "웹젠",
+      "category": "platform",
+      "country": "KR",
+      "mark": "웹젠",
+      "color": "blue",
+      "aliases": [
+        "웹젠"
+      ]
+    },
+    {
+      "id": "kwater",
+      "name": "한국수자원공사",
+      "category": "public",
+      "country": "KR",
+      "mark": "한국수자원공",
+      "color": "blue",
+      "aliases": [
+        "한국수자원공사"
+      ]
+    },
+    {
+      "id": "dongsung-pharm",
+      "name": "동성제약",
+      "category": "other",
+      "country": "KR",
+      "mark": "동성제약",
+      "color": "blue",
+      "aliases": [
+        "동성제약"
+      ]
+    },
+    {
+      "id": "nonghyup-mall",
+      "name": "농협경제지주 농협몰",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "농협경제지주",
+      "color": "blue",
+      "aliases": [
+        "농협경제지주 농협몰"
+      ]
+    },
+    {
+      "id": "sartorius-korea-biotech",
+      "name": "싸토리우스코리아바이오텍",
+      "category": "other",
+      "country": "KR",
+      "mark": "싸토리우스코",
+      "color": "blue",
+      "aliases": [
+        "싸토리우스코리아바이오텍"
+      ]
+    },
+    {
+      "id": "kyobo-scholar",
+      "name": "교보문고",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "교보문고",
+      "color": "blue",
+      "aliases": [
+        "교보문고"
+      ]
+    },
+    {
+      "id": "teps",
+      "name": "서울대학교 텝스관리위원회",
+      "category": "education",
+      "country": "KR",
+      "mark": "서울대학교 ",
+      "color": "blue",
+      "aliases": [
+        "서울대학교 텝스관리위원회"
+      ]
+    },
+    {
+      "id": "hancom-with",
+      "name": "한컴위드",
+      "category": "service",
+      "country": "KR",
+      "mark": "한컴위드",
+      "color": "blue",
+      "aliases": [
+        "한컴위드"
+      ]
+    },
+    {
+      "id": "hoban-h1-club",
+      "name": "호반써밋 H1 CLUB",
+      "category": "service",
+      "country": "KR",
+      "mark": "호반써밋 H",
+      "color": "blue",
+      "aliases": [
+        "호반써밋 H1 CLUB"
+      ]
+    },
     {
       "id": "mois-ai-lab",
       "name": "행정안전부 AI 정부 실험실",
@@ -2812,6 +2977,525 @@
   ],
   "incidents": [
     {
+      "id": "hoban-h1-club-2026-12",
+      "org": "hoban-h1-club",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "호반 H1 클럽 회원정보 데이터베이스 개인정보 유출",
+      "summary": "홈페이지를 거쳐 회원정보 데이터베이스에 외부인이 무단 접근해 일부 고객 정보가 유출됐습니다. 12월 17일 인지하고 18일 관계기관에 신고했으며 예약 정보의 추가 유출 여부를 조사 중입니다.",
+      "occurred": "2026.12.13 04:18~12.14 11:21",
+      "firstPublished": "2026-12-19",
+      "published": "2026-12-19",
+      "extent": "일부 회원, 피해 인원 미공개",
+      "exposed": [
+        "성명·회원번호·휴대전화·주소·이메일·주민등록번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "disclosed",
+          "text": "홈페이지를 거쳐 회원정보 데이터베이스에 외부인이 무단 접근해 일부 고객 정보가 유출됐습니다. 12월 17일 인지하고 18일 관계기관에 신고했으며 예약 정보의 추가 유출 여부를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "H1 CLUB 공식 공지(12월 19일 게시)",
+          "url": "https://www.h1club.co.kr/html/board/notice_view.asp?BOARDPID=499"
+        }
+      ]
+    },
+    {
+      "id": "hancom-with-2026-12",
+      "org": "hancom-with",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한컴위드 홈페이지 및 이메일 백업 서버 개인정보 유출",
+      "summary": "홈페이지와 미사용 외부 이메일 백업 서버에 각각 불법 접근이 발생했습니다. 회사는 12월 10일 유출을 확인했으며 18일 피해자에게 개별 안내하고 서버를 격리했습니다.",
+      "occurred": "2026.11.25~12.08",
+      "firstPublished": "2026-12-19",
+      "published": "2026-12-19",
+      "extent": "이메일 백업 서버 25,903건, 홈페이지 제품 문의 158건. 18일 개별 통지에는 25,072명 확인으로 기재됐으며 집계 기준과 중복 여부 미확인.",
+      "exposed": [
+        "성명·생년월일·성별·전화번호·이메일·주소",
+        "회사명·부서·직급"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "disclosed",
+          "text": "홈페이지와 미사용 외부 이메일 백업 서버에 각각 불법 접근이 발생했습니다. 회사는 12월 10일 유출을 확인했으며 18일 피해자에게 개별 안내하고 서버를 격리했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029389"
+        }
+      ],
+      "extentLabel": "25,072명 확인"
+    },
+    {
+      "id": "teps-2026-12",
+      "org": "teps",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "텝스(TEPS) 홈페이지 해킹으로 회원 개인정보 유출",
+      "summary": "외부 공격으로 회원 정보가 유출됐으며 17일 사고를 인지한 뒤 홈페이지 접근을 차단하고 KISA에 신고했습니다. 시험 접수 기한을 27일까지 연장했습니다.",
+      "occurred": "2026.12.14 00:17~12.16 10:30",
+      "firstPublished": "2026-12-19",
+      "published": "2026-12-19",
+      "extent": "피해 회원 수 미공개",
+      "exposed": [
+        "아이디·성명·생년월일·휴대전화번호·가입일시·내부 관리 고유번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "disclosed",
+          "text": "외부 공격으로 회원 정보가 유출됐으며 17일 사고를 인지한 뒤 홈페이지 접근을 차단하고 KISA에 신고했습니다. 시험 접수 기한을 27일까지 연장했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121902007"
+        }
+      ]
+    },
+    {
+      "id": "kyobo-scholar-2026-12",
+      "org": "kyobo-scholar",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "교보문고 학회·학술지 홈페이지 회원 DB 개인정보 유출",
+      "summary": "학회 및 학술지 홈페이지 관리 서비스의 회원 DB에 비인가 접근이 발생했습니다. 16일 유출 정황을 확인했으며 19일 학회 및 연구소 사이트가 공통 안내를 게시했습니다.",
+      "occurred": "2026.12.16 유출 정황 인지",
+      "firstPublished": "2026-12-19",
+      "published": "2026-12-19",
+      "extent": "12월 19일 언론이 최소 42개 사이트에서 유출 안내 게시를 확인. 피해 회원 수 미공개.",
+      "exposed": [
+        "회원 아이디·비밀번호 등"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "disclosed",
+          "text": "학회 및 학술지 홈페이지 관리 서비스의 회원 DB에 비인가 접근이 발생했습니다. 16일 유출 정황을 확인했으며 19일 학회 및 연구소 사이트가 공통 안내를 게시했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029391"
+        }
+      ],
+      "extentLabel": "최소 42곳 공지"
+    },
+    {
+      "id": "sartorius-korea-biotech-2026-12",
+      "org": "sartorius-korea-biotech",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "싸토리우스코리아바이오텍 거래처 개인정보 유출",
+      "summary": "16일 시스템 무단 접근을 인지하고 17일 유출을 확인했습니다. 침해 시스템을 차단하고 KISA 및 개인정보위에 신고했으며 구체적인 유출 항목과 대상은 조사 중입니다.",
+      "occurred": "2026.12.16 접근 인지, 12.17 확인",
+      "firstPublished": "2026-12-19",
+      "published": "2026-12-19",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "거래처 담당자 성명·소속·직책·연락처·이메일(가능 항목)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "disclosed",
+          "text": "16일 시스템 무단 접근을 인지하고 17일 유출을 확인했습니다. 침해 시스템을 차단하고 KISA 및 개인정보위에 신고했으며 구체적인 유출 항목과 대상은 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029387"
+        }
+      ]
+    },
+    {
+      "id": "dongsung-pharm-2026-12",
+      "org": "dongsung-pharm",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "동성제약 랜섬웨어 조사 중 고객·임직원 개인정보 유출 확인",
+      "summary": "14일 파일서버 랜섬웨어 감염을 확인해 로그를 조사하던 중 4월 무단 접근으로 개인정보 파일이 반출된 사실을 파악했습니다. 서버 격리와 KISA 신고 후 추가 피해를 조사 중입니다.",
+      "occurred": "2026.04.21 파일 반출, 12.14 랜섬웨어 확인",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "고객 이름·전화번호·안심번호·이메일·주소",
+        "임직원 성명·성별·나이·근태·직급·주민등록번호 등"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "14일 파일서버 랜섬웨어 감염을 확인해 로그를 조사하던 중 4월 무단 접근으로 개인정보 파일이 반출된 사실을 파악했습니다. 서버 격리와 KISA 신고 후 추가 피해를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "보안뉴스",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148110"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029386"
+        }
+      ]
+    },
+    {
+      "id": "kwater-2026-12",
+      "org": "kwater",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한국수자원공사 인사·전자조달 및 지방상수도 정보 유출",
+      "summary": "인사 및 전자조달 시스템의 개인정보 유출이 확인됐고 지방상수도 시스템에서도 유출 정황을 발견했습니다. 외부 접속 차단과 긴급 보안조치 후 피해 규모를 파악하고 있습니다.",
+      "occurred": "2026.12.16 유출 확인 시작",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-19",
+      "extent": "인사 8,429명 및 조달 7,173명 유출 확인, 시스템별 단순 합계 15,602명. 상수도 1,000명은 유출 정황, 주민등록번호 유출 85명.",
+      "exposed": [
+        "성명·연락처·주민등록번호·도장·서명",
+        "직원 사번·소속·직급·사내 연락처",
+        "상수도 수용가번호·주소(정황)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "인사 및 전자조달 시스템의 개인정보 유출이 확인됐고 지방상수도 시스템에서도 유출 정황을 발견했습니다. 외부 접속 차단과 긴급 보안조치 후 피해 규모를 파악하고 있습니다."
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "update",
+          "text": "해외 해킹 포럼에서 전자조달·설계 문서 등 보유 주장이 제기됐습니다. 실제 자료 확보와 기존 침해의 연관성은 확인되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210364"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029384"
+        },
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210365"
+        }
+      ],
+      "extentLabel": "15,602명 확인(단순 합산)"
+    },
+    {
+      "id": "webzen-2026-12",
+      "org": "webzen",
+      "status": "suspected",
+      "type": "개인정보 유출",
+      "title": "웹젠 뮤 모나크 운영 관리 서버 개인정보 유출 정황",
+      "summary": "수탁사가 관리하는 서버에서 일부 고객 정보 유출 정황을 확인하고 서버를 중지한 뒤 KISA에 신고했습니다. 실제 유출 여부와 대상은 조사 중입니다.",
+      "occurred": "2026.12.17 외부 접근 의심, 12.18 유출 정황 인지",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "대상 고객 수 미공개",
+      "exposed": [
+        "계정번호·서버·캐릭터명·레벨·전투력·접속 기록·포인트 변동·구매내역(가능 항목)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "수탁사가 관리하는 서버에서 일부 고객 정보 유출 정황을 확인하고 서버를 중지한 뒤 KISA에 신고했습니다. 실제 유출 여부와 대상은 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "웹젠 공식 공지",
+          "url": "https://mumonarch.webzen.co.kr/board/538/detail/453109"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029385"
+        }
+      ]
+    },
+    {
+      "id": "myongji-hospital-2026-12",
+      "org": "myongji-hospital",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "명지병원 모바일 프로그램 환자 개인정보 유출",
+      "summary": "모바일 프로그램을 통해 일부 환자의 검사 목록과 예약 일시가 유출됐습니다. 프로그램 접근을 차단하고 관계기관에 신고했으며 유출 대상 환자에게 안내했습니다.",
+      "occurred": "발생 시점 미공개",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "일부 환자, 피해 규모 미공개",
+      "exposed": [
+        "검사목록(결과값 제외)·예약일시"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "모바일 프로그램을 통해 일부 환자의 검사 목록과 예약 일시가 유출됐습니다. 프로그램 접근을 차단하고 관계기관에 신고했으며 유출 대상 환자에게 안내했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "명지병원 공식 공지",
+          "url": "https://mjh.or.kr/main/contents.do?a_num=89567953&b_num=17846&proc_type=view"
+        }
+      ]
+    },
+    {
+      "id": "incheon-airport-facility-2026-12",
+      "org": "incheon-airport-facility",
+      "status": "suspected",
+      "type": "개인정보 유출",
+      "title": "인천공항시설관리 위탁 ERP 침투 및 개인정보 유출 가능성",
+      "summary": "더존비즈온 D-Cloud 위탁 ERP 서버에서 별도의 침입 정황을 확인해 재·퇴직 임직원과 거래처에 정보 유출 가능성을 알렸습니다. 사고 경위와 유출 여부를 조사 중입니다.",
+      "occurred": "2026.12.09~12.12 침투, 12.15 인지",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "피해 규모 미공개",
+      "exposed": [
+        "인적·인사·근태·급여·가족·건강정보 등(가능 항목)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "더존비즈온 D-Cloud 위탁 ERP 서버에서 별도의 침입 정황을 확인해 재·퇴직 임직원과 거래처에 정보 유출 가능성을 알렸습니다. 사고 경위와 유출 여부를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "인천공항시설관리 공식 공지 목록",
+          "url": "https://www.airportfc.co.kr/"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029378"
+        }
+      ]
+    },
+    {
+      "id": "nonghyup-mall-2026-12",
+      "org": "nonghyup-mall",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "농협몰 고객 개인정보 및 암호화 결제정보 유출",
+      "summary": "온라인 쇼핑몰에 외부 불법 접근이 발생해 일부 고객 정보가 유출됐습니다. 암호화 정보는 암호화된 상태로 유출됐고 복호화 키는 유출되지 않은 것으로 확인했습니다. 피해 고객 비밀번호를 초기화하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.10 20:10",
+      "firstPublished": "2026-12-15",
+      "published": "2026-12-15",
+      "extent": "피해 고객 규모 미공개",
+      "exposed": [
+        "회원·주문·배송 정보",
+        "암호화 회원 비밀번호·생년월일·카드번호·유효기간·CVC·계좌번호·CI 등(가능 항목)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "kind": "disclosed",
+          "text": "온라인 쇼핑몰에 외부 불법 접근이 발생해 일부 고객 정보가 유출됐습니다. 암호화 정보는 암호화된 상태로 유출됐고 복호화 키는 유출되지 않은 것으로 확인했습니다. 피해 고객 비밀번호를 초기화하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "제로위즈 · 공지 게시일 확인",
+          "url": "https://zerowiz.com/magazine/news/2026-12-19-nonghyup-mall-breach-card-cvc-account"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029380"
+        }
+      ]
+    },
+    {
+      "id": "u1-university-2026-12",
+      "org": "u1-university",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "유원대학교 LMS 침해 및 개인정보 무단 조회",
+      "summary": "LMS가 해킹으로 중단됐으며 12월 18일 추가 공지에서 일부 이용자의 개인정보가 외부인에게 조회됐다고 밝혔습니다. 교육부와 개인정보위에 신고했습니다.",
+      "occurred": "2026.11.24 불법 접근, 12.08 인지",
+      "firstPublished": "2026-12-09",
+      "published": "2026-12-18",
+      "extent": "전체 피해 규모 미공개. 유출된 정보로 신원을 특정하지 못한 이용자 19명 확인.",
+      "exposed": [
+        "LMS 아이디·교번(학번·사번)·성명·휴대전화번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "대학은 LMS 침해 및 서비스 중단을 안내했습니다."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "update",
+          "text": "LMS가 해킹으로 중단됐으며 12월 18일 추가 공지에서 일부 이용자의 개인정보가 외부인에게 조회됐다고 밝혔습니다. 교육부와 개인정보위에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029383"
+        },
+        {
+          "name": "PAGES News · 최초 침해 안내일 확인",
+          "url": "https://news.pages.kr/hacking/2026-12-u1-lms"
+        }
+      ],
+      "extentLabel": "19명 신원 미특정"
+    },
+    {
+      "id": "haezoom-kuru-2026-12",
+      "org": "haezoom-kuru",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "해줌·쿠루 개인·사업자 고객정보 유출",
+      "summary": "12월 4일 외부 해킹으로 일부 고객 정보가 유출됐습니다. 추가 유출 가능성이 있는 대상을 조사하며 비정상 접근 경로를 차단하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.04",
+      "firstPublished": "2026-12-07",
+      "published": "2026-12-07",
+      "extent": "일부 고객, 피해 규모 미공개",
+      "exposed": [
+        "개인 이메일·휴대전화·암호화 비밀번호·주소·일부 계좌정보",
+        "사업자 이름·사업자번호·API 토큰·사이트 로그인 정보 등"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "12월 4일 외부 해킹으로 일부 고객 정보가 유출됐습니다. 추가 유출 가능성이 있는 대상을 조사하며 비정상 접근 경로를 차단하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "해줌·쿠루 공식 공지",
+          "url": "https://www.haezoom.com/cscenter/?tab=notice"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029382"
+        }
+      ]
+    },
+    {
+      "id": "korea-invention-promotion-2026-11",
+      "org": "korea-invention-promotion",
+      "status": "confirmed",
+      "type": "시스템 침해",
+      "title": "한국발명진흥회 아이디어로 플랫폼 시스템 침해",
+      "summary": "파일 등록 기능의 취약점으로 악성 프로그램이 설치되고 데이터 62MB가 외부로 전송됐습니다. 관계기관과의 정밀 조사 결과 해당 데이터나 저장장치에서 개인정보 유출이 확인되지 않았습니다.",
+      "occurred": "2026.11.06~11.11",
+      "firstPublished": "2026-11-14",
+      "published": "2026-12-14",
+      "extent": "62MB 데이터 반출, 개인정보 유출 사실 없음 확인.",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-11-14",
+          "kind": "disclosed",
+          "text": "일부 서버의 침해와 62MB 데이터 외부 전송을 공개하고 첨부파일 개인정보 유출 가능성을 안내했습니다."
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "update",
+          "text": "정밀 조사 결과 개인정보 유출 사실이 확인되지 않았다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "아이디어로 공식 최초 공지",
+          "url": "https://www.ipmarket.or.kr/idearo/service/moduidea/nct/noticeDetail.do?crntMnuId=CUST_1&nctId=NOT_00000000000000003371&pageIndex=1&pageNm=Customer"
+        },
+        {
+          "name": "아이디어로 공식 조사 결과",
+          "url": "https://www.ipmarket.or.kr/idearo/service/moduidea/nct/noticeDetail.do?crntMnuId=CUST_1&nctId=NOT_00000000000000003390&pageIndex=1&pageNm=Customer"
+        }
+      ]
+    },
+    {
+      "id": "nc-dinos-2026-12",
+      "org": "nc-dinos",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "NC 다이노스 홈페이지 회원 개인정보 유출",
+      "summary": "유출된 접속 키로 비인가 접근이 이뤄져 회원정보가 유출됐습니다. 12월 1일 인지 후 접속 키 및 공격 IP를 차단하고 관계기관에 신고했습니다.",
+      "occurred": "2026.11.29",
+      "firstPublished": "2026-12-02",
+      "published": "2026-12-02",
+      "extent": "피해 회원 수 미공개",
+      "exposed": [
+        "아이디·이름·암호화 비밀번호·성별·생년월일·연락처·주소·CI·DI",
+        "만 14세 미만 회원 법정대리인 CI·DI"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "kind": "disclosed",
+          "text": "유출된 접속 키로 비인가 접근이 이뤄져 회원정보가 유출됐습니다. 12월 1일 인지 후 접속 키 및 공격 IP를 차단하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "조선비즈",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/03/HIY2EJ3Z7BECNHWGGSZAVZQCTQ/"
+        },
+        {
+          "name": "내외경제TV · 공지일 확인",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028338"
+        }
+      ]
+    },
+    {
+      "id": "hankan-2026-11",
+      "org": "hankan",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한칸 렌탈 플랫폼 고객·입점업체 개인정보 유출",
+      "summary": "서버 설정 오류가 악용돼 데이터베이스와 복호화 관련 설정 파일이 반출됐습니다. 회원과 주문 고객, 입점업체 정보가 유출됐으며 서비스 중단 및 보안키 교체 후 관계기관에 신고했습니다.",
+      "occurred": "2026.11.20",
+      "firstPublished": "2026-11-22",
+      "published": "2026-11-22",
+      "extent": "전체 피해 규모 미공개. 사업자등록증에 주민등록번호가 포함된 피해 고객 2명에게 개별 안내.",
+      "exposed": [
+        "회원 식별·연락처·비밀번호(일방향 암호화)",
+        "주문·행사·현장 도면·환불 계좌",
+        "입점업체 정산계좌·복호화 관련 설정"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "kind": "disclosed",
+          "text": "서버 설정 오류가 악용돼 데이터베이스와 복호화 관련 설정 파일이 반출됐습니다. 회원과 주문 고객, 입점업체 정보가 유출됐으며 서비스 중단 및 보안키 교체 후 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210351"
+        }
+      ],
+      "extentLabel": "2명 주민등록번호 유출"
+    },
+    {
       "id": "mois-ai-lab-2026-12",
       "org": "mois-ai-lab",
       "status": "confirmed",
@@ -4726,7 +5410,7 @@
       "summary": "페이소프트는 외부 침입으로 정기결제 동의서 이미지가 유출됐다고 공지했습니다. 동의서에 따라 결제정보도 포함될 수 있습니다.",
       "occurred": "2026.11.28~11.29",
       "firstPublished": "2026-12-01",
-      "published": "2026-12-01",
+      "published": "2026-12-18",
       "extent": "납부자 6,694명",
       "extentLabel": "6,694명",
       "exposed": [
@@ -4737,12 +5421,25 @@
           "date": "2026-12-01",
           "kind": "disclosed",
           "text": "페이소프트는 외부 침입으로 정기결제 동의서 이미지가 유출됐다고 공지했습니다. 동의서에 따라 결제정보도 포함될 수 있습니다."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "update",
+          "text": "운영 솔루션 에듀클릭 홈페이지가 사고 관련 시스템 점검으로 축소 운영됐습니다. 별도 침해 및 학원생·학부모 실제 유출 여부는 확인되지 않았습니다."
         }
       ],
       "sources": [
         {
           "name": "내외경제TV · 페이소프트 통지",
           "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028555"
+        },
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210352"
+        },
+        {
+          "name": "에듀클릭 운영 안내",
+          "url": "https://educlick.co.kr/"
         }
       ]
     },
@@ -5683,6 +6380,11 @@
           "text": "고객상담 위탁업체 메타엠은 외부인의 불법 접근으로 일부 고객의 전화번호와 상담 대화 등이 무단 조회되거나 반출됐다고 공지했습니다."
         },
         {
+          "date": "2026-11-14",
+          "kind": "update",
+          "text": "번개장터는 고객상담 위탁업체 침해로 상담 기록 및 연락처 유출 가능성을 안내했습니다. 실제 유출 여부는 당시 확정되지 않았습니다."
+        },
+        {
           "date": "2026-12-07",
           "kind": "update",
           "text": "추가 공지에서 회사는 11월 4일경 최초 침입 정황과 임직원 로그인 아이디·비밀번호의 유출 사실을 공개했습니다. 전체 피해 범위는 공개되지 않았습니다."
@@ -5696,6 +6398,10 @@
         {
           "name": "데일리시큐 · 메타엠 추가 공지",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=210041"
+        },
+        {
+          "name": "번개장터 공식 고객 안내",
+          "url": "https://help.bunjang.co.kr/notice/1099"
         }
       ]
     },
