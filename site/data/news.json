@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-19T21:05:12+09:00",
-  "checkedAt": "2026-12-19T21:05:12+09:00",
+  "updatedAt": "2026-12-19T23:56:47+09:00",
+  "checkedAt": "2026-12-19T23:56:47+09:00",
   "items": [
+    {
+      "id": "a3cd7c36f72f9ba19371",
+      "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yLWItMVBVMjRlYmF3Z2lhNXpZbE1zclMxRVNiNjRBUnRsZkF3RlRQZXVMcEh3aWJ0MnFXOWgwRVFRTF9OeEdnUXVadm5HTlp6QmY0eFZXVGFpSjZIRUxLMFJxVEItQTdBS0pTNQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T22:16:22+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "랜섬웨어"
+      ],
+      "country": null
+    },
     {
       "id": "a0b6acd4b4743e2a8b77",
       "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
@@ -1670,23 +1686,6 @@
         "보안 정책",
         "AI 보안"
       ]
-    },
-    {
-      "id": "ce0481bd088b67132008",
-      "title": "LG엔솔, 사흘 만에 13곳 재가동…해킹 피해 가르는 ‘공장 회복력’",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md2Y5SVVFQlU4RURfS3k2WFdMY194OW1tWjF5WUJRN3VWWU5oUUp4R3luOS1Kc295MTROUW1DRndaREpJamRLYm5JZzlaMmg0OXhZY0ZtNVJMbkd5U3lKMjlhSUJzckpUd3c?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T23:54:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "followup": "서비스 복구",
-      "extentLabel": "생산시설 13곳 재가동",
-      "country": "KR"
     },
     {
       "id": "db835b4ab4ec38372cc7",
