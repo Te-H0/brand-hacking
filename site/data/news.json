@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-19T11:03:54+09:00",
-  "checkedAt": "2026-12-19T11:03:54+09:00",
+  "updatedAt": "2026-12-19T13:55:59+09:00",
+  "checkedAt": "2026-12-19T13:55:59+09:00",
   "items": [
+    {
+      "id": "5fd375fa2ff09667ec64",
+      "title": "영어시험 텝스 홈페이지 회원 개인정보 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTjQ0YUk1cF80MTQtX0FIWXNwNFhMVTVkWlo3bF9FVGJjMUlnOEFoaHBuZGdTT2xQRUptSjBidjM4V0RhSlFuSDh1SVdiSENDTDd2VG9RTEhON1HSAWBBVV95cUxPNDdjbjRldEJZTXVpOURhUmlTaG5NSVVldm1scl96WU9aWk5fR0dIcHlzdS1mOTk5V25aNzFJdFpfYnJfLVV5dGpzazZrRE8yUnNHU1U4M0ZVRG1KX2V5SVQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T11:48:55+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "7a3e43281bdbb7b27de1",
       "title": "MS, 양자내성암호 전환 2027년 말로 2년 앞당겨…\"AI가 암호 위협 키워\"",
