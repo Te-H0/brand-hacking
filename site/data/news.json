@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T23:56:47+09:00",
-  "checkedAt": "2026-12-19T23:56:47+09:00",
+  "updatedAt": "2026-12-20T04:59:16+09:00",
+  "checkedAt": "2026-12-20T04:59:16+09:00",
   "items": [
     {
       "id": "a3cd7c36f72f9ba19371",
@@ -34,20 +34,19 @@
       "country": "KR"
     },
     {
-      "id": "892874e57fa2c8ded298",
-      "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
       "topic": "incident",
-      "published": "2026-12-19T17:39:43+09:00",
+      "published": "2026-12-19T17:40:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "개인정보 유출"
+        "취약점"
       ],
-      "extentLabel": "2만6000여건",
-      "country": "KR"
+      "country": "US"
     },
     {
       "id": "7dfaec067b2ec3dea1ed",
@@ -111,22 +110,6 @@
         "보안 정책"
       ],
       "country": null
-    },
-    {
-      "id": "9630977262f819fe6dc7",
-      "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNHR1cnVTOWh6SEt2NzRyNXp0VlZxeTI1ZWtxRklVbHRmcWdzWVdJVktBZ0pnZ3ZQTkpJR3BwRERtUkRocDVYRmlmc25nQmx4cnJpT3BuQ0JuS29MQjE4T1BHRTlweldSOFln?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T00:46:13+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "랜섬웨어"
-      ],
-      "country": "KR"
     },
     {
       "id": "5d8455243c1490997530",
@@ -691,21 +674,6 @@
       "country": "GB"
     },
     {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T14:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "country": "US"
-    },
-    {
       "id": "4eae49e06b9abcb4d03c",
       "title": "日경찰, EU 공조로 랜섬웨어 해킹조직 '아키라' 서버 무력화",
       "source": "연합뉴스",
@@ -1136,6 +1104,22 @@
       "country": "KR"
     },
     {
+      "id": "38222e65e578eb262619",
+      "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaEEwWkJ0VWlLUzJMZWJ4Y2RvNFBXWDl4U0xobzZOVUpXYUk3Y01Wa2I1WG05UmtRaTU1ZGkyU2U2NmtKUUszY1lJLXpMS25DUWthOTMxLTJKRmhDelR1VzNuYWVBOWxSSlZtaQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-11T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "extentLabel": "웹서버 3,247대",
+      "country": null
+    },
+    {
       "id": "467a47df97393109f96f",
       "title": "마이크로소프트 웹서버 취약점 2건 긴급 보안 업데이트 배포",
       "source": "바이라인네트워크",
@@ -1227,22 +1211,6 @@
       ],
       "extentLabel": "170만 명",
       "country": "SG"
-    },
-    {
-      "id": "38222e65e578eb262619",
-      "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaEEwWkJ0VWlLUzJMZWJ4Y2RvNFBXWDl4U0xobzZOVUpXYUk3Y01Wa2I1WG05UmtRaTU1ZGkyU2U2NmtKUUszY1lJLXpMS25DUWthOTMxLTJKRmhDelR1VzNuYWVBOWxSSlZtaQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T09:23:10+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "extentLabel": "웹서버 3,247대",
-      "country": null
     },
     {
       "id": "e0fba9883bf43af81c95",
