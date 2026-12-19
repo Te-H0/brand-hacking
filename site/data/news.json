@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-19T17:57:02+09:00",
-  "checkedAt": "2026-12-19T17:57:02+09:00",
+  "updatedAt": "2026-12-19T21:05:12+09:00",
+  "checkedAt": "2026-12-19T21:05:12+09:00",
   "items": [
+    {
+      "id": "a0b6acd4b4743e2a8b77",
+      "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T20:35:45+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "892874e57fa2c8ded298",
       "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
@@ -15,8 +30,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "2만6000여건"
+      "extentLabel": "2만6000여건",
+      "country": "KR"
     },
     {
       "id": "7dfaec067b2ec3dea1ed",
@@ -32,8 +47,8 @@
         "개인정보 유출",
         "서비스 장애"
       ],
-      "country": "KR",
-      "followup": "대응 안내"
+      "followup": "대응 안내",
+      "country": "KR"
     },
     {
       "id": "557ff6daefb17131c3b3",
@@ -1672,23 +1687,6 @@
       "followup": "서비스 복구",
       "extentLabel": "생산시설 13곳 재가동",
       "country": "KR"
-    },
-    {
-      "id": "bdc5c61e596c689ae651",
-      "title": "호주우체국, 고객 약 500만명 이름·연락처 등 개인정보 유출",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FdnEyWE9tVFRrNUh4V3RNRHFHTy04M0RnVFV1QXc0NkpYNjJ2MVVuV3NxbWhGcjFVcmZyZ3dHYlNuNV9KcWhGZm1neUxWLTQ3V05ZNEhNbFZ2MUdaRmc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-08T20:59:39+09:00",
-      "suspected": false,
-      "mentions": [
-        "korea-post"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "약 500만 명"
     },
     {
       "id": "db835b4ab4ec38372cc7",
