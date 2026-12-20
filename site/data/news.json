@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T08:02:47+09:00",
-  "checkedAt": "2026-12-20T08:02:47+09:00",
+  "updatedAt": "2026-12-20T10:59:54+09:00",
+  "checkedAt": "2026-12-20T10:59:54+09:00",
   "items": [
     {
       "id": "a3cd7c36f72f9ba19371",
@@ -339,7 +339,7 @@
       "id": "db523193bcf13606d07d",
       "title": "美법무부까지 AI 해킹 피해…비상경보 시스템 공격",
       "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZtIBeEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yY0tXRU9iSHhncXJ4NkpYa1JwYVB6M1BkMWtnV1BBb2xFeG5rZ3haZ2pJdGVadzlUb1Vic29NTkp1OGl4c2VzX0VrNEFzN0FiYWtkRW1oM3hhS19FeVduTg?oc=5",
       "topic": "incident",
       "published": "2026-12-17T14:42:34+09:00",
       "suspected": false,
@@ -518,7 +518,7 @@
       "id": "4572166f1b87c72c6875",
       "title": "24년간 잠복한 오라클 DB 취약점…\"보안 패치 즉시 적용\"",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVHd6NjdHYXl6ZWYzOUdWTEtnM3BaSHdsV3R2ZVdla1JKazhxUmtDX3NpYU0yQm9Qa1pSRnNMZThLZzRXVFo4RVVjNVY2WFdkcUFWV2I4cTBkdDJFelNCMWZGVTU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1URTNPeVVBdWlRZWN0TzY1NXFsTmhPQ0JrWjlBdzNUVkhPTGk3NkVtYWlXZEh0Q05OQXRqYzNnLWVfUml5Y0RrS2tnV2NJZkgteGlHeHFRVmoySms5a1pwa0lYZGtmZVE?oc=5",
       "topic": "tech",
       "published": "2026-12-16T15:17:16+09:00",
       "suspected": false,
@@ -772,6 +772,21 @@
         "개인정보 유출"
       ],
       "followup": "조사 결과",
+      "country": "KR"
+    },
+    {
+      "id": "6e06addede3c15e2d69c",
+      "title": "대웅 이어 한미까지 해킹…제약·바이오업계 보안 비상",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0xrY2NMcVA1R2xjWTMtakxrcTA4VkxBRWJQaUMwQXNsYmRhRThUclp0Ym1xZEdsX2RiSWJpWEExYW1nSTh3bm0xQ0RwMWhubWN5a1JadWk4dHdJbTZuUGIyZ0dQTEZxcUstQ0lkODkyMHNtVy1kSk02UF9DUndXNExqMG1ENlHSAZsBQVVfeXFMT1MzUmpoV1lwcW5ZbnVvWHZRMzV4S2FwYU1MR09aUW9LNXM4cG9zeE4yNzJweVphMnVGZldoZXVvV1ZDR2M0QUtlN3J1Z1Ata2Z3QW1kYzVPVExnZ1BCNEZFeXA2VVZpRmY1LWpVRTJaV05qX1d4V2NvNWthOVZzV0REa3FSQmxVQ0RqRFZWTi1Ia0t6djljR0wtMEE?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T17:11:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
+      ],
       "country": "KR"
     },
     {
@@ -1835,20 +1850,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "a316ef29b2403a04ccd6",
-      "title": "삼성 기술 유출에 로펌 대표까지 연루…K반도체 보안 비상",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWUwTFIzdG5WY19Gck9kdHBCOXFlZFk3UEMtR3FpQTY2WklvdGdEUFY3Q1NZV0RLbmVVSk5EU3RPb04yRXhvUDJyX08xV2UzV3FpSzVSWTBsSHdzY043WU8xcHJuLUplWU4wTW9vNmM4U2l2MFVxNDkwTVIyMTVJRA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-01T17:04:40+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개발 기술"
       ]
     },
     {
