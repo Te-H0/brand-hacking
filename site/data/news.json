@@ -1,7 +1,38 @@
 {
-  "updatedAt": "2026-12-20T18:02:33+09:00",
-  "checkedAt": "2026-12-20T18:02:33+09:00",
+  "updatedAt": "2026-12-20T21:03:32+09:00",
+  "checkedAt": "2026-12-20T21:03:32+09:00",
   "items": [
+    {
+      "id": "fb8c35bca1fe6dc24557",
+      "title": "한수원, 해킹에 임직원 1만6993명 개인정보 유출…“원전 제어망 영향 없어”",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyVURFeGZCc1hKaF9UQ25saU9GdHEzcFhOeHdjS05RMkwxem9lVGpLdFpWUkVRREJsUFhRc2ZmNXpySE8zeDZKcHctQ29zZw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-20T19:05:31+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "1만6993명"
+    },
+    {
+      "id": "d10f715e8e62924ae473",
+      "title": "준오헤어, 고객 개인정보 유출...이름·연락처 등 포함",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Kb3V0aTI0SjBtVEpWOHppTVQ5a2VJWDdmbUdsRG40cW5aQkYxcExqSlRxWk5mSVNPbTNmX2ZfZE5LSGF1cXJFNEx6clVYTl9BeURrWEdBenZjaW1XclRGQ2ZqUlA3dnctQWNWLXlOSQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-20T16:15:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "77fb1735bbc963d89611",
       "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
@@ -16,6 +47,21 @@
         "취약점"
       ],
       "country": null
+    },
+    {
+      "id": "9a45d4c9aa7d21ba9a28",
+      "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oNjFuUzg4M3k2eEowNlRIQzVwdkZkVkpXa2hCcjUyb0l5bHVaSnZnN2oyOUIzelhJcDNDLTJFcmVIOFJ1UXNvRHc4ZXhjRU05WHJZTjVSMEJMaVRuZGpwV2JQRlgzRnRZMklwaQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-20T14:22:58+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "JP"
     },
     {
       "id": "d6f91453a0a58768edd9",
@@ -1108,7 +1154,7 @@
       "source": "보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GaG1YVUxZek44Z3AwTGg1SkV4WDlrcDVwMXVjRWRudl9VelhmQ0laRVZ3MnFkaGxPVVo0NDdzQUhpV3BtZU9mSTlCODFiS1k5OUJTdmRaMjhiREM4cGpxQ0dZSEFlMU1lOWxz?oc=5",
       "topic": "tech",
-      "published": "2026-12-12T10:39:06+09:00",
+      "published": "2026-12-12T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1631,47 +1677,6 @@
       "country": "CH"
     },
     {
-      "id": "ab1a773297a38c500918",
-      "title": "에어스메디컬 해킹, 국내외 1만2,997명 개인정보 유출…환자 검사정보·소견까지",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzLVFRcFREYnliMjFJTmlTX2I5MXdSeF9TRjJUQ2FRc3VsRlZTSTI4WXptVjVxNlJUNUtzX2NSUGJWQ2IzRHZVcW01QlUxRlB3Um5aMWJJS2IzVlQ2RUJQOGNwYXgyazF4T3BHRw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T10:53:24+09:00",
-      "suspected": false,
-      "mentions": [
-        "airs-medical"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "1만 2,997명(임직원 제외)"
-    },
-    {
-      "id": "f89a8888dd88a3ea0dab",
-      "title": "고객 기록 1400만 건 담긴 DB 뚫렸다... 호주 울워스, 멤버십 앱·웹 접속 막아",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45T204NUNfVF9IWHdOalJpNndKR0xhOVN2YWdoZkF4TXBaVmZ0U2MxY1BXWkJBNW1RWDZMSm5jN1B6NHdKMEs1TGJ0NkNSUWRjOVNEMmEzMC1yZTA5ck9BMHE4UlI3MUF2ZzFJ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T10:38:38+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "서비스 장애"
-      ],
-      "followup": "대응 안내",
-      "extentLabel": "침해 DB 약 1,400만 건",
-      "references": [
-        {
-          "name": "Woolworths 공시",
-          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf"
-        }
-      ],
-      "country": "AU"
-    },
-    {
       "id": "2aa93343c6b080f619c4",
       "title": "파수AI, 문서 보안 솔루션에 ‘양자내성암호’ 적용…내년 초부터 전환",
       "source": "Chosunbiz",
@@ -1684,23 +1689,6 @@
       "tags": [
         "암호 기술"
       ]
-    },
-    {
-      "id": "e3c22045e0aeee10a9b1",
-      "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SlFJb3hOQm5mVmo4akFYN1d5U1RxM1BlR2xKN3RSRnhlNUgtZEpad3dlc01HdVRDRzd5SnNoUEdQQjJCaVJXNjFDVnhkem9SaEhLVzcyYlR0SjJLdnlUZE4yTWFHNWkzdXFn?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T09:52:08+09:00",
-      "suspected": false,
-      "mentions": [
-        "olive-young"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "790명(일반 고객 45명)"
     },
     {
       "id": "9c62b8ce553f445f96a4",
