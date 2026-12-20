@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-20T14:03:29+09:00",
-  "checkedAt": "2026-12-20T14:03:29+09:00",
+  "updatedAt": "2026-12-20T18:02:33+09:00",
+  "checkedAt": "2026-12-20T18:02:33+09:00",
   "items": [
+    {
+      "id": "77fb1735bbc963d89611",
+      "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rOGx4dHNYemJhTkdvM01zeWRiSTgxaVd1T2l4UUVvWW1MZm1pSk5MV3B1RUFpVk1BQzUtVXdfeFNtTV9GaWE3OE82ZENqOXMtc211UF9qY1pYTVNDeFBIWjR6UjQ4WWFPMGFRaQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-20T14:40:07+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": null
+    },
     {
       "id": "d6f91453a0a58768edd9",
       "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
@@ -17,6 +32,22 @@
         "계정 보안"
       ],
       "country": null
+    },
+    {
+      "id": "be5ad2ecad474dcce255",
+      "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ETVY0b29GQ041cUVMUGF6MEJrSzA4V3pYVk1EVExkemNGSVRYdU5mdGMtVFFRNVJQTllLS0JDaFh4bEJ0NWV5N1E3czNlakN2dk5fZ2FkelVDeF9BZWR4Nk5uTFBfQUJZcnVtUA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-20T13:04:56+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR"
     },
     {
       "id": "a791880a9330f3bcf4bb",
@@ -67,19 +98,51 @@
       "country": "KR"
     },
     {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "id": "9b47c5dbc828b77b95f2",
+      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94YXl4YUNXWFhFaW9CQnBseGZjSHlPNkU5QVQtZHZwQzVPdi1vZUN5a3Z3cGtrMDFNUGJ2T3RoX0k1eW5WVjNxUkZSM2tPTlVnQ3VJSU1tazg3aWhJejlocVJ3bkVqckpqZEE0?oc=5",
       "topic": "incident",
       "published": "2026-12-19T17:40:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "취약점"
+        "서비스 장애"
+      ],
+      "country": "AU"
+    },
+    {
+      "id": "39ea003f5b0b94a86f8c",
+      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T17:40:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "moj-keta"
+      ],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
       ],
       "country": "US"
+    },
+    {
+      "id": "119fc9c795ffb7cd5168",
+      "title": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uNzlNQnM2aGE5bEF6Y0lIMm5Ya2ZxOU1RZjROLTZCZk5FT0FhLUloejJyOWtPajdIUnNSQlVYdng2d2NyMEFFNEV0eUFDSmlERzRVRjlQT3lSdUpkSEdJbzVDeVphWFBhSms0?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T17:40:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "ES"
     },
     {
       "id": "7dfaec067b2ec3dea1ed",
@@ -392,7 +455,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DUm4tNHZtYnFIbGRwbmp6UTd4Q0V5OTR4VEp6X1J4VVM1UEI1Y0hvUEZHaTZKcVRSSVZEX2xVTlVlRTYyZHZvaWlFSzU0STRtb1lz?oc=5",
       "topic": "tech",
-      "published": "2026-12-17T13:10:05+09:00",
+      "published": "2026-12-17T12:09:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -401,38 +464,6 @@
         "계정 보안"
       ],
       "country": null
-    },
-    {
-      "id": "9b47c5dbc828b77b95f2",
-      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94YXl4YUNXWFhFaW9CQnBseGZjSHlPNkU5QVQtZHZwQzVPdi1vZUN5a3Z3cGtrMDFNUGJ2T3RoX0k1eW5WVjNxUkZSM2tPTlVnQ3VJSU1tazg3aWhJejlocVJ3bkVqckpqZEE0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T13:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "AU"
-    },
-    {
-      "id": "39ea003f5b0b94a86f8c",
-      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T10:30:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "moj-keta"
-      ],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "US"
     },
     {
       "id": "38d1baa6e804b11e26e5",
@@ -551,7 +582,7 @@
       "id": "4572166f1b87c72c6875",
       "title": "24년간 잠복한 오라클 DB 취약점…\"보안 패치 즉시 적용\"",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1URTNPeVVBdWlRZWN0TzY1NXFsTmhPQ0JrWjlBdzNUVkhPTGk3NkVtYWlXZEh0Q05OQXRqYzNnLWVfUml5Y0RrS2tnV2NJZkgteGlHeHFRVmoySms5a1pwa0lYZGtmZVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVHd6NjdHYXl6ZWYzOUdWTEtnM3BaSHdsV3R2ZVdla1JKazhxUmtDX3NpYU0yQm9Qa1pSRnNMZThLZzRXVFo4RVVjNVY2WFdkcUFWV2I4cTBkdDJFelNCMWZGVTU?oc=5",
       "topic": "tech",
       "published": "2026-12-16T15:17:16+09:00",
       "suspected": false,
@@ -562,21 +593,6 @@
         "보안 업데이트"
       ],
       "country": null
-    },
-    {
-      "id": "119fc9c795ffb7cd5168",
-      "title": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uNzlNQnM2aGE5bEF6Y0lIMm5Ya2ZxOU1RZjROLTZCZk5FT0FhLUloejJyOWtPajdIUnNSQlVYdng2d2NyMEFFNEV0eUFDSmlERzRVRjlQT3lSdUpkSEdJbzVDeVphWFBhSms0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T15:00:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "ES"
     },
     {
       "id": "f1536ab1efa9568f63fa",
@@ -705,6 +721,21 @@
         "보안 정책"
       ],
       "country": "GB"
+    },
+    {
+      "id": "0eed5da38b10151a1ea0",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-15T14:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": "US"
     },
     {
       "id": "4eae49e06b9abcb4d03c",
@@ -1672,23 +1703,6 @@
       "extentLabel": "790명(일반 고객 45명)"
     },
     {
-      "id": "ffe6561bb6bd93f6e35d",
-      "title": "[단독] LG CNS 해킹 직후 못 보던 파일…협박글 남겼다",
-      "source": "SBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaGItdXlqNC05TXVKbHZLUnJyZUotdUN2d0dEeVFibTBiRG9ibE9sSXhxVTAyZW1Mal81VGIyWTB2Mi1XNWwzR2lQZ3pCX1ZtOGV4UWl2SGx5Mkk3MllmTG9Ycm5iUXh6a0HSAWZBVV95cUxOQ05ORWtDTUtjVnRPRzZQZnBZdDhuY19VU0dtWkZoNjVrMFJodnlZdjFzMVFIbmpQMTBnUUVJTnFsbk93bmN1N2U0czVPckQ2TENLWWlTakhIYVVpbFNQVVJwWHBTUUE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T09:29:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "lg-cns"
-      ],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "9c62b8ce553f445f96a4",
       "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
       "source": "매일경제",
@@ -1850,21 +1864,6 @@
       "tags": [
         "암호 기술",
         "보안 정책"
-      ]
-    },
-    {
-      "id": "a7c75c6b7a5109350767",
-      "title": "오픈SSL 취약점 11건 공개, 최신 버전 업데이트 서둘러야",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNlE1cTgxVUpUZzdJSG5YMkRxVnAxeEFhenl2RmxGcEdhM2NVamI2dE40cUJsUk96WUxXekV1d09RYkJma28xUjE3cW5FTEltMTBsT2J3?oc=5",
-      "topic": "tech",
-      "published": "2026-12-03T11:37:53+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "보안 업데이트"
       ]
     },
     {
