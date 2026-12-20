@@ -1,14 +1,29 @@
 {
-  "updatedAt": "2026-12-20T23:59:04+09:00",
-  "checkedAt": "2026-12-20T23:59:04+09:00",
+  "updatedAt": "2026-12-21T05:01:32+09:00",
+  "checkedAt": "2026-12-21T05:01:32+09:00",
   "items": [
+    {
+      "id": "9b47c5dbc828b77b95f2",
+      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94YXl4YUNXWFhFaW9CQnBseGZjSHlPNkU5QVQtZHZwQzVPdi1vZUN5a3Z3cGtrMDFNUGJ2T3RoX0k1eW5WVjNxUkZSM2tPTlVnQ3VJSU1tazg3aWhJejlocVJ3bkVqckpqZEE0?oc=5",
+      "topic": "incident",
+      "published": "2026-12-20T22:46:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "AU"
+    },
     {
       "id": "39ea003f5b0b94a86f8c",
       "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
       "source": "보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
       "topic": "incident",
-      "published": "2026-12-20T22:16:00+09:00",
+      "published": "2026-12-20T22:46:00+09:00",
       "suspected": false,
       "mentions": [
         "moj-keta"
@@ -18,69 +33,6 @@
         "서비스 장애"
       ],
       "country": "US"
-    },
-    {
-      "id": "a02b493c2671d77592a2",
-      "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeFFDM2Y5QnV1c3hROUxLdE5tZ2VWME1WZDlHT0kxSFVTU3V3U0xwa1dtZ3dhYXk2dlEtTWZ5cm1TaEs1dW9JdDFvMURqeUVyQXZ6MW9DZ1Y3OFXSAWBBVV95cUxON0U5SWJNWmdwdnpSSkxEWDNuZGs3cUk1SEhqZWE2dTdKenAwdnhfUHdpT1RFLU5zcTVUZWF5bVdoUHdLUlo5MTNDVDZEbkEwY3NiVkxSVzYyV3NyR2E2ZEc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T21:13:14+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "extentLabel": "8만839명"
-    },
-    {
-      "id": "f06cd05177c15e6b49d2",
-      "title": "준오헤어 고객 개인정보 유출…상품 주문·배송 정보도",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05T0xnN0VYbVdISE5XSEFZb25kbHUxOGpUUGRhVzZWWWRQOWpNcVZTUDJaZmVKcjJ0aWt0NUpMUVg4MExVbHNqdldqMVFRSGJscXFENlRvTmUtRFdwNVdjMG1QQ00?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T20:30:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
-    },
-    {
-      "id": "fb8c35bca1fe6dc24557",
-      "title": "한수원, 해킹에 임직원 1만6993명 개인정보 유출…“원전 제어망 영향 없어”",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyVURFeGZCc1hKaF9UQ25saU9GdHEzcFhOeHdjS05RMkwxem9lVGpLdFpWUkVRREJsUFhRc2ZmNXpySE8zeDZKcHctQ29zZw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T19:05:31+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "1만6993명",
-      "country": "KR"
-    },
-    {
-      "id": "d10f715e8e62924ae473",
-      "title": "준오헤어, 고객 개인정보 유출...이름·연락처 등 포함",
-      "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Kb3V0aTI0SjBtVEpWOHppTVQ5a2VJWDdmbUdsRG40cW5aQkYxcExqSlRxWk5mSVNPbTNmX2ZfZE5LSGF1cXJFNEx6clVYTl9BeURrWEdBenZjaW1XclRGQ2ZqUlA3dnctQWNWLXlOSQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T16:15:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
     },
     {
       "id": "77fb1735bbc963d89611",
@@ -120,7 +72,9 @@
       "topic": "incident",
       "published": "2026-12-20T13:36:41+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "fanbox"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
@@ -136,28 +90,13 @@
       "topic": "incident",
       "published": "2026-12-20T13:04:56+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "taling"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
         "공급망"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "a791880a9330f3bcf4bb",
-      "title": "웅진씽크빅 해킹 피해 또 확대…암호화된 주민등록번호·계좌정보까지 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xSkpmYjhNMDJoeXYwbjJDcGo2V1hOcF9mNEEzZWltOHJQbTRnS3VXUjlMSWpsUG9NYjBpT05yVGxoLWhKYkR4bk9ZSFFlTU9CODBLcm1ORG9fVWxVVUxOWEctMDZpU1d1b2pqVQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T12:56:57+09:00",
-      "suspected": false,
-      "mentions": [
-        "woongjin-thinkbig"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ],
       "country": "KR"
     },
@@ -191,21 +130,6 @@
         "개인정보 유출"
       ],
       "country": "KR"
-    },
-    {
-      "id": "9b47c5dbc828b77b95f2",
-      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94YXl4YUNXWFhFaW9CQnBseGZjSHlPNkU5QVQtZHZwQzVPdi1vZUN5a3Z3cGtrMDFNUGJ2T3RoX0k1eW5WVjNxUkZSM2tPTlVnQ3VJSU1tazg3aWhJejlocVJ3bkVqckpqZEE0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T17:40:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "AU"
     },
     {
       "id": "119fc9c795ffb7cd5168",
@@ -747,7 +671,9 @@
       "topic": "incident",
       "published": "2026-12-16T08:21:32+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "saltware"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
