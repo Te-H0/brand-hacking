@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-21T05:01:32+09:00",
-  "checkedAt": "2026-12-21T05:01:32+09:00",
+  "updatedAt": "2026-12-21T07:56:38+09:00",
+  "checkedAt": "2026-12-21T07:56:38+09:00",
   "items": [
+    {
+      "id": "b3a3be8c87d4213e1bd5",
+      "title": "유로스타도 해킹 피해…여행일정 등 고객정보 유출 가능성",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fLUZBLVFEVXZhZmVlS0RXWHUwaEdOQnJMMnFfY2lxYXhrLVN4cFhsWDdHUkdjbU9TaG0wWE1fT3p0WGk0dFI5RHhUUFBqcGh3Tzcw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T07:19:54+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": null
+    },
     {
       "id": "9b47c5dbc828b77b95f2",
       "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
@@ -1817,6 +1832,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "8eea52865987e96f981b",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
