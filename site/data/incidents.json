@@ -1,9 +1,129 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-19",
-  "updatedAt": "2026-12-20T00:04:47+09:00",
+  "reviewedOn": "2026-12-20",
+  "updatedAt": "2026-12-21T00:05:04+09:00",
   "organizations": [
+    {
+      "id": "hrdkorea",
+      "name": "한국산업인력공단",
+      "category": "public",
+      "country": "KR",
+      "mark": "한국산업인력",
+      "color": "blue",
+      "aliases": [
+        "한국산업인력공단",
+        "산업인력공단",
+        "NCS",
+        "직무능력은행"
+      ]
+    },
+    {
+      "id": "khnp",
+      "name": "한국수력원자력",
+      "category": "public",
+      "country": "KR",
+      "mark": "한국수력원자",
+      "color": "blue",
+      "aliases": [
+        "한국수력원자력",
+        "한수원"
+      ]
+    },
+    {
+      "id": "junobeauty",
+      "name": "준오뷰티",
+      "category": "service",
+      "country": "KR",
+      "mark": "준오뷰티",
+      "color": "blue",
+      "aliases": [
+        "준오뷰티",
+        "준오헤어"
+      ]
+    },
+    {
+      "id": "fitamin",
+      "name": "킥더허들 핏타민",
+      "category": "service",
+      "country": "KR",
+      "mark": "킥더허들 핏",
+      "color": "blue",
+      "aliases": [
+        "핏타민",
+        "킥더허들"
+      ]
+    },
+    {
+      "id": "inswave",
+      "name": "인스웨이브",
+      "category": "service",
+      "country": "KR",
+      "mark": "인스웨이브",
+      "color": "blue",
+      "aliases": [
+        "인스웨이브"
+      ]
+    },
+    {
+      "id": "mediage",
+      "name": "메디에이지",
+      "category": "service",
+      "country": "KR",
+      "mark": "메디에이지",
+      "color": "blue",
+      "aliases": [
+        "메디에이지"
+      ]
+    },
+    {
+      "id": "fanbox",
+      "name": "팬박스",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "팬박스",
+      "color": "blue",
+      "aliases": [
+        "팬박스",
+        "Fanbox"
+      ]
+    },
+    {
+      "id": "taling",
+      "name": "탈잉",
+      "category": "platform",
+      "country": "KR",
+      "mark": "탈잉",
+      "color": "blue",
+      "aliases": [
+        "탈잉"
+      ]
+    },
+    {
+      "id": "sono-station",
+      "name": "소노스테이션",
+      "category": "service",
+      "country": "KR",
+      "mark": "소노스테이션",
+      "color": "blue",
+      "aliases": [
+        "소노스테이션",
+        "아임레디몰"
+      ]
+    },
+    {
+      "id": "saltware",
+      "name": "솔트웨어",
+      "category": "service",
+      "country": "KR",
+      "mark": "솔트웨어",
+      "color": "blue",
+      "aliases": [
+        "솔트웨어",
+        "핏클라우드",
+        "FitCloud"
+      ]
+    },
     {
       "id": "nc-dinos",
       "name": "NC 다이노스",
@@ -2976,6 +3096,332 @@
     }
   ],
   "incidents": [
+    {
+      "id": "hrdkorea-2026-12",
+      "org": "hrdkorea",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한국산업인력공단 NCS·직무능력은행 고객 개인정보 유출",
+      "summary": "국가직무능력표준 및 직무능력은행 누리집에서 외부의 인증 우회 접근 정황을 확인해 차단·조사했습니다. 20일 유출 대상자 전원에게 개별 통지하고 안내문을 게시했습니다.",
+      "occurred": "2026.12.18 09:42경 정황 확인",
+      "firstPublished": "2026-12-20",
+      "published": "2026-12-20",
+      "extent": "고객 80,839명, 개인별 3~9개 항목",
+      "exposed": [
+        "ID·이름·성별·생년월일·이메일·주소·전화번호·휴대전화·직책"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-20",
+          "kind": "disclosed",
+          "text": "국가직무능력표준 및 직무능력은행 누리집에서 외부의 인증 우회 접근 정황을 확인해 차단·조사했습니다. 20일 유출 대상자 전원에게 개별 통지하고 안내문을 게시했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 공단 발표 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261220054800530"
+        }
+      ],
+      "extentLabel": "80,839명"
+    },
+    {
+      "id": "khnp-2026-12",
+      "org": "khnp",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한국수력원자력 유자격공급자관리시스템 임직원 정보 유출",
+      "summary": "인터넷망 유자격공급자관리시스템의 인증 취약점을 통해 임직원 정보가 조회됐습니다. 한수원은 피해 시스템이 발전소 제어망과 물리적으로 분리됐다고 설명하고 유출 신고 및 개별 통지를 완료했습니다.",
+      "occurred": "2026.12.17 19:50경 유출 확인",
+      "firstPublished": "2026-12-20",
+      "published": "2026-12-20",
+      "extent": "임직원 16,993명, 구체적 개인정보 항목 미공개",
+      "exposed": [
+        "임직원 개인정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-20",
+          "kind": "disclosed",
+          "text": "인터넷망 유자격공급자관리시스템의 인증 취약점을 통해 임직원 정보가 조회됐습니다. 한수원은 피해 시스템이 발전소 제어망과 물리적으로 분리됐다고 설명하고 유출 신고 및 개별 통지를 완료했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "전자신문 · 한수원 발표 인용",
+          "url": "https://www.etnews.com/20261220000106"
+        }
+      ],
+      "extentLabel": "16,993명"
+    },
+    {
+      "id": "junobeauty-2026-12",
+      "org": "junobeauty",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "준오헤어 홈페이지 고객 개인정보 유출",
+      "summary": "준오헤어 홈페이지에서 외부 불법 접근으로 회원과 주문 고객 등의 개인정보가 유출됐습니다. 회사는 침입 경로를 차단하고 기존 서버를 분리해 임시 홈페이지로 전환했으며 관계기관에 신고했습니다.",
+      "occurred": "2026.12.16경",
+      "firstPublished": "2026-12-20",
+      "published": "2026-12-20",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "회원 이름·ID·연락처·이메일·생년월일·성별",
+        "주문·배송 내역 및 고객 문의 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-20",
+          "kind": "disclosed",
+          "text": "준오헤어 홈페이지에서 외부 불법 접근으로 회원과 주문 고객 등의 개인정보가 유출됐습니다. 회사는 침입 경로를 차단하고 기존 서버를 분리해 임시 홈페이지로 전환했으며 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "이데일리",
+          "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01449766645680488"
+        },
+        {
+          "name": "국민일보",
+          "url": "https://www.kmib.co.kr/en/article/20261220500624"
+        }
+      ]
+    },
+    {
+      "id": "fitamin-2026-12",
+      "org": "fitamin",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "핏타민 회원·결제카드·약사 상담 정보 유출",
+      "summary": "공격자가 시스템 취약점과 관리자 계정을 악용해 개인정보를 반출하고 일부 결제카드 번호를 복호화했습니다. 14일 인지 후 차단하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.03~12.08",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "피해 인원 미공개, 고객별 유출 항목 확인 중",
+      "exposed": [
+        "회원 이름·연락처·일방향 암호화 비밀번호",
+        "정기결제 고객 카드번호 및 주문·배송 정보",
+        "건강검진 신청·약사 상담·병력·건강 Q&A 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "공격자가 시스템 취약점과 관리자 계정을 악용해 개인정보를 반출하고 일부 결제카드 번호를 복호화했습니다. 14일 인지 후 차단하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "글로벌E · 회사 공지 인용",
+          "url": "https://www.globale.co.kr/news/articleView.html?idxno=42355"
+        }
+      ]
+    },
+    {
+      "id": "inswave-2026-12",
+      "org": "inswave",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "인스웨이브 기술지원 사이트 문의 게시판 개인정보 유출",
+      "summary": "외부 공격자가 로그인 취약점을 이용해 문의 게시판 목록을 조회했습니다. 12월 16일 확인 후 취약점을 수정하고 18일 유출 대상자에게 통지했습니다.",
+      "occurred": "2026.11.10 05:00경",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "이름·계정 ID(이메일 주소)·글 제목·등록일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "외부 공격자가 로그인 취약점을 이용해 문의 게시판 목록을 조회했습니다. 12월 16일 확인 후 취약점을 수정하고 18일 유출 대상자에게 통지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "글로벌E · 회사 공지 인용",
+          "url": "https://www.globale.co.kr/news/articleView.html?idxno=42367"
+        }
+      ]
+    },
+    {
+      "id": "mediage-2026-12",
+      "org": "mediage",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "메디에이지 건강검진 예약 및 문진 정보 유출",
+      "summary": "공격자가 확보한 인증 정보로 검진 예약·문진 조회 기능에 무단 접근했습니다. 16일 인지 후 공격 경로를 차단하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.09~12.15",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "현재 확인된 유출 1건, 추가 영향 조사 중",
+      "exposed": [
+        "성명·연락처·생년월일·검진 예약 정보(가능 항목)",
+        "사전 문진 답변·병력·복용약물 등 건강정보(가능 항목)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "공격자가 확보한 인증 정보로 검진 예약·문진 조회 기능에 무단 접근했습니다. 16일 인지 후 공격 경로를 차단하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "글로벌E · 회사 공지 인용",
+          "url": "https://www.globale.co.kr/news/articleView.html?idxno=42368"
+        }
+      ],
+      "extentLabel": "1건 확인"
+    },
+    {
+      "id": "fanbox-2026-12",
+      "org": "fanbox",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "팬박스 상품 검색 취약점 및 관리자 계정 도용 개인정보 유출",
+      "summary": "상품 검색 기능의 취약점과 관리자 계정 도용을 통해 회원·주문·정산·판매자 정보가 유출됐습니다. 12월 3일 15시 03분 이전 가입 회원 전원이 유출 대상이며 일부 비회원 주문 수령인도 포함됩니다.",
+      "occurred": "2026.12.03 06:12~17:01",
+      "firstPublished": "2026-12-17",
+      "published": "2026-12-17",
+      "extent": "기존 회원 전원 및 일부 주문 수령인·판매자, 인원 미공개",
+      "exposed": [
+        "회원 이름·연락처·주소·회원정보·일부 암호화 비밀번호",
+        "주문·배송·정산 정보",
+        "판매자 정보 및 관리자 평문 비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "kind": "disclosed",
+          "text": "상품 검색 기능의 취약점과 관리자 계정 도용을 통해 회원·주문·정산·판매자 정보가 유출됐습니다. 12월 3일 15시 03분 이전 가입 회원 전원이 유출 대상이며 일부 비회원 주문 수령인도 포함됩니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "팬박스 공식 공지",
+          "url": "https://www.fanbox.kr/m/customercenter/cscenter_main.asp"
+        }
+      ],
+      "extentLabel": "기존 회원 전원"
+    },
+    {
+      "id": "taling-2026-12",
+      "org": "taling",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "탈잉 믹스패널 침해로 고객 개인정보 유출",
+      "summary": "외부 서비스 믹스패널의 취약점 악용으로 탈잉 고객 프로필이 유출됐습니다. 최초 85명 확인 후 관계기관 신고 및 개별 안내를 실시했습니다.",
+      "occurred": "2026.11.27 10:43~11.30 23:55",
+      "firstPublished": "2026-12-10",
+      "published": "2026-12-11",
+      "extent": "최초 85명, 12월 11일 16명 추가 확인으로 101명",
+      "exposed": [
+        "이름·이메일·휴대전화·생년월일·성별·회사명",
+        "회원번호·접속 지역·브라우저 및 OS 정보·마지막 접속 시각"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "외부 서비스 믹스패널의 취약점 악용으로 탈잉 고객 프로필이 유출됐습니다. 최초 85명 확인 후 관계기관 신고 및 개별 안내를 실시했습니다."
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "update",
+          "text": "추가 조사에서 16명의 유출을 확인하여 전체 101명으로 보완 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "탈잉 공식 공지",
+          "url": "https://taling.oopy.io/43241f37-bd7f-800c-ab86-e931fb502a05"
+        }
+      ],
+      "extentLabel": "101명"
+    },
+    {
+      "id": "sono-station-2026-12",
+      "org": "sono-station",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "소노스테이션 아임레디몰 해킹으로 협력사 정보 유출",
+      "summary": "정보시스템에서 외부 침입 정황을 확인해 유출 가능성을 공지하고 관계기관에 신고했습니다.",
+      "occurred": "2026.11.14경(추정)",
+      "firstPublished": "2026-12-09",
+      "published": "2026-12-11",
+      "extent": "협력사·사용자 계정 피해 규모 미공개, 일반 고객 유출 여부 조사 중",
+      "exposed": [
+        "협력사 담당자 이름·연락처·이메일·배송지 주소",
+        "사용자 계정 ID·소속·직책·권한그룹"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "정보시스템에서 외부 침입 정황을 확인해 유출 가능성을 공지하고 관계기관에 신고했습니다."
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "update",
+          "text": "협력사 임직원 및 사용자 계정 정보 유출을 확인해 추가 공지했습니다. 고객 유출 여부는 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV · 회사 공지 인용",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029366"
+        }
+      ]
+    },
+    {
+      "id": "saltware-2026-12",
+      "org": "saltware",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "솔트웨어 핏클라우드 계정 도용 및 고객사 AWS 침해",
+      "summary": "공격자가 핏클라우드 계정을 도용해 관리 자격증명을 탈취하고 일부 고객사 AWS 계정에 접근했습니다. 고객사 연동 키 유출 가능성이 공개됐습니다.",
+      "occurred": "2026.12.02",
+      "firstPublished": "2026-12-03",
+      "published": "2026-12-10",
+      "extent": "피해 고객사 수 및 개인정보 유출 인원 미공개",
+      "exposed": [
+        "고객사 담당자 빌링 포털 로그인 ID",
+        "클라우드 관리 및 연동 자격증명"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "공격자가 핏클라우드 계정을 도용해 관리 자격증명을 탈취하고 일부 고객사 AWS 계정에 접근했습니다. 고객사 연동 키 유출 가능성이 공개됐습니다."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "update",
+          "text": "빌링 포털의 고객사 담당자 로그인 ID 유출을 추가 공지했습니다."
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "update",
+          "text": "홈페이지에 보안 사고 및 개인정보 유출 안내를 게시하고 관계기관 신고 및 차단 조치를 알렸습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "보안뉴스",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147772"
+        },
+        {
+          "name": "핏클라우드 공식 공지",
+          "url": "https://www.fitcloud.co.kr/"
+        },
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210267"
+        }
+      ]
+    },
     {
       "id": "hoban-h1-club-2026-12",
       "org": "hoban-h1-club",
@@ -6592,13 +7038,15 @@
       "summary": "웅진씽크빅이 외부 공격으로 회원 개인정보가 유출됐다고 12월 4일 공지했습니다.",
       "occurred": "2026.12.03 외부 공격 및 인지",
       "firstPublished": "2026-12-04",
-      "published": "2026-12-12",
-      "extent": "12월 12일 회사 공지 기준 5,441건. 초기 발표는 212건.",
+      "published": "2026-12-19",
+      "extent": "12월 12일 공지 기준 단순 합산 5,441건. 12월 19일 10개 시스템·서비스 추가 유출, 추가 규모 미공개.",
       "exposed": [
         "보호자 이름과 고객 아이디·회원코드",
         "자녀 이름·생년월일과 수학 진단평가 응시 이력",
         "직원 이름·아이디·비밀번호",
-        "교사 이름·교사번호·센터명·팀명"
+        "교사 이름·교사번호·센터명·팀명",
+        "암호화된 주민·사업자번호 및 계좌정보·CI·DI",
+        "웅진주니어 이용자 연락처 및 이메일·북큐레이터 정보"
       ],
       "timeline": [
         {
@@ -6625,6 +7073,11 @@
           "date": "2026-12-12",
           "kind": "update",
           "text": "12월 12일 회사 공지의 피해 규모는 총 5,441건이며, 교사 9건과 임직원 6건의 인사정보가 포함됐습니다."
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "update",
+          "text": "공식 공지를 수정하여 10개 시스템·서비스의 추가 유출을 공개했습니다. 외부 조회는 12월 7일 발생했으며 16일 확인했습니다. 추가 피해 건수는 미공개입니다."
         }
       ],
       "sources": [
@@ -6647,9 +7100,17 @@
         {
           "name": "데일리시큐 · 12월 12일 회사 공지 인용",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=210197"
+        },
+        {
+          "name": "웅진씽크빅 공식 공지(12월 19일 수정)",
+          "url": "https://www.wjthinkbig.co.kr/customer/noticeDetail.do?seq=24"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220021900030"
         }
       ],
-      "extentLabel": "5,441건"
+      "extentLabel": "5,441건(12일 기준)"
     },
     {
       "id": "freetelecom-2026-12",
