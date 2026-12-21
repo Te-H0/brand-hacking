@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T00:01:32+09:00",
-  "checkedAt": "2026-12-22T00:01:32+09:00",
+  "updatedAt": "2026-12-22T05:01:12+09:00",
+  "checkedAt": "2026-12-22T05:01:12+09:00",
   "items": [
     {
       "id": "ec1293773732c1e34892",
@@ -19,21 +19,6 @@
       "country": "BE"
     },
     {
-      "id": "71156a4e04c1f08563a6",
-      "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tdEhmY2NZYjZMTFVvWGlPenNhWGQyY3pReGkzMHVDREY5bzhwd242eXotSWNFUmxLYkpyMEdyVEpLYV90ZHZrQmc0elZkeEpxSVN0aGRn?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T20:45:22+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "c5726b99d63b0e2c80f9",
       "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
       "source": "데일리시큐",
@@ -41,7 +26,9 @@
       "topic": "incident",
       "published": "2026-12-21T19:51:11+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "dlt-partners"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -56,7 +43,9 @@
       "topic": "incident",
       "published": "2026-12-21T19:48:01+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "babaground"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -124,53 +113,6 @@
         "취약점"
       ],
       "country": null
-    },
-    {
-      "id": "d6fe71ce7d0bfcd33f5a",
-      "title": "전북도 산하 9개 기관 해킹 피해…\"500여명 개인정보 유출 가능성\"",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzNFZQY3RxcW0xa1lHclJwV0NqbTJqX1FOdVNPRDZVSGdaUFA5Y1diMTNCLVNTMnRIZkFaOFo4a2hCZFBuVWFBU2cxNEJFdExPNUtsQw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T16:32:40+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "125ace3c5fe23d8334e0",
-      "title": "현대차증권도 해킹 피해…고객 1만9225명 개인정보 유출",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83ZGI0ek55YTFMNHU5VnVLLU50U2Fva3hxZjVTdU5NVjBXd1dzb1RIV1BPU2gzYktDZk00bEp1ZDlmTzQyNnAyeDBtWno4U0VZTmc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T15:25:15+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "1만9225명",
-      "country": "KR"
-    },
-    {
-      "id": "86d37ea8482638bd1d66",
-      "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFc1lvNGRsRzdRRFZxYm1oN0tGSk5vNm5HVUFfSEtkVG5NQS1nRlZuTmQ0YS1jcTVJZGxmbk83c0VaMnZodEhUNWJHbm8zQWtFSzNsOVFhSTVHel9BdDBOenRPT3ZSNlNrdHJz?oc=5",
-      "topic": "tech",
-      "published": "2026-12-21T13:34:30+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "취약점"
-      ],
-      "country": "KR"
     },
     {
       "id": "1bde39006f96d00268a8",
@@ -1914,6 +1856,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "54586828bf4ee9235d77",
+      "title": "이번엔 CIA·국가정보국도 뚫렸다…美 정보기관 보안 비상",
+      "source": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAydnI2SzJOeWNpUjg1Q0Z5X1BIODVrYnlFQkdxNjlhY3BjOUVDLWY0WFFKV1F6aFNmNzl6aTd3YzExWk11ZGdVZW5UcEE5ejhqU1Vhbm1n?oc=5",
+      "topic": "tech",
+      "published": "2026-11-24T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
+      ],
+      "country": "US"
     },
     {
       "id": "d093e144b51b2a327123",
