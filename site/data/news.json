@@ -1,7 +1,54 @@
 {
-  "updatedAt": "2026-12-21T14:04:17+09:00",
-  "checkedAt": "2026-12-21T14:04:17+09:00",
+  "updatedAt": "2026-12-21T17:59:02+09:00",
+  "checkedAt": "2026-12-21T17:59:02+09:00",
   "items": [
+    {
+      "id": "bd3f60063dce9ca6c41d",
+      "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fUWFaaXhMUHgtN0VuRW5PRC1LSjh6VlU0Mm1tb2xPc0RnNmhZWUNkMjlNUnJLdDZTLUtBMzltSXpTU1RBMThIQ2QzelRsUFBFMWxCV3FNcEZMcS1EbE5MMDFoYTFHbTVoakE?oc=5",
+      "topic": "tech",
+      "published": "2026-12-21T17:42:15+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "개인정보 유출"
+      ],
+      "country": null
+    },
+    {
+      "id": "d6fe71ce7d0bfcd33f5a",
+      "title": "전북도 산하 9개 기관 해킹 피해…\"500여명 개인정보 유출 가능성\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzNFZQY3RxcW0xa1lHclJwV0NqbTJqX1FOdVNPRDZVSGdaUFA5Y1diMTNCLVNTMnRIZkFaOFo4a2hCZFBuVWFBU2cxNEJFdExPNUtsQw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T16:32:40+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "125ace3c5fe23d8334e0",
+      "title": "현대차증권도 해킹 피해…고객 1만9225명 개인정보 유출",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83ZGI0ek55YTFMNHU5VnVLLU50U2Fva3hxZjVTdU5NVjBXd1dzb1RIV1BPU2gzYktDZk00bEp1ZDlmTzQyNnAyeDBtWno4U0VZTmc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T15:25:15+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "1만9225명"
+    },
     {
       "id": "86d37ea8482638bd1d66",
       "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
@@ -1781,21 +1828,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "a81cecdcf284060f4099",
-      "title": "몇 달 전 설치 파일에 취약점 그대로... 라즈베리파이, OS 설치 파일 매일 새로 만든다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MZWdvc3NVcXMzMEQ1WWlPYnVGYVVYc3VyVnU5LWFrNjRGTE0zZVZwM0xBb0xTOUdBVmRMUkdTeDFIVTB2TzNKME50am1ibUFabUVjZGs1elJ4MVNvUmhOSGJJNHBTa05GUmJn?oc=5",
-      "topic": "tech",
-      "published": "2026-12-05T14:20:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "취약점"
       ]
     },
     {
