@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-22T05:01:12+09:00",
-  "checkedAt": "2026-12-22T05:01:12+09:00",
+  "updatedAt": "2026-12-22T08:03:08+09:00",
+  "checkedAt": "2026-12-22T08:03:08+09:00",
   "items": [
+    {
+      "id": "806890cb6160d0c2ad3a",
+      "title": "이케아, 협력업체 해킹으로 고객 정보 유출…\"피해 규모 조사 중\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fcXdEdlhuVE1TajdrcEhjSVo3bkZ2U291cFM5OVd1TTJyaEQ5ZGs3SlkzZmtzbUFNbFpDaExwMllxUzlHdnNOYUdnU0REV3c0d2Nv?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T22:58:24+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": null
+    },
     {
       "id": "ec1293773732c1e34892",
       "title": "벨기에 세무당국도 해킹 피해…60만 명 개인정보 유출",
@@ -579,7 +595,7 @@
       "id": "db523193bcf13606d07d",
       "title": "美법무부까지 AI 해킹 피해…비상경보 시스템 공격",
       "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZtIBeEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yY0tXRU9iSHhncXJ4NkpYa1JwYVB6M1BkMWtnV1BBb2xFeG5rZ3haZ2pJdGVadzlUb1Vic29NTkp1OGl4c2VzX0VrNEFzN0FiYWtkRW1oM3hhS19FeVduTg?oc=5",
       "topic": "incident",
       "published": "2026-12-17T14:42:34+09:00",
       "suspected": false,
@@ -726,7 +742,7 @@
       "id": "4572166f1b87c72c6875",
       "title": "24년간 잠복한 오라클 DB 취약점…\"보안 패치 즉시 적용\"",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVHd6NjdHYXl6ZWYzOUdWTEtnM3BaSHdsV3R2ZVdla1JKazhxUmtDX3NpYU0yQm9Qa1pSRnNMZThLZzRXVFo4RVVjNVY2WFdkcUFWV2I4cTBkdDJFelNCMWZGVTU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1URTNPeVVBdWlRZWN0TzY1NXFsTmhPQ0JrWjlBdzNUVkhPTGk3NkVtYWlXZEh0Q05OQXRqYzNnLWVfUml5Y0RrS2tnV2NJZkgteGlHeHFRVmoySms5a1pwa0lYZGtmZVE?oc=5",
       "topic": "tech",
       "published": "2026-12-16T15:17:16+09:00",
       "suspected": false,
