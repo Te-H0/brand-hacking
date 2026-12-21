@@ -1,7 +1,53 @@
 {
-  "updatedAt": "2026-12-21T17:59:02+09:00",
-  "checkedAt": "2026-12-21T17:59:02+09:00",
+  "updatedAt": "2026-12-21T21:03:54+09:00",
+  "checkedAt": "2026-12-21T21:03:54+09:00",
   "items": [
+    {
+      "id": "ec1293773732c1e34892",
+      "title": "벨기에 세무당국도 해킹 피해…60만 명 개인정보 유출",
+      "source": "SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBseWxVcXFveWdlTTdWOFFaTUFJQlJXTTFLMGd1OEZ5cFgyOXlQNS1MQTdqYzYtY0QzaGxXa0RHdi1lbEx1YjJjYm5sWlhYejZnLVpaM3dkaGVuN29jOFFuVXJTcU1qWXZXVVE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T20:49:04+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "BE",
+      "extentLabel": "60만 명"
+    },
+    {
+      "id": "71156a4e04c1f08563a6",
+      "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tdEhmY2NZYjZMTFVvWGlPenNhWGQyY3pReGkzMHVDREY5bzhwd242eXotSWNFUmxLYkpyMEdyVEpLYV90ZHZrQmc0elZkeEpxSVN0aGRn?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T20:45:22+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "a22f4584930cb9ae32ff",
+      "title": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03RkdqZUFuQTh5ZVBEdXlxSU5QaThXcXlpVDdNOElDelNHOHMzWXZnbTBpdncxZ1E0NzBIUXBtY1RRZkpVR3hqcXhVajVmX3lobzlFWG1Ib192NlpJWnlDaXlJVW9MNHhFanBNRQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T19:48:01+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "bd3f60063dce9ca6c41d",
       "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
@@ -46,8 +92,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "1만9225명"
+      "extentLabel": "1만9225명",
+      "country": "KR"
     },
     {
       "id": "86d37ea8482638bd1d66",
@@ -1651,23 +1697,6 @@
       "country": "KR"
     },
     {
-      "id": "3d23728279737b8ae3f8",
-      "title": "랜섬웨어 정황 발견에 우려...LG엔솔 \"오후 생산 정상화\"",
-      "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oS09oZlhDRDB6Yzg5aC13N0tnLVdOOVVIcldTTV91STRWY28xUkVnd2dwMmZHM1pDUDUybk15VmpSenZNdVA0YTIzTTBkYlFUWXNzTklzRkVlTjM3bFE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T16:36:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "서비스 장애"
-      ],
-      "followup": "서비스 복구",
-      "country": "KR"
-    },
-    {
       "id": "88f96b95c1b0aef301c3",
       "title": "과기정통부, '양자내성암호 전환' 통신·금융 등 5개분야 확대",
       "source": "파이낸셜뉴스",
@@ -1865,21 +1894,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "8eea52865987e96f981b",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tT3NnUHVaVjlPdzlNa2tIamtMQWJfWlBUYTdhTEJWVWhidlRvZGZCTDVLMWFXVk9BMTVPUU12V1dQYzQ3UXpEbkhySlB3S1ZjRV9uY21Sc2JkZk1ZQ3BlZ1MwSGhON0pnb1AxV0FOd1pyQTA?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "HK"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
