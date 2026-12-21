@@ -1,9 +1,81 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-20",
-  "updatedAt": "2026-12-21T00:05:04+09:00",
+  "reviewedOn": "2026-12-21",
+  "updatedAt": "2026-12-22T00:04:36+09:00",
   "organizations": [
+    {
+      "id": "dlt-partners",
+      "name": "디엘티파트너스",
+      "category": "platform",
+      "country": "KR",
+      "mark": "디엘티파트너",
+      "color": "blue",
+      "aliases": [
+        "디엘티파트너스",
+        "비트윈",
+        "Between"
+      ]
+    },
+    {
+      "id": "babaground",
+      "name": "바바그라운드",
+      "category": "platform",
+      "country": "KR",
+      "mark": "바바그라운드",
+      "color": "blue",
+      "aliases": [
+        "바바그라운드",
+        "노는법"
+      ]
+    },
+    {
+      "id": "tidesquare",
+      "name": "타이드스퀘어",
+      "category": "platform",
+      "country": "KR",
+      "mark": "타이드스퀘어",
+      "color": "blue",
+      "aliases": [
+        "타이드스퀘어",
+        "투어비스"
+      ]
+    },
+    {
+      "id": "upstage",
+      "name": "업스테이지",
+      "category": "service",
+      "country": "KR",
+      "mark": "업스테이지",
+      "color": "blue",
+      "aliases": [
+        "업스테이지",
+        "Upstage"
+      ]
+    },
+    {
+      "id": "jeonbuk-province",
+      "name": "전북특별자치도",
+      "category": "public",
+      "country": "KR",
+      "mark": "전북특별자치",
+      "color": "blue",
+      "aliases": [
+        "전북도",
+        "전북특별자치도"
+      ]
+    },
+    {
+      "id": "hyundai-motor-securities",
+      "name": "현대차증권",
+      "category": "finance",
+      "country": "KR",
+      "mark": "현대차증권",
+      "color": "blue",
+      "aliases": [
+        "현대차증권"
+      ]
+    },
     {
       "id": "hrdkorea",
       "name": "한국산업인력공단",
@@ -3097,6 +3169,124 @@
   ],
   "incidents": [
     {
+      "id": "tidesquare-2026-12",
+      "org": "tidesquare",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "투어비스 고객 개인정보 유출",
+      "summary": "외부 공격자가 서비스 취약점을 이용해 인증을 우회하고 고객 정보를 조회했습니다. 회사는 접속 차단 및 신고를 진행하고 21일 피해 고객에게 메일을 보냈습니다.",
+      "occurred": "2026.12.17 23시경~18일 05:30경",
+      "firstPublished": "2026-12-21",
+      "published": "2026-12-21",
+      "extent": "피해 인원 미공개, 6개 개인정보 항목",
+      "exposed": [
+        "이름·ID·회원번호·휴대전화번호·이메일·회원 상태"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "외부 공격자가 서비스 취약점을 이용해 인증을 우회하고 고객 정보를 조회했습니다. 회사는 접속 차단 및 신고를 진행하고 21일 피해 고객에게 메일을 보냈습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "보안뉴스 · 회사 통지 인용",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148132"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
+      "id": "upstage-2026-12",
+      "org": "upstage",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "업스테이지 콘솔 고객 결제·계정 정보 유출",
+      "summary": "내부 업무 사이트를 통해 개발자 포털 고객 정보가 담긴 로그를 외부 공격자가 조회했습니다. 회사는 접근 차단과 관계기관 신고, 피해 고객 통지를 진행했습니다.",
+      "occurred": "2026.12.11 침입, 15일 발견",
+      "firstPublished": "2026-12-21",
+      "published": "2026-12-21",
+      "extent": "콘솔 이용자 약 1%, 인원 미공개",
+      "exposed": [
+        "이메일·결제 기록",
+        "일부 고객 카드번호 끝 4자리·유효기간·소속·회원 ID"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "내부 업무 사이트를 통해 개발자 포털 고객 정보가 담긴 로그를 외부 공격자가 조회했습니다. 회사는 접근 차단과 관계기관 신고, 피해 고객 통지를 진행했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "지디넷코리아 · 회사 설명 인용",
+          "url": "https://zdnet.co.kr/view/?no=20261221204251"
+        }
+      ],
+      "extentLabel": "콘솔 이용자 약 1%"
+    },
+    {
+      "id": "jeonbuk-province-2026-12",
+      "org": "jeonbuk-province",
+      "status": "investigating",
+      "type": "침해사고 및 개인정보 유출 의심",
+      "title": "전북도 산하 기관 공통업무시스템 해킹 및 개인정보 유출 가능성",
+      "summary": "산하 출연기관 공통업무시스템의 메신저 서버에 비인가 접근 및 데이터 조회 시도가 확인됐습니다. 도는 시스템을 분리하고 KISA와 행정안전부에 신고해 피해 범위를 조사하고 있습니다.",
+      "occurred": "2026.12.18 20:53경 인지",
+      "firstPublished": "2026-12-21",
+      "published": "2026-12-21",
+      "extent": "9개 출연기관의 500여 명 개인정보 유출 가능성",
+      "exposed": [
+        "이메일·전화번호·아이디(유출 가능 항목)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "산하 출연기관 공통업무시스템의 메신저 서버에 비인가 접근 및 데이터 조회 시도가 확인됐습니다. 도는 시스템을 분리하고 KISA와 행정안전부에 신고해 피해 범위를 조사하고 있습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴스1 · 전북도 설명 인용",
+          "url": "https://www.news1.kr/local/jeonbuk/6394089"
+        }
+      ],
+      "extentLabel": "500여 명 유출 가능성"
+    },
+    {
+      "id": "hyundai-motor-securities-2026-12",
+      "org": "hyundai-motor-securities",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "현대차증권 모바일 홈페이지 고객정보 유출",
+      "summary": "모바일 홈페이지 일반고객 서비스에 외부 침입이 발생해 고객 정보가 유출됐습니다. 회사는 관련 서비스를 중단하고 피해 고객을 개별 안내했습니다.",
+      "occurred": "2026.12.18 23시경 침입, 19일 확인",
+      "firstPublished": "2026-12-21",
+      "published": "2026-12-21",
+      "extent": "19,225명, 11개 정보 항목",
+      "exposed": [
+        "이용자 ID·계좌번호·성명·생년월일·전화번호·주소·이메일",
+        "실명확인번호·계좌비밀번호(암호화)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "모바일 홈페이지 일반고객 서비스에 외부 침입이 발생해 고객 정보가 유출됐습니다. 회사는 관련 서비스를 중단하고 피해 고객을 개별 안내했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 회사 발표 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261221084700008"
+        }
+      ],
+      "extentLabel": "19,225명"
+    },
+    {
       "id": "hrdkorea-2026-12",
       "org": "hrdkorea",
       "status": "confirmed",
@@ -3188,6 +3378,36 @@
       ]
     },
     {
+      "id": "babaground-2026-12",
+      "org": "babaground",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "노는법 여행 서비스 고객 개인정보 유출",
+      "summary": "공격자가 관리자 계정을 탈취해 고객 정보를 조회했습니다. 운영사는 접근 차단 및 관계기관 신고 후 개별 통지를 진행했습니다.",
+      "occurred": "2026.12.16 오후~17일 낮",
+      "firstPublished": "2026-12-19",
+      "published": "2026-12-19",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "회원·예약 참가자 정보·예약 및 결제내역·문의 내용",
+        "일부 환불계좌·2025.4~9 일부 예약 참가자 주민등록번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "disclosed",
+          "text": "공격자가 관리자 계정을 탈취해 고객 정보를 조회했습니다. 운영사는 접근 차단 및 관계기관 신고 후 개별 통지를 진행했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "노는법 공식 공지",
+          "url": "https://nonunbub.com/notice/privacy-incident-2026-12"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
       "id": "fitamin-2026-12",
       "org": "fitamin",
       "status": "confirmed",
@@ -3274,6 +3494,39 @@
         }
       ],
       "extentLabel": "1건 확인"
+    },
+    {
+      "id": "dlt-partners-2026-12",
+      "org": "dlt-partners",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "비트윈 일부 이용자 개인정보 유출",
+      "summary": "외부 공격자가 비트윈의 데이터 저장소에 접근해 일부 이용자 정보를 유출했습니다. 운영사는 외부 접속을 막고 KISA 신고 및 피해자 개별 안내를 진행했습니다.",
+      "occurred": "2026.12.15 13~17시경",
+      "firstPublished": "2026-12-18",
+      "published": "2026-12-18",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "계정 상태·서비스 이용 및 구매 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "외부 공격자가 비트윈의 데이터 저장소에 접근해 일부 이용자 정보를 유출했습니다. 운영사는 외부 접속을 막고 KISA 신고 및 피해자 개별 안내를 진행했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "비트윈 공식 공지",
+          "url": "https://dtqvguqpjeirn.cloudfront.net/notice"
+        },
+        {
+          "name": "데일리시큐 · 공식 공지 날짜 확인",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210410"
+        }
+      ],
+      "extentLabel": ""
     },
     {
       "id": "fanbox-2026-12",
@@ -4637,7 +4890,7 @@
       "occurred": "2026.12.14 유출 인지",
       "firstPublished": "2026-12-17",
       "published": "2026-12-17",
-      "extent": "결제내역 86,734건(중복 제외 62,659건), 가맹점 정산정보 256건(중복 제외 141건). 거래·정산 기록 건수로 피해 인원은 별도입니다.",
+      "extent": "결제내역 86,734건(중복 제외 62,659건), 가맹점 정산정보 256건(중복 제외 141건). 거래·정산 기록 건수로 피해 인원은 별도입니다. 바로녹색결제 관련 결제내역 252건 포함 확인(별도 합산하지 않음).",
       "exposed": [
         "결제내역",
         "가맹점 정산정보"
@@ -4647,12 +4900,21 @@
           "date": "2026-12-17",
           "kind": "disclosed",
           "text": "티머니모빌리티는 결제대행 서비스 내부 시스템에서 비인가 로그인으로 일부 고객 결제내역과 가맹점 정산정보가 유출됐다고 밝혔습니다."
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "text": "서울시는 바로녹색결제 이용자의 결제내역 252건이 같은 PG 침해로 유출됐다고 안내했습니다. 피해 인원은 공개되지 않았으며, 카드번호 중간 8자리는 마스킹 처리됐습니다."
         }
       ],
       "sources": [
         {
           "name": "아이티데일리 · 회사 발표 인용",
           "url": "https://www.itdaily.kr/news/articleViewAmp.html?idxno=243766"
+        },
+        {
+          "name": "데일리시큐 · 서울시 공지 인용",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210404"
         }
       ],
       "extentLabel": "결제내역 62,659건(중복 제외)"
