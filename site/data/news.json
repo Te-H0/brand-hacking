@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T21:03:54+09:00",
-  "checkedAt": "2026-12-21T21:03:54+09:00",
+  "updatedAt": "2026-12-22T00:01:32+09:00",
+  "checkedAt": "2026-12-22T00:01:32+09:00",
   "items": [
     {
       "id": "ec1293773732c1e34892",
@@ -15,8 +15,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "BE",
-      "extentLabel": "60만 명"
+      "extentLabel": "60만 명",
+      "country": "BE"
     },
     {
       "id": "71156a4e04c1f08563a6",
@@ -34,6 +34,21 @@
       "country": "KR"
     },
     {
+      "id": "c5726b99d63b0e2c80f9",
+      "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbTE1aGFQNTVZN3pQekVTc0lCOUh5VEVmVjFMeWZ2VEExUXNlQkFuWXhBWmw3UXNYSDdWS0pXQkQtQ1ZldkZGVmFqM1FLVWEwWVRIVldqdU9EczBaY0FPWWZNdHNDU20xVnNsbw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T19:51:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": null
+    },
+    {
       "id": "a22f4584930cb9ae32ff",
       "title": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
       "source": "데일리시큐",
@@ -45,6 +60,22 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "6af7e74fac3c23d28a7a",
+      "title": "“양자내성암호 지원 장비 납품하라”…금융권, 보안체계 전환 시동",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcHRuUXRtT1kyRUFvNnFRMHhqUF9hRloxbmotS0hjdUdGS1NSdWtMa3E0anVpOUdPNUVjVG56REhGOFhsTTM4X05rSGhPR1dNZjFUVjV0UEVROENoeFlObWhvU1hfcHVCWEtSTWFjWFdRZ3dpMFAwRWQ2MENiX1F6bA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-21T19:29:04+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
       ],
       "country": "KR"
     },
@@ -61,6 +92,36 @@
       "tags": [
         "취약점",
         "개인정보 유출"
+      ],
+      "country": null
+    },
+    {
+      "id": "6b10374beb71dc23c8ea",
+      "title": "레드햇, 양자내성암호 지원한 '오픈시프트 5' 출시…보안·AI 운영 강화",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11dnMzRG1rWDdWd2VycnRJRFQtQk5hS1prcDdRRnhiWHVUdGppQUtULVdaNEtzb0FEQktWRHRqYVh1ZjM3cnNNX2U2VG0xZw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-21T17:26:23+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술"
+      ],
+      "country": null
+    },
+    {
+      "id": "ba06044ce4f3e11b6a1b",
+      "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51Ni14V1FSU3FzMHpra2ZWVUh5TmRDRzF4d21PbjI1ZU9LS3hPMURCeVpiTGt3Yk1IMVdnWmw3TTJfV2Z5dmdTSC0wdmVuT2REN0h5SkdwMDg2dkRZT1hFQ1hfSUpGbW90WUhv?oc=5",
+      "topic": "tech",
+      "published": "2026-12-21T16:45:54+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
       ],
       "country": null
     },
@@ -1681,22 +1742,6 @@
       "country": "KR"
     },
     {
-      "id": "d87415728ccdfd91897e",
-      "title": "예탁원 해킹 피해 확대…주소 이어 성명·실명번호도 유출 정황",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDJTVE9sWExvUkdQcm5WSGVILVRDUEtGdTFKRDBkRkJZSE85bHp1MEI0SENuRl95RkJ0dnczdWl2LVlaTkZZdkhTalFXVndTdDhsLTg3WnQ2V3RwV3gwOFFuRmx3MEU0MFpsYmM4YkVyeE1LYWhsMXNRVGxMcE5VS3U1MDFfWW5s0gGcAUFVX3lxTE9UaGw0QUNtMXBUbUhhUVNld2hac2lubEFIYlNrNE5NQjlwQldfbVFaZmd4TU1HczMtUXhyS2xrblN5cXR4dVVSdzkyQ3Fsby1hdGZpc1hDaTZMaGVXNTdtb05ESmlLZHhHSm5UN1pnZ0hKT3M1eTRFTGNCaGVkbENOenFwUGUyVlBrZDhrbWtON2w1NmUxRjUydVRYag?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T17:20:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "country": "KR"
-    },
-    {
       "id": "88f96b95c1b0aef301c3",
       "title": "과기정통부, '양자내성암호 전환' 통신·금융 등 5개분야 확대",
       "source": "파이낸셜뉴스",
@@ -1815,49 +1860,6 @@
         "보안 업데이트"
       ],
       "followup": "대응 안내"
-    },
-    {
-      "id": "46d4724ab724da190459",
-      "title": "미 NSA, AI 암호학 연구에 규제 “안보 위협…보안 인가자만 허용”",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tYkZJZFJMYWtuaG1LajZiUV9GTzZsREw2Yk1JUExDaXk4ZlRKRnBzMGZvX0lPaFNuM3cxb21KQmcyT0tGRDduMEFsbjkxRldDbVhqczJBaXExUdIBX0FVX3lxTFByb2pBRG5hMXRISXdWekZ5d3VqQ19fWXVuYm9EeWd0YVlGY0pQTmx5ZzN1eGpGVlVzQzRsVGJsdlMtQjRHQUcyZlpaVkJTdUo3MTFTTDloU2txb082bjdZ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-07T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책",
-        "암호 기술"
-      ]
-    },
-    {
-      "id": "47341ea26765bc41da63",
-      "title": "백업 데이터 노린 해킹 주의보…아크로니스·빔 취약점 악용 확인",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNHlHUTJ4R0FOZUtabktuVjE1VThEaEp4Q2oxSEVZX18xZ0tzZ181RjBwbGRVdzZNbTJIWkI5Q01OV04xNzdhQ2Mxek1HV3NhdHUwaVlpNUVpd19vaXRHNUV5OElIdDEwdEY1VWVoUFrSAXRBVV95cUxOWHdOZWNiY29STTk4cVgxVVliVTZkUmY5UGpqd3JhWTJZVWktUTJvb0kyc1NfVUlQVVo2WnYyNEp1OG1wMl9naU9xYmJDUC1KTzRIUm9zYjdjWW5FOEhyazcyVGUzQWgzdTZVLXdMNWtSOW5vcA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-07T10:13:59+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ]
-    },
-    {
-      "id": "66252c707cff327caccd",
-      "title": "오픈AI·앤스로픽, '양자내성암호' 내년 상반기 조기 전환…AI 보안 위협 고조",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81RVlzZzNQeEdMeGllUnkySUVrNThQYk5XZjhTcndIalVtMHNBWDBQY0ZENXhUTnlaenNwSUhScE51TENFMms3dXhNNU1nTW1kdlZwM09CVE4wUQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-06T06:30:25+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
-      ]
     },
     {
       "id": "fa3f9b2dc341af883869",
