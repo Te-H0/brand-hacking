@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T17:57:32+09:00",
-  "checkedAt": "2026-12-22T17:57:32+09:00",
+  "updatedAt": "2026-12-22T21:01:19+09:00",
+  "checkedAt": "2026-12-22T21:01:19+09:00",
   "items": [
     {
       "id": "7a8583b6f31dd84981d1",
@@ -79,6 +79,24 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "81ee6c4c6d0589e12b92",
+      "title": "VMware 제품 보안 업데이트 권고",
+      "source": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
+      "topic": "tech",
+      "published": "2026-12-22T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "official": true,
+      "label": "보안 권고",
+      "country": "KR",
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "보안 권고"
+      ]
     },
     {
       "id": "ad365e26be943ce32aad",
@@ -1885,24 +1903,6 @@
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72331",
       "topic": "tech",
       "published": "2026-11-27T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "official": true,
-      "label": "보안 권고",
-      "country": "KR",
-      "reviewed": true,
-      "tags": [
-        "보안 업데이트",
-        "보안 권고"
-      ]
-    },
-    {
-      "id": "81ee6c4c6d0589e12b92",
-      "title": "VMware 제품 보안 업데이트 권고",
-      "source": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72328",
-      "topic": "tech",
-      "published": "2026-11-25T09:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "official": true,
