@@ -1,39 +1,7 @@
 {
-  "updatedAt": "2026-12-23T00:04:26+09:00",
-  "checkedAt": "2026-12-23T00:04:26+09:00",
+  "updatedAt": "2026-12-23T05:03:25+09:00",
+  "checkedAt": "2026-12-23T05:03:25+09:00",
   "items": [
-    {
-      "id": "345ca1c63977372d5fe7",
-      "title": "섹타나인, 개인정보 유출 확인…주민번호 등 포함",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkWGVsbVY4R1d4a25ETDJ1QnU5c0Fkdy1OSERkLWVUWHQ1OUNlZUt2UEFWU2Npdmg0LVlNbXEyRFJKbTc4NjVwRkhESHFzQm9mZ1c5cnZqbVc4MjFiVENZTUVULUxaZ0U?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T23:09:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "secta9ine"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "50d267ec72797e6af7a8",
-      "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybkU5aVFhUlk3YzQ3OEhqWWpzcnBna2pKbXoxTmMtUzRVUVR1QVNQS3F3V2txcFlmaS14U1lfZjNxOW50R2EtTVRmY01vQjEtTTJHNC1GSmoteVRoMGdhUFJDRlM3S082Tk5ZMw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T19:20:35+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
     {
       "id": "7a8583b6f31dd84981d1",
       "title": "[속보] 글로벌 PEF 아디안 해킹 피해…\"韓소재 정보주체도 영향 가능성\"",
@@ -41,21 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRXYyY2RBR29nSlBURTNCa2FSajVlaXJXcG5WbVc3bnZSdmNfTWd0Smp3S2dKVEpDSVRHNnExY2RzMDhoN09UZUxTdEJoYnJLbnZmVXpTLW9sZw?oc=5",
       "topic": "incident",
       "published": "2026-12-22T17:00:25+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "2f05375980d7ee8016e6",
-      "title": "명품시계 롤렉스, 해킹에 털렸다…한국 고객도 피해 대상",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HZHNNWGljQ0ozb0ZGMlBTMWxKRkRPSjZHRHF1Mmx0VWJ2M2dyMVJFRUpNRzhiVjh2WGY1SWVwdy1Tc25Pc0lSbXExZ1FkX084Wmlib1JKMENCZHNFaENaSExJX1I?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T16:36:11+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -81,23 +34,6 @@
       "country": null
     },
     {
-      "id": "120a6a239b82b3ccbbc0",
-      "title": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lZTBiWXdRNm1kSk5wTGFucy1GaFB1djJYZGtZUk9jMnA5QmEyeTU4VEZFWGEyTkdwWk5fRjFkdzR0Wk5yUEVnaWRBbGM2blRFcnRfMTZZVjhMdTN6ZGJmdkpBMzZEeGxpcGVDdQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T12:18:53+09:00",
-      "suspected": false,
-      "mentions": [
-        "sono-station"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "9adbf35b7d95532f1702",
       "title": "네슬레코리아, 사이버 공격으로 개인정보 유출…입사지원 정보도 포함",
       "source": "데일리시큐",
@@ -105,7 +41,9 @@
       "topic": "incident",
       "published": "2026-12-22T12:01:35+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "nestle-korea"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -146,21 +84,6 @@
         "취약점"
       ],
       "followup": "피해 규모 정정",
-      "country": "KR"
-    },
-    {
-      "id": "270a33aad669438b7c7f",
-      "title": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10Q1FxVVhqNEttTWZmQmNnSUJSM2VQdkdqMThoT1BCYldGenFvX19jSWYtck5nNXlVeFY5TUIwZ1J2U0M4eExuNW9mZXlVM0I2U1U3d0lEVkI0dkZ6d19WVGR1R1VpamM5ZFJNbA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T02:26:58+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
       "country": "KR"
     },
     {
@@ -1022,7 +945,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T20:01:24+09:00",
+      "published": "2026-12-15T19:54:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1913,6 +1836,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "eac01a8c57148925e4d5",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkkwMGs1N0JvT0xJXzJMbDlqQ2l4NmRzV1dISnV5SHhJdnF0eE1NRDdIdDM4aTJGVGY2SW5QVl9ROVFlWXpuT3c4OW9MSjBua2k3cGlySV9oUmlsYlU1dGxKUThyNk0yNzF5NU9KQzAtRm5RVmV3a081RjByZVFJZQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "HK"
     },
     {
       "id": "d093e144b51b2a327123",
