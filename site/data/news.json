@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-22T21:01:19+09:00",
-  "checkedAt": "2026-12-22T21:01:19+09:00",
+  "updatedAt": "2026-12-23T00:04:26+09:00",
+  "checkedAt": "2026-12-23T00:04:26+09:00",
   "items": [
+    {
+      "id": "345ca1c63977372d5fe7",
+      "title": "섹타나인, 개인정보 유출 확인…주민번호 등 포함",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkWGVsbVY4R1d4a25ETDJ1QnU5c0Fkdy1OSERkLWVUWHQ1OUNlZUt2UEFWU2Npdmg0LVlNbXEyRFJKbTc4NjVwRkhESHFzQm9mZ1c5cnZqbVc4MjFiVENZTUVULUxaZ0U?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T23:09:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "secta9ine"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "50d267ec72797e6af7a8",
+      "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybkU5aVFhUlk3YzQ3OEhqWWpzcnBna2pKbXoxTmMtUzRVUVR1QVNQS3F3V2txcFlmaS14U1lfZjNxOW50R2EtTVRmY01vQjEtTTJHNC1GSmoteVRoMGdhUFJDRlM3S082Tk5ZMw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T19:20:35+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "7a8583b6f31dd84981d1",
       "title": "[속보] 글로벌 PEF 아디안 해킹 피해…\"韓소재 정보주체도 영향 가능성\"",
@@ -1743,38 +1775,6 @@
       "tags": [
         "보안 정책"
       ]
-    },
-    {
-      "id": "c85a12c2022e3b8e1193",
-      "title": "美 실업급여 시스템 대규모 해킹에 최소 17개 주 피해…7개 주 운영 중단",
-      "source": "중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CamtFdWF0ZFdLU1JTdURfdUw5Nzd2V3lxd2xXdVl2dG1HTWtaaVVZb2l2WVh1eDBjbUFTai0zbHFZVHRUTlY5QmlKN1Y5c2lJYzJDVG9n?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T11:04:31+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "extentLabel": "최소 17개 주",
-      "country": "US"
-    },
-    {
-      "id": "473675cd386512793b64",
-      "title": "랜섬웨어 지급 금지, 레드팀 면책... 영국, 수차례 미룬 국가 사이버 행동계획 공개",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xTTJIbkRCTjA0cGJ5QnN3VS00Q3Y5OXVTcmppbTViX3JoWmVzR3h2c3IxVW1xcWVTNXBPWnhFREZJOGVhM29fSmFfNE1LazZDZlBERnExR0U5NGNXUnB1MmNnSkoxSUdja3M0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T11:04:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책",
-        "랜섬웨어"
-      ],
-      "country": "GB"
     },
     {
       "id": "88f96b95c1b0aef301c3",
