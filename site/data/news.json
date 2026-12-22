@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-22T10:56:18+09:00",
-  "checkedAt": "2026-12-22T10:56:18+09:00",
+  "updatedAt": "2026-12-22T14:00:48+09:00",
+  "checkedAt": "2026-12-22T14:00:48+09:00",
   "items": [
+    {
+      "id": "120a6a239b82b3ccbbc0",
+      "title": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lZTBiWXdRNm1kSk5wTGFucy1GaFB1djJYZGtZUk9jMnA5QmEyeTU4VEZFWGEyTkdwWk5fRjFkdzR0Wk5yUEVnaWRBbGM2blRFcnRfMTZZVjhMdTN6ZGJmdkpBMzZEeGxpcGVDdQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T12:18:53+09:00",
+      "suspected": false,
+      "mentions": [
+        "sono-station"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "9adbf35b7d95532f1702",
+      "title": "네슬레코리아, 사이버 공격으로 개인정보 유출…입사지원 정보도 포함",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13T2FWcUxuS1ZDMHRad19sZnJ4b05na09oVVFqbGw0Mjh5eno4d29PYXp0LW5MZEZGQm8tU1duT3ZReXdDUVhGRkV3QV9BekNfZmtoYXBVOHlRY3p2RXB2MzhZTncwdlU3QnN1NA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T12:01:35+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "ad365e26be943ce32aad",
       "title": "‘네메스IIS’ 취약점 공격 국내 확산... 한미약품 등 20여 기업·기관·언론사까지",
@@ -17,8 +49,8 @@
       "tags": [
         "취약점"
       ],
-      "country": "KR",
-      "followup": "피해 규모 정정"
+      "followup": "피해 규모 정정",
+      "country": "KR"
     },
     {
       "id": "806890cb6160d0c2ad3a",
@@ -275,6 +307,22 @@
         "공급망"
       ],
       "country": "KR"
+    },
+    {
+      "id": "c6c365a419b62fe3694b",
+      "title": "해킹 확산에…증권업계도 '2단계 인증' 도입",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXVFFQU3NVZGppWTBBOXNfemtLaTZRT1hTckVIdEFzRWl4VjRwLXcxZ2xKazhUN0tVUEZsX05BdXAwTTdVcU1LSlB5X3RDdw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-20T09:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안",
+        "보안 정책"
+      ],
+      "country": null
     },
     {
       "id": "a3cd7c36f72f9ba19371",
@@ -863,7 +911,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T19:54:00+09:00",
+      "published": "2026-12-15T20:01:24+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1700,21 +1748,6 @@
       ],
       "followup": "조사 결과",
       "extentLabel": "216명",
-      "country": "KR"
-    },
-    {
-      "id": "7367a626bd2841f097f7",
-      "title": "이동약자 접근성 정보 플랫폼 ‘계단뿌셔클럽’ 해킹…회원 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrZlVFVzRPNWZPRThfR2tDRDFSRFcyWVAwUlFGb0p6dENibDNacnJJT25JWFVVWXBCOXhveE1rWVZaR1QyUmhGNUl2V2NsN1UxZHdMS2I4NnRMS29VZDlKMGVpYU9VTEZQYVFyeg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-09T18:43:17+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
       "country": "KR"
     },
     {
