@@ -1,7 +1,53 @@
 {
-  "updatedAt": "2026-12-22T14:00:48+09:00",
-  "checkedAt": "2026-12-22T14:00:48+09:00",
+  "updatedAt": "2026-12-22T17:57:32+09:00",
+  "checkedAt": "2026-12-22T17:57:32+09:00",
   "items": [
+    {
+      "id": "7a8583b6f31dd84981d1",
+      "title": "[속보] 글로벌 PEF 아디안 해킹 피해…\"韓소재 정보주체도 영향 가능성\"",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRXYyY2RBR29nSlBURTNCa2FSajVlaXJXcG5WbVc3bnZSdmNfTWd0Smp3S2dKVEpDSVRHNnExY2RzMDhoN09UZUxTdEJoYnJLbnZmVXpTLW9sZw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T17:00:25+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "2f05375980d7ee8016e6",
+      "title": "명품시계 롤렉스, 해킹에 털렸다…한국 고객도 피해 대상",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HZHNNWGljQ0ozb0ZGMlBTMWxKRkRPSjZHRHF1Mmx0VWJ2M2dyMVJFRUpNRzhiVjh2WGY1SWVwdy1Tc25Pc0lSbXExZ1FkX084Wmlib1JKMENCZHNFaENaSExJX1I?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T16:36:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "fd07850e35df94c981a3",
+      "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMeWs2aDZTbWxuNVRzV2N2WC1LdnRCZjJjeHExVEtBN2ZjYk1ISWpQVEktbHd4V3lMWm9zNy1PcmVBdlNvS1BITlp1SWdVenp0YkZrRjkyUjR5aG82R1lVNVpBbVltd25ucUMtSw?oc=5",
+      "topic": "tech",
+      "published": "2026-12-22T14:59:29+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "보안 업데이트"
+      ],
+      "country": null
+    },
     {
       "id": "120a6a239b82b3ccbbc0",
       "title": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
@@ -53,6 +99,21 @@
       "country": "KR"
     },
     {
+      "id": "270a33aad669438b7c7f",
+      "title": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10Q1FxVVhqNEttTWZmQmNnSUJSM2VQdkdqMThoT1BCYldGenFvX19jSWYtck5nNXlVeFY5TUIwZ1J2U0M4eExuNW9mZXlVM0I2U1U3d0lEVkI0dkZ6d19WVGR1R1VpamM5ZFJNbA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T02:26:58+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
       "id": "806890cb6160d0c2ad3a",
       "title": "이케아, 협력업체 해킹으로 고객 정보 유출…\"피해 규모 조사 중\"",
       "source": "뉴스1",
@@ -67,6 +128,23 @@
         "공급망"
       ],
       "country": null
+    },
+    {
+      "id": "39ea003f5b0b94a86f8c",
+      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T22:26:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "moj-keta"
+      ],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "US"
     },
     {
       "id": "ec1293773732c1e34892",
@@ -224,23 +302,6 @@
         "서비스 장애"
       ],
       "country": "AU"
-    },
-    {
-      "id": "39ea003f5b0b94a86f8c",
-      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T22:46:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "moj-keta"
-      ],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "US"
     },
     {
       "id": "77fb1735bbc963d89611",
@@ -1698,59 +1759,6 @@
       "country": "GB"
     },
     {
-      "id": "e5425ba8de495f2531f9",
-      "title": "NHN페이코 570만 명 개인정보 유출 사건…손해배상 공동소송 진행",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aMkc3Q0ltZVE0TFl2ajduMEw2ZFJPSDdGOVI3SEFVWmRQS3RQam42TkZteWRPZmM3UTJBdHdsUnlobTR3MEExZ3pGdjJkVkZpUDRFbm1pQ0hSNmdOQkhYQWlRYXV4Z2xQcDRneQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T10:55:05+09:00",
-      "suspected": false,
-      "mentions": [
-        "nhn-payco"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "배상 안내",
-      "relatedIncidentId": "nhn-payco-2026-12",
-      "extentLabel": "개인회원 약 570만 명"
-    },
-    {
-      "id": "7dcd891b05b4a72b8373",
-      "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WbU94cnc3TnFOd19vZk9VSF9ob21mM01rWmtxLXc4OHd5b3FJZ0QzVF9YZEJIVHpDMFJqTThMQzNHTmdBRlBmaDIwbkFVcEczeWJkX1ljMFB4Z1hWOGVneU1aa1U0ZkpHQ2lOVA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T10:08:18+09:00",
-      "suspected": true,
-      "mentions": [
-        "jumpoline"
-      ],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "개인정보 유출"
-      ]
-    },
-    {
-      "id": "37b69b51c1bd7cb33c48",
-      "title": "산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출(종합)",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkczQ4OHhPN2xGZGh6QXg1Ujhtd1E1M0tWYTROSmx1OVNiQnYtcFFDbFE4NXA2cmNCT3BzLUxNSFVfNkVneHE1eFM1aWYxQVRROVZIYXJpUjh3dXfSAWBBVV95cUxPcEhzNWd4YzYwSlhEUXRpcVA5VUNzWUFOaWRWa0VPbHk0ellxYzd6NTJSYTJoeFk4M3gxM2xUVGptVXczb0pHM29fMWd0ZDJXMWw2R2tVWGhyOHAtendaZWo?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T09:36:45+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "조사 결과",
-      "extentLabel": "216명",
-      "country": "KR"
-    },
-    {
       "id": "88f96b95c1b0aef301c3",
       "title": "과기정통부, '양자내성암호 전환' 통신·금융 등 5개분야 확대",
       "source": "파이낸셜뉴스",
@@ -1851,24 +1859,6 @@
         "암호 기술",
         "계정 보안"
       ]
-    },
-    {
-      "id": "a237841f0fb36c330d60",
-      "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SdVJVRzdQbGNzbjBMb2owMDB4RDlCcUVwUUlGSjdyX0ZIVGQ1R0dPY0dvTmswYWNOVkQ1clZfeHpDMkZYOEd1UUozaVIzeWcwbUo4V3I5SWlyZEFXeTJlS1dGUDVLZUpCSEdCLQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-07T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "nhn-cloud"
-      ],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "보안 업데이트"
-      ],
-      "followup": "대응 안내"
     },
     {
       "id": "fa3f9b2dc341af883869",
