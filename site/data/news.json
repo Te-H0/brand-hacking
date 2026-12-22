@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-23T05:03:25+09:00",
-  "checkedAt": "2026-12-23T05:03:25+09:00",
+  "updatedAt": "2026-12-23T08:02:32+09:00",
+  "checkedAt": "2026-12-23T08:02:32+09:00",
   "items": [
+    {
+      "id": "05e5fa3fca6005c36548",
+      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VeFJkY2NGQmdKVThfdzVabUcyR1JucDgxZEhHUXpJQ0hKRkRDVTh5RTBab2JpUW43X3BESlFNWTRfLU9Ed0wyNWxTd1dvR2p1bFVKTTJ4QThoWmJsMHZycDk5bl9yQ3k0dFFiSA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T01:34:11+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": null
+    },
     {
       "id": "7a8583b6f31dd84981d1",
       "title": "[속보] 글로벌 PEF 아디안 해킹 피해…\"韓소재 정보주체도 영향 가능성\"",
