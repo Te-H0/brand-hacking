@@ -1,9 +1,116 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-22",
-  "updatedAt": "2026-12-23T00:06:53+09:00",
+  "reviewedOn": "2026-12-23",
+  "updatedAt": "2026-12-24T00:04:53+09:00",
   "organizations": [
+    {
+      "id": "ekyss-mypool",
+      "name": "이카이스",
+      "category": "education",
+      "country": "KR",
+      "mark": "마이풀",
+      "color": "blue",
+      "aliases": [
+        "이카이스",
+        "마이풀"
+      ]
+    },
+    {
+      "id": "featuring",
+      "name": "피처링",
+      "category": "platform",
+      "country": "KR",
+      "mark": "피처링",
+      "color": "blue",
+      "aliases": [
+        "피처링",
+        "Featuring"
+      ]
+    },
+    {
+      "id": "homeplus",
+      "name": "홈플러스",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "홈플러스",
+      "color": "blue",
+      "aliases": [
+        "홈플러스"
+      ]
+    },
+    {
+      "id": "koces",
+      "name": "한국신용카드결제",
+      "category": "finance",
+      "country": "KR",
+      "mark": "KOCES",
+      "color": "blue",
+      "aliases": [
+        "한국신용카드결제",
+        "KOCES"
+      ]
+    },
+    {
+      "id": "rebellions",
+      "name": "리벨리온",
+      "category": "other",
+      "country": "KR",
+      "mark": "리벨리온",
+      "color": "blue",
+      "aliases": [
+        "리벨리온",
+        "Rebellions"
+      ]
+    },
+    {
+      "id": "kt-cloud",
+      "name": "KT클라우드",
+      "category": "platform",
+      "country": "KR",
+      "mark": "KT클라우드",
+      "color": "blue",
+      "aliases": [
+        "KT클라우드",
+        "kt cloud",
+        "비즈오피스"
+      ]
+    },
+    {
+      "id": "ward-catchtable",
+      "name": "와드",
+      "category": "platform",
+      "country": "KR",
+      "mark": "캐치테이블",
+      "color": "blue",
+      "aliases": [
+        "와드",
+        "캐치테이블"
+      ]
+    },
+    {
+      "id": "smartcara",
+      "name": "스마트카라",
+      "category": "commerce",
+      "country": "KR",
+      "mark": "스마트카라",
+      "color": "blue",
+      "aliases": [
+        "스마트카라"
+      ]
+    },
+    {
+      "id": "creek-river-entertainment",
+      "name": "크릭앤리버엔터테인먼트",
+      "category": "service",
+      "country": "KR",
+      "mark": "크릭앤리버",
+      "color": "blue",
+      "aliases": [
+        "크릭앤리버엔터테인먼트",
+        "크릭앤리버"
+      ]
+    },
     {
       "id": "rolex-korea",
       "name": "한국로렉스",
@@ -3265,6 +3372,355 @@
   ],
   "incidents": [
     {
+      "id": "mofa-consular-call-center-2026-12",
+      "org": "mofa",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "외교부 영사안전콜센터 SNS 상담시스템 개인정보 유출",
+      "summary": "외교부가 SNS 상담시스템 침입 정황을 차단하고 관계기관과 조사한 결과 전·현직 상담관 등의 정보 유출을 확인했습니다.",
+      "occurred": "2026.12.20 침입 정황 인지",
+      "firstPublished": "2026-12-23",
+      "published": "2026-12-23",
+      "extent": "전·현직 상담관 등 외교부 인력 약 210명",
+      "extentLabel": "약 210명",
+      "exposed": [
+        "성명",
+        "아이디",
+        "암호화 비밀번호",
+        "전화번호",
+        "이메일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "외교부가 합동조사 결과와 신고·통지 예정, SNS 상담 잠정 중단을 발표했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "외교부 공식 보도자료",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795202"
+        },
+        {
+          "name": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/amp/A2026122317140004600"
+        }
+      ],
+      "exposureNote": "민원인 정보와 상담 기록은 유출되지 않은 것으로 조사됐습니다."
+    },
+    {
+      "id": "ekyss-mypool-2026-12",
+      "org": "ekyss-mypool",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "마이풀 회원 및 학습 기록 개인정보 유출",
+      "summary": "외부 공격자가 위조 로그인 정보와 강의 검색 기능 취약점을 악용해 회원정보를 조회했습니다. 운영사는 개인정보위와 KISA에 신고하고 보안 조치를 했습니다.",
+      "occurred": "2026.10.06~30 비인가 조회, 12.16 확인",
+      "firstPublished": "2026-12-17",
+      "published": "2026-12-17",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "이메일·이름·닉네임·전화번호",
+        "계정·가입 정보",
+        "학습 기록·설정",
+        "일부 비밀번호·로그인 토큰",
+        "SNS 로그인 연결 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "kind": "disclosed",
+          "text": "외부 공격자가 위조 로그인 정보와 강의 검색 기능 취약점을 악용해 회원정보를 조회했습니다. 운영사는 개인정보위와 KISA에 신고하고 보안 조치를 했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "마이풀 공식 공지",
+          "url": "https://www.mypool.kr/notice/?bmode=view&idx=177071614"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
+      "id": "featuring-2026-12",
+      "org": "featuring",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "피처링 내부 관리·고객용 시스템 개인정보 유출",
+      "summary": "외부 비정상 접근으로 내부 관리 시스템과 고객용 솔루션의 일부 정보 및 첨부 파일이 노출됐습니다. 회사는 접근 경로 차단과 접속 정보 변경을 실시했습니다.",
+      "occurred": "2026.12.19~20 비정상 접근 및 차단",
+      "firstPublished": "2026-12-23",
+      "published": "2026-12-23",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "마스킹된 이름·등록번호·계좌번호·연락처",
+        "캠페인·SNS 계정·지급 정보",
+        "문의 담당자명·연락처",
+        "일부 첨부 파일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "외부 비정상 접근으로 내부 관리 시스템과 고객용 솔루션의 일부 정보 및 첨부 파일이 노출됐습니다. 회사는 접근 경로 차단과 접속 정보 변경을 실시했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV · 회사 안내 인용",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029613"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
+      "id": "homeplus-2026-12",
+      "org": "homeplus",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "홈플러스 임직원 개인정보 유출",
+      "summary": "사내 정보시스템에 외부 공격자가 접근하여 임직원 개인정보가 유출됐습니다. 회사는 신고와 긴급 차단 조치를 하고 23일 임직원에게 통지했습니다.",
+      "occurred": "2026.12.20 16:30 외부 접근",
+      "firstPublished": "2026-12-23",
+      "published": "2026-12-23",
+      "extent": "보도 기준 현직 임직원 약 8,700명",
+      "exposed": [
+        "이름",
+        "생년월일",
+        "휴대전화번호",
+        "해시 처리 UID",
+        "암호화 비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "사내 정보시스템에 외부 공격자가 접근하여 임직원 개인정보가 유출됐습니다. 회사는 신고와 긴급 차단 조치를 하고 23일 임직원에게 통지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스 · 회사 안내 인용",
+          "url": "https://www.fnnews.com/news/202612231919326894"
+        },
+        {
+          "name": "조선비즈",
+          "url": "https://biz.chosun.com/distribution/channel/2026/12/23/JLA7RVZLR5FPDHHRWPWLMCTXH4/"
+        }
+      ],
+      "extentLabel": "약 8,700명",
+      "exposureNote": "고객 정보 유출은 현재까지 확인되지 않았습니다."
+    },
+    {
+      "id": "koces-2026-12",
+      "org": "koces",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "한국신용카드결제 스마트RPA 개인정보·개인신용정보 유출",
+      "summary": "일부 가맹점 결제·정산 시스템 관리자 계정이 탈취돼 고객 정보가 유출됐습니다. 다수 위탁 의료기관의 환자 정보도 영향을 받았으며 회사는 17일 금융·보안 당국에 신고했습니다.",
+      "occurred": "2026.12.12 관리자 계정 침해, 12.16 인지",
+      "firstPublished": "2026-12-23",
+      "published": "2026-12-23",
+      "extent": "유출 인원 및 카드번호 복호화 범위 조사 중",
+      "exposed": [
+        "고객번호",
+        "이름",
+        "암호화된 카드번호",
+        "현금영수증 발급 관련 휴대전화번호",
+        "일부 병원 환자 이름·주소"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "일부 가맹점 결제·정산 시스템 관리자 계정이 탈취돼 고객 정보가 유출됐습니다. 다수 위탁 의료기관의 환자 정보도 영향을 받았으며 회사는 17일 금융·보안 당국에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스 · 회사 공지 인용",
+          "url": "https://www.fnnews.com/news/202612231824394939"
+        },
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261223000453"
+        }
+      ],
+      "extentLabel": "",
+      "exposureNote": "복호화 함수 실행이 확인됐으며 실제 평문 카드번호 유출 범위는 조사 중입니다."
+    },
+    {
+      "id": "rebellions-2026-12",
+      "org": "rebellions",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "리벨리온 정보시스템 비인가 접근 고객정보 유출",
+      "summary": "공격자가 탈취한 인증정보로 일부 정보시스템에 접근해 고객정보가 유출됐습니다. 회사는 관련 계정과 접근 권한을 차단하고 보안 조치를 완료했다고 밝혔습니다.",
+      "occurred": "2026.12.16~17",
+      "firstPublished": "2026-12-23",
+      "published": "2026-12-23",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "고객 ID",
+        "이름",
+        "비밀번호 해시값",
+        "이메일",
+        "계정 생성·수정일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "공격자가 탈취한 인증정보로 일부 정보시스템에 접근해 고객정보가 유출됐습니다. 회사는 관련 계정과 접근 권한을 차단하고 보안 조치를 완료했다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "내외경제TV · 회사 안내 인용",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029635"
+        },
+        {
+          "name": "글로벌이 · 회사 안내 인용",
+          "url": "https://www.globale.co.kr/news/articleView.html?idxno=42454"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
+      "id": "kt-cloud-2026-12",
+      "org": "kt-cloud",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "KT클라우드 비즈오피스 고객 개인정보 침해",
+      "summary": "비즈오피스에 SQL 인젝션 공격이 발생해 고객 정보가 무단 조회됐고 회사는 피해 고객에게 개별 통지했습니다. 회사는 외부 전송 시도를 차단했다고 설명했습니다.",
+      "occurred": "2026.12.18 SQL 인젝션, 12.21 유출 확인",
+      "firstPublished": "2026-12-23",
+      "published": "2026-12-23",
+      "extent": "이메일 7.7만여 건, 휴대전화번호 등 300여 건 무단 조회 및 외부 전송 시도. 회사는 파일 반출을 차단했다고 설명. 실제 유출 인원 미공개.",
+      "exposed": [
+        "이메일 주소",
+        "일부 휴대전화번호 등"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "비즈오피스에 SQL 인젝션 공격이 발생해 고객 정보가 무단 조회됐고 회사는 피해 고객에게 개별 통지했습니다. 회사는 외부 전송 시도를 차단했다고 설명했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "전자신문 · 회사 답변 인용",
+          "url": "https://www.etnews.com/20261223000374"
+        }
+      ],
+      "extentLabel": "이메일 7.7만여 건 무단 조회",
+      "exposureNote": "12월 21일 피해 고객 개별 통지, 공개 보도는 23일 확인. 조회량과 실제 외부 반출량은 구분됩니다."
+    },
+    {
+      "id": "ward-catchtable-2026-12",
+      "org": "ward-catchtable",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "캐치테이블 매장 관리자 계정 침해 고객정보 유출",
+      "summary": "외부인이 매장 관리자 계정 비밀번호를 무작위 대입해 로그인한 뒤 마케팅 메시지 서비스 고객 명단을 내려받았습니다. 회사는 접속을 차단하고 관계기관에 신고했습니다.",
+      "occurred": "2026.12.19 밤",
+      "firstPublished": "2026-12-22",
+      "published": "2026-12-22",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "이름",
+        "전화번호",
+        "매장 방문 횟수",
+        "고객 등급"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "kind": "disclosed",
+          "text": "외부인이 매장 관리자 계정 비밀번호를 무작위 대입해 로그인한 뒤 마케팅 메시지 서비스 고객 명단을 내려받았습니다. 회사는 접속을 차단하고 관계기관에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "전자신문 · 고객 안내 인용",
+          "url": "https://m.etnews.com/20261222000434"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
+      "id": "smartcara-2026-12",
+      "org": "smartcara",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "스마트카라 A/S 접수 고객 개인정보 유출",
+      "summary": "A/S 시스템 접속 정보가 외부에 노출되어 고객정보 유출이 발생했습니다. 회사는 기존 시스템을 폐쇄하고 개인정보위와 KISA에 신고했습니다.",
+      "occurred": "2026.12.18 유출 확인",
+      "firstPublished": "2026-12-21",
+      "published": "2026-12-21",
+      "extent": "2022.01.01~2026.09.11 A/S 신청 고객, 인원 미공개",
+      "exposed": [
+        "이름",
+        "휴대전화번호",
+        "우편번호·주소",
+        "A/S 문의·처리 상태·신청일"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "A/S 시스템 접속 정보가 외부에 노출되어 고객정보 유출이 발생했습니다. 회사는 기존 시스템을 폐쇄하고 개인정보위와 KISA에 신고했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "스마트카라 공식 공지",
+          "url": "https://smartcara.cafe24.com/board/free3/read.html?board_no=1&no=77890"
+        },
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210454"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
+      "id": "creek-river-entertainment-2026-12",
+      "org": "creek-river-entertainment",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "크릭앤리버엔터테인먼트 채용·인력 관련 개인정보 유출",
+      "summary": "회사 통지에 따르면 외부 IP에서 시스템에 불법 접근해 채용·근무 관련 개인정보가 유출됐습니다. 회사는 DB 서버를 중단하고 접속 경로를 차단했습니다.",
+      "occurred": "2026.12.10 외부 접근, 12.20 유출 확인",
+      "firstPublished": "2026-12-21",
+      "published": "2026-12-21",
+      "extent": "피해 인원 미공개",
+      "exposed": [
+        "이름·아이디",
+        "평문 비밀번호·주민등록번호",
+        "연락처·주소",
+        "이력서·급여·근무 정보",
+        "일부 계좌번호",
+        "상담·이용 정보"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "회사 통지에 따르면 외부 IP에서 시스템에 불법 접근해 채용·근무 관련 개인정보가 유출됐습니다. 회사는 DB 서버를 중단하고 접속 경로를 차단했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "아이티데일리 · 회사 안내문 인용",
+          "url": "https://www.itdaily.kr/news/articleViewAmp.html?idxno=243838"
+        }
+      ],
+      "extentLabel": ""
+    },
+    {
       "id": "vuread-2026-12",
       "org": "vuread",
       "status": "confirmed",
@@ -4139,8 +4595,8 @@
       "summary": "학회 및 학술지 홈페이지 관리 서비스의 회원 DB에 비인가 접근이 발생했습니다. 16일 유출 정황을 확인했으며 19일 학회 및 연구소 사이트가 공통 안내를 게시했습니다.",
       "occurred": "2026.12.16 유출 정황 인지",
       "firstPublished": "2026-12-19",
-      "published": "2026-12-19",
-      "extent": "12월 19일 언론이 최소 42개 사이트에서 유출 안내 게시를 확인. 피해 회원 수 미공개.",
+      "published": "2026-12-21",
+      "extent": "언론 확인 최소 211개 안내 게시 사이트, 동일 발행기관 중복 제외 209개 기관. 피해 회원 수 미공개.",
       "exposed": [
         "회원 아이디·비밀번호 등"
       ],
@@ -4149,15 +4605,24 @@
           "date": "2026-12-19",
           "kind": "disclosed",
           "text": "학회 및 학술지 홈페이지 관리 서비스의 회원 DB에 비인가 접근이 발생했습니다. 16일 유출 정황을 확인했으며 19일 학회 및 연구소 사이트가 공통 안내를 게시했습니다."
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "text": "언론의 추가 확인 결과 공통 안내 게시 사이트가 최소 211곳(동일 발행기관 중복 제외 209개 기관)으로 파악됐습니다."
         }
       ],
       "sources": [
         {
           "name": "내외경제TV",
           "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029391"
+        },
+        {
+          "name": "내외경제TV · 안내문 게시 사이트 조사",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029445"
         }
       ],
-      "extentLabel": "최소 42곳 공지"
+      "extentLabel": "최소 211곳 안내 게시"
     },
     {
       "id": "sartorius-korea-biotech-2026-12",
@@ -5220,11 +5685,11 @@
       "status": "confirmed",
       "type": "개인정보 유출",
       "title": "콴다 회원 개인정보와 학습 서비스 이용 내역 유출",
-      "summary": "매스프레소는 콴다 시스템 침해로 회원 및 학습 서비스 관련 정보가 유출됐으며, 추가 유출 정황도 조사 중이라고 밝혔습니다.",
+      "summary": "매스프레소는 콴다 시스템 침해로 회원 및 학습 서비스 정보가 유출됐으며 같은 침입으로 회원 115,258명의 추가 유출을 확인했습니다.",
       "occurred": "2026.12.05~14 비인가 조회",
       "firstPublished": "2026-12-17",
-      "published": "2026-12-17",
-      "extent": "현재까지 9,490명 확인. 추가 유출 정황이 있으나 정보주체는 특정되지 않았습니다.",
+      "published": "2026-12-22",
+      "extent": "최초 9,490명 및 추가 115,258명 확인(회사 안내).",
       "exposed": [
         "회원 정보",
         "AI 튜터 대화 내용",
@@ -5235,15 +5700,24 @@
           "date": "2026-12-17",
           "kind": "disclosed",
           "text": "매스프레소는 콴다 시스템 침해로 회원 및 학습 서비스 관련 정보가 유출됐으며, 추가 유출 정황도 조사 중이라고 밝혔습니다."
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "update",
+          "text": "매스프레소가 같은 침입에 따른 추가 유출 회원 115,258명을 확인하고 22일부터 개별 통지를 시작했습니다."
         }
       ],
       "sources": [
         {
           "name": "데일리시큐 · 매스프레소 공지 인용",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=210314"
+        },
+        {
+          "name": "매스프레소 공식 추가 유출 안내",
+          "url": "https://mathpresso.com/en/newsroom"
         }
       ],
-      "extentLabel": "9,490명 확인"
+      "extentLabel": "추가 115,258명"
     },
     {
       "id": "tmoney-mobility-2026-12",
@@ -5293,7 +5767,7 @@
       "summary": "SC제일은행은 인터넷뱅킹 부가서비스에서 비정상 조회 시도가 발생해 고객정보가 유출됐다고 공지했습니다.",
       "occurred": "2026.12.13 비정상 조회, 12.14 인지",
       "firstPublished": "2026-12-17",
-      "published": "2026-12-17",
+      "published": "2026-12-22",
       "extent": "고객 236명 유출 확인",
       "exposed": [
         "인터넷뱅킹 이용자 번호",
@@ -5304,12 +5778,21 @@
           "date": "2026-12-17",
           "kind": "disclosed",
           "text": "SC제일은행은 인터넷뱅킹 부가서비스에서 비정상 조회 시도가 발생해 고객정보가 유출됐다고 공지했습니다."
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "update",
+          "text": "국회 의원실이 금융당국에서 받은 자료에 따르면 공격자가 확보한 정보로 출금까지 시도했으나 은행 주전산 검증에서 차단됐습니다."
         }
       ],
       "sources": [
         {
           "name": "MBC · 은행 공지 인용",
           "url": "https://imnews.imbc.com/news/2026/econo/article/10001296_36932.html"
+        },
+        {
+          "name": "뉴스1 · 국회 제출자료 인용",
+          "url": "https://www.fnnews.com/news/202612221135476286"
         }
       ],
       "extentLabel": "236명"
@@ -8475,8 +8958,8 @@
       "title": "한전ON·전자조달시스템 이용자 정보 유출",
       "summary": "한국전력공사가 개인정보 유출을 신고했습니다. 개인정보보호위원회는 현장점검과 피해 범위 확인에 착수했습니다.",
       "occurred": "2026.11.22 유출 신고 접수",
-      "published": "2026-11-23",
-      "extent": "조사 중",
+      "published": "2026-12-23",
+      "extent": "고객 및 전자조달 이용자 약 152만 명 개인정보 유출 보도. 군 관련 자료 약 400건 유출 여부 확인 중.",
       "exposed": [
         "주민등록·외국인등록번호",
         "계좌 또는 카드 정보",
@@ -8497,6 +8980,11 @@
           "date": "2026-11-23",
           "text": "개인정보보호위원회가 초동대응반을 구성해 조사에 착수.",
           "kind": "investigating"
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "update",
+          "text": "한전은 전자조달시스템에 있던 군 관련 자료 약 400건도 유출된 것으로 보고 확인 중이라고 설명했습니다."
         }
       ],
       "sources": [
@@ -8507,10 +8995,15 @@
         {
           "name": "연합뉴스 · 한전 11월 22일 발표 인용",
           "url": "https://www.yna.co.kr/view/AKR20261122042851003"
+        },
+        {
+          "name": "YTN · 한전 설명 인용",
+          "url": "https://www.ytn.co.kr/_ln/0102_202612230948090240"
         }
       ],
       "exposureNote": "한전ON 고객 정보와 전자조달시스템 이용자 정보에 포함된 항목은 서로 다릅니다.",
-      "firstPublished": "2026-11-22"
+      "firstPublished": "2026-11-22",
+      "extentLabel": "약 152만 명"
     },
     {
       "id": "fsec-2026",
