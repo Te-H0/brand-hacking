@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-23T10:58:35+09:00",
-  "checkedAt": "2026-12-23T10:58:35+09:00",
+  "updatedAt": "2026-12-23T13:57:44+09:00",
+  "checkedAt": "2026-12-23T13:57:44+09:00",
   "items": [
+    {
+      "id": "c83fbcc6ea09524a1dd5",
+      "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56QXJ1cHc1RFU2VHNvX0NvV0xTcHlOc1dOeG1JMTYtY2tKdDAtNUJ5bGY2aG5mZGg3bFpsN3NFQ0JCSHpYNFlxVXFkbnhERUM5Y1NWLTlWYk1zTHdaOFFtb19UTjlLQktzWEx1TQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T11:22:18+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "b42d82e8b24a41e3e2a1",
+      "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1INmdFeXpZMzd3LS1pQ0RoSmFtdHVpSGhOcXZTd3JGQ0tVUUZIN1ZTQ1R3SUpOUENfcFpLYThoSFlJa0gzNi1lM0ZZMERPR1VZZmthZGlyNklFdFhKcmVzbm0yRzIxb21TTW53?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T10:32:54+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "JP"
+    },
     {
       "id": "a8ca7b561a88bde5480f",
       "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
@@ -21,9 +51,9 @@
       "id": "05e5fa3fca6005c36548",
       "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
       "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VeFJkY2NGQmdKVThfdzVabUcyR1JucDgxZEhHUXpJQ0hKRkRDVTh5RTBab2JpUW43X3BESlFNWTRfLU9Ed0wyNWxTd1dvR2p1bFVKTTJ4QThoWmJsMHZycDk5bl9yQ3k0dFFiSA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeGVTQkNscDZUUTNYdzRFOGJWTEZxVllQcEllM1plejJabHNILVdRNkZ1RzQyR0RhLUlodHZsVVF4MjBaSGxnMzByWjlmbnJPdjRUdzFoR2IxeUJSUTdhOFFkY0xfQWxQdTl0Xw?oc=5",
       "topic": "incident",
-      "published": "2026-12-23T01:34:11+09:00",
+      "published": "2026-12-23T01:31:22+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1147,6 +1177,22 @@
       "country": "KR"
     },
     {
+      "id": "fd46bf2a2120abe68107",
+      "title": "DGIST, 美 차세대 양자내성암호 'HQC' 실전 보안 허점 세계 첫 규명",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82TXpTTDV2a2RPWDRIVFNiWUdkM3B2el9LbzIzeExjX3lnYzlnOEdWcEwyUFMxSHNfUk5qMVpOejBCbzhrNE1ZTHgwSmZDUQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "취약점"
+      ],
+      "country": null
+    },
+    {
       "id": "257dbf51869bc9803249",
       "title": "MS 클라우드 장애 복구 수순…서울·부산 등 국내도 정상화(종합)",
       "source": "뉴스1",
@@ -1195,22 +1241,6 @@
       "followup": "배상 안내",
       "relatedIncidentId": "lotte-on-2026-12",
       "country": "KR"
-    },
-    {
-      "id": "fd46bf2a2120abe68107",
-      "title": "DGIST, 美 차세대 양자내성암호 'HQC' 실전 보안 허점 세계 첫 규명",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82TXpTTDV2a2RPWDRIVFNiWUdkM3B2el9LbzIzeExjX3lnYzlnOEdWcEwyUFMxSHNfUk5qMVpOejBCbzhrNE1ZTHgwSmZDUQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-14T13:40:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "취약점"
-      ],
-      "country": null
     },
     {
       "id": "b9a2ac00825e3ef8ad6c",
