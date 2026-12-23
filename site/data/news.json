@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-24T00:01:39+09:00",
-  "checkedAt": "2026-12-24T00:01:39+09:00",
+  "updatedAt": "2026-12-24T05:00:06+09:00",
+  "checkedAt": "2026-12-24T05:00:06+09:00",
   "items": [
-    {
-      "id": "0507b1fad8dfdcb2540a",
-      "title": "홈플러스 해킹에 임직원 8700명 개인정보 유출…고객 피해 정황 없어",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1BZUzRjUWNKUi01MElQczV6eHVPZmJrNU5zUHJlbUtvdmZRelNab3RhbDZEZFlSR2RpUW1Ya3dndmlzQ1QwS0dGVDE0N2hhNDk3ZjJZMUdWNUZpR3BiVFB2cFZnaEF3aEFRN3BVLVBpZ0F5UlVnUWRHci1UWVZ3dQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T22:10:55+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "extentLabel": "8700명"
-    },
     {
       "id": "7b473c53cd16089c3667",
       "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해",
@@ -33,36 +17,6 @@
       ],
       "extentLabel": "3만5천명",
       "country": "FR"
-    },
-    {
-      "id": "41f4681e6726889ee234",
-      "title": "한국신용카드결제, 개인정보 유출...신용카드번호 포함",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrR3RaSGpVc1dvR05HRTNnTTc3ZEo0WkVueWxjcmd0SWotWldraXdPTkFXOUItVUJpSnVYdlRPcEo2UXVWX242QTZMd1F5UQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T17:28:47+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "aeb3ed86e10bddc9f3ef",
-      "title": "KT클라우드, 비즈오피스 개인정보 유출…국내 주요 CSP사 이어 침해사고",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zOUtuamZrUDY2Z2JjREJLcm9CbXl6ajZIb1lLdzczaWF3NGtaT0h2MFdjSzBXdnJkZVdLVFVST3pKcExoUXpBeTJKRC1xQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T15:14:59+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
     },
     {
       "id": "c83fbcc6ea09524a1dd5",
@@ -117,31 +71,15 @@
       "topic": "incident",
       "published": "2026-12-23T01:31:22+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "ekyss-mypool"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
         "계정 보안"
       ],
       "country": null
-    },
-    {
-      "id": "93b268bbcaa354a8201e",
-      "title": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wTm1aY2poLWJianFQN1dwYzNnZ3IzbEZITWhWcGs5WWpEYUdzd2otLUJpWTFPclJHZHFPcmFvQXF1MG1Wd2hhZGtKbGFLd180Qm5aYTVLTXRWMlk?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T19:08:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "kepco"
-      ],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "extentLabel": "400여 건",
-      "country": "KR"
     },
     {
       "id": "7a8583b6f31dd84981d1",
@@ -819,7 +757,7 @@
       "id": "db523193bcf13606d07d",
       "title": "美법무부까지 AI 해킹 피해…비상경보 시스템 공격",
       "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yY0tXRU9iSHhncXJ4NkpYa1JwYVB6M1BkMWtnV1BBb2xFeG5rZ3haZ2pJdGVadzlUb1Vic29NTkp1OGl4c2VzX0VrNEFzN0FiYWtkRW1oM3hhS19FeVduTg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yY0tXRU9iSHhncXJ4NkpYa1JwYVB6M1BkMWtnV1BBb2xFeG5rZ3haZ2pJdGVadzlUb1Vic29NTkp1OGl4c2VzX0VrNEFzN0FiYWtkRW1oM3hhS19FeVduTtIBeEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZg?oc=5",
       "topic": "incident",
       "published": "2026-12-17T14:42:34+09:00",
       "suspected": false,
@@ -1908,6 +1846,21 @@
         "보안 업데이트",
         "보안 권고"
       ]
+    },
+    {
+      "id": "eac01a8c57148925e4d5",
+      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkkwMGs1N0JvT0xJXzJMbDlqQ2l4NmRzV1dISnV5SHhJdnF0eE1NRDdIdDM4aTJGVGY2SW5QVl9ROVFlWXpuT3c4OW9MSjBua2k3cGlySV9oUmlsYlU1dGxKUThyNk0yNzF5NU9KQzAtRm5RVmV3a081RjByZVFJZQ?oc=5",
+      "topic": "incident",
+      "published": "2026-11-26T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "HK"
     },
     {
       "id": "d093e144b51b2a327123",
