@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-23T13:57:44+09:00",
-  "checkedAt": "2026-12-23T13:57:44+09:00",
+  "updatedAt": "2026-12-23T18:01:34+09:00",
+  "checkedAt": "2026-12-23T18:01:34+09:00",
   "items": [
+    {
+      "id": "41f4681e6726889ee234",
+      "title": "한국신용카드결제, 개인정보 유출...신용카드번호 포함",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrR3RaSGpVc1dvR05HRTNnTTc3ZEo0WkVueWxjcmd0SWotWldraXdPTkFXOUItVUJpSnVYdlRPcEo2UXVWX242QTZMd1F5UQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T17:28:47+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "c83fbcc6ea09524a1dd5",
       "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
@@ -162,23 +177,6 @@
         "공급망"
       ],
       "country": null
-    },
-    {
-      "id": "39ea003f5b0b94a86f8c",
-      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T22:26:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "moj-keta"
-      ],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "US"
     },
     {
       "id": "ec1293773732c1e34892",
@@ -785,6 +783,23 @@
         "계정 보안"
       ],
       "country": null
+    },
+    {
+      "id": "39ea003f5b0b94a86f8c",
+      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
+      "topic": "incident",
+      "published": "2026-12-17T10:30:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "moj-keta"
+      ],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "US"
     },
     {
       "id": "38d1baa6e804b11e26e5",
@@ -1897,21 +1912,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "eac01a8c57148925e4d5",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkkwMGs1N0JvT0xJXzJMbDlqQ2l4NmRzV1dISnV5SHhJdnF0eE1NRDdIdDM4aTJGVGY2SW5QVl9ROVFlWXpuT3c4OW9MSjBua2k3cGlySV9oUmlsYlU1dGxKUThyNk0yNzF5NU9KQzAtRm5RVmV3a081RjByZVFJZQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "HK"
     },
     {
       "id": "d093e144b51b2a327123",
