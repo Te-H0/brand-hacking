@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-23T08:02:32+09:00",
-  "checkedAt": "2026-12-23T08:02:32+09:00",
+  "updatedAt": "2026-12-23T10:58:35+09:00",
+  "checkedAt": "2026-12-23T10:58:35+09:00",
   "items": [
+    {
+      "id": "a8ca7b561a88bde5480f",
+      "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmJiRFdPNWRsUHY5SDF3eU8wNlltQlZTWXJRZGhOU1lLMGp3UWJZc2ctZlN2enE0Nk00SUdNRjJ0enFrZnpXOW5JQTJDY0E2VjlsVW0tVnk3cnpUTXdqUWtyT09ocnozdTVV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T10:28:29+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "ES"
+    },
     {
       "id": "05e5fa3fca6005c36548",
       "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
