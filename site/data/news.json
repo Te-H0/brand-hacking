@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-23T21:04:23+09:00",
-  "checkedAt": "2026-12-23T21:04:23+09:00",
+  "updatedAt": "2026-12-24T00:01:39+09:00",
+  "checkedAt": "2026-12-24T00:01:39+09:00",
   "items": [
+    {
+      "id": "0507b1fad8dfdcb2540a",
+      "title": "홈플러스 해킹에 임직원 8700명 개인정보 유출…고객 피해 정황 없어",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1BZUzRjUWNKUi01MElQczV6eHVPZmJrNU5zUHJlbUtvdmZRelNab3RhbDZEZFlSR2RpUW1Ya3dndmlzQ1QwS0dGVDE0N2hhNDk3ZjJZMUdWNUZpR3BiVFB2cFZnaEF3aEFRN3BVLVBpZ0F5UlVnUWRHci1UWVZ3dQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T22:10:55+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "8700명"
+    },
     {
       "id": "7b473c53cd16089c3667",
       "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해",
@@ -15,8 +31,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "FR",
-      "extentLabel": "3만5천명"
+      "extentLabel": "3만5천명",
+      "country": "FR"
     },
     {
       "id": "41f4681e6726889ee234",
@@ -124,8 +140,8 @@
       "tags": [
         "침해 사고"
       ],
-      "country": "KR",
-      "extentLabel": "400여 건"
+      "extentLabel": "400여 건",
+      "country": "KR"
     },
     {
       "id": "7a8583b6f31dd84981d1",
@@ -1226,21 +1242,6 @@
       "country": "KR"
     },
     {
-      "id": "6e06addede3c15e2d69c",
-      "title": "대웅 이어 한미까지 해킹…제약·바이오업계 보안 비상",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0xrY2NMcVA1R2xjWTMtakxrcTA4VkxBRWJQaUMwQXNsYmRhRThUclp0Ym1xZEdsX2RiSWJpWEExYW1nSTh3bm0xQ0RwMWhubWN5a1JadWk4dHdJbTZuUGIyZ0dQTEZxcUstQ0lkODkyMHNtVy1kSk02UF9DUndXNExqMG1ENlHSAZsBQVVfeXFMT1MzUmpoV1lwcW5ZbnVvWHZRMzV4S2FwYU1MR09aUW9LNXM4cG9zeE4yNzJweVphMnVGZldoZXVvV1ZDR2M0QUtlN3J1Z1Ata2Z3QW1kYzVPVExnZ1BCNEZFeXA2VVZpRmY1LWpVRTJaV05qX1d4V2NvNWthOVZzV0REa3FSQmxVQ0RqRFZWTi1Ia0t6djljR0wtMEE?oc=5",
-      "topic": "tech",
-      "published": "2026-12-14T17:11:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개발 기술"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "fd46bf2a2120abe68107",
       "title": "DGIST, 美 차세대 양자내성암호 'HQC' 실전 보안 허점 세계 첫 규명",
       "source": "전자신문",
@@ -1255,6 +1256,21 @@
         "취약점"
       ],
       "country": null
+    },
+    {
+      "id": "6e06addede3c15e2d69c",
+      "title": "대웅 이어 한미까지 해킹…제약·바이오업계 보안 비상",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0xrY2NMcVA1R2xjWTMtakxrcTA4VkxBRWJQaUMwQXNsYmRhRThUclp0Ym1xZEdsX2RiSWJpWEExYW1nSTh3bm0xQ0RwMWhubWN5a1JadWk4dHdJbTZuUGIyZ0dQTEZxcUstQ0lkODkyMHNtVy1kSk02UF9DUndXNExqMG1ENlHSAZsBQVVfeXFMT1MzUmpoV1lwcW5ZbnVvWHZRMzV4S2FwYU1MR09aUW9LNXM4cG9zeE4yNzJweVphMnVGZldoZXVvV1ZDR2M0QUtlN3J1Z1Ata2Z3QW1kYzVPVExnZ1BCNEZFeXA2VVZpRmY1LWpVRTJaV05qX1d4V2NvNWthOVZzV0REa3FSQmxVQ0RqRFZWTi1Ia0t6djljR0wtMEE?oc=5",
+      "topic": "tech",
+      "published": "2026-12-14T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개발 기술"
+      ],
+      "country": "KR"
     },
     {
       "id": "257dbf51869bc9803249",
@@ -1709,22 +1725,6 @@
       "tags": [
         "공급망"
       ],
-      "country": "KR"
-    },
-    {
-      "id": "369846883a3ffc4ded43",
-      "title": "알뜰폰 티플러스, 고객 1234명 개인정보 유출",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PTGpRbTR3ZEFsc0gtMXNmeERLeHVvcXItZDhhX2hsU0hZZm0xVXdhZTlWUm1pc3FVLXBhQXo1bVdaY2VuLXg2TzYtZjZOQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T17:29:54+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "1,234명",
       "country": "KR"
     },
     {
