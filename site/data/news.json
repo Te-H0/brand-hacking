@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-23T18:01:34+09:00",
-  "checkedAt": "2026-12-23T18:01:34+09:00",
+  "updatedAt": "2026-12-23T21:04:23+09:00",
+  "checkedAt": "2026-12-23T21:04:23+09:00",
   "items": [
+    {
+      "id": "7b473c53cd16089c3667",
+      "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NOHhEemFJdzRUR1NyelpZUGg1SEpPak91ZUxFX2FzZ0w4V1BJUTlsSjFJZUZRY0ZnMDFiRlQxdEhfdzRKQ3pXSUZzT21qV0JDakRRZF8yblBPTFnSAWBBVV95cUxPTG1oMXdJMlNvYnpSSTFQZ2drbm9rUUdOcl91cUZVWUxnUHBreWtFblVvN01ZSW1FWHozdnVpcnZuS2pRU3FRazRuWDQ3Z3loeEd4OURrVEhXd0pEVjdXUkQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T18:52:16+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "FR",
+      "extentLabel": "3만5천명"
+    },
     {
       "id": "41f4681e6726889ee234",
       "title": "한국신용카드결제, 개인정보 유출...신용카드번호 포함",
@@ -9,6 +25,21 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrR3RaSGpVc1dvR05HRTNnTTc3ZEo0WkVueWxjcmd0SWotWldraXdPTkFXOUItVUJpSnVYdlRPcEo2UXVWX242QTZMd1F5UQ?oc=5",
       "topic": "incident",
       "published": "2026-12-23T17:28:47+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "aeb3ed86e10bddc9f3ef",
+      "title": "KT클라우드, 비즈오피스 개인정보 유출…국내 주요 CSP사 이어 침해사고",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zOUtuamZrUDY2Z2JjREJLcm9CbXl6ajZIb1lLdzczaWF3NGtaT0h2MFdjSzBXdnJkZVdLVFVST3pKcExoUXpBeTJKRC1xQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T15:14:59+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -77,6 +108,24 @@
         "계정 보안"
       ],
       "country": null
+    },
+    {
+      "id": "93b268bbcaa354a8201e",
+      "title": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wTm1aY2poLWJianFQN1dwYzNnZ3IzbEZITWhWcGs5WWpEYUdzd2otLUJpWTFPclJHZHFPcmFvQXF1MG1Wd2hhZGtKbGFLd180Qm5aYTVLTXRWMlk?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T19:08:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "kepco"
+      ],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "KR",
+      "extentLabel": "400여 건"
     },
     {
       "id": "7a8583b6f31dd84981d1",
@@ -1679,26 +1728,6 @@
       "country": "KR"
     },
     {
-      "id": "fee8b389d5bd1d285eed",
-      "title": "제주도시가스 랜섬웨어 공격 피해…고객 개인정보·자동이체 계좌정보 유출 가능성",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ITmdMeVRlSFF4ZFEwQ2l0Y2hlS1lXXzNzcUhKeWI0WFpIZVpMRWN2TEpMMmVIQUZBYVZiVHZxdXNMNXB6eFd3V2laTkNET2cyVHp0a2J5dDJ0NFh4OWtxZ3VYMklWTHR6aTZGRQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T17:00:00+09:00",
-      "suspected": true,
-      "mentions": [
-        "jeju-city-gas"
-      ],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "jeju-city-gas-2026-12",
-      "country": "KR"
-    },
-    {
       "id": "6b7d6a96ff443a772970",
       "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
       "source": "데일리시큐",
@@ -1740,39 +1769,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "1a33a697c653b6bd2474",
-      "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVdHckYzRU01Zm1lQXIwaUEwU25RMHA1VkExUTdGdURURTdDZF96RFgySXpwNFZLaV84Q0R1d0dMbnJQa2VEczFTZWVFenI2SjVhMFhOcVpqdEtocTN1d0hGaU5DbXljOW5N?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T15:55:27+09:00",
-      "suspected": false,
-      "mentions": [
-        "icecream-media"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "약 45만 건"
-    },
-    {
-      "id": "afcf1fc2e95bedef636c",
-      "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yejdLZE5DNWIzaFh4dldhcmN2R2F1NC1MZmlyX3JLMXdBdG5zM0RaYTVUWjYyS0FiMklkRjkwNXBJU3lFZDF2NnNGd3BadW80NnRiaHY1NkZJN01yby1IOG1aTXp4aU9rSEJF?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T13:23:49+09:00",
-      "suspected": false,
-      "mentions": [
-        "fsec"
-      ],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
       ]
     },
     {
