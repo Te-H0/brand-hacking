@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-24T05:00:06+09:00",
-  "checkedAt": "2026-12-24T07:56:05+09:00",
+  "updatedAt": "2026-12-24T11:04:44+09:00",
+  "checkedAt": "2026-12-24T11:04:44+09:00",
   "items": [
+    {
+      "id": "26febbdfa6e6b73ecb4c",
+      "title": "'1만6천명 개인정보 유출' 델인터내셔널에 과징금 6억3천만원",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qUjMwLWRONXJ4MHp3S0p3cFRDZlpSVXRaSnFRcEI2R04wV0d1bU9PUVk0aVRHdjdxTlpyZnJqTURvYXF1dThZcVZoT0hLVGdVOVhLOTNBWHdfU0HSAWBBVV95cUxORFNLTmpmclBuOWswNklETFZITlJiVUJBM2h5Qk1CSURCNUcyOEJPWmdjaHNIVzd1bWRqdzhsQmQ1QmxnVGNzck1fcXdydnJ0ZUNINEhldkY5TW1FR2JaZWM?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T10:00:03+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "1만6천명"
+    },
     {
       "id": "7b473c53cd16089c3667",
       "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해",
@@ -1024,7 +1040,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T19:54:00+09:00",
+      "published": "2026-12-15T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
