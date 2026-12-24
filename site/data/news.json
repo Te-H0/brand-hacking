@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-24T11:04:44+09:00",
-  "checkedAt": "2026-12-24T11:04:44+09:00",
+  "updatedAt": "2026-12-24T13:57:50+09:00",
+  "checkedAt": "2026-12-24T13:57:50+09:00",
   "items": [
+    {
+      "id": "7ea9b78fbfd199a5e12e",
+      "title": "은행연합회, 대출모집인 조회 시스템 침해…5만9000여명 개인정보 유출",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qa240RDV5NlluTHdSV3NsVXczd2dmUTNCX2dNVGlJcDJydG10enpmY3NVOEZRRlk2SzZUamFScjVTNnE0QWFfYlY1bjc4Zw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T12:30:56+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "5만9000여명"
+    },
+    {
+      "id": "5cd8874b7f3a3b4117ce",
+      "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VUVhuX1poNFVDb21Xb3JDOVlpY2w4NXowTk4xN19XYlp2R1JienZ0U1NlRlFSdTlwTFZSaE9zVWZHTnJLNmxCWV80eHZFRUZLVTF2ZEkzUzFwblYzWHFJMUVsQWlVaUxxeEZz?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T11:21:46+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR",
+      "extentLabel": "694명"
+    },
     {
       "id": "26febbdfa6e6b73ecb4c",
       "title": "'1만6천명 개인정보 유출' 델인터내셔널에 과징금 6억3천만원",
@@ -33,6 +66,24 @@
       ],
       "extentLabel": "3만5천명",
       "country": "FR"
+    },
+    {
+      "id": "37af3013447f6efecdbf",
+      "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhV1NfYVlrNkc0b0NBdUFRUEtzZUI4N09jemVzWE13Undub2l2SU02ZlVYRGJnb01IMW9vbHVLWXgydGU3UzhnVmZhUjBjazFJZTRIVDdHNEdvc1dvb2pOQ2tYMGpRUmllNk1qUQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T11:30:41+09:00",
+      "suspected": false,
+      "mentions": [
+        "kyobo-scholar"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR"
     },
     {
       "id": "c83fbcc6ea09524a1dd5",
@@ -83,9 +134,9 @@
       "id": "05e5fa3fca6005c36548",
       "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
       "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeGVTQkNscDZUUTNYdzRFOGJWTEZxVllQcEllM1plejJabHNILVdRNkZ1RzQyR0RhLUlodHZsVVF4MjBaSGxnMzByWjlmbnJPdjRUdzFoR2IxeUJSUTdhOFFkY0xfQWxQdTl0Xw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VeFJkY2NGQmdKVThfdzVabUcyR1JucDgxZEhHUXpJQ0hKRkRDVTh5RTBab2JpUW43X3BESlFNWTRfLU9Ed0wyNWxTd1dvR2p1bFVKTTJ4QThoWmJsMHZycDk5bl9yQ3k0dFFiSA?oc=5",
       "topic": "incident",
-      "published": "2026-12-23T01:31:22+09:00",
+      "published": "2026-12-23T01:34:11+09:00",
       "suspected": false,
       "mentions": [
         "ekyss-mypool"
@@ -111,6 +162,22 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "18cb10dd248a3ae4ee3e",
+      "title": "수자원공사, 고객·직원 개인정보 유출...1만6천여 명 피해",
+      "source": "YTN 사이언스",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HRHBiVldrcWhMSlZTeDFKWjBRWVE0eHlBZ0hDaFBleEs3RlNybHU2YTNJTVhwdjFZSW9YTThZTENTSV9CQkJNTVFFLVNHRmt6NVhYdmZoQV9ZMHl5b052ZHdfYUtKRW9JZEJzWG5xQTdsM0NDMTVQNG9HQ05uU1E?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T16:02:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "1만6천여 명"
     },
     {
       "id": "fd07850e35df94c981a3",
@@ -310,6 +377,21 @@
       "country": null
     },
     {
+      "id": "d76ff2a09f601e4b6a03",
+      "title": "한경닷컴, 통합회원 시스템 해킹에 개인정보 털려",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13cE5GRk5VZFdmcVkzZkN4OC1lTWt2NjRfQTJDRmNIemRXV2ZRR0hLZHBhN1Q2bmk1dTBHMzZLbFdFYmZOSzVCOGQ5dzZBaUI1ZWZEcXdR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-21T14:15:24+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
       "id": "1bde39006f96d00268a8",
       "title": "시트릭스, 넷스케일러·VDI에 양자내성암호 적용…단계적 전환 지원",
       "source": "데일리시큐",
@@ -401,6 +483,23 @@
         "계정 보안"
       ],
       "country": null
+    },
+    {
+      "id": "ae47e160e6bb28c01e0b",
+      "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlTi1reDN3MnF5cGx1Nmx2cUNMMWpZNHdoLUtYdjRhZ2lkYTB5b3ZkcFJvdy1GWWNRV2RrbjFCYXlNT3RXMjlHRWNGTFUtbld2UGY5anhZZ3ZiT1NzdmVzNmlnUE1kTHVYRWVYLQ?oc=5",
+      "topic": "tech",
+      "published": "2026-12-20T13:27:10+09:00",
+      "suspected": false,
+      "mentions": [
+        "nhn-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
     },
     {
       "id": "be5ad2ecad474dcce255",
@@ -1633,22 +1732,6 @@
       "country": "US"
     },
     {
-      "id": "f7ba190b4b53d668949f",
-      "title": "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdVREQ0FXZ0JpUXp5YThpclhBM3dVM1plb0tIMkI4ek9EdGg0RlFhNlhhRFRROWI1MENRZzJna053SVRnS0V2eDBYRm80d25na2NnMWo1Nl9Zc21NMExERlM2UlFMSmZVc0dBOE1RR2x6TFXSAWZBVV95cUxPM0FNLUI1STY3aHF6aDhuTkRhcXBMM0NPbWt1ZkN6TGRHZkJxcjZhTWhsbVVMaC15ZHFMalhRVmtfV1ZqaWYxRnlLV0dZOE5nMDQ5UW9yUTFvRnljZnVpRDJfR0ZDdEE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T09:49:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "170만 명",
-      "country": "SG"
-    },
-    {
       "id": "e0fba9883bf43af81c95",
       "title": "Palo Alto Networks 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1665,21 +1748,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "1f9b5dc54e690f8d9084",
-      "title": "이수시스템 해킹 사고... 고객사 정보 유출 피해",
-      "source": "서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dUtxRXJQUDhPTHZaa05jcC13akJwenl0c3lmY2lOZzk3QkxLVGhKR2xmN3pHbkxFd0dTQW1Pa25fU2RLOWpQdkhFdXNaYkkycXfSAVNBVV95cUxQZ0tjZkZuV2phMGd2WWNvVzUxT3M5RVdoZ24zbF85UDNZWTlwMXExQUQ5cjdzYzh2ZnFkS2haVXhIOWpHdVJzeEc0UnRibzkweGM1RQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-10T17:31:46+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "country": "KR"
     },
     {
       "id": "6b7d6a96ff443a772970",
@@ -1813,21 +1881,6 @@
       ]
     },
     {
-      "id": "9f3b4d307a51046cdac6",
-      "title": "큐알챗, 가입·로그인·결제·출금·기기인증에 양자내성암호 적용",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yNjlhNGdtd0hNWWdRS2U2NkdxZHRaWGFmeFNfRm1MdGFQOHJHZ3FBclRGVnItbjRzOFpYRnp1VDR3VDdNZlBLcGpXR2NteUxFaTJtalZ5d2tkeTZUcnVXeFBsY09IVHhMSzZDM2xLSkLSAXRBVV95cUxQeVdFV3JaRnBYSllpNWtoaGdFaHlCMjFkWFEyVHQ1VlYzTHo0NXpwNkFJcWt2dXQ2SDlTRHowclhFM1ozZng1MGZsWUVRLTEtb0d4TU1Ub2tuTkdmZmtUazcxcWhKZGxINmhjRndINGpCc3kxaQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-08T14:36:11+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "계정 보안"
-      ]
-    },
-    {
       "id": "fa3f9b2dc341af883869",
       "title": "HPE 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1862,21 +1915,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "eac01a8c57148925e4d5",
-      "title": "홍콩도 사이버 보안 '비상'…정부 티켓 예매 시스템 해킹",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkkwMGs1N0JvT0xJXzJMbDlqQ2l4NmRzV1dISnV5SHhJdnF0eE1NRDdIdDM4aTJGVGY2SW5QVl9ROVFlWXpuT3c4OW9MSjBua2k3cGlySV9oUmlsYlU1dGxKUThyNk0yNzF5NU9KQzAtRm5RVmV3a081RjByZVFJZQ?oc=5",
-      "topic": "incident",
-      "published": "2026-11-26T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "HK"
     },
     {
       "id": "d093e144b51b2a327123",
