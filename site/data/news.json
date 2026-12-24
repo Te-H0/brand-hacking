@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T23:58:22+09:00",
-  "checkedAt": "2026-12-25T04:57:52+09:00",
+  "updatedAt": "2026-12-25T08:04:54+09:00",
+  "checkedAt": "2026-12-25T08:04:54+09:00",
   "items": [
     {
       "id": "c85b31bb141a95b24a4f",
@@ -372,6 +372,23 @@
         "취약점"
       ],
       "followup": "피해 규모 정정",
+      "country": "KR"
+    },
+    {
+      "id": "c462f25f97bbebd2e529",
+      "title": "한수원 해킹…임직원 만 7천 명 개인정보 유출",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13ZVlpdE8wdG1pME92Z25RaU9feUhiZ0Zhc05acmlkN1ZwN09TNG1rSDV1Tm1pbXFlcmwzX0ZaN0NheW1RU2xFOC13UFpWdWlMTVluQzhlV1FJX1VyTm13X1JoX2FjbFN3RkwzTUtR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-22T07:47:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "khnp"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
       "country": "KR"
     },
     {
@@ -1265,7 +1282,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T17:00:00+09:00",
+      "published": "2026-12-15T20:01:24+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1698,22 +1715,6 @@
         "보안 정책"
       ],
       "followup": "대응 안내"
-    },
-    {
-      "id": "099450c17fd8fb071d9d",
-      "title": "’개인정보 유출’ 현대카드·예탁결제원 현장점검",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxblVMRWs3QVgydWFiOWFpVzgtZ1VmeDJzYkJvM3FRYVdTRGJtU0pveHdDRzRBdldyNENaTFVMYXlSWGozYzVpSXlFVkVGdFJZOUJkVjFTM2QwVm1xTWI1S2QyNUhnSDQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T23:05:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "hyundai-card"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ]
     },
     {
       "id": "467a47df97393109f96f",
