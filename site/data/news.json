@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-24T18:02:47+09:00",
-  "checkedAt": "2026-12-24T18:02:47+09:00",
+  "updatedAt": "2026-12-24T20:59:20+09:00",
+  "checkedAt": "2026-12-24T20:59:20+09:00",
   "items": [
+    {
+      "id": "e3ea510987a0b85a558f",
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUURaZ01jcms0MWF2NkdnWHgtTmJTOXI5dVlXRGE5cnpCTnpoTkx5ZTB6SWFIdW9hbk5RZjRKSGZNX1ctNGJ1dVJ0YXRtMXFiT0dzU29FRV9YbXM?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T20:42:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "3a820d3a45b4feb0fb05",
       "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
@@ -16,8 +31,8 @@
         "랜섬웨어",
         "개인정보 유출"
       ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
+      "followup": "유출 항목 공개",
+      "country": "KR"
     },
     {
       "id": "1e757251bc361448019a",
@@ -144,8 +159,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "1만6천명"
+      "extentLabel": "1만6천명",
+      "country": "KR"
     },
     {
       "id": "7b473c53cd16089c3667",
@@ -1697,21 +1712,6 @@
       "reviewed": true,
       "tags": [
         "공급망"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "d2ee6783384c0be36fe6",
-      "title": "알뜰폰 업계, KISA 모의해킹 받는다... 전수 체크리스트 점검도",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WZWhNY0FRRm4yd2ZySVFPOHR0V1B3ZjF3a3BEMklSUEY2Vl9NU0pFdFhWT1Vxa2dhXzVWaGpkbEhpVDF5V1d5X0c2RTROd3lET2U3SEhsa09sMS0wc21Xa0lmRWtmemgtMXhN?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T17:05:02+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
       ],
       "country": "KR"
     },
