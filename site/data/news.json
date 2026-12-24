@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-24T20:59:20+09:00",
-  "checkedAt": "2026-12-24T20:59:20+09:00",
+  "updatedAt": "2026-12-24T23:58:22+09:00",
+  "checkedAt": "2026-12-24T23:58:22+09:00",
   "items": [
+    {
+      "id": "c85b31bb141a95b24a4f",
+      "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUnZNX0ZNdmhlZFhXSURaby1wMjE5UnVBMGNLQXlQWnRiV1FNcGoyUTlmemtodUtGTEUweFg0VVowZ1R5azJPYk9nOHkydngxMTVaSDh5LXNkUW8?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T23:45:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
     {
       "id": "e3ea510987a0b85a558f",
       "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
@@ -1699,21 +1714,6 @@
       "tags": [
         "개인정보 유출"
       ]
-    },
-    {
-      "id": "d10ac88f9a6a9311df1f",
-      "title": "[단독] 삼성도 뚫렸나… 협력사 통해 클라우드 해킹 정황 포착",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcnVSTUszYXpwYU82eUtZeDJzYjdVZHd1bnRPZnNqUmZhODVDZ2o1MGpqUHEzbjZmVjZHanFJUUxQa0VhaW5fbE45V1lKSEpuQzFBYUtLanJVWDd2N2hta2hwSVVBbGlBQ0l3TjlnOHHSAXRBVV95cUxQcTJ5YmlqcEdSWjg5SmJpSU1mR0NmV21PRnZUdTRhRTVFWGZGRERoeEg3QjRMME5ELWNGSXhRRnM1QTdDTjYwMERRWG5CZDlVbUszMXpFaERPMUg1T1JvOHVVOU9hZnVsS2JvNUFJX0h6c0w0Vg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T21:39:49+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "country": "KR"
     },
     {
       "id": "467a47df97393109f96f",
