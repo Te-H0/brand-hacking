@@ -1,7 +1,103 @@
 {
-  "updatedAt": "2026-12-24T13:57:50+09:00",
-  "checkedAt": "2026-12-24T13:57:50+09:00",
+  "updatedAt": "2026-12-24T18:02:47+09:00",
+  "checkedAt": "2026-12-24T18:02:47+09:00",
   "items": [
+    {
+      "id": "3a820d3a45b4feb0fb05",
+      "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTmkzTGJQVWt5eGZDTlRVLVFlY3c3VjNQWWtMcTFHTnQyZXpFc2FjT1ZZU0lHNUJ0YUlvMVpDQ1BaenktRER2UF85MUd3VnNpYmhaS2FpeWlGZDB3X1FWR1lvbk9YVk9YQjVJ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T17:37:32+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "1e757251bc361448019a",
+      "title": "CJ대한통운 “배송 서비스 챗봇에서 개인정보 유출…이름·동 단위 주소 포함”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VUjNod3dLZE9jaFI4NVRKMjhSYl93dzlXQ2pnYkNXRUNwcEpFV1dkd2J6YTJXc0R3ZlREM1hnMUVQQmx1dGVKU2QzUTNsLTNkTkpHMHBBMks3Vk0?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T16:29:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "cj-logistics"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "273e34c573c29920cf0c",
+      "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOM3VtQmVDM3Z3WjdPd2FQZDRQWWZFZTVNZzVDVURiRkQ2cVlGVEwxQjQ1elptaFBrUlA2ZDNnNWFnTUkxckVzSXhBZ1kxNW5WU2NFWXI5X2doNmtNNm1KaWZSbHJ0TTcxbzU5NQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T15:36:27+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "c1dccda65531e41c3285",
+      "title": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ISURheUVRZWQzRXB6N2JyaWR1TmZsaHhQV2VXWThTaWFqbTJ5bE1JVkVUX1V6NE80MXg3N3dac0pJUWpHQjhBNmNPT1hDVXZhdHFjeEJrY2FCVlXSAWBBVV95cUxQT3FFY2d6bk1SZ09tekRaajNMRU1mR2hwMXJGUGVLcm9sTzZIRjZTa3dhX3JSeUx2NENsdVU0MzVyWnV3a0lfN1psRHF6T21qRU5Mdng2MGJPdFgyaWZGcFk?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T14:54:59+09:00",
+      "suspected": false,
+      "mentions": [
+        "bonif"
+      ],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "7839cf7f7e16112a2b99",
+      "title": "대만AI 공급망 노리는 랜섬웨어… 어드밴텍 또 보안 침해",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CX0tjU2hZYUc5RlVES096ZmctX3NpY0x6RVgxVnk3MHE2U2V6SW9YbldhN1N2U0cwUFJJZ1dRN3BLbjJnT3Z5dzVqTjF4eG5yOU9GQzFtUGJOMVNjTThEeFJUN09XSTE0ODU0SEhPREzSAXRBVV95cUxPZDZnaTl3Mi04WkRrYUt0a1ZrYTlONnd3ZHVKWnpnd0c3d0hpNDB0T1c1eTYyOVd2RXQ4ZDA5TThIb3hacjlOVDdfUDd1aXRfZmNmMDQxeXRicW9rMG9iZDYxak1aRmdPZzBRRlByTDV6elVGRw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T14:30:38+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "TW"
+    },
+    {
+      "id": "932badb9184db15a310e",
+      "title": "클루커스, 사내 업무시스템 해킹에 개인정보 유출…대상은 마케팅 연락처 파일",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04R3FYRlJxNnFiZU0zMW40bEc2RmlsSS1xMDJ5eXczOW8tSVBKaldjc0lVZEloQTBVdEtUVHI4S1AxcVhYMVozcE51UzZFRmZHZ1RRbnRzWWswR1FMUWVpTERIeG0?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T13:47:29+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "7ea9b78fbfd199a5e12e",
       "title": "은행연합회, 대출모집인 조회 시스템 침해…5만9000여명 개인정보 유출",
@@ -15,8 +111,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "5만9000여명"
+      "extentLabel": "5만9000여명",
+      "country": "KR"
     },
     {
       "id": "5cd8874b7f3a3b4117ce",
@@ -32,8 +128,8 @@
         "개인정보 유출",
         "계정 보안"
       ],
-      "country": "KR",
-      "extentLabel": "694명"
+      "extentLabel": "694명",
+      "country": "KR"
     },
     {
       "id": "26febbdfa6e6b73ecb4c",
@@ -134,9 +230,9 @@
       "id": "05e5fa3fca6005c36548",
       "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
       "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VeFJkY2NGQmdKVThfdzVabUcyR1JucDgxZEhHUXpJQ0hKRkRDVTh5RTBab2JpUW43X3BESlFNWTRfLU9Ed0wyNWxTd1dvR2p1bFVKTTJ4QThoWmJsMHZycDk5bl9yQ3k0dFFiSA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeGVTQkNscDZUUTNYdzRFOGJWTEZxVllQcEllM1plejJabHNILVdRNkZ1RzQyR0RhLUlodHZsVVF4MjBaSGxnMzByWjlmbnJPdjRUdzFoR2IxeUJSUTdhOFFkY0xfQWxQdTl0Xw?oc=5",
       "topic": "incident",
-      "published": "2026-12-23T01:34:11+09:00",
+      "published": "2026-12-23T01:31:22+09:00",
       "suspected": false,
       "mentions": [
         "ekyss-mypool"
@@ -629,6 +725,22 @@
       "country": "KR"
     },
     {
+      "id": "5d8455243c1490997530",
+      "title": "“AI 해킹, AI로 막는다”…해킹 처벌도 두 배로",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CR21HUHVsYTgyeTBQMHJ3dmdXMXhvWXJGdmJJVDA4RWNEc2xEaUJscXJFbkRma29hcWxXR2VVMnB3cUo3T2I5blMtRktRTFY3S01oREJ5TmNTV3c?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T08:27:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책",
+        "AI 보안"
+      ],
+      "country": null
+    },
+    {
       "id": "7a3e43281bdbb7b27de1",
       "title": "MS, 양자내성암호 전환 2027년 말로 2년 앞당겨…\"AI가 암호 위협 키워\"",
       "source": "디지털데일리",
@@ -641,22 +753,6 @@
       "tags": [
         "암호 기술",
         "보안 정책"
-      ],
-      "country": null
-    },
-    {
-      "id": "5d8455243c1490997530",
-      "title": "“AI 해킹, AI로 막는다”…해킹 처벌도 두 배로",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42Wi1BV0R5WG1TS2l4NHA3bm9QZUtPOWlKTXRlU05qN0hIMjBENDN4VUY4UTV1Ui1EYm5WQmNxRHdQXzdvSXBQajFscUxWTy0xZENmTWUwVjJMLWs1MmFwTnkwbF9PSzFvakdJOXNR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T21:41:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책",
-        "AI 보안"
       ],
       "country": null
     },
@@ -1620,25 +1716,6 @@
       "country": "KR"
     },
     {
-      "id": "57b79678fdcd07725fd9",
-      "title": "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 남아 있었다",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84dk15Y2NUWGRsRGJMY1NZMmZ4SWxhN3dwZXFoeXVlTXkxeW1KaWU2SmRiVkw5NERiY2RlYzR2em1JMkRVSTdCY2EzLWFDeTVDR1dCNVplYVMwd2NWYkl1czZJd3lDb2FWem9VaQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "metam",
-        "coinone"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "467a47df97393109f96f",
       "title": "마이크로소프트 웹서버 취약점 2건 긴급 보안 업데이트 배포",
       "source": "바이라인네트워크",
@@ -1652,84 +1729,6 @@
         "취약점",
         "보안 업데이트"
       ]
-    },
-    {
-      "id": "38222e65e578eb262619",
-      "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaEEwWkJ0VWlLUzJMZWJ4Y2RvNFBXWDl4U0xobzZOVUpXYUk3Y01Wa2I1WG05UmtRaTU1ZGkyU2U2NmtKUUszY1lJLXpMS25DUWthOTMxLTJKRmhDelR1VzNuYWVBOWxSSlZtaQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "extentLabel": "웹서버 3,247대",
-      "country": null
-    },
-    {
-      "id": "8f1a92441c65056599c9",
-      "title": "美 의원, “FBI 해킹에 판사·백악관 직원 신원조사 자료도 유출”... 파텔 국장 출석 요구",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdlVmLXlxdTNiWG54S2lTM25hTEpWbmx1Yzg2TEs2NlVSUnUtMFBZNUxjZUItWTl2NDM1Vmp2YnM0eEpTRFZnUmJXY29mcEZXNHBCdnEyalE3QklqM2NhNE4ydXluajRLU19R?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T13:46:05+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "US"
-    },
-    {
-      "id": "e2fc37f5d7d2a8772e65",
-      "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRXA0VFI0MEVmOWFzM0NxUlFtWXdrQmFWZDlkYlZQY1dMd1VuNVJzZ3lDVWJqY0Q5eENoLTNlRlAyWDRpQllYbVhxVXVtd0NSb3JVZWhVVFFfanM5V3JyQXdwc3VMX1cxSEp4LQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T10:44:13+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "f983f845350d9cdc4a91",
-      "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBieDFNOVkyaHVPcmFNS05rd0xRZm1jMmNXLWJ0cHAtNzhpTFR1RnlPeGp4V080VF9xZkh3MjJTUmE1bDlFOUJidlkxTTJ6dkFoVjFHbWN2YjJhbHVrVEUxd0ZIMUZ2cS1IOXlISw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T10:24:46+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "공급망",
-        "서비스 장애"
-      ],
-      "country": "JP"
-    },
-    {
-      "id": "820e408d0470870b345f",
-      "title": "미국 사이버사령부 내부망 2곳 외국 세력에 뚫려... 국방부는 SW 개발 중단",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KaF9aY2ZWX0pnZ043ZmZOX2lERHhSLUhuZ0tGclNiSVlTb182blE1WVphQ3Z6TzBhN29fdHIxOHItY2UyaFBqU2dpZHpxS1dTY2p5LTJ4TnNZbHZ3QktCZ1dRMUxfUHc1ZzBR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-11T10:24:35+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "extentLabel": "내부망 2곳",
-      "country": "US"
     },
     {
       "id": "e0fba9883bf43af81c95",
