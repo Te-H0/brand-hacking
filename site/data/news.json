@@ -1,7 +1,72 @@
 {
-  "updatedAt": "2026-12-25T14:00:00+09:00",
-  "checkedAt": "2026-12-25T14:00:00+09:00",
+  "updatedAt": "2026-12-25T18:00:07+09:00",
+  "checkedAt": "2026-12-25T18:00:07+09:00",
   "items": [
+    {
+      "id": "8c6cc71f401488d5e3c3",
+      "title": "일본 행정 포털 시스템 해킹 피해...약 30만 명 개인정보 유출 우려",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5teDRNX1RmODJWVkpWZDNmUkRxMW81bmJKUmJSM0pPM3doeWUyazMwQTBtc1VWa1lxS1ZrVUM4Qy1yUHptdjl3RHVtVFlxdFdHcy1WRGNhUmYwdld1NEE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T16:36:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "JP"
+    },
+    {
+      "id": "256511e7518434bab65f",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWElwekdRd3J5dDFyMEllenRidkhySkJYWGMwX2JDdVhlaUZxMUlFcVJtLVVuWnhDbm5qelpUeFJJUkRCeXRYQ0o0Z0RWYWZqckQ0UndsNW9id2NLb0Z4bjZmMUNJMnp0bGVj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T15:27:49+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "AI 보안"
+      ],
+      "country": "KR",
+      "extentLabel": "약 86만명"
+    },
+    {
+      "id": "98fb924e035db9d999b3",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T14:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "공급망"
+      ],
+      "country": null
+    },
+    {
+      "id": "da4c4a929295c8467094",
+      "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aUN6dEJGaFd0NVhTRHRmdlliQ21sbXJHOW1COGNPRFNnYjc1bm9EZ1RyYkF0RnpBTlRkU090VkdaY2EtOHhsZERUV2pkTjh3c2xTUG81NlJ6TVFnYTVuZlk2M1FMWUxKME53Sg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T14:24:37+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애",
+        "랜섬웨어"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
+    },
     {
       "id": "fa7e08cb87715fad914a",
       "title": "국내 대학·기업 공격해 가상자산 갈취‥'클롭' 랜섬웨어 조직원 국내 송환",
@@ -63,6 +128,21 @@
         "랜섬웨어"
       ],
       "country": "KR"
+    },
+    {
+      "id": "183a2c7fb3b8bc027946",
+      "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTTFLMG1VYVlidWdXVmp1SUFmck1YWEIxOXh1WFZNLXdIc1Y0VExWdFAzS0pMT25jUmFVbThwenhDalZwSGFtM1l4NGI2bEhJUTFsOVJRWXo1dlVxOHNMZk1ZTHNjRVItOE1peQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-24T23:26:44+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": "JP"
     },
     {
       "id": "e3ea510987a0b85a558f",
@@ -239,6 +319,21 @@
       ],
       "extentLabel": "3만5천명",
       "country": "FR"
+    },
+    {
+      "id": "26478a69cf0fddaecf22",
+      "title": "[단독] KB국민銀, 해킹에 모바일 업무망 제한..진화하는 수법에 은행권 고민",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZV09JeW1DUHBFUkJnUF9ZVjBXaVhqSm1kVTFjMGxrWkJPOTB3R0lyckEwZHVoWVFMc3FzSEhXSGVrLW9VQWQ4YlVoT3RGSF82dld4b19nM2VPUQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T16:59:44+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "KR"
     },
     {
       "id": "37af3013447f6efecdbf",
@@ -1547,73 +1642,6 @@
       "country": null
     },
     {
-      "id": "16cad5e742a4c7fc4c34",
-      "title": "롯데온 개인정보 유출 사태…엘케이파트너스, 손해배상 공동소송 추진",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZY0xGazFBSTNHVC1KLTZRSVhvdmR4VHYtWkhVelBhaW10U1Q3YklFaFM1TUhFS0lqeTRPdXNTaDBZMlpIallCQ1BNZTdPWmhKZ083M3lkTnZDMnNRNjViYXVXNUZGdm14cm44ZHM5VUhrZVlDcWfSAWZBVV95cUxNdlY4MHI1aTlYX0JPRWVrWjZYQUFDeUdaRllwTDN3SnpKcWVLTWJDRWM4bVlhNWN0aDJVZXh0NXBkWnBGRUxhVHRaYnhNSHpHQ2kxS0pUbHMwWmNiR2k4OWNKNTNhbVE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T14:29:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "lotte-on"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "배상 안내",
-      "relatedIncidentId": "lotte-on-2026-12",
-      "country": "KR"
-    },
-    {
-      "id": "b9a2ac00825e3ef8ad6c",
-      "title": "LG CNS, 개인정보 유출 가능성... VM 관련 정보 유출 의심",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBERC1YcHdDbEtHc1ZJNVJwT2duU2JnQlJTWWJtTmw2bWwtU2NxdmZSUUV6QWpEQm5Qd0lDc0JPUk43N0o1UVZmVURTZ21aSmRQNlV3emZIWm81X2tRM01GUGxiZjhVZVp2d2hR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T11:31:56+09:00",
-      "suspected": true,
-      "mentions": [
-        "lg-cns"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "1d0dc4e5d947a8033939",
-      "title": "라라스윗 개인정보 유출…배송지 주소·공동현관 출입 비밀번호까지 노출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NLXNHa3d2UDBMSzNmWHM4UDEwdXBvNkRaYWJNVWZiU0FoaDBsT0JmLTVYSjkzNUprQTg1QWZzbzZDS25temZqRUtCX0RJNnVramNWQnNRcExhaXEycEdGZVVpa0sxUVZrU2c3Qg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T09:34:49+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "68ae93b4150aa905ed16",
-      "title": "사흘간 이어진 공격에 접수 양식 뚫려... 일본 국민민주당, 최대 924명 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jdnkwMmRnMjVMbXY5cXlYeENLSzIzZ3FmYVFtVVNKQ1o3ZDBzSUdLUER3U2wzRkEzRGZlelltdVlYV2ZOUUlLd2FxSTFtSk1nR1lKQUhvaG5XVzhrdGoybHFfbVQ0Vi02bndN?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T09:10:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "최대 924명",
-      "country": "JP"
-    },
-    {
       "id": "4d62fb7795d966b95ac7",
       "title": "SolarWinds 제품 보안 업데이트 권고",
       "source": "KISA 보호나라",
@@ -1645,42 +1673,6 @@
         "서비스 장애"
       ],
       "country": null
-    },
-    {
-      "id": "113bd35e3120076856d5",
-      "title": "[단독] 4만명 정보유출 사고 당하고도 내부 접근통제 부실 의혹…한국교육시설안전원 특별감사 요구",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYVA5aS1ab3pReGY4ZlVzYXMyT1RDczNXSWM4M0g1emcxUWJhMXFhaVFyOG9LTFl6S0JjM1U4WXVoLXIzamxHR2pGLXRCU0RHUXBtaDdlZ19GYTRDOC1fbDBqUF92NWpOckNnbw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-13T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "4만명",
-      "country": "KR"
-    },
-    {
-      "id": "76b59476542ce01e3023",
-      "title": "식약처 포털서 118명 개인정보 유출…“삭제·비공개 조치”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DMnA5cmpqVUcwVEtsa0pXTlpnZmVQV3luY21pZXRIMXdqdVV2OWRpbnpwRUNmdE1Vd29FMHN5NlRlX0dfMHd3TUxmMmdWUzZrRDh2RGJMSW5Bajg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-13T10:17:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "mfds"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "대응 안내",
-      "relatedIncidentId": "mfds-data-portal-2026-12",
-      "extentLabel": "118명",
-      "country": "KR"
     },
     {
       "id": "0ac90139e636d9324484",
