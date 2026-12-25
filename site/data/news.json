@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-25T18:00:07+09:00",
-  "checkedAt": "2026-12-25T18:00:07+09:00",
+  "checkedAt": "2026-12-25T21:00:06+09:00",
   "items": [
     {
       "id": "8c6cc71f401488d5e3c3",
@@ -31,8 +31,8 @@
         "개인정보 유출",
         "AI 보안"
       ],
-      "country": "KR",
-      "extentLabel": "약 86만명"
+      "extentLabel": "약 86만명",
+      "country": "KR"
     },
     {
       "id": "98fb924e035db9d999b3",
@@ -64,8 +64,8 @@
         "서비스 장애",
         "랜섬웨어"
       ],
-      "country": "KR",
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "country": "KR"
     },
     {
       "id": "fa7e08cb87715fad914a",
