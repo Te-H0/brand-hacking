@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-26T04:56:36+09:00",
-  "checkedAt": "2026-12-26T04:56:36+09:00",
+  "updatedAt": "2026-12-26T07:57:11+09:00",
+  "checkedAt": "2026-12-26T07:57:11+09:00",
   "items": [
+    {
+      "id": "cff5295a56196cfab0e6",
+      "title": "일본골프협회 웹사이트 해킹당해 선수 1만2천여명 개인정보 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdzVpS3RhZkVkajBSRjJmXzg3T0NKQ2pmb3pRdlloZ0hPSGdWTGdIM1llRl8tbXJzemhvWGoxUkFGUjd3dElUeEJYcVlzU1NKLWs3ZmljMl96dVnSAWBBVV95cUxPZHRORkFyYkFkX0s2Vm9DcjdnVmNEakpvU2NoV0toMXNSSENjSENkQWl2WVFXejRfdkFtaEhKMXRKXzVpa25EZnhVamdNMUVNdkR1UmtYUW1sbGU2WjNoUzM?oc=5",
+      "topic": "incident",
+      "published": "2026-12-26T07:15:05+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "JP",
+      "extentLabel": "1만2천여명"
+    },
     {
       "id": "45e6e466be2a01624cd0",
       "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
@@ -1558,24 +1574,6 @@
         "AI 보안"
       ],
       "country": "US"
-    },
-    {
-      "id": "d672a142f0d7d900f73d",
-      "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVEpiYkdyMzRVT1pSWHRvV1NsTEtEdXNjbmFIb25LMGwzN0h4azBFbENVazJaZzh4TkttTkg4c3RVbUc5N3JfSjdSV2w0MWtqUFl5T2JTUnh4WFJBc2k4STAyWlNhMENPdTFF?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T18:41:09+09:00",
-      "suspected": true,
-      "mentions": [
-        "emro"
-      ],
-      "reviewed": true,
-      "tags": [
-        "공급망",
-        "서비스 장애"
-      ],
-      "country": "KR"
     },
     {
       "id": "fd46bf2a2120abe68107",
