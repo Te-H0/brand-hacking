@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-25T18:00:07+09:00",
-  "checkedAt": "2026-12-25T21:00:06+09:00",
+  "updatedAt": "2026-12-26T00:05:08+09:00",
+  "checkedAt": "2026-12-26T00:05:08+09:00",
   "items": [
+    {
+      "id": "45e6e466be2a01624cd0",
+      "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T22:41:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
     {
       "id": "8c6cc71f401488d5e3c3",
       "title": "일본 행정 포털 시스템 해킹 피해...약 30만 명 개인정보 유출 우려",
@@ -1559,24 +1575,6 @@
         "공급망",
         "서비스 장애"
       ],
-      "country": "KR"
-    },
-    {
-      "id": "a923136d1eeea6476845",
-      "title": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
-      "source": "AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrYVdUU3J2bVo2ZW9XdEJaRy1pMWlzRG5aRGsxUU9JWFJId1NaV0lyUFVLOUZtWFVvckx5Z1djUXhsd3ZDaFZUY1Y4X1RBdDUzVVYwRVBJRFktTU83MGdDZFRpa3JaV19EcXc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-14T17:21:33+09:00",
-      "suspected": true,
-      "mentions": [
-        "lg-cns"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "조사 결과",
       "country": "KR"
     },
     {
