@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-25T08:04:54+09:00",
-  "checkedAt": "2026-12-25T08:04:54+09:00",
+  "updatedAt": "2026-12-25T10:56:59+09:00",
+  "checkedAt": "2026-12-25T10:56:59+09:00",
   "items": [
+    {
+      "id": "981bfd4e0f922db9b9ea",
+      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5INUlXRUYtR2ZQc01ycGNFVkpJQW96YUxhd3lvZHhQbHZ1R0RxaE5jYmREck9EejY2NTV5WnpENDgyNUFKdVN1cHU2U1MtdEhxajJDdTZDczRSUVpTODdiQUQ0Y1Zza0EzTTJsUA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T03:05:41+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "969e0b26071794f963b9",
+      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ITG1yQnZkdjkyYWVjWUQtTzQ3ZkxDdUhMTEp2b1JLWXdEbTRwdVUxV2V0NUJBcWZobHVWbXRzcEpVSzFvTzc1VC12MHVrYTBzVDZqZUVWN240TW1BTGNEYnlsS0FWMmxZZUlOUQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T00:13:04+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "c85b31bb141a95b24a4f",
       "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
@@ -1668,37 +1700,6 @@
       "followup": "조사 결과",
       "relatedIncidentId": "mfds-data-portal-2026-12",
       "extentLabel": "118명",
-      "country": "KR"
-    },
-    {
-      "id": "3c6452b0f842cdc2ad82",
-      "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWM241MndrSTVuYWNBeUNwWHVtcUlaelhJRnNtV1psanRoTHRHWlpKcVlwUWotSmpmUTV0N3pFYUhlTEdFeWt1OU91LWh0dFh4WlEyVW42M25ObHg1a1JBdzNwZ2ZxdExRQllTYw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-13T02:09:50+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "5f269ca45bffa3375877",
-      "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기관 예약정보·주민등록번호까지",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dlR6MVNsZk9icFlNWVI3ZEZzUWIzR2pFX2U2Qmt3YXdHOFhiYWVsTTI0NGl5a2R3R1Bva3N4UXY4S25BZG1TSU1SUUNXVlZrdWFmN0xQaXhuVEg1bDIyN2ZRM0VvRndwd2pHUA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-12T20:01:42+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "약 580만 건 공개 주장",
       "country": "KR"
     },
     {
