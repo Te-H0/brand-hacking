@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-25T10:56:59+09:00",
-  "checkedAt": "2026-12-25T10:56:59+09:00",
+  "updatedAt": "2026-12-25T14:00:00+09:00",
+  "checkedAt": "2026-12-25T14:00:00+09:00",
   "items": [
+    {
+      "id": "fa7e08cb87715fad914a",
+      "title": "국내 대학·기업 공격해 가상자산 갈취‥'클롭' 랜섬웨어 조직원 국내 송환",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBldmhUQkRRd3ZEZFFvWmczWURkSXZkdFZvd25BVVFJMHdHM1Z5U0I4WG11ODNDSzZtdW1FbTJSTklnMW9hOVpaTWxNcElaV3B4SUpUNEFEYkxOby10elBzVjJZR25iN1VaMG5kTzgxbG1yZHF5VmJletIBeEFVX3lxTE9XcWlzcGhvYkVVOE8zVm1iNndORGdmc3ZwMC1PdXVGSlhlVVNZWjMzT0dLWTBqZUVDTEpmR096RW5xTWx1SEVaa3gxV0VpN2J6X2xjVVVCZFJQLTdVX0JTdEc0Nm9td0dLVWVWNUpFZHRfUHpnN20xeA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T11:24:17+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
     {
       "id": "981bfd4e0f922db9b9ea",
       "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
@@ -16,8 +31,8 @@
         "개인정보 유출",
         "랜섬웨어"
       ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
+      "followup": "유출 항목 공개",
+      "country": "KR"
     },
     {
       "id": "969e0b26071794f963b9",
@@ -1681,26 +1696,6 @@
         "암호 기술",
         "보안 정책"
       ]
-    },
-    {
-      "id": "d70e98474f635daa2186",
-      "title": "식약처 포털서 118명 개인정보 유출…5년 9개월만에 확인",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZnJIZHgyQ2k3Y0xIMVlCbVV2dE96NE9aT2M2dXFUNi12bTQyQ2xEeGt2UnFONXhnR3JtQzMyd2F0cDZTRzB5R2hOZ0hSSmRTcTFocENNRDBvS2PSAWBBVV95cUxNM1ROb1RwMDBKc2MyUVhudWVSLXBPeW9JUndWeS15cEJxZG5BNXI3RFRRSUN4WnVZWVl2NVN3bWp6djYzUmVmaVdMcEpoR2hUa3dLZTQ2SW9NeGNKSllqRWE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-13T06:00:01+09:00",
-      "suspected": false,
-      "mentions": [
-        "mfds"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "조사 결과",
-      "relatedIncidentId": "mfds-data-portal-2026-12",
-      "extentLabel": "118명",
-      "country": "KR"
     },
     {
       "id": "fb3bfc3786824926ba55",
