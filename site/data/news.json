@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T04:56:27+09:00",
-  "checkedAt": "2026-12-27T04:56:27+09:00",
+  "updatedAt": "2026-12-27T08:03:59+09:00",
+  "checkedAt": "2026-12-27T08:03:59+09:00",
   "items": [
     {
       "id": "f0554d3b3702ac07940f",
@@ -30,8 +30,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
+      "followup": "유출 항목 공개",
+      "country": "KR"
     },
     {
       "id": "38e73fb0690fbe637dbf",
@@ -1594,7 +1594,7 @@
       "source": "매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OTEpOR0J3ZzlEd2c0MDRhUVd4WkZINzZycjVRNEdiemQwQV92MG9Wek1jOVp4X2lKdGxwU2FGM1p4dGh0a2V5dWpuaHJBWjlDcEE?oc=5",
       "topic": "tech",
-      "published": "2026-12-13T07:00:07+09:00",
+      "published": "2026-12-13T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
