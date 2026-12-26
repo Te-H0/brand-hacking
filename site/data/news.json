@@ -1,7 +1,38 @@
 {
-  "updatedAt": "2026-12-27T00:03:28+09:00",
-  "checkedAt": "2026-12-27T00:03:28+09:00",
+  "updatedAt": "2026-12-27T04:56:27+09:00",
+  "checkedAt": "2026-12-27T04:56:27+09:00",
   "items": [
+    {
+      "id": "f0554d3b3702ac07940f",
+      "title": "주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MUTc3TldmRjRfcmZMYzdJX3F4V1ZrUnE5LXRxeVBZQm5hQWJ2OHp1RUhzQmFpMDFyNko3NGZRVWJITW1wSG9GOVhwVHZUcmIxX3dnNXVMOUNCY2lSbnBEQ3g4NUhLVWc0X0RBbQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-26T18:07:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "1e14d8138716471baff5",
+      "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85UThFS0xGamVMeU1Pb3ExcGpyWTU1TUJ0YjBmdkRJUERpd2hOX1FZUnZnc1ZsdnJQYkNfRzBhVzFSanQ2bEwycldwUVkzNDZTem9vTjZiZkVZeUNTZ1hrNW5xWWtaWTk1VGwtag?oc=5",
+      "topic": "incident",
+      "published": "2026-12-26T18:03:57+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
+    },
     {
       "id": "38e73fb0690fbe637dbf",
       "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한 권고",
@@ -17,6 +48,22 @@
         "보안 정책"
       ],
       "country": "KR"
+    },
+    {
+      "id": "98fb924e035db9d999b3",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+      "topic": "incident",
+      "published": "2026-12-26T16:47:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "공급망"
+      ],
+      "country": null
     },
     {
       "id": "8bcddaa7350268e28dae",
@@ -79,22 +126,6 @@
         "개인정보 유출"
       ],
       "country": "JP"
-    },
-    {
-      "id": "98fb924e035db9d999b3",
-      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
-      "topic": "incident",
-      "published": "2026-12-25T14:30:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안",
-        "공급망"
-      ],
-      "country": null
     },
     {
       "id": "fa7e08cb87715fad914a",
