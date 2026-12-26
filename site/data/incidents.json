@@ -1,9 +1,33 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-24",
-  "updatedAt": "2026-12-26T19:35:41+09:00",
+  "reviewedOn": "2026-12-25",
+  "updatedAt": "2026-12-26T19:36:12+09:00",
   "organizations": [
+    {
+      "id": "naver-cloud",
+      "name": "네이버클라우드",
+      "category": "service",
+      "country": "KR",
+      "mark": "네이버",
+      "color": "blue",
+      "aliases": [
+        "네이버클라우드",
+        "네이버 클라우드",
+        "NAVER Cloud"
+      ]
+    },
+    {
+      "id": "customs-kr",
+      "name": "관세청",
+      "category": "public",
+      "country": "KR",
+      "mark": "관세청",
+      "color": "blue",
+      "aliases": [
+        "관세청"
+      ]
+    },
     {
       "id": "kc-equipment",
       "name": "케이씨",
@@ -3454,6 +3478,69 @@
     }
   ],
   "incidents": [
+    {
+      "id": "naver-cloud-2026-12",
+      "org": "naver-cloud",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "네이버클라우드 공공기관용 NKS 관리자 정보 유출",
+      "summary": "네이버클라우드는 공공기관용 쿠버네티스 서비스에 비인가 접근이 발생해 일부 고객사 관리자의 이메일과 전화번호 일부가 유출됐다고 밝혔습니다.",
+      "occurred": "2026.12.23 침해 인지",
+      "firstPublished": "2026-12-25",
+      "published": "2026-12-25",
+      "extent": "규모 미공개",
+      "exposed": [
+        "관리자이메일",
+        "전화번호(일부)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-25",
+          "kind": "disclosed",
+          "text": "네이버클라우드는 공공기관용 쿠버네티스 서비스에 비인가 접근이 발생해 일부 고객사 관리자의 이메일과 전화번호 일부가 유출됐다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261225061400017"
+        }
+      ]
+    },
+    {
+      "id": "customs-kr-2026-12",
+      "org": "customs-kr",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "관세청 여행자 휴대품 세관신고 웹 개인정보 노출 가능성",
+      "summary": "관세청은 여행자 휴대품 세관신고 웹에서 비정상 접근을 발견했습니다. 약 86만 명의 정보가 노출됐을 가능성이 있어 실제 유출 여부를 조사 중입니다.",
+      "occurred": "2026.12.22 비정상 접근 확인",
+      "firstPublished": "2026-12-25",
+      "published": "2026-12-25",
+      "extent": "약 86만 명 노출 추정",
+      "exposed": [
+        "이름",
+        "생년월일",
+        "여권번호(앞3자리)",
+        "신고내역(일부)",
+        "동반인원"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-25",
+          "kind": "disclosed",
+          "text": "관세청은 여행자 휴대품 세관신고 웹에서 비정상 접근을 발견했습니다. 약 86만 명의 정보가 노출됐을 가능성이 있어 실제 유출 여부를 조사 중입니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225038052002"
+        }
+      ],
+      "extentLabel": "약 86만 명 노출 추정",
+      "exposureStatus": "possible"
+    },
     {
       "id": "kc-equipment-2026-12",
       "org": "kc-equipment",
