@@ -1,8 +1,8 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-25",
-  "updatedAt": "2026-12-26T19:36:12+09:00",
+  "reviewedOn": "2026-12-26",
+  "updatedAt": "2026-12-27T00:05:20+09:00",
   "organizations": [
     {
       "id": "naver-cloud",
@@ -3701,12 +3701,21 @@
           "date": "2026-12-24",
           "kind": "disclosed",
           "text": "부산교통공사는 모바일 앱 시스템에 외부 침입이 발생해 회원 정보가 유출됐을 가능성을 공지했습니다."
+        },
+        {
+          "date": "2026-12-26",
+          "kind": "investigating",
+          "text": "부산교통공사는 연합뉴스에 부산시가 유출 여부를 조사 중이며 침해사고 대응반을 가동하고 있다고 밝혔습니다."
         }
       ],
       "sources": [
         {
           "name": "뉴시스",
           "url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261224_0003923785"
+        },
+        {
+          "name": "연합뉴스 · 부산교통공사 관계자 설명",
+          "url": "https://www.yna.co.kr/view/AKR20261226041800051?section=industry%2Fall"
         }
       ],
       "exposureStatus": "possible"
