@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T10:58:17+09:00",
-  "checkedAt": "2026-12-26T10:58:17+09:00",
+  "updatedAt": "2026-12-26T14:00:18+09:00",
+  "checkedAt": "2026-12-26T14:00:18+09:00",
   "items": [
     {
       "id": "8bcddaa7350268e28dae",
@@ -15,8 +15,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "329명"
+      "extentLabel": "329명",
+      "country": "KR"
     },
     {
       "id": "ab14c533c170165a569a",
@@ -1487,7 +1487,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T20:01:24+09:00",
+      "published": "2026-12-15T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
