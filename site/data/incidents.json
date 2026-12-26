@@ -1,9 +1,92 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-23",
-  "updatedAt": "2026-12-24T00:04:53+09:00",
+  "reviewedOn": "2026-12-24",
+  "updatedAt": "2026-12-26T19:35:41+09:00",
   "organizations": [
+    {
+      "id": "kc-equipment",
+      "name": "케이씨",
+      "category": "other",
+      "country": "KR",
+      "mark": "케이씨",
+      "color": "blue",
+      "aliases": [
+        "케이씨"
+      ]
+    },
+    {
+      "id": "glowpick",
+      "name": "글로우픽",
+      "category": "platform",
+      "country": "KR",
+      "mark": "글로우",
+      "color": "blue",
+      "aliases": [
+        "글로우픽",
+        "글로우데이즈"
+      ]
+    },
+    {
+      "id": "career-net",
+      "name": "커리어넷",
+      "category": "service",
+      "country": "KR",
+      "mark": "커리어",
+      "color": "blue",
+      "aliases": [
+        "커리어넷",
+        "취업포털 커리어"
+      ]
+    },
+    {
+      "id": "kfb",
+      "name": "은행연합회",
+      "category": "finance",
+      "country": "KR",
+      "mark": "은행연",
+      "color": "blue",
+      "aliases": [
+        "은행연합회",
+        "전국은행연합회"
+      ]
+    },
+    {
+      "id": "humetro",
+      "name": "부산교통공사",
+      "category": "public",
+      "country": "KR",
+      "mark": "부산교",
+      "color": "blue",
+      "aliases": [
+        "부산교통공사",
+        "부산도시철도"
+      ]
+    },
+    {
+      "id": "yonsei-univ",
+      "name": "연세대학교",
+      "category": "education",
+      "country": "KR",
+      "mark": "연세대",
+      "color": "blue",
+      "aliases": [
+        "연세대학교",
+        "연세대"
+      ]
+    },
+    {
+      "id": "snuh",
+      "name": "서울대학교병원",
+      "category": "public",
+      "country": "KR",
+      "mark": "서울대",
+      "color": "blue",
+      "aliases": [
+        "서울대학교병원",
+        "서울대병원"
+      ]
+    },
     {
       "id": "ekyss-mypool",
       "name": "이카이스",
@@ -3371,6 +3454,231 @@
     }
   ],
   "incidents": [
+    {
+      "id": "kc-equipment-2026-12",
+      "org": "kc-equipment",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "케이씨 업무 시스템 랜섬웨어 감염 및 개인정보 유출",
+      "summary": "케이씨는 랜섬웨어에 감염된 업무 시스템에서 사번과 로그인 정보 등 개인정보 유출을 확인했다고 공지했습니다.",
+      "occurred": "2026.12.16 감염, 12.23 유출 인지",
+      "firstPublished": "2026-12-24",
+      "published": "2026-12-24",
+      "extent": "규모 미공개",
+      "exposed": [
+        "이름",
+        "생년월일",
+        "사번",
+        "아이디",
+        "비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "케이씨는 랜섬웨어에 감염된 업무 시스템에서 사번과 로그인 정보 등 개인정보 유출을 확인했다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "케이씨 공지",
+          "url": "https://www.kct.co.kr/page/notice_privacy.html"
+        }
+      ]
+    },
+    {
+      "id": "glowpick-2026-12",
+      "org": "glowpick",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "글로우픽 관리자 시스템 무단 접근으로 회원정보 유출",
+      "summary": "글로우데이즈는 관리자 시스템에 외부인이 접근해 글로우픽 회원 계정 117만 6,994개의 정보가 유출됐다고 밝혔습니다.",
+      "occurred": "2026.11.09 무단 접근, 12.23 유출 인지",
+      "firstPublished": "2026-12-24",
+      "published": "2026-12-24",
+      "extent": "1,176,994개 계정",
+      "exposed": [
+        "이름",
+        "닉네임",
+        "성별",
+        "나이",
+        "이메일",
+        "휴대전화번호",
+        "주소",
+        "피부타입",
+        "암호화된비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "글로우데이즈는 관리자 시스템에 외부인이 접근해 글로우픽 회원 계정 117만 6,994개의 정보가 유출됐다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "글로우픽 공지",
+          "url": "https://www.glowpick.com/notices/1391"
+        },
+        {
+          "name": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665315"
+        }
+      ],
+      "extentLabel": "1,176,994개 계정"
+    },
+    {
+      "id": "career-net-2026-12",
+      "org": "career-net",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "취업포털 커리어 회원정보 및 이력서 유출",
+      "summary": "커리어넷은 외부 침입으로 회원정보와 이력서 등이 유출됐다고 공지했습니다. 비밀번호는 일방향 암호화된 상태였습니다.",
+      "occurred": "2026.12.24 유출 인지",
+      "firstPublished": "2026-12-24",
+      "published": "2026-12-24",
+      "extent": "규모 미공개",
+      "exposed": [
+        "회원정보",
+        "이력서",
+        "암호화된비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "커리어넷은 외부 침입으로 회원정보와 이력서 등이 유출됐다고 공지했습니다. 비밀번호는 일방향 암호화된 상태였습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "커리어넷 공지",
+          "url": "https://www.career.co.kr/help/Notice_View.asp?idx=61"
+        }
+      ]
+    },
+    {
+      "id": "kfb-2026-12",
+      "org": "kfb",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "은행연합회 대출모집인 조회 시스템 개인정보 유출",
+      "summary": "은행연합회는 대출모집인 조회 시스템 침해로 대출모집인 등 약 5만 9천 명의 개인정보가 유출됐다고 밝혔습니다.",
+      "occurred": "2026.12.22 침해 인지",
+      "firstPublished": "2026-12-24",
+      "published": "2026-12-24",
+      "extent": "약 59,000명",
+      "exposed": [
+        "이름",
+        "주민등록번호",
+        "연락처",
+        "등록번호",
+        "계약금융회사명"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "은행연합회는 대출모집인 조회 시스템 침해로 대출모집인 등 약 5만 9천 명의 개인정보가 유출됐다고 밝혔습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261224070500002"
+        }
+      ],
+      "extentLabel": "약 59,000명"
+    },
+    {
+      "id": "humetro-2026-12",
+      "org": "humetro",
+      "status": "investigating",
+      "type": "개인정보 유출 의심",
+      "title": "부산도시철도 모바일 앱 개인정보 유출 가능성",
+      "summary": "부산교통공사는 모바일 앱 시스템에 외부 침입이 발생해 회원 정보가 유출됐을 가능성을 공지했습니다.",
+      "occurred": "2026.12.23 외부 침입",
+      "firstPublished": "2026-12-24",
+      "published": "2026-12-24",
+      "extent": "규모 미공개",
+      "exposed": [
+        "이름",
+        "생년월일",
+        "연락처",
+        "이메일",
+        "CI",
+        "비밀번호"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "부산교통공사는 모바일 앱 시스템에 외부 침입이 발생해 회원 정보가 유출됐을 가능성을 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261224_0003923785"
+        }
+      ],
+      "exposureStatus": "possible"
+    },
+    {
+      "id": "yonsei-univ-2026-12",
+      "org": "yonsei-univ",
+      "status": "investigating",
+      "type": "서버 침해 조사",
+      "title": "연세대학교 서버 침입 신고",
+      "summary": "연세대학교가 서버 침입 정황을 발견해 경찰에 신고했습니다. 개인정보 유출 여부는 확인되지 않았습니다.",
+      "occurred": "2026.12.24 침입 정황 발견",
+      "firstPublished": "2026-12-24",
+      "published": "2026-12-24",
+      "extent": "규모 미공개",
+      "exposed": [],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "연세대학교가 서버 침입 정황을 발견해 경찰에 신고했습니다. 개인정보 유출 여부는 확인되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923818"
+        }
+      ]
+    },
+    {
+      "id": "snuh-2026-12",
+      "org": "snuh",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "서울대병원 카드 결제 위탁업체 침해로 환자 정보 유출",
+      "summary": "서울대병원은 카드 결제 위탁업체가 침해돼 일부 환자의 환자번호와 카드번호 일부가 유출됐다고 공지했습니다.",
+      "occurred": "2026.12.23 병원 통보",
+      "firstPublished": "2026-12-24",
+      "published": "2026-12-24",
+      "extent": "규모 미공개",
+      "exposed": [
+        "환자번호",
+        "카드번호(일부)"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "서울대병원은 카드 결제 위탁업체가 침해돼 일부 환자의 환자번호와 카드번호 일부가 유출됐다고 공지했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261224170700002"
+        }
+      ]
+    },
     {
       "id": "mofa-consular-call-center-2026-12",
       "org": "mofa",
@@ -7137,7 +7445,7 @@
       "summary": "극동대학교는 학생역량강화시스템에 대한 외부 비인가 접근과 사용자 목록 생성 정황을 공지했습니다. 실제 외부 반출 여부는 조사 중입니다.",
       "occurred": "2026.11.22 침해 정황, 12.08 확인",
       "firstPublished": "2026-12-09",
-      "published": "2026-12-09",
+      "published": "2026-12-24",
       "extent": "외부 반출 여부 조사 중",
       "exposed": [
         "아이디·암호화된 비밀번호·성명·소속",
@@ -7153,6 +7461,11 @@
           "date": "2026-12-11",
           "kind": "update",
           "text": "극동대학교는 보안 조치 및 시스템 점검 과정에서 교내 인터넷과 일부 서비스 접속이 불안정하거나 일시 중단됐다고 공지했습니다."
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "update",
+          "text": "극동대는 추가 점검에서 입시시스템 지원자 자료 91,529행과 생활관 자료 25,603건의 유출 정황을 확인했다고 공지했습니다."
         }
       ],
       "sources": [
@@ -7163,6 +7476,10 @@
         {
           "name": "극동대학교 · 후속 공지",
           "url": "https://www.kdu.ac.kr/home/sub.do?code1=20251001&mncd=177&mode=view&no=544268920"
+        },
+        {
+          "name": "극동대학교 추가 안내",
+          "url": "https://www.kdu.ac.kr/home/sub.do?mncd=177&mode=view&no=54537972"
         }
       ]
     },
