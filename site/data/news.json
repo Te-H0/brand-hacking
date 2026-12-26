@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:04:54+09:00",
-  "checkedAt": "2026-12-26T18:04:54+09:00",
+  "updatedAt": "2026-12-26T20:57:50+09:00",
+  "checkedAt": "2026-12-26T20:57:50+09:00",
   "items": [
     {
       "id": "38e73fb0690fbe637dbf",
@@ -66,22 +66,6 @@
       "country": "JP"
     },
     {
-      "id": "45e6e466be2a01624cd0",
-      "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-25T22:41:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "8c6cc71f401488d5e3c3",
       "title": "일본 행정 포털 시스템 해킹 피해...약 30만 명 개인정보 유출 우려",
       "source": "YTN",
@@ -95,23 +79,6 @@
         "개인정보 유출"
       ],
       "country": "JP"
-    },
-    {
-      "id": "256511e7518434bab65f",
-      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWElwekdRd3J5dDFyMEllenRidkhySkJYWGMwX2JDdVhlaUZxMUlFcVJtLVVuWnhDbm5qelpUeFJJUkRCeXRYQ0o0Z0RWYWZqckQ0UndsNW9id2NLb0Z4bjZmMUNJMnp0bGVj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-25T15:27:49+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "AI 보안"
-      ],
-      "extentLabel": "약 86만명",
-      "country": "KR"
     },
     {
       "id": "98fb924e035db9d999b3",
@@ -128,23 +95,6 @@
         "공급망"
       ],
       "country": null
-    },
-    {
-      "id": "da4c4a929295c8467094",
-      "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aUN6dEJGaFd0NVhTRHRmdlliQ21sbXJHOW1COGNPRFNnYjc1bm9EZ1RyYkF0RnpBTlRkU090VkdaY2EtOHhsZERUV2pkTjh3c2xTUG81NlJ6TVFnYTVuZlk2M1FMWUxKME53Sg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-25T14:24:37+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애",
-        "랜섬웨어"
-      ],
-      "followup": "조사 결과",
-      "country": "KR"
     },
     {
       "id": "fa7e08cb87715fad914a",
@@ -169,43 +119,15 @@
       "topic": "incident",
       "published": "2026-12-25T03:05:41+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "career-net"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출",
         "랜섬웨어"
       ],
       "followup": "유출 항목 공개",
-      "country": "KR"
-    },
-    {
-      "id": "969e0b26071794f963b9",
-      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ITG1yQnZkdjkyYWVjWUQtTzQ3ZkxDdUhMTEp2b1JLWXdEbTRwdVUxV2V0NUJBcWZobHVWbXRzcEpVSzFvTzc1VC12MHVrYTBzVDZqZUVWN240TW1BTGNEYnlsS0FWMmxZZUlOUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-25T00:13:04+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "c85b31bb141a95b24a4f",
-      "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUnZNX0ZNdmhlZFhXSURaby1wMjE5UnVBMGNLQXlQWnRiV1FNcGoyUTlmemtodUtGTEUweFg0VVowZ1R5azJPYk9nOHkydngxMTVaSDh5LXNkUW8?oc=5",
-      "topic": "incident",
-      "published": "2026-12-24T23:45:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
       "country": "KR"
     },
     {
@@ -224,21 +146,6 @@
       "country": "JP"
     },
     {
-      "id": "e3ea510987a0b85a558f",
-      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUURaZ01jcms0MWF2NkdnWHgtTmJTOXI5dVlXRGE5cnpCTnpoTkx5ZTB6SWFIdW9hbk5RZjRKSGZNX1ctNGJ1dVJ0YXRtMXFiT0dzU29FRV9YbXM?oc=5",
-      "topic": "incident",
-      "published": "2026-12-24T20:42:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "a8ca7b561a88bde5480f",
       "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
       "source": "보안뉴스",
@@ -252,23 +159,6 @@
         "서비스 장애"
       ],
       "country": "ES"
-    },
-    {
-      "id": "3a820d3a45b4feb0fb05",
-      "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTmkzTGJQVWt5eGZDTlRVLVFlY3c3VjNQWWtMcTFHTnQyZXpFc2FjT1ZZU0lHNUJ0YUlvMVpDQ1BaenktRER2UF85MUd3VnNpYmhaS2FpeWlGZDB3X1FWR1lvbk9YVk9YQjVJ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-24T17:37:32+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "country": "KR"
     },
     {
       "id": "1e757251bc361448019a",
@@ -347,22 +237,6 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR"
-    },
-    {
-      "id": "7ea9b78fbfd199a5e12e",
-      "title": "은행연합회, 대출모집인 조회 시스템 침해…5만9000여명 개인정보 유출",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qa240RDV5NlluTHdSV3NsVXczd2dmUTNCX2dNVGlJcDJydG10enpmY3NVOEZRRlk2SzZUamFScjVTNnE0QWFfYlY1bjc4Zw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-24T12:30:56+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "5만9000여명",
       "country": "KR"
     },
     {
