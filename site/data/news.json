@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T20:57:50+09:00",
-  "checkedAt": "2026-12-26T20:57:50+09:00",
+  "updatedAt": "2026-12-27T00:03:28+09:00",
+  "checkedAt": "2026-12-27T00:03:28+09:00",
   "items": [
     {
       "id": "38e73fb0690fbe637dbf",
@@ -144,21 +144,6 @@
         "공급망"
       ],
       "country": "JP"
-    },
-    {
-      "id": "a8ca7b561a88bde5480f",
-      "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmJiRFdPNWRsUHY5SDF3eU8wNlltQlZTWXJRZGhOU1lLMGp3UWJZc2ctZlN2enE0Nk00SUdNRjJ0enFrZnpXOW5JQTJDY0E2VjlsVW0tVnk3cnpUTXdqUWtyT09ocnozdTVV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-24T18:02:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "ES"
     },
     {
       "id": "1e757251bc361448019a",
@@ -352,6 +337,21 @@
       "country": "JP"
     },
     {
+      "id": "a8ca7b561a88bde5480f",
+      "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmJiRFdPNWRsUHY5SDF3eU8wNlltQlZTWXJRZGhOU1lLMGp3UWJZc2ctZlN2enE0Nk00SUdNRjJ0enFrZnpXOW5JQTJDY0E2VjlsVW0tVnk3cnpUTXdqUWtyT09ocnozdTVV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T10:28:29+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "ES"
+    },
+    {
       "id": "05e5fa3fca6005c36548",
       "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
       "source": "데일리시큐",
@@ -473,7 +473,7 @@
       "id": "c462f25f97bbebd2e529",
       "title": "한수원 해킹…임직원 만 7천 명 개인정보 유출",
       "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wdUJ5MVhWRUZKMkcxQ2xMc2o5cGYtUHRGSFo3SDk5YzhyVlVCLUdoNVA0cG5vMmlNc2lha1NxcjBiSnV3S1hwWmE5U2hhU25Lb2dRTG9MZERmLWs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13ZVlpdE8wdG1pME92Z25RaU9feUhiZ0Zhc05acmlkN1ZwN09TNG1rSDV1Tm1pbXFlcmwzX0ZaN0NheW1RU2xFOC13UFpWdWlMTVluQzhlV1FJX1VyTm13X1JoX2FjbFN3RkwzTUtR?oc=5",
       "topic": "incident",
       "published": "2026-12-22T07:47:00+09:00",
       "suspected": false,
