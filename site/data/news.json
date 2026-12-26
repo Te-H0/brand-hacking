@@ -1,7 +1,38 @@
 {
-  "updatedAt": "2026-12-26T07:57:11+09:00",
-  "checkedAt": "2026-12-26T07:57:11+09:00",
+  "updatedAt": "2026-12-26T10:58:17+09:00",
+  "checkedAt": "2026-12-26T10:58:17+09:00",
   "items": [
+    {
+      "id": "8bcddaa7350268e28dae",
+      "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fcUJMbWtrT3ZHdGdfRWNxT25vbHVGZlU0NW1pdTcycG9OdlNHVThLYkwzODBTTVpxV091TGF4VURlSjVka2Y2UkU0UUZpWFp4S2gwaDEzOTZmSk5XSWRjYUp1ZzNHRVN4d1hmXw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-26T10:39:48+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "329명"
+    },
+    {
+      "id": "ab14c533c170165a569a",
+      "title": "중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UZW1sZzVYSXd0YnlGQ3REZUlBNmpnRkFsSFpEdE5WTlJlcnhickJrcHJaZ1ZFVENucFNlck9GdHpjU2VlY1ZyZExDbWtJaFItdV9Id1kwT0NCOWFrX0FEVEc1RmhZa1hsQWJB?oc=5",
+      "topic": "tech",
+      "published": "2026-12-26T09:31:20+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "cff5295a56196cfab0e6",
       "title": "일본골프협회 웹사이트 해킹당해 선수 1만2천여명 개인정보 유출",
@@ -15,8 +46,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "JP",
-      "extentLabel": "1만2천여명"
+      "extentLabel": "1만2천여명",
+      "country": "JP"
     },
     {
       "id": "45e6e466be2a01624cd0",
@@ -1542,24 +1573,6 @@
       "country": "KR"
     },
     {
-      "id": "ada22d44e4594229eb05",
-      "title": "[단독] 아트박스에서도 개인정보 ’탈탈’…4만 6천명 정보 유출",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yMEFjQTNNeFNqZHo0ZkRnNmVPTUhTX3REUkhhSk1ONVJTRFRwUTREYTMxVl9WeFFneVVpWUtFYm1DM1JvZ3VYTmRrSUxRTEpLa0RkZWlIOWFmUl9FMF9EdVJ6eDVDTlE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T09:23:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "artbox-poom"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "4만 6천명",
-      "country": "KR"
-    },
-    {
       "id": "6e99ea54629a19de83b0",
       "title": "NASA·에너지부까지 뚫렸다…MS 취약점 노린 'AI 해킹' 확산",
       "source": "마켓인",
@@ -1848,20 +1861,6 @@
       "reviewed": true,
       "tags": [
         "랜섬웨어"
-      ]
-    },
-    {
-      "id": "b5a24c9a1665542a56b0",
-      "title": "클라우드플레어, 양자내성암호 전환 2년 앞당긴다… \"2027년 완료 목표\"",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnNERjFXdVc0cFowNnFpTlNLYWdyWWc3MEJyZC1raldwUGtnOUpHRGdZbktkVHJnZm96cmFaNm5KQWVYYUdSNFUyM0FpWnpPb1dIRkRBdnJtRWlFMVBmVjBwUUxSbGVoTk1SRzQyQ2ZJY0dJUmpnd3RRcU14ZTUtQ1J3?oc=5",
-      "topic": "tech",
-      "published": "2026-12-08T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
       ]
     },
     {
