@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-27T11:04:06+09:00",
-  "checkedAt": "2026-12-27T11:04:06+09:00",
+  "updatedAt": "2026-12-27T13:59:06+09:00",
+  "checkedAt": "2026-12-27T13:59:06+09:00",
   "items": [
+    {
+      "id": "5a579b8aced0647102a3",
+      "title": "연세대, 두 달 만에 또 개인정보 유출…주민번호·계좌번호·재직정보까지 털려",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3Rhb3htTURYWnZhTHpETnNUR2F5cGVVZFpNbmFtUXFoRjdxNUhXQnh0TDJ4c0lNUlcwcWJpWkFuRG9zRGNNaFdhYnRiREdsd0NaeVJEV09LSUZFRjl2LXkzQW1RXzk2c00yTDdlbGZPRU04X21IR0tPcURpMmdVZmpkQ0taSVhUaEHSAZ4BQVVfeXFMUDNtS1R6S0JuU1FJZU9TQXAxdmVYZFludFBWZTNwd1VpRWF1a3pnRTRsYk9UYnlZQkwydkZyOTZSMUJEeTlRSndPaWlab0FHOW1BRkVsb2c5WVQzZ0VIbDJZc3J6SmRnNG9XRzVCLU1Xb2lWV2R3MXRGOVdqRHZhZGJqVkdvd1NIbmJ3Nlh4dXZCNWFicFFEVU1wZkZaX2c?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T13:22:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "yonsei-univ"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "yonsei-univ-2026-12"
+    },
     {
       "id": "99f4fd84149376347d8b",
       "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출",
@@ -15,8 +34,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "2440건"
+      "extentLabel": "2440건",
+      "country": "KR"
     },
     {
       "id": "32fe179cad83ae410b72",
@@ -1439,7 +1458,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
       "topic": "incident",
-      "published": "2026-12-15T17:00:00+09:00",
+      "published": "2026-12-15T20:01:24+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
