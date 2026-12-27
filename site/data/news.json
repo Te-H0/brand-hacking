@@ -1,7 +1,38 @@
 {
-  "updatedAt": "2026-12-27T08:03:59+09:00",
-  "checkedAt": "2026-12-27T08:03:59+09:00",
+  "updatedAt": "2026-12-27T11:04:06+09:00",
+  "checkedAt": "2026-12-27T11:04:06+09:00",
   "items": [
+    {
+      "id": "99f4fd84149376347d8b",
+      "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DTXJKckxjQ2NpZjFGQ0dsOTB6eDJYMUY3VmNBSGpaREttS25hU0NDZGJGWjBRbEF6ZzFRZXBveXdhemdTNWJYaGVrUGJaNDJYc0stUDVTbERCMW1ZeHFOa293Y3NaNVZNeEdv?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T10:28:29+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "2440건"
+    },
+    {
+      "id": "32fe179cad83ae410b72",
+      "title": "코인베이스 ,해킹 피해…1158억원 유출 의혹",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NRDdxV0dCMEdMSFBneF9ZVTdnSks5Vk1yUHBDaEhxU1dHMzBuaXktSEhOTTA0V2NLNUhyNXZ3czZ1bmxhWXM1bDg2VU42SGVyOFpfNUpaakxRWG1zTUxlVVp4SWNfS0xmRFp4TGpNZjLSAXRBVV95cUxPMUxqMDFFd1p6amN3WUNxRGVlMGFURTZyXzlORGJXNENaZWtiVC1laTZuQUVyRTZQSGN2WE9CVGxOVkVzRmk2WXUyd292NnBEWUozSjBsUjFlNGQ1WlZlMnJnS3lSeFZ4TVFYZnVJUzVxM0FsUw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T09:53:33+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": null
+    },
     {
       "id": "f0554d3b3702ac07940f",
       "title": "주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출",
