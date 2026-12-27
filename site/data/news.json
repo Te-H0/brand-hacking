@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-27T23:56:41+09:00",
-  "checkedAt": "2026-12-27T23:56:41+09:00",
+  "updatedAt": "2026-12-28T04:58:14+09:00",
+  "checkedAt": "2026-12-28T04:58:14+09:00",
   "items": [
+    {
+      "id": "457c3051af58ed9fdbac",
+      "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fc1plbG15aHh0YTYyM1JJTFBFNGpoYUNaczlUbmw0VmRSUDFjYjY5a3dwSGpOY0lNQ3c3b3RvWEdOdmdFbDVPbW5Bc1pucnpOV0xINlU3S003S0cyQlcwSU5aLW9fU0JGdHg2cw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T22:04:42+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
     {
       "id": "269f85b1eb443da58699",
       "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
@@ -501,6 +517,22 @@
       ],
       "extentLabel": "3만5천명",
       "country": "FR"
+    },
+    {
+      "id": "7067bead5a016424a0d5",
+      "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DVm1KNUF2X3pMdnNKZlI0ckZibEJINC1fM053N0FTYnlQUUgtdGRXejBDU0hXS3Rnd1loRndVek5ES0U5NU9xb3NrM3F3XzJKMEJxU2NhTzMxS2VsbllKTTlUOHd4aWJEVXpXWg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-23T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "343건"
     },
     {
       "id": "26478a69cf0fddaecf22",
@@ -1547,40 +1579,6 @@
       ],
       "followup": "피해 규모 정정",
       "country": "KR"
-    },
-    {
-      "id": "e67ba2719e0a5ec233ed",
-      "title": "OK저축은행, 해킹 피해 500여명 전원 보상보험 제공",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10aFZIdzRqWW1MUWM4QkN3bUNnb0VDa1E4djlrZkNFbWpLeTNMXzNZV3FBZmdrSjBsak5VQlhKX2V0WV9pSllpTDVkY28tcEZldnR3UHpTY2Njdw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T09:51:08+09:00",
-      "suspected": false,
-      "mentions": [
-        "ok-savings"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "500여명",
-      "country": "KR"
-    },
-    {
-      "id": "d9b350a5ae366372ddfc",
-      "title": "보안 기업 트렌드마이크로 해킹 피해... 日 협력사 포털 이름·이메일·비밀번호 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lYndTYW9YcW5Fel9UdmN4OVJ0ei01RHFzWkJ3dDNXSFZ5VGkyTXd1VzBCbDN4MFNHWnlLUnFReVBnTzlyZTFMS3dwZVNBVmw4blpDZmRsNHFfeXhpOFotLVE4LVVRUm5hZW5z?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T09:30:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": "JP"
     },
     {
       "id": "6e99ea54629a19de83b0",
