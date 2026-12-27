@@ -1,7 +1,71 @@
 {
-  "updatedAt": "2026-12-27T13:59:06+09:00",
-  "checkedAt": "2026-12-27T13:59:06+09:00",
+  "updatedAt": "2026-12-27T17:56:15+09:00",
+  "checkedAt": "2026-12-27T17:56:15+09:00",
   "items": [
+    {
+      "id": "f4c728a74a7395cfe7e7",
+      "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
+      "source": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BX0p1Y2dWVFZDdFhlTm5fRzlOMC0wMGNva0pSR0dESEl5RUdLMHFDd3ZxV3RvQVVCTThLVnRETHB4eG1lZkZsX2MtbXZkS0FjdzJkUlUxT0QzZ9IBX0FVX3lxTFBjNVR4ak5Fc3ZYVDBtaWhsU1k1cUFselFITFRVc01SVEZ6b1R5T3MxYl80VTN0cTNNUDE2aFFVUE9lLXo3SExnQTUwZkdhQmliekRpXzBQWFBSSUk4bWZB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T17:49:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR",
+      "extentLabel": "1600여건"
+    },
+    {
+      "id": "f3dde0ac8be3e6c9b3f7",
+      "title": "토스, 외부 보안업체 해킹에 임직원 4507명 개인정보 유출",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra01ZREY5cXlaSENnS3lRbEhBSHRYeEVvcFJURzlTSGlyYkVzSzhxbWUyZUlPQ1FaOHpEYTAwVUF6MjZEaFAwRjhmUkZyUQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T17:18:28+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR",
+      "extentLabel": "4507명"
+    },
+    {
+      "id": "c224b4e37a47c01eb096",
+      "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTGEwLWxxUWtfdGJKSmxjMEZySHFhbDY1aDJmd2wwMHB6MHppRXlTTEg3clU1Tmc0LXo5YVBmdXdDVmZ6amQ3MGxoY3BqMnh0NEdzTEhUSGgzb1VrWENXMXdPTmJlYVhoemdWMA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T16:09:22+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "58c06890906674832f63",
+      "title": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdnlvZ3AxYk1jQWNZaVBQd0o3Skk1aXB6T3JIQ3lLVlY4Z2haWG9QM2RGdDNRbTcydHEyLUozbjJ3SEk0N3ZQM3dLLWZLTVJGeTNGTzF1VjhaRlFjSDlwekVZWThyS3NMUEpZ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T13:35:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": null
+    },
     {
       "id": "5a579b8aced0647102a3",
       "title": "연세대, 두 달 만에 또 개인정보 유출…주민번호·계좌번호·재직정보까지 털려",
@@ -17,9 +81,40 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
       "followup": "유출 항목 공개",
-      "relatedIncidentId": "yonsei-univ-2026-12"
+      "relatedIncidentId": "yonsei-univ-2026-12",
+      "country": "KR"
+    },
+    {
+      "id": "e7d8548060b6cc499a7e",
+      "title": "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85dk1yTktIdGRGT0c1Xy12UXlIVUZnZ3NjaVYySWc1SWxBQThWaHctR0d5eDU1Vlp5am1EUzFMVXRBZ3dnMzdZZEhTcXFQWVpoVUQ1aEVUbF9ZY3luVUdHN3ZVX0I5dXF5NnZpRg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T11:18:18+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "aae3b2bd3b77d6da4638",
+      "title": "[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85dHg3c0t6ZFMyWHY2aU81VnRJc1Z5dTBaWXE1U1R2bE5PdlVzek1VTUt2VEFlU2pCSzVSbXpkVUlFY2hMVHoxSmxZTlhEUVdyU1RqUG5wY2JqbkJrbWJUN3Nqc1ZRVkFIdGU4QQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T10:48:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
     },
     {
       "id": "99f4fd84149376347d8b",
@@ -1481,51 +1576,6 @@
         "랜섬웨어"
       ],
       "country": "KR"
-    },
-    {
-      "id": "6a60a30df392eeb05443",
-      "title": "러시아 국가 차원 대영국 사이버 공격 첫 확인... 영국, 에너지 부문 노린 FSB 16센터 제재",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOYWlRMjN6M3ZrTDlncWlPaVRqUW9nTTBDYnEyejd6NlBuQ1ZkQVk1RFpxV01OLUdFbGZRUkEyQnM3RHFJa25mYVdlTGZJZHhTRkZLTGl5dGF3TVN2SUh0NDhHNVczR3diQjhR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T16:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
-      ],
-      "country": "GB"
-    },
-    {
-      "id": "0eed5da38b10151a1ea0",
-      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWTlWNDYyVEhqUnRZSXR2dXZXamVGWFB6WmtjVkVyVjBYUzhXZEFkTnQ4MklPLUxDRUtpTFZoSWc5X0R3TWJqUGVHWTRwOGk0OXEzbEN4S3hZODVDbUxQempxRFhOZWNrMTRj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T14:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점"
-      ],
-      "country": "US"
-    },
-    {
-      "id": "4eae49e06b9abcb4d03c",
-      "title": "日경찰, EU 공조로 랜섬웨어 해킹조직 '아키라' 서버 무력화",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sQkROZlB5dndXMjFBcjJ2M1IxZ0Vid3pxNV92QjY2U1RyNk1nVEtrZW93c01zNFNTMTRKS2RkSDhWb3pMUENndFlTYUE1dmRDWWNkQWkwMHF3emfSAWBBVV95cUxQd0N5RGFHT2cwbWFPQW9SLW5tYzRRZFJENjFULTlBTW9GR3BuY0NjNG9zMnd5SFpJOThUM2xKUVcyaVpTNzUwcDZscHhONkF2TGVxdjNsVFR6MnBudmNLUEk?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T11:49:08+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "country": "JP"
     },
     {
       "id": "6e99ea54629a19de83b0",
