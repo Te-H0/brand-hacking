@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-27T17:56:15+09:00",
-  "checkedAt": "2026-12-27T17:56:15+09:00",
+  "updatedAt": "2026-12-27T21:04:40+09:00",
+  "checkedAt": "2026-12-27T21:04:40+09:00",
   "items": [
+    {
+      "id": "870c3482f38b963c4cda",
+      "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13cVVnNUxGTlRqdFd3SVF5WXliSW1ZMk1GZnpwQWpJdUx5OW9sYkttR0Fzc05iZG9oNlE2NlQ3UVkzb1ozakhFc0hka2F1SVVGUDRHaDJSSzVvdWRuUTJMc2d3dDRLUlRndklrOA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T19:32:42+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "f4c728a74a7395cfe7e7",
       "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
@@ -16,8 +31,8 @@
         "개인정보 유출",
         "공급망"
       ],
-      "country": "KR",
-      "extentLabel": "1600여건"
+      "extentLabel": "1600여건",
+      "country": "KR"
     },
     {
       "id": "f3dde0ac8be3e6c9b3f7",
@@ -33,8 +48,27 @@
         "개인정보 유출",
         "공급망"
       ],
+      "extentLabel": "4507명",
+      "country": "KR"
+    },
+    {
+      "id": "018628bbc2b43b1db1a0",
+      "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T16:26:23+09:00",
+      "suspected": false,
+      "mentions": [
+        "naver-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
       "country": "KR",
-      "extentLabel": "4507명"
+      "followup": "피해 규모 정정",
+      "relatedIncidentId": "naver-cloud-2026-12"
     },
     {
       "id": "c224b4e37a47c01eb096",
@@ -1546,36 +1580,6 @@
         "계정 보안"
       ],
       "country": null
-    },
-    {
-      "id": "d2ef8f166cc5c48a206c",
-      "title": "[단독] ‘국가중요시설’ 공항 지키는 곳도 뚫렸다…‘보안’ 비상",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T20:01:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "c18de227df4d7ae8b3b4",
-      "title": "[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xNHBaNnE3UE5rRUE2VlFvNG5tUVFGMFBjSzl6b1FJaXIyT3FZZE1NMVRDX3pkakRqdEN4UDVJM3RTdXJMTHlMOHFsUG1STjVuNld6MmhZa0pnaFEycV9nZUpBSlYyNkp5SHg4dg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-15T16:10:51+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "country": "KR"
     },
     {
       "id": "6e99ea54629a19de83b0",
