@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-27T21:04:40+09:00",
-  "checkedAt": "2026-12-27T21:04:40+09:00",
+  "updatedAt": "2026-12-27T23:56:41+09:00",
+  "checkedAt": "2026-12-27T23:56:41+09:00",
   "items": [
+    {
+      "id": "269f85b1eb443da58699",
+      "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T21:55:38+09:00",
+      "suspected": true,
+      "mentions": [
+        "kakao",
+        "spectra"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR"
+    },
     {
       "id": "870c3482f38b963c4cda",
       "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
@@ -66,9 +85,9 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
       "followup": "피해 규모 정정",
-      "relatedIncidentId": "naver-cloud-2026-12"
+      "relatedIncidentId": "naver-cloud-2026-12",
+      "country": "KR"
     },
     {
       "id": "c224b4e37a47c01eb096",
@@ -1562,24 +1581,6 @@
         "계정 보안"
       ],
       "country": "JP"
-    },
-    {
-      "id": "dce0049db94a2fc8bae6",
-      "title": "솔트웨어 핏클라우드 해킹…고객사 AWS 계정 무단 접근·개인정보 유출 확인",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PNzBaMVg2ajlac1FLZE5IZ3RSOC1relhvVEpWai1ZTEFMOHJyazNJbW9uVmRZdHJOaU5Fcms1V3Z6RzV4cHBrOFlBNTFPV3NYRnhobkphXzdmbFFQRUdYUUVKNExPekJFU1pubg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T08:21:32+09:00",
-      "suspected": false,
-      "mentions": [
-        "saltware"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": null
     },
     {
       "id": "6e99ea54629a19de83b0",
