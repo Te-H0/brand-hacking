@@ -1,7 +1,135 @@
 {
-  "updatedAt": "2026-12-28T11:01:40+09:00",
-  "checkedAt": "2026-12-28T11:01:40+09:00",
+  "updatedAt": "2026-12-28T14:05:58+09:00",
+  "checkedAt": "2026-12-28T14:05:58+09:00",
   "items": [
+    {
+      "id": "26c0d8e6a5d023c66a7c",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T14:00:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": "NZ"
+    },
+    {
+      "id": "fa9744cef3241e026eed",
+      "title": "웹젠, ‘뮤 모나크’·‘뮤 온라인’ 이용자 개인정보 유출",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdXd6b19Od1FkbTVwUkdPX2EwRWJXbEJGQml0YWE3UnJoZm1WdkNJejJWOUMzME13Tkwzb3VPTkRIV3ctUEhfU2I1Q1o4emVWX2JkSGpDUnJ6VExuSjVpUE9qSEgzNWpSVUxycU9McUxrUjVTTGtJXzgtcGhrQ01ZbDVB0gGWAUFVX3lxTE9sekRMZl9EUFpma1JzWU5RclpaVWJDVlhIckpyZnJueFNBZ3ZlMTFZbllCbU9LdVFxeGdrNDlHWXN1U0VwMGUxNTlxUF91Nkk0b2padUxPeXdOZHJkcElEcWYwcUlSaVd3TTlRbWt2U3JjZ2VSdk1jRmh1bGdYMnJWVDZPalpVazRVSjV6eGpOZm5qdTdBQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T13:45:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "webzen"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "4b14c0b416a430b07b24",
+      "title": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4QkVVYV9Ldk5OUUNmOVNubUpBOWNVNnhqaUFaZWFEUWcxczE2QTk2U0pVWVprRGYzaUQ2ZnRHbkVyeUk5VUp3eUtrdF9DY2NqZzFURlhFYTZzYkZFYVFodEJMX2tZSmpTSS1v?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T13:24:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "1454bdde19672fcd7fa7",
+      "title": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HamEwajVVTGpPM3hZaHdvLU12eDE5dW9hc2ptTkhORkZHeWp4LXFzZUxuZlBiRFdLSmJVcEM5dXZ5ZWZ6YXp3VTNrT1d0cE9ad05ld1BDb0V6REdxQUFzUlBCVUVPOGEtV2c4?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T13:12:30+09:00",
+      "suspected": false,
+      "mentions": [
+        "yonsei-univ"
+      ],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "029251e590b10e9254cb",
+      "title": "편의점 CU ‘점주·근무자’ 4만 8천여 명 개인정보 유출",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lc3FqSlY4elp3MjE1dlJLTS1NTUZ5SUl6UUk1Q29Ia09TbnFicXJHS0cwMFZ1Y2lMajVjbVJGYkl2aWMwQmN3Q3ZUaXlpTDAtMWxyeDcxZXJWdGc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T11:53:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "4만 8천여 명"
+    },
+    {
+      "id": "6ec40ded2950d82680cf",
+      "title": "구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qUUtIaWZ6SnBmVHBJX0luUHcwVi1BR29nUDVhbDloLTVwM3F3cFQyaVFrSVZlN1M5eFpiRmNIb3FrOWtVZERaNUhSUWpLUkZEV21LUmt5XzV2a0pDb1FabHVXQ3pRU2ozWkE?oc=5",
+      "topic": "tech",
+      "published": "2026-12-28T11:36:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "보안 정책"
+      ],
+      "country": null
+    },
+    {
+      "id": "19d2fe5c28b8952d807a",
+      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZ2NzRzlETDE3d2tlR1otajA3UktmYXhMRnBLMnJ2MG9Jcjgtc1pyN0RGZkV6MDVWLU1QRUYzenN2Sl9jU0pScWh1cGhpN2ptcWFRVFNHUF9Jd215dWJmS2Q0V2R6Qkw3RlZB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T11:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "JP",
+      "extentLabel": "739명"
+    },
+    {
+      "id": "7b7d5abe181a23dc4d97",
+      "title": "투썸플레이스, 임직원 개인정보 유출…주민번호부터 급여내역까지",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xdWY2SjMtYVA0Q3JpLWEwRFRKamxYdFlSN3FhQlhTTkNQQ1UyS3lheGUtbzlWOWVQQVpXbmxYbmxSN3A2Um9NYXQ3OHVhWDZRZFVlXzRmQXhYRXdnMWdZblZMZkVtZFU?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T08:52:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "457c3051af58ed9fdbac",
       "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
@@ -53,6 +181,22 @@
       "country": "KR"
     },
     {
+      "id": "98fb924e035db9d999b3",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T18:49:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "공급망"
+      ],
+      "country": null
+    },
+    {
       "id": "f4c728a74a7395cfe7e7",
       "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
       "source": "경향신문",
@@ -92,7 +236,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5",
       "topic": "incident",
-      "published": "2026-12-27T16:26:23+09:00",
+      "published": "2026-12-27T16:20:00+09:00",
       "suspected": false,
       "mentions": [
         "naver-cloud"
@@ -141,7 +285,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3Rhb3htTURYWnZhTHpETnNUR2F5cGVVZFpNbmFtUXFoRjdxNUhXQnh0TDJ4c0lNUlcwcWJpWkFuRG9zRGNNaFdhYnRiREdsd0NaeVJEV09LSUZFRjl2LXkzQW1RXzk2c00yTDdlbGZPRU04X21IR0tPcURpMmdVZmpkQ0taSVhUaEHSAZ4BQVVfeXFMUDNtS1R6S0JuU1FJZU9TQXAxdmVYZFludFBWZTNwd1VpRWF1a3pnRTRsYk9UYnlZQkwydkZyOTZSMUJEeTlRSndPaWlab0FHOW1BRkVsb2c5WVQzZ0VIbDJZc3J6SmRnNG9XRzVCLU1Xb2lWV2R3MXRGOVdqRHZhZGJqVkdvd1NIbmJ3Nlh4dXZCNWFicFFEVU1wZkZaX2c?oc=5",
       "topic": "incident",
-      "published": "2026-12-27T13:22:00+09:00",
+      "published": "2026-12-27T13:23:00+09:00",
       "suspected": false,
       "mentions": [
         "yonsei-univ"
@@ -262,22 +406,6 @@
         "보안 정책"
       ],
       "country": "KR"
-    },
-    {
-      "id": "98fb924e035db9d999b3",
-      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
-      "topic": "incident",
-      "published": "2026-12-26T16:47:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안",
-        "공급망"
-      ],
-      "country": null
     },
     {
       "id": "8bcddaa7350268e28dae",
@@ -1403,21 +1531,6 @@
       "country": "US"
     },
     {
-      "id": "38d1baa6e804b11e26e5",
-      "title": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRTRYZmhDbUVENjJ4TGlGcDV4V3hEbEtwaHQybllGYkxZTGZMMnV6VUhfeTd4VFBxYVlJMERUd1dfYlUxOFhOQVl2X3BNal9BZzlzdlBzUVJ6M03SAWBBVV95cUxQeC1nY1JUSmg0MUJhMkpscDh3Vi1TaV9yeXFPYy1vM3Y2cV9Cdzdvcl9PQk1iMDNhWnhKRVprRmdxWGZ5eXJlMnJ6VmdyZEwwWG5iTXZlczZ1REk2ZTFEUEQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T10:28:05+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "5270f866357db8791830",
       "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
       "source": "데일리시큐",
@@ -1450,37 +1563,6 @@
       "country": null
     },
     {
-      "id": "81e46015295c8d959824",
-      "title": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KaUgzemdGN0FJbG1HeEdiRjgxd1oyQUUxcVZmaWk2N2JNN0VWTGYyamYydkNjOUhEUnRNdW9WT2NfSlpHcFRzcGtON1pDeDNEWlRoWmU1b1ktZw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T23:45:35+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "4e8690423da2da298c5b",
-      "title": "NHN 日 계열사 해킹 일파만파…고객사 34곳 넘어 재위탁 피해까지",
-      "source": "서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hakVib2wwS3hoMGZzQnk3Vjg3NkYxTUdYMG9xdnA1VUdDWEV3bWNaaFN0dWxVd3IwVTFFY2tuQWFibDhQalRVX2VTM0Z1bVBJSUHSAVNBVV95cUxQZEo1SG82RndhX0x1SFNtT1BLUEpjYVFqdXQ4UzhtZlhiT2tZVHBGSmZUTGRqM09pNnRfQnFsUUZSb2JvNXc3YV9qNjM4NWJXMlVCWQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T17:15:05+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "followup": "피해 규모 정정",
-      "country": "JP"
-    },
-    {
       "id": "628b7110ef7f48ae4ba7",
       "title": "손짓 읽고 비밀번호 뚫었다…‘아스트라’에 보안 비상",
       "source": "JTBC",
@@ -1493,41 +1575,6 @@
       "tags": [
         "AI 보안",
         "계정 보안"
-      ],
-      "country": null
-    },
-    {
-      "id": "5c2cb7d6a805a9bd636e",
-      "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10YmRZaFZCTEhkNTRMeGZyQ2U4THJUek9aeXdyVy1yeVZXZ3g4Vm03YWU2NEJDaGdyT1dMTERpbi0tSXhqUUlLX2lUbjdlWHdQVXJEdHdPek01QjJkN2VOcmpsU2ZadTdDQ0U0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "sangsangin-plus-savings"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "b0e680058cbca43bdf99",
-      "title": "바이버, 해외 IP 공격에 고객 615명 개인정보 유출…172명 추가 유출 가능성도",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kVzJlSGN5c1ppRjgtdVVoWF9xYy1CcmZTN09CU0xKVkFxUlI3eFJEWGxseWdJZGx1MVQxQnUxbmlSTFBwQmkxd3p6R01rQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T16:00:00+09:00",
-      "suspected": true,
-      "mentions": [
-        "viver"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ],
       "country": null
     },
@@ -1546,39 +1593,6 @@
         "보안 업데이트"
       ],
       "country": null
-    },
-    {
-      "id": "f1536ab1efa9568f63fa",
-      "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKbGNodEhRMWlNcmxuaGR1MXdFWHh1a3BFUGdFYkw2N3hmVVpoUGFwMEVUc0FPUWtIY2ZJa0J3aGIyM2hmZm5yMU1iLTBLOGhELWZJRHpJQXNkMFVnc2NXa1hFSlhoNVlySWhV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T12:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "country": "US"
-    },
-    {
-      "id": "50c05cfab123de3eaa46",
-      "title": "인천공항 자회사 2곳 개인정보 유출 가능성…\"여객 피해 없어\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ucDVvNVZNX1ZPUElfZXJGTVpfeVlCTWFrTGlDSXJFZTVwM0Y4YlRTNkJtSDVhX1hUa1JHU0o3Vmt4Yl9qSm1PMEJXaU0tVS11QmdaQTJXVVpnRjDSAWBBVV95cUxQWHIzMEpScVVUSzlmNDJacjlQYmVYSjRRNzVIaEQxQzFSS2hoZTM5RzQxODBualJCUkptTWU1clJWYXQ1SEZBZ2pDNDhIZWdGTmMzc0RvUllGWDR1dWstczU?oc=5",
-      "topic": "incident",
-      "published": "2026-12-16T11:02:26+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "랜섬웨어"
-      ],
-      "followup": "피해 규모 정정",
-      "country": "KR"
     },
     {
       "id": "6e99ea54629a19de83b0",
@@ -1855,20 +1869,6 @@
       "tags": [
         "보안 정책",
         "AI 보안"
-      ]
-    },
-    {
-      "id": "db835b4ab4ec38372cc7",
-      "title": "의료기관 노리는 ‘나이트스파이어’ 랜섬웨어…당국 ‘보안권고문’ 배포",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wS09CMFF6Q3NnSHZSeHhOaGRsbDlsdVlDTndNV08ycEYxY19SU0MwVUVfQVR5SFl6UkFaSU00aFdHUnE4R0hmZ1Y5TUxWclRBaW1KNmliSTVZTnR3UmlHY2lvc3pkZVZIeWdTSXBrSzRqdw?oc=5",
-      "topic": "tech",
-      "published": "2026-12-08T19:56:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
       ]
     },
     {
