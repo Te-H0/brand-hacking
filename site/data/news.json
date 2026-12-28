@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-28T21:00:39+09:00",
-  "checkedAt": "2026-12-28T21:05:25+09:00",
+  "updatedAt": "2026-12-29T05:05:27+09:00",
+  "checkedAt": "2026-12-29T05:05:27+09:00",
   "items": [
+    {
+      "id": "3f229aecbc6299b4c408",
+      "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRXhOZHVDQWlCcUV2U0NFd1JXZno1ZWhWZHJCNjNjZ3h3ZXQwVGhHMHBCZGVUdmhQMWlMM0Z4QUJlaWo0bXlEZzFZWVJ5dkx4RFZZV0k1V3VQLTJwcE94TUw5OUp4b2kwLTkyZA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T01:40:17+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": null
+    },
+    {
+      "id": "7781ce5679b9a0e35650",
+      "title": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tRG9KRlZsSlF0WkhFT3J2U21YSjNmdDJhakx2R29oWVBRSjk5TnJuX08weW1kMjRjaHVfbk1GSWIzZHpmU3pweGFoUnhUZkFYOE9QckV4Q0RTMW9aNlBfZ0RwYjRzVXRnSDc1WA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T00:19:03+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": null
+    },
     {
       "id": "e799bf617d2e18e70470",
       "title": "“의사 개인정보 유출”…‘회원 14만명’ 의협 털렸다",
@@ -1533,24 +1563,6 @@
         "보안 업데이트"
       ],
       "country": null
-    },
-    {
-      "id": "480d1d87d6c48d5d61d6",
-      "title": "삼성증권도 해킹 피해…8천여명 개인정보 유출",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fMS10eUVNZE9sYUMwMFZoWWhMQnJWQnl2Ul9QOGxFRjhGbnpXdFVBcElLdFRsYVVXVVBwNnlqa1R3eGdRVWY1OXdkdDRwZ21CdXc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T22:41:15+09:00",
-      "suspected": false,
-      "mentions": [
-        "samsung-securities"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "8천여명",
-      "country": "KR"
     },
     {
       "id": "5270f866357db8791830",
