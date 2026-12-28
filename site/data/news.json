@@ -1,7 +1,71 @@
 {
-  "updatedAt": "2026-12-28T18:04:10+09:00",
-  "checkedAt": "2026-12-28T18:04:10+09:00",
+  "updatedAt": "2026-12-28T21:00:39+09:00",
+  "checkedAt": "2026-12-28T21:00:39+09:00",
   "items": [
+    {
+      "id": "e799bf617d2e18e70470",
+      "title": "“의사 개인정보 유출”…‘회원 14만명’ 의협 털렸다",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wMXZyRW9nQ1RkcmtnbGRsZTBLaXp0bG9UTlN4eVhJTGZqclhRYWVXR0ZublJsNXJlQ1U3aU1YZEJyclY0VjhsWmpSbkNrWThXYnhiMA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T19:57:15+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "7766c6b0d626c9f9a0ca",
+      "title": "금융위, 금융권 양자내성암호 전환 본격화…인터넷뱅킹·카드결제부터 바꾼다",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xLTVyaHZDZmhKbmwtbDdlLTdDSklCMXd4N1o5b0ZjZjVYX21ZOVN5RzU1Q01ZRHQ5NzE1bXdOR1JNTzFadVF5NW05d010NUh6dno1YVE3QkdUR0RCYm40OEROYWNhVE9UWFpuSA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-28T19:07:15+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 정책",
+        "암호 기술"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "396118081c373c9304c8",
+      "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Nmd2eXJ0MmRDSV9QTjdxVldNQk1zYzFNWWZreTlSbzBvdFBjLVNqQzhKMUhFNWN3RWhVbFhpdkYtV2NDTUJTR3VaQ0pzSjVtYS1TTEk4dXR3aHA3ZHNPbUI3Qm5QbTduSjBN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T18:56:30+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "8d919904eb1c38a9bb7f",
+      "title": "카카오클라우드도 해킹 피해…관리자 계정 탈취·개인정보 유출",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZlNfajRzYXNqb1V5bEZTandhSFJmaUNmdlhfSGJzVUJsQXlrcHVCX2sxeHZ4Mk5vZUJmd3ZGUVlZT0ZOVTFINnY3WXJnOHNuazZjZlh3?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T18:18:07+09:00",
+      "suspected": false,
+      "mentions": [
+        "kakao"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
     {
       "id": "b54a73abb4af687ed886",
       "title": "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
@@ -15,8 +79,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "992명"
+      "extentLabel": "992명",
+      "country": "KR"
     },
     {
       "id": "3b49c1fbf949132ac9d9",
@@ -33,9 +97,9 @@
       "tags": [
         "공급망"
       ],
-      "country": "KR",
       "followup": "조사 결과",
-      "relatedIncidentId": "naver-cloud-2026-12"
+      "relatedIncidentId": "naver-cloud-2026-12",
+      "country": "KR"
     },
     {
       "id": "8b7832c28dcdf56ae14a",
@@ -61,6 +125,7 @@
       "published": "2026-12-28T15:52:54+09:00",
       "suspected": false,
       "mentions": [
+        "twosome",
         "lg-cns"
       ],
       "reviewed": true,
@@ -68,8 +133,8 @@
         "개인정보 유출",
         "공급망"
       ],
-      "country": "KR",
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "country": "KR"
     },
     {
       "id": "1c27a3110eb3ac905ed1",
@@ -84,8 +149,8 @@
       "tags": [
         "랜섬웨어"
       ],
-      "country": "KR",
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "country": "KR"
     },
     {
       "id": "a300adcbf3e48d3cf918",
@@ -101,6 +166,21 @@
         "계정 보안"
       ],
       "country": "FR"
+    },
+    {
+      "id": "96ec602ce1a015ae3823",
+      "title": "프렌들리AI도 해킹 피해...고객 정보 유출, 긴급 차단 조치",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15QVZGV2NJbTJoQTNSQ0poRVNMM0x6RDdNU1lUWTg3RW9tUUNlVmdaTzMxSE9UZmsyTVpkZVhWamFRQnJKcklXSVFYdUx1NlpibmNvcVRDY3FnalJNRlR2SzNUVWRvVGVfbXc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T14:27:58+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": null
     },
     {
       "id": "26c0d8e6a5d023c66a7c",
@@ -146,24 +226,6 @@
       "reviewed": true,
       "tags": [
         "랜섬웨어"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "1454bdde19672fcd7fa7",
-      "title": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HamEwajVVTGpPM3hZaHdvLU12eDE5dW9hc2ptTkhORkZHeWp4LXFzZUxuZlBiRFdLSmJVcEM5dXZ5ZWZ6YXp3VTNrT1d0cE9ad05ld1BDb0V6REdxQUFzUlBCVUVPOGEtV2c4?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T13:12:30+09:00",
-      "suspected": false,
-      "mentions": [
-        "yonsei-univ"
-      ],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "개인정보 유출"
       ],
       "country": "KR"
     },
@@ -216,17 +278,20 @@
       "country": "JP"
     },
     {
-      "id": "7b7d5abe181a23dc4d97",
-      "title": "투썸플레이스, 임직원 개인정보 유출…주민번호부터 급여내역까지",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xdWY2SjMtYVA0Q3JpLWEwRFRKamxYdFlSN3FhQlhTTkNQQ1UyS3lheGUtbzlWOWVQQVpXbmxYbmxSN3A2Um9NYXQ3OHVhWDZRZFVlXzRmQXhYRXdnMWdZblZMZkVtZFU?oc=5",
+      "id": "57a8843b389931db9ade",
+      "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uQWJhQzN3T1VlenY0UVNSeV9mbWtuNXdHNW10bVROdE16NmFzRXRlZGljeUtPUVI4NUJGalM2TnB6NGxWQ1dmeHUxVU40MEF6N05sTUVLdkZpcER3Q2lEYVBfLWFGTVdYazFHSw?oc=5",
       "topic": "incident",
-      "published": "2026-12-28T08:52:00+09:00",
+      "published": "2026-12-28T06:04:53+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "lg-cns"
+      ],
       "reviewed": true,
       "tags": [
-        "개인정보 유출"
+        "개인정보 유출",
+        "공급망"
       ],
       "country": "KR"
     },
@@ -297,40 +362,6 @@
       "country": null
     },
     {
-      "id": "f4c728a74a7395cfe7e7",
-      "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BX0p1Y2dWVFZDdFhlTm5fRzlOMC0wMGNva0pSR0dESEl5RUdLMHFDd3ZxV3RvQVVCTThLVnRETHB4eG1lZkZsX2MtbXZkS0FjdzJkUlUxT0QzZ9IBX0FVX3lxTFBjNVR4ak5Fc3ZYVDBtaWhsU1k1cUFselFITFRVc01SVEZ6b1R5T3MxYl80VTN0cTNNUDE2aFFVUE9lLXo3SExnQTUwZkdhQmliekRpXzBQWFBSSUk4bWZB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-27T17:49:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "extentLabel": "1600여건",
-      "country": "KR"
-    },
-    {
-      "id": "f3dde0ac8be3e6c9b3f7",
-      "title": "토스, 외부 보안업체 해킹에 임직원 4507명 개인정보 유출",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra01ZREY5cXlaSENnS3lRbEhBSHRYeEVvcFJURzlTSGlyYkVzSzhxbWUyZUlPQ1FaOHpEYTAwVUF6MjZEaFAwRjhmUkZyUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-27T17:18:28+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "extentLabel": "4507명",
-      "country": "KR"
-    },
-    {
       "id": "018628bbc2b43b1db1a0",
       "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
       "source": "조선일보",
@@ -380,25 +411,6 @@
       "country": null
     },
     {
-      "id": "5a579b8aced0647102a3",
-      "title": "연세대, 두 달 만에 또 개인정보 유출…주민번호·계좌번호·재직정보까지 털려",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3Rhb3htTURYWnZhTHpETnNUR2F5cGVVZFpNbmFtUXFoRjdxNUhXQnh0TDJ4c0lNUlcwcWJpWkFuRG9zRGNNaFdhYnRiREdsd0NaeVJEV09LSUZFRjl2LXkzQW1RXzk2c00yTDdlbGZPRU04X21IR0tPcURpMmdVZmpkQ0taSVhUaEHSAZ4BQVVfeXFMUDNtS1R6S0JuU1FJZU9TQXAxdmVYZFludFBWZTNwd1VpRWF1a3pnRTRsYk9UYnlZQkwydkZyOTZSMUJEeTlRSndPaWlab0FHOW1BRkVsb2c5WVQzZ0VIbDJZc3J6SmRnNG9XRzVCLU1Xb2lWV2R3MXRGOVdqRHZhZGJqVkdvd1NIbmJ3Nlh4dXZCNWFicFFEVU1wZkZaX2c?oc=5",
-      "topic": "incident",
-      "published": "2026-12-27T13:23:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "yonsei-univ"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "유출 항목 공개",
-      "relatedIncidentId": "yonsei-univ-2026-12",
-      "country": "KR"
-    },
-    {
       "id": "e7d8548060b6cc499a7e",
       "title": "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
       "source": "데일리시큐",
@@ -430,22 +442,6 @@
       "country": "KR"
     },
     {
-      "id": "99f4fd84149376347d8b",
-      "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DTXJKckxjQ2NpZjFGQ0dsOTB6eDJYMUY3VmNBSGpaREttS25hU0NDZGJGWjBRbEF6ZzFRZXBveXdhemdTNWJYaGVrUGJaNDJYc0stUDVTbERCMW1ZeHFOa293Y3NaNVZNeEdv?oc=5",
-      "topic": "incident",
-      "published": "2026-12-27T10:28:29+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "2440건",
-      "country": "KR"
-    },
-    {
       "id": "32fe179cad83ae410b72",
       "title": "코인베이스 ,해킹 피해…1158억원 유출 의혹",
       "source": "IT조선",
@@ -468,7 +464,9 @@
       "topic": "incident",
       "published": "2026-12-26T18:07:00+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "nineview"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -483,7 +481,9 @@
       "topic": "incident",
       "published": "2026-12-26T18:03:57+09:00",
       "suspected": true,
-      "mentions": [],
+      "mentions": [
+        "jungwon-univ"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -515,7 +515,9 @@
       "topic": "incident",
       "published": "2026-12-26T10:39:48+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "gist"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -531,7 +533,9 @@
       "topic": "tech",
       "published": "2026-12-26T09:31:20+09:00",
       "suspected": true,
-      "mentions": [],
+      "mentions": [
+        "jungwon-univ"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -1858,20 +1862,6 @@
       "tags": [
         "취약점",
         "오픈소스"
-      ]
-    },
-    {
-      "id": "2aa93343c6b080f619c4",
-      "title": "파수AI, 문서 보안 솔루션에 ‘양자내성암호’ 적용…내년 초부터 전환",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1hvVzRqbWNPdWxCbkJkenBwa0xRTUNyX19HcEVCeF8xSlJnNmFqNzRRb2tsbmFvRDBDTURuY2xPc3NPbWhBZ2tqWnl4eUNhOHhKc1UtZTVpWVo0Yi1SSjM3RE9DSjNHVXMyN1VMZ203bDV6bnI5YVBtWEtmamlybjhB0gGWAUFVX3lxTE80RndyZVlkYkN2WmxFRGc1Q0dleVBNdHJPbnFabmFMQTA1bDBaWlNKQ2RSeDlqYkIwMnZSRGpOdFZYRVNzbGRIb2lhalk4RmxNa3A2UGxqc2NGbDJCMUE2cHBZeEZpV1BraEtjbF9EYWZUekttNHNUMmlHQkU1MUNBd2JsNHQ2amRmT1RNcWh4aEZDaFFEdw?oc=5",
-      "topic": "tech",
-      "published": "2026-12-09T10:36:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
       ]
     },
     {
