@@ -1,7 +1,107 @@
 {
-  "updatedAt": "2026-12-28T14:05:58+09:00",
-  "checkedAt": "2026-12-28T14:05:58+09:00",
+  "updatedAt": "2026-12-28T18:04:10+09:00",
+  "checkedAt": "2026-12-28T18:04:10+09:00",
   "items": [
+    {
+      "id": "b54a73abb4af687ed886",
+      "title": "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBldTZVcHYwWG1rMU1VMnFXSGFXcDRpbTBfYzE5YTlfLXF3aV83ckFMV2RYTVZtYXhrLW1TUkpwemQ4akNvb3h2YTNjU3ZjZk9wMEtNRWJhR0NsQXVkay14eGRtdDU1MXFETHJHNWhyNHQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T17:52:06+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "992명"
+    },
+    {
+      "id": "3b49c1fbf949132ac9d9",
+      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-28T17:33:54+09:00",
+      "suspected": false,
+      "mentions": [
+        "naver-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": "KR",
+      "followup": "조사 결과",
+      "relatedIncidentId": "naver-cloud-2026-12"
+    },
+    {
+      "id": "8b7832c28dcdf56ae14a",
+      "title": "日 유통 대기업 이온도 해킹 피해…온라인몰 사흘째 마비",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FTk82Uk1NUGs0MjZ6SzJYRXdfVWhYYjl5NGN6RGtycWNhV2M5YXc3UDhVV3hFTXpDbmw1d29ISkJ3OGNtYzJHQjUtMmdaSGhhd3VBUGxCVFpMN1lIU2hUUy0tdW0tOTE3ZlFabHJDWTBfMGM?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T16:39:09+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "JP"
+    },
+    {
+      "id": "3c4454dd4a84b7dfb4f0",
+      "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02XzhYcmt0RXpvOFNZQnhHVXlOamJXQ3hnMFdnbHJlaHl4TmFDRHJwN1VEUUoyRXNiRE45SFlGbno1WmROX2Jlamh6SDhlWjFZQW94UWtDSk50eV9IYnFqbTJwemZWSzMwcHNF?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T15:52:54+09:00",
+      "suspected": false,
+      "mentions": [
+        "lg-cns"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
+    },
+    {
+      "id": "1c27a3110eb3ac905ed1",
+      "title": "GC녹십자, 랜섬웨어 공격 피해…\"핵심 기술정보 유출 정황 없어\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jN0xOaG1nV19UakJLNk0xc1JpaEVnWmExeC1JUWJFV19aNEN3Q1ZfOVVZQ3pTNUNwem5ha2JlSEdLYTdhYmJoRkw5VXdBYmRPRkE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T15:41:19+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
+    },
+    {
+      "id": "a300adcbf3e48d3cf918",
+      "title": "프랑스 AI 스타트업 미스트랄AI 해킹 피해…인증정보 탈취 당해",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVhWNUxxdm1YdVpmVjF2bHBoQmF1YUNxTG1RNkZNZkZQTWJRTzl3bWZxREwxb0Z5WmRTckRuN1I1M0hRdDkzY01TQWhUWjRjZ0YxZmtpdGxBOFBmMUJiNkxXYmF5RXc2elNjaTd1WktodVlQMTdob1NHNFZVUmNBTDVtV01wLWZvUm44S2M0SjI0TDdhOUHSAZYBQVVfeXFMUEVYVjVMcXZtWHVaZlYxdmxwaEJhdWFDcUxtUTZGTWZGUE1iUU85d21mcURMMW9GeVpkU3JEbjdSNTNIUXQ5M2NNU0FoVFo0Y2dGMWZraXRsQThQZjFCYjZMV2JheUV3NnpTY2k3dVpLaHVZUDE3aG9TRzRWVVJjQUw1bVdNcC1mb1JuOEtjNEoyNEw3YTlB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T15:06:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
+      ],
+      "country": "FR"
+    },
     {
       "id": "26c0d8e6a5d023c66a7c",
       "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
@@ -80,8 +180,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "4만 8천여 명"
+      "extentLabel": "4만 8천여 명",
+      "country": "KR"
     },
     {
       "id": "6ec40ded2950d82680cf",
@@ -112,8 +212,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "JP",
-      "extentLabel": "739명"
+      "extentLabel": "739명",
+      "country": "JP"
     },
     {
       "id": "7b7d5abe181a23dc4d97",
@@ -1449,88 +1549,6 @@
       "country": "KR"
     },
     {
-      "id": "d3f39db1ed3ec31fa8a3",
-      "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KZmJyN0NhdGM1NU52VUY0RDZBZUhWZGl1dEVmQ25pZXBaWUNsQ0pzMm42WVVlclJxRXFNSW8yQjhfeVpKdldIdzBvSXhYWEpQUUdKZDlUY3dBOFZXdXVKTm1pNWhHZnJNR25uUw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T22:07:16+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": null
-    },
-    {
-      "id": "56e46957c5394b5d0790",
-      "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Hb0JsMmhSNVpobVJpbTBxSTdzbkJFcXlhOGtDZ21peTd2b0QxZFhIMXk4Z1hGdjRFWlk3dk5HMDRyUWdUUXE5UEd6WVlhQnNXWmZjS3g4Zmp6M21HcGhkUlpWTS1aOGJESjFn?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T18:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "US"
-    },
-    {
-      "id": "e43db439492ab9b74750",
-      "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HblhQeHI4Z3BKVjJncHQ1a2QtM2w1R2ZQZGNWeWVGaG5BTDA3RTg2cFZGREtOVmduUUFIOHlXOUxXamZtaURhXzExWTNvdjZZQWlCcGVWM2cxZG9RYUU1T2IyZGNYVnZ5dzZZVg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T17:12:58+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "AI 보안"
-      ],
-      "extentLabel": "9,490명",
-      "country": "KR"
-    },
-    {
-      "id": "db523193bcf13606d07d",
-      "title": "美법무부까지 AI 해킹 피해…비상경보 시스템 공격",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yY0tXRU9iSHhncXJ4NkpYa1JwYVB6M1BkMWtnV1BBb2xFeG5rZ3haZ2pJdGVadzlUb1Vic29NTkp1OGl4c2VzX0VrNEFzN0FiYWtkRW1oM3hhS19FeVduTtIBeEFVX3lxTFBUVnhHT0dJbjBpZDlLaHVxTURpcnpHSlFrWUdGbTRIYzBtenpTNVNPbTY0ODlqa0M2RTVyVHpVeW9oNENrMHNPaFBnZHZVclR6X3h2NTdrQjJYOVJHMVNtdlNPV0ktY253bnUxU2M5dTRMNnlpS0VCZg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T14:42:34+09:00",
-      "suspected": false,
-      "mentions": [
-        "moj-keta"
-      ],
-      "reviewed": true,
-      "tags": [
-        "AI 보안"
-      ],
-      "followup": "조사 결과",
-      "country": "US"
-    },
-    {
-      "id": "39ea003f5b0b94a86f8c",
-      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T10:30:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "moj-keta"
-      ],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "US"
-    },
-    {
       "id": "5270f866357db8791830",
       "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
       "source": "데일리시큐",
@@ -1854,21 +1872,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "9c62b8ce553f445f96a4",
-      "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbm45WVluMGx1cTVqaUdXbXkyYU13aWp4QzdSZHJ0X0stVHpWcC1tWHdqcnBoUHpuRDJITDQ2MWVEZTNhbTR2akU0Q1JjVG1Idnc?oc=5",
-      "topic": "tech",
-      "published": "2026-12-09T06:32:15+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책",
-        "AI 보안"
       ]
     },
     {
