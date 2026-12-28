@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T04:58:14+09:00",
-  "checkedAt": "2026-12-28T08:02:09+09:00",
+  "updatedAt": "2026-12-28T11:01:40+09:00",
+  "checkedAt": "2026-12-28T11:01:40+09:00",
   "items": [
     {
       "id": "457c3051af58ed9fdbac",
@@ -1386,22 +1386,6 @@
       "country": "US"
     },
     {
-      "id": "628b7110ef7f48ae4ba7",
-      "title": "손짓 읽고 비밀번호 뚫었다…‘아스트라’에 보안 비상",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DUm4tNHZtYnFIbGRwbmp6UTd4Q0V5OTR4VEp6X1J4VVM1UEI1Y0hvUEZHaTZKcVRSSVZEX2xVTlVlRTYyZHZvaWlFSzU0STRtb1lz?oc=5",
-      "topic": "tech",
-      "published": "2026-12-17T12:09:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안",
-        "계정 보안"
-      ],
-      "country": null
-    },
-    {
       "id": "39ea003f5b0b94a86f8c",
       "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
       "source": "보안뉴스",
@@ -1495,6 +1479,22 @@
       ],
       "followup": "피해 규모 정정",
       "country": "JP"
+    },
+    {
+      "id": "628b7110ef7f48ae4ba7",
+      "title": "손짓 읽고 비밀번호 뚫었다…‘아스트라’에 보안 비상",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DUm4tNHZtYnFIbGRwbmp6UTd4Q0V5OTR4VEp6X1J4VVM1UEI1Y0hvUEZHaTZKcVRSSVZEX2xVTlVlRTYyZHZvaWlFSzU0STRtb1lz?oc=5",
+      "topic": "tech",
+      "published": "2026-12-16T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "계정 보안"
+      ],
+      "country": null
     },
     {
       "id": "5c2cb7d6a805a9bd636e",
