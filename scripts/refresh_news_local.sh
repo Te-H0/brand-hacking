@@ -25,10 +25,12 @@ git_with_auth() {
 export GIT_TERMINAL_PROMPT=0
 git_with_auth clone --quiet --depth 1 --branch main -- "$origin" "$checkout"
 review_cache="$project/.hacking-news-cache/review.json"
+incident_cache="$project/.hacking-news-cache/incidents"
 incident_option=--wait-for-midnight
 if "$dry_run"; then
-  cp "$project/scripts/collect_news.py" "$project/scripts/check_incident_backlog.py" "$checkout/scripts/"
+  cp "$project/scripts/collect_news.py" "$checkout/scripts/"
   incident_option=
+  incident_cache="$checkout/review-days"
   if [[ -f "$review_cache" ]]; then
     cp "$review_cache" "$checkout/review.json"
   fi
@@ -57,8 +59,34 @@ else
   news_status=$?
 fi
 
-python3 "$checkout/scripts/check_incident_backlog.py" "$checkout/site/data/incidents.json" \
-  ${incident_option:+"$incident_option"} || calendar_status=$?
+# Only emit the scheduler's CURRENT signal after recovery and public verification.
+if check=$(python3 "$project/scripts/check_incident_backlog.py" "$checkout/site/data/incidents.json" \
+    ${incident_option:+"$incident_option"}); then
+  :
+else
+  calendar_status=$?
+fi
+if (( calendar_status == 0 || calendar_status == 3 )); then
+  printf 'Calendar scan: %s\n' "${check/INCIDENT_CATCHUP_/}"
+  recovery_args=(--cache "$incident_cache")
+  if "$dry_run"; then recovery_args+=(--dry-run); fi
+  calendar_status=0
+  (cd "$checkout" && python3 "$project/scripts/recover_incidents.py" "${recovery_args[@]}") || calendar_status=$?
+  if (( calendar_status != 0 )); then
+    # Preserve the existing manual fallback for outstanding dates only.
+    if ! git_with_auth -C "$checkout" fetch -q origin main ||
+       ! git -C "$checkout" show FETCH_HEAD:site/data/incidents.json > "$checkout/remote.json"; then
+      printf 'INCIDENT_RECOVERY_FAILED (cannot verify remote)\n' >&2
+      calendar_status=1
+    elif remaining=$(python3 "$project/scripts/check_incident_backlog.py" "$checkout/remote.json"); then
+      printf 'INCIDENT_RECOVERY_FAILED (recheck or deployment not verified)\n' >&2
+      calendar_status=1
+    else
+      calendar_status=$?
+      printf '%s\n' "$remaining"
+    fi
+  fi
+fi
 
 if "$dry_run"; then
   printf 'Dry run complete. Changes were kept in the temporary checkout.\n'
