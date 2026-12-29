@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-29T18:05:06+09:00",
-  "checkedAt": "2026-12-29T18:05:06+09:00",
+  "updatedAt": "2026-12-30T04:57:45+09:00",
+  "checkedAt": "2026-12-30T04:57:45+09:00",
   "items": [
+    {
+      "id": "833305888a0fde7cc9d1",
+      "title": "구글 해킹 피해…제미나이 4 AI 모델 코드 노출｜Global Money Club",
+      "source": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNXBySEx0OUlBWFNJR0c5bG91NGF0ajdXRk9mNktma01lZW5PUXVJQVdCajJ5ZUNhQTgwdmJNV29ydlVZdEpJTGRGUHY5clg5dlgwZGgyOUZaRnc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T00:47:17+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
+      ],
+      "country": null
+    },
+    {
+      "id": "f66d3f50ef517d5a3f27",
+      "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTDRSOWtkeHdLZXI2N0Fub29qUGVuZTNFNEgyR1JEdDZad0dxUFdSTElMZ01sQVVGSGNKQ09QNm53bDN4SG9UMUhDOXJfV01nbjZTdWs5NnV3NVRCQWdWNEE4LVYxcVYwektXbw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T20:25:37+09:00",
+      "suspected": false,
+      "mentions": [
+        "glowpick"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "extentLabel": "8만3858명"
+    },
+    {
+      "id": "8a4ac746706f8c7277b4",
+      "title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcG5ubzF6eXdGRFl3VU9qVlNaVHU2eW92MEFNSnlMVVhqQ2k4UmV2Z0ZzallZejRRZVRha1NCSGFKc0tDYW40VktQaWJMWEY5VGhNejcwZ00tcDDSAWBBVV95cUxPSVJhV3pjcXJoZDdGSkdEclduWGJ1TWxxVzhLaHk0Z2dIS041M05xc0lhdV9oMXBvS3NwWEY5cVdmM0pHQl9qR1ZrTzRQbDRsdE1vY0pkUW5JRjVKSGVDSlo?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T18:30:45+09:00",
+      "suspected": false,
+      "mentions": [
+        "moj-keta"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "1d97f1d00701fd476297",
+      "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PUWFqYWxNbFJEVVNjWWJnTEVHbVRiOG9LQ2xrQ2F0ZUFpUTkxcG4zdFlIeVFSX1pjZERveXduTlpwWDlXR1hiaHZfWFFrVjlkU3FuZjJEOHlWemhGRGhOY3hHV1JNLTRoNEpj?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T18:04:18+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "c9ac2b2df6c7f6223674",
+      "title": "정부, 네이버·카카오·NHN 등 해킹 피해 클라우드 기업 현장점검 추진(종합2보)",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvQkJ3WTN6N29lU0hxc2F1MU1HTW03a0lvc21odWVpSmFDMWswZzIxU29WUmtzWXRPLUlzWE9YNzltZHZfd1EzdVJmSF9ndzZiS0VYVHdSazIycjktY2pzNtIBeEFVX3lxTE5WRzdwSTR2aU5GaTdfZG13MzF1WUdYcEMxcXNPODktX081eTNwMGR5RnFDbkhMdDBPM2FUZnpZOUpONVNZMzFZX1FWa0pFNVVaWU9uS194a3RtNklSQjd2TVU2ZUpER1Nha3NCNW8tS3czUVlyUjkxQw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T17:40:20+09:00",
+      "suspected": false,
+      "mentions": [
+        "kakao"
+      ],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ],
+      "country": "KR",
+      "followup": "대응 안내"
+    },
     {
       "id": "42515ffd43ff66f1e155",
       "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
@@ -45,8 +129,24 @@
       "tags": [
         "AI 보안"
       ],
-      "country": "UZ",
-      "extentLabel": "37곳"
+      "extentLabel": "37곳",
+      "country": "UZ"
+    },
+    {
+      "id": "4233af0ffba4bdee0134",
+      "title": "에이피알, 4개 브랜드몰 개인정보 유출 가능성 통지",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15SmxtYWpHenEyV0ZhTWZYa3o3U2FtM0VldUV2R0dNcUwtSnppMFhTaG03OVRmZDRZb0RpNnIwRFd5ay1MSU82bGpFdHoxdw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T16:41:32+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "대응 안내"
     },
     {
       "id": "d9c57baf8ff97d5d5bf7",
@@ -62,26 +162,7 @@
         "개인정보 유출",
         "계정 보안"
       ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
-    },
-    {
-      "id": "3b49c1fbf949132ac9d9",
-      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-29T15:33:23+09:00",
-      "suspected": false,
-      "mentions": [
-        "naver-cloud"
-      ],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "followup": "조사 결과",
-      "relatedIncidentId": "naver-cloud-2026-12",
+      "followup": "유출 항목 공개",
       "country": "KR"
     },
     {
@@ -114,9 +195,9 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
       "followup": "유출 항목 공개",
-      "relatedIncidentId": "toss-2026-12"
+      "relatedIncidentId": "toss-2026-12",
+      "country": "KR"
     },
     {
       "id": "7b79d99ec621b07ddd27",
@@ -197,24 +278,8 @@
         "개인정보 유출",
         "계정 보안"
       ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
-    },
-    {
-      "id": "00e46024095400882910",
-      "title": "대한의사협회 홈페이지 해킹…의사 면허번호부터 징계 여부까지 유출",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0TkpjTE1jcUswY2FlVjF5NFFYVTV4eDd3OXhrYjVQNmdGMVY5Mk1kVUtYR29vQTg5amNmYksyQ04zRTMxR29Wa3kwQUhaZw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T10:49:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
+      "followup": "유출 항목 공개",
+      "country": "KR"
     },
     {
       "id": "0cebf797975d06a9f4c8",
@@ -233,23 +298,6 @@
         "개인정보 유출",
         "공급망"
       ],
-      "country": "KR"
-    },
-    {
-      "id": "4286ea34dae241938986",
-      "title": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNOThsc0tmSWZCd21EYTNxMVdIbWJvVXFwVk5YaGlNWkVQb1BBTWgxa0lmSFdTNnZsTW5xU29lRjR0a0FTeWQ1TFJBLVB4NmYySV9fLXRfZDdzbmN1SnpmZGRoZHJESHFhUjl3?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T09:51:06+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "followup": "유출 항목 공개",
       "country": "KR"
     },
     {
@@ -314,21 +362,6 @@
       "country": "KR"
     },
     {
-      "id": "396118081c373c9304c8",
-      "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Nmd2eXJ0MmRDSV9QTjdxVldNQk1zYzFNWWZreTlSbzBvdFBjLVNqQzhKMUhFNWN3RWhVbFhpdkYtV2NDTUJTR3VaQ0pzSjVtYS1TTEk4dXR3aHA3ZHNPbUI3Qm5QbTduSjBN?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T18:56:30+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "98fb924e035db9d999b3",
       "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
       "source": "보안뉴스",
@@ -363,19 +396,41 @@
       "country": "KR"
     },
     {
-      "id": "b54a73abb4af687ed886",
-      "title": "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBldTZVcHYwWG1rMU1VMnFXSGFXcDRpbTBfYzE5YTlfLXF3aV83ckFMV2RYTVZtYXhrLW1TUkpwemQ4akNvb3h2YTNjU3ZjZk9wMEtNRWJhR0NsQXVkay14eGRtdDU1MXFETHJHNWhyNHQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T17:52:06+09:00",
+      "id": "3b49c1fbf949132ac9d9",
+      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-28T17:33:54+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "naver-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "followup": "조사 결과",
+      "relatedIncidentId": "naver-cloud-2026-12",
+      "country": "KR"
+    },
+    {
+      "id": "018628bbc2b43b1db1a0",
+      "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "naver-cloud"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
       ],
-      "extentLabel": "992명",
+      "followup": "피해 규모 정정",
+      "relatedIncidentId": "naver-cloud-2026-12",
       "country": "KR"
     },
     {
@@ -392,42 +447,6 @@
         "서비스 장애"
       ],
       "country": "JP"
-    },
-    {
-      "id": "3c4454dd4a84b7dfb4f0",
-      "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02XzhYcmt0RXpvOFNZQnhHVXlOamJXQ3hnMFdnbHJlaHl4TmFDRHJwN1VEUUoyRXNiRE45SFlGbno1WmROX2Jlamh6SDhlWjFZQW94UWtDSk50eV9IYnFqbTJwemZWSzMwcHNF?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T15:52:54+09:00",
-      "suspected": false,
-      "mentions": [
-        "twosome",
-        "lg-cns"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "followup": "조사 결과",
-      "country": "KR"
-    },
-    {
-      "id": "1c27a3110eb3ac905ed1",
-      "title": "GC녹십자, 랜섬웨어 공격 피해…\"핵심 기술정보 유출 정황 없어\"",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jN0xOaG1nV19UakJLNk0xc1JpaEVnWmExeC1JUWJFV19aNEN3Q1ZfOVVZQ3pTNUNwem5ha2JlSEdLYTdhYmJoRkw5VXdBYmRPRkE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T15:41:19+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "followup": "조사 결과",
-      "country": "KR"
     },
     {
       "id": "a300adcbf3e48d3cf918",
@@ -492,21 +511,6 @@
       "country": "KR"
     },
     {
-      "id": "4b14c0b416a430b07b24",
-      "title": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4QkVVYV9Ldk5OUUNmOVNubUpBOWNVNnhqaUFaZWFEUWcxczE2QTk2U0pVWVprRGYzaUQ2ZnRHbkVyeUk5VUp3eUtrdF9DY2NqZzFURlhFYTZzYkZFYVFodEJMX2tZSmpTSS1v?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T13:24:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "029251e590b10e9254cb",
       "title": "편의점 CU ‘점주·근무자’ 4만 8천여 명 개인정보 유출",
       "source": "KBS 뉴스",
@@ -553,24 +557,6 @@
       ],
       "extentLabel": "739명",
       "country": "JP"
-    },
-    {
-      "id": "57a8843b389931db9ade",
-      "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uQWJhQzN3T1VlenY0UVNSeV9mbWtuNXdHNW10bVROdE16NmFzRXRlZGljeUtPUVI4NUJGalM2TnB6NGxWQ1dmeHUxVU40MEF6N05sTUVLdkZpcER3Q2lEYVBfLWFGTVdYazFHSw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T06:04:53+09:00",
-      "suspected": false,
-      "mentions": [
-        "lg-cns"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "country": "KR"
     },
     {
       "id": "457c3051af58ed9fdbac",
@@ -620,25 +606,6 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR"
-    },
-    {
-      "id": "018628bbc2b43b1db1a0",
-      "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-27T16:20:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "naver-cloud"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "피해 규모 정정",
-      "relatedIncidentId": "naver-cloud-2026-12",
       "country": "KR"
     },
     {
