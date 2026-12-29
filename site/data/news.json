@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-29T05:05:27+09:00",
-  "checkedAt": "2026-12-29T07:57:58+09:00",
+  "updatedAt": "2026-12-29T11:09:00+09:00",
+  "checkedAt": "2026-12-29T11:09:00+09:00",
   "items": [
+    {
+      "id": "0cebf797975d06a9f4c8",
+      "title": "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44Y1BHQ3o1c0dBQzBPTkNRNDQtU1hfbUpKLVNBS3hVR1dWWWpHNHdfOHpUUk5GZ3dQNjlIUmdsa2J4R05MNEhTRWZLQ1ZVSmlGRzNSd0N6cVpiekhqM25qbk1od1drUVBWMWxr?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T10:05:03+09:00",
+      "suspected": false,
+      "mentions": [
+        "getsmart",
+        "gs-retail"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "4286ea34dae241938986",
+      "title": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNOThsc0tmSWZCd21EYTNxMVdIbWJvVXFwVk5YaGlNWkVQb1BBTWgxa0lmSFdTNnZsTW5xU29lRjR0a0FTeWQ1TFJBLVB4NmYySV9fLXRfZDdzbmN1SnpmZGRoZHJESHFhUjl3?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T09:51:06+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
+    },
     {
       "id": "3f229aecbc6299b4c408",
       "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
@@ -77,6 +113,22 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "98fb924e035db9d999b3",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T18:56:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "공급망"
+      ],
+      "country": null
     },
     {
       "id": "8d919904eb1c38a9bb7f",
@@ -374,22 +426,6 @@
         "개인정보 유출"
       ],
       "country": "KR"
-    },
-    {
-      "id": "98fb924e035db9d999b3",
-      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
-      "topic": "incident",
-      "published": "2026-12-27T18:49:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안",
-        "공급망"
-      ],
-      "country": null
     },
     {
       "id": "018628bbc2b43b1db1a0",
@@ -1500,37 +1536,6 @@
         "개인정보 유출"
       ],
       "country": "US"
-    },
-    {
-      "id": "fa8c4b170fa0402a520f",
-      "title": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbXNYcF9TSHA0Uk1fWmwxb1RjVF9PcFlIS3A1MUdBQjJQVUdVdXJVQl8xYzg4emJsODYxLWc3M0NLanVLTkN2UWxDZHI0M0hrYUxCcmNwSG94YWVFeE1LU05sY1VwRTR6ckx0Sw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T08:43:54+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "8b5704112a4ec68d8d1e",
-      "title": "국내 송금업체 해킹으로 25억원 피해…금감원 현장점검 착수",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NU5td3ltZS1JQTNtcVhRR3c0ZEpxdnRQck02TWkzbmE5YU0ybXpvRkhteDcyVXg4XzhRTnJIYWU5dVRBMU1hSjIzWVpOcnZ6MXc?oc=5",
-      "topic": "incident",
-      "published": "2026-12-17T23:56:17+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "KR"
     },
     {
       "id": "c0887b4b48182e413fb8",
