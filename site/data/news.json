@@ -1,7 +1,89 @@
 {
-  "updatedAt": "2026-12-29T11:09:00+09:00",
-  "checkedAt": "2026-12-29T11:09:00+09:00",
+  "updatedAt": "2026-12-29T13:58:08+09:00",
+  "checkedAt": "2026-12-29T13:58:08+09:00",
   "items": [
+    {
+      "id": "e899fe7cb96aaa32a650",
+      "title": "오뚜기, 콜센터 운영사 서버 해킹 피해…전화번호 등 1621건 유출",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzODh4OUZGekJhVFY3bGp5WllELTI5TlVJM0JlVEp4bGV5enhzX0FOWHZ2TnZxeUpReE9feGJHUDZDcHR5REkwUVNtTDlsenNYeTYwMWJmNUdRZw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T13:43:03+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR",
+      "extentLabel": "1621건"
+    },
+    {
+      "id": "a0dd030a3d0c7c9af576",
+      "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Z3F2bXQzdXJfVWg0OVQ2S3RLcHhXWjlFZkNlNE9lNGY1OWxub1dCQ3VfNUFaRWhTYVcySHp1Y3VSekZEb0hucVh6MXJxN1o5SGN5QllYZDA4UGZXd2tabHFwVXppSzZGdF9B?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T13:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "US"
+    },
+    {
+      "id": "3b49c1fbf949132ac9d9",
+      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-29T12:29:36+09:00",
+      "suspected": false,
+      "mentions": [
+        "naver-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "followup": "조사 결과",
+      "relatedIncidentId": "naver-cloud-2026-12",
+      "country": "KR"
+    },
+    {
+      "id": "f7e73f8867b6f7d7ac42",
+      "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yajh5YTI3MXh1ZkU3OTlPLVMtZUdweWVKaDJIUjAzdm1tR3NWYWtkanlMSTNTVjRveEx4VURFbTNLNlZvVmVxV3hGcmgxVV9mbEJzM0xwcHR1VGfSAWBBVV95cUxPZGt1bk15RFJfWFhsMHEyLUtRelVNWXJIMl9TdDZzT3prY19YakhYbHdycmtGWUZwM3AxaWdqYlJuMU5NUTdlUENPZi1XdHpBVjAydkoxMnpISlRJdkJVbDA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T11:59:40+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "00e46024095400882910",
+      "title": "대한의사협회 홈페이지 해킹…의사 면허번호부터 징계 여부까지 유출",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0TkpjTE1jcUswY2FlVjF5NFFYVTV4eDd3OXhrYjVQNmdGMVY5Mk1kVUtYR29vQTg5amNmYksyQ04zRTMxR29Wa3kwQUhaZw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T10:49:41+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
+    },
     {
       "id": "0cebf797975d06a9f4c8",
       "title": "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출",
@@ -35,8 +117,8 @@
         "개인정보 유출",
         "공급망"
       ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
+      "followup": "유출 항목 공개",
+      "country": "KR"
     },
     {
       "id": "3f229aecbc6299b4c408",
@@ -162,25 +244,6 @@
         "개인정보 유출"
       ],
       "extentLabel": "992명",
-      "country": "KR"
-    },
-    {
-      "id": "3b49c1fbf949132ac9d9",
-      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-28T17:33:54+09:00",
-      "suspected": false,
-      "mentions": [
-        "naver-cloud"
-      ],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "followup": "조사 결과",
-      "relatedIncidentId": "naver-cloud-2026-12",
       "country": "KR"
     },
     {
@@ -1471,71 +1534,6 @@
         "개인정보 유출"
       ],
       "country": "KR"
-    },
-    {
-      "id": "5f3b607c08daecc603f5",
-      "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZHhTd19HN1VLMDFDWHZiYjdsaU5aQUtJdDBua1M2Zkh4WjNFNll0OHpfQUxCRkV2ejhkSmRvS3NLczM0ZzBJQTBVd095YXR0TFVzNFZyZkNlWVBwaXJicExyQTBGUTlOUDRiaA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T17:15:33+09:00",
-      "suspected": false,
-      "mentions": [
-        "presbyterian-university",
-        "gs-enc"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "75a6ffcf9c6e2d200bfe",
-      "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZXlpN29oRW9JYzdKcURMeDFwQ2JYc3Fkb1RVZzdxVE9xMDFScjVwaXZHTkd2NkQ4MjhsTVliWDF2TjhUbkZ1YjlhcG4xaHJHaHROZmNwYVhqcjF5Y210WF95TzFxbWE3eHBZcA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T15:00:57+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "서비스 장애"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "235fb5315d05a125dca6",
-      "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbXRkSms4STg4X3c0bXk1MnJBTjA0YklZY3RZd3d3RU9zRjFsbDk3Rm94TERkNHhQd25yUjM5QTdrUFNScFhZY2J6LVdKMi1TNFRNYXZzc2JUUGNITWJfUkRSOWpCdndsR1RB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T10:53:49+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "f71ef5c3f3c2d8f5c609",
-      "title": "美이통사 AT&T, 개인정보 유출에 합의금 790억원 납부키로",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpdnFyT0VwMF9kM3VWOXQyd0poRmZZYUdZWGtwRTVwa0hoR0JkN3JRbnZocWp4c0NrajdCSzY2NVJ3UDZ1UExWRFFfdEhiTS04WGVNMWdfUUdhWG_SAWBBVV95cUxPR3pEVVRzTERmbl9UNHlLajRtc1huNEtvSXpMQ2tpcnZDbnZhc2JUV2d5RFpqQUxxa094WHJZX2pVQXI4aXhMVUR0TGJzdDlGaENuWFlLZWFqRjBfWDZIRFE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T09:17:31+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "US"
     },
     {
       "id": "c0887b4b48182e413fb8",
