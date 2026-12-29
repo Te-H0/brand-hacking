@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-30T04:57:45+09:00",
-  "checkedAt": "2026-12-30T04:57:45+09:00",
+  "updatedAt": "2026-12-30T08:03:13+09:00",
+  "checkedAt": "2026-12-30T08:03:13+09:00",
   "items": [
+    {
+      "id": "b0b6a00c7bf421dcd0fc",
+      "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LcDBKWFJaRURrdzNJOXRkWkpYeHhrU01kQXptd2szd292SEF2SjNXbklsUVpZZmxQSnY4NjFiaHBwejZ1S3BvcndhSzRVQ3dyS3AwSG1Selp3Q2PSAWBBVV95cUxNNng0ZFdYc184Y2s5RHoyS2FKb2NJU3pWdEktUjRNT2dJTElvdDNVSnJ0Z1V4MVo4c0h0NXN2OE5FWUZVVE84OFRyZnpvVl92azg0eXRrSkw0cWE5YWJjeWc?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T05:43:54+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
+      ],
+      "country": "US"
+    },
     {
       "id": "833305888a0fde7cc9d1",
       "title": "구글 해킹 피해…제미나이 4 AI 모델 코드 노출｜Global Money Club",
@@ -32,8 +47,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "extentLabel": "8만3858명"
+      "extentLabel": "8만3858명",
+      "country": "KR"
     },
     {
       "id": "8a4ac746706f8c7277b4",
@@ -83,8 +98,8 @@
       "tags": [
         "보안 정책"
       ],
-      "country": "KR",
-      "followup": "대응 안내"
+      "followup": "대응 안내",
+      "country": "KR"
     },
     {
       "id": "42515ffd43ff66f1e155",
@@ -145,8 +160,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "followup": "대응 안내"
+      "followup": "대응 안내",
+      "country": "KR"
     },
     {
       "id": "d9c57baf8ff97d5d5bf7",
