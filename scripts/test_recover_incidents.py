@@ -128,3 +128,54 @@ class Recovery(unittest.TestCase):
                 r.recover_day(DAY, Path(tmp), False, DATA)
             publish.assert_not_called()
             self.assertTrue((Path(tmp)/"2026-12-26.json").exists())
+
+    def test_deferred_does_not_block_verified_disclosures_or_next_day(self):
+        headlines = [dict(id="confirmed"), dict(id="uncertain", title="통지일 확인 중")]
+        decisions = [dict(id="confirmed", result=CHANGE["id"], reason="공지 확인"),
+                     dict(id="uncertain", result="defer", reason="최초 공개일 미상")]
+        next_day = DAY + r.DAY
+        with tempfile.TemporaryDirectory() as tmp, patch.object(r, "sync", return_value=DATA), \
+                patch.object(r, "headlines_for", side_effect=[headlines, []]), \
+                patch.object(r, "publish", return_value="commit") as push, \
+                patch.object(r, "deployed"), patch.object(r, "research") as review:
+            review.side_effect = [(report(decisions=decisions), OPENED, QUERIES),
+                                  (report(next_day, changes=[]), OPENED, QUERIES)]
+            r.recover(Path(tmp), False, next_day+r.DAY)
+            self.assertEqual(push.call_count, 2)
+            data = push.call_args.args[0]
+            self.assertEqual(data["reviewedOn"], str(next_day))
+            self.assertEqual(r.domestic_dates(data), {str(DAY)})
+            path = Path(tmp)/"deferred/uncertain.json"
+            self.assertEqual(json.loads(path.read_text())["headline"], headlines[1])
+            review.side_effect = [(report(decisions=decisions[1:], changes=[]), OPENED, QUERIES)]
+            self.assertFalse(r.retry_one(path, data))
+            self.assertTrue(path.exists())
+            earlier = DAY - r.DAY
+            data["trackingStartedOn"] = str(earlier)
+            resolved = report(earlier, decisions=[dict(id="uncertain", result="other", reason="공지 확인")],
+                              changes=[CHANGE | dict(id="other", org="다른 회사", title="다른 사건")])
+            review.side_effect = [(resolved, OPENED, QUERIES)]
+            self.assertTrue(r.retry_one(path, data))
+            self.assertFalse(path.exists())
+            self.assertEqual(push.call_args.args[0]["reviewedOn"], str(next_day))
+            self.assertIn(str(earlier), r.domestic_dates(push.call_args.args[0]))
+
+    def test_defer_cannot_create_false_quiet_day(self):
+        decision = dict(id="uncertain", result="defer", reason="통지일 미확인")
+        with self.assertRaisesRegex(ValueError, "quiet day"):
+            r.apply_review(DATA, DAY, [{"id":"uncertain"}],
+                           report(changes=[], decisions=[decision]), OPENED, QUERIES)
+
+    def test_invalid_source_quarantined_without_publishing_unsupported_change(self):
+        broken = CHANGE | dict(id="broken", sources=[dict(name="기사", url="https://example.org/unknown")])
+        decision = dict(id="news", result="broken", reason="확인 필요")
+        result = report(decisions=[decision], changes=[CHANGE, broken])
+        cleaned = r.separate_unverified(DATA, DAY, result, OPENED, QUERIES)
+        self.assertEqual(cleaned["decisions"][0]["result"], "defer")
+        updated = r.apply_review(DATA, DAY, [dict(id="news")], cleaned, OPENED, QUERIES)
+        self.assertEqual([c["id"] for c in updated["incidents"]], [CHANGE["id"]])
+
+    def test_membership_is_not_the_number_of_victims(self):
+        change = CHANGE | dict(extent="피해 인원을 공개하지 않았습니다. 약 14만 3000명은 전체 회원 수입니다.")
+        updated = r.apply_review(DATA, DAY, [], report(changes=[change]), OPENED, QUERIES)
+        self.assertNotIn("extentLabel", updated["incidents"][0])
