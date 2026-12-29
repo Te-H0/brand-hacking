@@ -1,7 +1,139 @@
 {
-  "updatedAt": "2026-12-29T13:58:08+09:00",
-  "checkedAt": "2026-12-29T13:58:08+09:00",
+  "updatedAt": "2026-12-29T18:05:06+09:00",
+  "checkedAt": "2026-12-29T18:05:06+09:00",
   "items": [
+    {
+      "id": "42515ffd43ff66f1e155",
+      "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc196ZEotVW9jNmRKak96N1hmZ1oyUnhmX1lrNnRNQU03eVRURVlYWS0tRnBvVndqelVaVzZ4MzlURXRsbm9SRmV2ZjNvaktzVDVid3BBS3RtMkZTM2JIMUJBdlZrQUJ1MDFN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T17:26:21+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "cf507726adfbad5c0a2a",
+      "title": "포토그레이까지 해킹 공격…에이피알, 개인정보 유출 가능성",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYckg2dGFHMF9taXFBX0JLUVlwSUcwRUhBU2lLbEE0MGpnbGEyNXNYYy1nZ2hzd1o0MUY4UzM1TmRKcm5IUkhNcGk2U1BmN3JTYm5OeExYdllHby1QVXE4TFNtSGpMem8?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T17:12:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "e982b5b95c9b22fffeec",
+      "title": "AI 에이전트 하나로 16시간 만에 국가 전체 스캔... 우즈베키스탄 37곳 뚫렸다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJZEFPMWtIM3dQZlVkX0pyZk1MU0hWWWJfRk5ycjBPLTFsSERaWjllcXZzMTkzRlJyaTVHNHlSaldJb3NGYmhId20xNXU2QVFndmprZmFkam5jc3ZJMEhMaXhtdUpLQzk3UzR3?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
+      ],
+      "country": "UZ",
+      "extentLabel": "37곳"
+    },
+    {
+      "id": "d9c57baf8ff97d5d5bf7",
+      "title": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13cWhvcTJZeVQxNnRMVkcwOFNiSE9FZHY4OWxSZUJmM3I4b1lQZ2t4N2twTHJSLXFmeTJ4aFpORGg5bWZ2SWlaRXpqUGhhLWMwTmJaV2Q5ZDBBdzRQcERRTGprX1l2RDJMUjNR?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T15:34:55+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
+    },
+    {
+      "id": "3b49c1fbf949132ac9d9",
+      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-29T15:33:23+09:00",
+      "suspected": false,
+      "mentions": [
+        "naver-cloud"
+      ],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "followup": "조사 결과",
+      "relatedIncidentId": "naver-cloud-2026-12",
+      "country": "KR"
+    },
+    {
+      "id": "ea4437172c25bb767d40",
+      "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wT3U1aHVQTmtYRVlScnYyVWdaN3F4STVHRllfWC10LTlPYXNrVXYxTEdDZDhaX2pjdTZiQU1oOHdlVmRiZ0Y4U3Nrd214QURSdlJ2ME1nZVM1SDRIQk8yVFNCeUlKcnlDYWZN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T15:06:55+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "67f1e05a46b936fe1749",
+      "title": "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCd0ZYTDAxTnpqLWUySG5SQVZDS1RLUTh0aU42QXpBOHdYcTZaeHp1LVd0UExGU1lSc01MVFZvZ19kYWpuSUtBUkRaUUZfXzRzR21YZXg4RG5ZSnlRXzJBUklqeGpSWFRuVkdF?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T14:46:42+09:00",
+      "suspected": false,
+      "mentions": [
+        "toss"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "toss-2026-12"
+    },
+    {
+      "id": "7b79d99ec621b07ddd27",
+      "title": "[단독] 콜센터 위탁업체 해킹…팔도·매일유업도 고객정보 유출 피해",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPOUVzektpNkhJQ2lobjBCNFAwX3V6N1A5dFh2SlJGUUk3S1FmS2ZRVTFOOU9DVi1FZ2ZmZk9DUnlydkZhcG5USmRqWExaQQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T14:44:33+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR"
+    },
     {
       "id": "e899fe7cb96aaa32a650",
       "title": "오뚜기, 콜센터 운영사 서버 해킹 피해…전화번호 등 1621건 유출",
@@ -16,8 +148,8 @@
         "개인정보 유출",
         "공급망"
       ],
-      "country": "KR",
-      "extentLabel": "1621건"
+      "extentLabel": "1621건",
+      "country": "KR"
     },
     {
       "id": "a0dd030a3d0c7c9af576",
@@ -35,25 +167,6 @@
       "country": "US"
     },
     {
-      "id": "3b49c1fbf949132ac9d9",
-      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-29T12:29:36+09:00",
-      "suspected": false,
-      "mentions": [
-        "naver-cloud"
-      ],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "followup": "조사 결과",
-      "relatedIncidentId": "naver-cloud-2026-12",
-      "country": "KR"
-    },
-    {
       "id": "f7e73f8867b6f7d7ac42",
       "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
       "source": "연합뉴스",
@@ -67,6 +180,25 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "34b9579267e3b1b8ea19",
+      "title": "카카오클라우드도 해킹에 뚫렸다…개인·접속인증 정보 유출",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96N2JkbWx1ekVoSzRtMnB4YzVPT0ZnNzRhbmtjSWtMT25nc1RUX1JITkkwRk1ONGktWmtWTTFUU1BRNHVOQUdTQmlYN3h6ZHhhUVVDMHI3LS1lcjjSAWBBVV95cUxOU1BQRUNSUFNiMEluTkp3eU9zeXd3bnNvdi1aNmVUZWE5bUZuaXZtYUpULUtEc3AzajdpLTgzVG9ST1VVRkRnMUJETmxOVXV2WHVaUmk0cDRwck1xQnlnc0E?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T11:40:32+09:00",
+      "suspected": false,
+      "mentions": [
+        "kakao"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
     },
     {
       "id": "00e46024095400882910",
@@ -1396,115 +1528,6 @@
       "country": null
     },
     {
-      "id": "a3cd7c36f72f9ba19371",
-      "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yLWItMVBVMjRlYmF3Z2lhNXpZbE1zclMxRVNiNjRBUnRsZkF3RlRQZXVMcEh3aWJ0MnFXOWgwRVFRTF9OeEdnUXVadm5HTlp6QmY0eFZXVGFpSjZIRUxLMFJxVEItQTdBS0pTNQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T22:16:22+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "랜섬웨어"
-      ],
-      "country": null
-    },
-    {
-      "id": "a0b6acd4b4743e2a8b77",
-      "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T20:35:45+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "119fc9c795ffb7cd5168",
-      "title": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uNzlNQnM2aGE5bEF6Y0lIMm5Ya2ZxOU1RZjROLTZCZk5FT0FhLUloejJyOWtPajdIUnNSQlVYdng2d2NyMEFFNEV0eUFDSmlERzRVRjlQT3lSdUpkSEdJbzVDeVphWFBhSms0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T17:40:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "ES"
-    },
-    {
-      "id": "7dfaec067b2ec3dea1ed",
-      "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yU0J5b2dfYm12cjZTbm5hUFllT1dPd1Y0RW9hb3dBdWJtZVdNNE1QVW9kSDRxeU5UNzFiTkdReWhCV09VelJwZzF1dEFJLXNGTWJxalJtRTRyTklTN2VUYVFUZ1c3Q2pCNEtV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T14:45:32+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "서비스 장애"
-      ],
-      "followup": "대응 안내",
-      "country": "KR"
-    },
-    {
-      "id": "557ff6daefb17131c3b3",
-      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNTNxbnpRX0lZWFNNYlY5SVgxMC1nS2xRekM2RWcwVjE4dDlub0QtUjQ0SzN1aWI1Q1NIdjZxUlY3aUdJS0FfYklfTjc3eXd6Rm80aDBZZDdKdndWOFUta2lMbl84bXVZMXZ5dQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T13:04:18+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "5fd375fa2ff09667ec64",
-      "title": "영어시험 텝스 홈페이지 회원 개인정보 유출",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTjQ0YUk1cF80MTQtX0FIWXNwNFhMVTVkWlo3bF9FVGJjMUlnOEFoaHBuZGdTT2xQRUptSjBidjM4V0RhSlFuSDh1SVdiSENDTDd2VG9RTEhON1HSAWBBVV95cUxPNDdjbjRldEJZTXVpOURhUmlTaG5NSVVldm1scl96WU9aWk5fR0dIcHlzdS1mOTk5V25aNzFJdFpfYnJfLVV5dGpzazZrRE8yUnNHU1U4M0ZVRG1KX2V5SVQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T11:48:55+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "5d8455243c1490997530",
-      "title": "“AI 해킹, AI로 막는다”…해킹 처벌도 두 배로",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CR21HUHVsYTgyeTBQMHJ3dmdXMXhvWXJGdmJJVDA4RWNEc2xEaUJscXJFbkRma29hcWxXR2VVMnB3cUo3T2I5blMtRktRTFY3S01oREJ5TmNTV3c?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T08:27:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책",
-        "AI 보안"
-      ],
-      "country": null
-    },
-    {
       "id": "7a3e43281bdbb7b27de1",
       "title": "MS, 양자내성암호 전환 2027년 말로 2년 앞당겨…\"AI가 암호 위협 키워\"",
       "source": "디지털데일리",
@@ -1519,21 +1542,6 @@
         "보안 정책"
       ],
       "country": null
-    },
-    {
-      "id": "3e8cdc0d784fc80cf288",
-      "title": "경희대서 주민번호 등 개인정보 유출… 졸업생·유학생도 포함",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzU3dl9zdE85THV5aDRRbzdDNWE5aVkwQ0hYRlBZaUs5LXdaTEdCZ2hkallFM3ZlMWNlXy1GYXFWRldnWGM1ZHlaeVdJX2huMnhxaFc2aEZNSmpXOWw0MXh5ZzV6ZjFPay1PS2Z3eWM2amNXQmJtTVVPVWRYMUQ2X0VpR3Bzb0t0MGfSAZ4BQVVfeXFMUHc1eHBocDRNV1ZmbGZ2Ny1TZ3lzVVhmdGNHenRSNDVfajdJU0gwbkd2UTlaSGVtTERCREZVUGVrVzQtamJYQnFTRGpQeEVPU1BBN3drWGJWOHZrMTZCMWhnSXRPRjMtT2llQXlRbXdTcDQ3ZVU2TE9qVGdtS2l4YzRvRlBnS0x4NVJGNmJIYl9PTndpSG1TaGtNNzc0elE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-18T21:28:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
     },
     {
       "id": "c0887b4b48182e413fb8",
