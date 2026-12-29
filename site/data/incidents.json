@@ -1,9 +1,75 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-27",
-  "updatedAt": "2026-12-28T20:52:49+09:00",
+  "reviewedOn": "2026-12-28",
+  "updatedAt": "2026-12-29T19:36:29+09:00",
   "organizations": [
+    {
+      "id": "gc-pharma",
+      "name": "GC녹십자",
+      "country": "KR",
+      "category": "other",
+      "mark": "GC녹",
+      "aliases": [
+        "GC녹십자"
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "dongwon-fnb",
+      "name": "동원F&B",
+      "country": "KR",
+      "category": "other",
+      "mark": "동원F",
+      "aliases": [
+        "동원F&B"
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "kyobo-securities",
+      "name": "교보증권",
+      "country": "KR",
+      "category": "finance",
+      "mark": "교보증",
+      "aliases": [
+        "교보증권"
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "elandmall",
+      "name": "이랜드몰",
+      "country": "KR",
+      "category": "commerce",
+      "mark": "이랜드",
+      "aliases": [
+        "이랜드몰"
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "kma",
+      "name": "대한의사협회",
+      "country": "KR",
+      "category": "other",
+      "mark": "대한의",
+      "aliases": [
+        "대한의사협회"
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "kakao-enterprise",
+      "name": "카카오엔터프라이즈",
+      "country": "KR",
+      "category": "service",
+      "mark": "카카오",
+      "aliases": [
+        "카카오엔터프라이즈"
+      ],
+      "color": "blue"
+    },
     {
       "id": "toss",
       "name": "토스",
@@ -3583,6 +3649,261 @@
     }
   ],
   "incidents": [
+    {
+      "id": "gc-pharma-2026-12",
+      "org": "gc-pharma",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261228105700017"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "GC녹십자는 외부 공격으로 내부 업무 문서 일부가 유출됐다고 밝혔습니다. 개인정보와 제조공정 관련 핵심 기술정보가 유출된 정황은 확인되지 않았습니다."
+        }
+      ],
+      "type": "내부 문서 유출",
+      "title": "GC녹십자 내부 업무 문서 유출",
+      "summary": "GC녹십자는 외부 공격으로 내부 업무 문서 일부가 유출됐다고 밝혔습니다. 개인정보와 제조공정 관련 핵심 기술정보가 유출된 정황은 확인되지 않았습니다.",
+      "occurred": "공격 시점 미공개",
+      "extent": "유출 규모 조사 중",
+      "status": "confirmed",
+      "exposed": [
+        "내부 업무 문서"
+      ],
+      "published": "2026-12-28"
+    },
+    {
+      "id": "dongwon-fnb-2026-12",
+      "org": "dongwon-fnb",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029826"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "동원F&B는 28일 콜센터 대행사 매트릭스클라우드 서버에서 고객 전화번호 등이 유출됐다고 밝혔습니다. 외부인이 통화 음성을 문자로 변환하는 과정에서 생성된 처리 기록을 열람했습니다."
+        }
+      ],
+      "type": "콜센터 대행업체 서버 침입 및 통화 처리 기록 무단 열람",
+      "title": "동원F&B 외주 콜센터 서버 침해로 고객 전화번호 5168개 유출",
+      "summary": "동원F&B는 28일 콜센터 대행사 매트릭스클라우드 서버에서 고객 전화번호 등이 유출됐다고 밝혔습니다. 외부인이 통화 음성을 문자로 변환하는 과정에서 생성된 처리 기록을 열람했습니다.",
+      "occurred": "12월 25일 오전 11시 36분경 침입",
+      "extent": "동원F&B가 유출을 확인한 고객 전화번호는 5168개입니다.",
+      "status": "confirmed",
+      "exposed": [
+        "통화 날짜",
+        "전화번호",
+        "통화 식별번호"
+      ],
+      "extentLabel": "전화번호 5168개",
+      "published": "2026-12-28"
+    },
+    {
+      "id": "lg-cns-support-2026-12",
+      "org": "lg-cns",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210533"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "데일리시큐가 28일 확인한 홈페이지 안내문에서 LG CNS는 6개 서비스군의 기술지원 문의응대 시스템에 외부인이 무단 접근한 정황을 밝혔습니다. 회사는 서비스별로 일부 개인정보가 유출됐거나 유출됐을 가능성이 있다고 안내했습니다."
+        }
+      ],
+      "type": "기술지원 문의응대 시스템 비인가 접근",
+      "title": "LG CNS 기업용 챗GPT·스마트팩토리 등 기술지원 시스템 개인정보 유출 가능성",
+      "summary": "데일리시큐가 28일 확인한 홈페이지 안내문에서 LG CNS는 6개 서비스군의 기술지원 문의응대 시스템에 외부인이 무단 접근한 정황을 밝혔습니다. 회사는 서비스별로 일부 개인정보가 유출됐거나 유출됐을 가능성이 있다고 안내했습니다.",
+      "occurred": "12월 19일경 유출 또는 유출 가능성 확인",
+      "extent": "LG CNS의 안내 대상은 6개 서비스군이며 전체 피해 인원은 미공개입니다.",
+      "status": "investigating",
+      "exposed": [
+        "사번",
+        "이름"
+      ],
+      "published": "2026-12-28"
+    },
+    {
+      "id": "bgf-cu-school-2026-12",
+      "org": "bgf-retail",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261228055151030"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "BGF리테일은 외부인이 점포 관리 앱 CU스쿨 서버에 침입해 점주와 근무자, 교육 관리자의 개인정보를 빼내거나 조회했다고 28일 밝혔습니다. 일부 근무자의 근무 기간과 급여액도 노출됐습니다."
+        }
+      ],
+      "type": "CU스쿨 서버 침입 및 개인정보 무단 조회·반출",
+      "title": "BGF리테일 CU스쿨 점주·근무자 등 4만 8469명 개인정보 침해",
+      "summary": "BGF리테일은 외부인이 점포 관리 앱 CU스쿨 서버에 침입해 점주와 근무자, 교육 관리자의 개인정보를 빼내거나 조회했다고 28일 밝혔습니다. 일부 근무자의 근무 기간과 급여액도 노출됐습니다.",
+      "occurred": "12월 21일 오후부터 22일 오전 사이로 추정, 운영사가 22일경 인지",
+      "extent": "BGF리테일에 따르면 점주 3만 3122명, 점포 근무자 1만 5317명, 교육 관리자 30명 등 총 4만 8469명이 피해를 입었습니다. 이 중 마스킹되지 않은 정보가 유출된 사례는 1690건입니다.",
+      "status": "confirmed",
+      "exposed": [
+        "이름",
+        "휴대전화번호",
+        "회원번호",
+        "점포명",
+        "점포 주소",
+        "근무 시작일",
+        "근무 종료일",
+        "급여액"
+      ],
+      "extentLabel": "4만 8469명",
+      "published": "2026-12-28"
+    },
+    {
+      "id": "kyobo-securities-2026-12",
+      "org": "kyobo-securities",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228116500008"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "교보증권은 로그인 없이 이용할 수 있는 홈페이지 조회 서비스에 외부인이 반복 접속해 고객과 임직원의 개인정보가 유출됐다고 28일 밝혔습니다. 회사는 해당 접근 경로와 조회 서비스를 차단했습니다."
+        }
+      ],
+      "type": "홈페이지 비로그인 조회 서비스 반복 접근",
+      "title": "교보증권 홈페이지에서 고객·임직원 992명 개인정보 유출",
+      "summary": "교보증권은 로그인 없이 이용할 수 있는 홈페이지 조회 서비스에 외부인이 반복 접속해 고객과 임직원의 개인정보가 유출됐다고 28일 밝혔습니다. 회사는 해당 접근 경로와 조회 서비스를 차단했습니다.",
+      "occurred": "12월 25일 오전 1시 54분경 발생, 오후 4시 23분경 인지, 26일 관계기관 신고",
+      "extent": "교보증권은 고객 857명과 임직원 135명 등 총 992명의 피해를 확인했습니다.",
+      "status": "confirmed",
+      "exposed": [
+        "고객 아이디",
+        "전화번호",
+        "암호화된 고유식별번호",
+        "성명",
+        "계좌명",
+        "주소",
+        "이메일",
+        "부서명",
+        "사번"
+      ],
+      "extentLabel": "992명",
+      "published": "2026-12-28"
+    },
+    {
+      "id": "elandmall-2026-12",
+      "org": "elandmall",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261228150700030"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "이랜드몰은 28일 고객 안내 문자에서 외부인이 챗봇을 통해 일부 회원의 정보를 조회했을 가능성이 있다고 밝혔습니다. 회사는 챗봇을 차단하고 실제 유출 여부를 조사하고 있습니다."
+        }
+      ],
+      "type": "고객 문의용 챗봇 비인가 접근",
+      "title": "이랜드몰 챗봇을 통한 회원번호·아이디 무단 조회 가능성",
+      "summary": "이랜드몰은 28일 고객 안내 문자에서 외부인이 챗봇을 통해 일부 회원의 정보를 조회했을 가능성이 있다고 밝혔습니다. 회사는 챗봇을 차단하고 실제 유출 여부를 조사하고 있습니다.",
+      "occurred": "12월 24일 오전 1시 19분부터 2시 41분까지 비인가 접근, 오전 10시 5분경 인지",
+      "extent": "이랜드몰은 무단 조회 가능성이 있는 회원 수를 공개하지 않았습니다.",
+      "status": "investigating",
+      "exposed": [
+        "회원번호",
+        "아이디"
+      ],
+      "published": "2026-12-28"
+    },
+    {
+      "id": "kma-2026-12",
+      "org": "kma",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122869957"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "대한의사협회는 28일 회원들에게 문자로 개인정보 유출 사실을 알렸습니다. 외부인이 홈페이지에 관리자 계정을 무단으로 만든 뒤 회원정보를 내려받았습니다."
+        }
+      ],
+      "type": "관리자 계정 무단 생성 및 회원정보 다운로드",
+      "title": "대한의사협회 홈페이지 침입으로 회원 개인정보 유출",
+      "summary": "대한의사협회는 28일 회원들에게 문자로 개인정보 유출 사실을 알렸습니다. 외부인이 홈페이지에 관리자 계정을 무단으로 만든 뒤 회원정보를 내려받았습니다.",
+      "occurred": "12월 24일 침입, 27일 홈페이지 관리업체를 통해 인지",
+      "extent": "피해 회원 수 미공개",
+      "status": "confirmed",
+      "exposed": [
+        "성명",
+        "연락처",
+        "근무처",
+        "출신 의과대학",
+        "면허 취득일",
+        "면허 신고 상태",
+        "전문과목"
+      ],
+      "published": "2026-12-28"
+    },
+    {
+      "id": "kakao-enterprise-2026-12",
+      "org": "kakao-enterprise",
+      "firstPublished": "2026-12-27",
+      "sources": [
+        {
+          "name": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451708"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-27",
+          "kind": "disclosed",
+          "text": "카카오엔터프라이즈는 카카오클라우드 관리자 계정 탈취 정황을 조사하던 중 내부 시스템 무단 접근을 확인했습니다. 사용자 이메일과 비밀번호 등이 유출됐고 클라우드 접근용 인증정보도 유출된 정황이 있습니다."
+        }
+      ],
+      "type": "개인정보 유출",
+      "title": "카카오클라우드 사용자 개인정보 유출",
+      "summary": "카카오엔터프라이즈는 카카오클라우드 관리자 계정 탈취 정황을 조사하던 중 내부 시스템 무단 접근을 확인했습니다. 사용자 이메일과 비밀번호 등이 유출됐고 클라우드 접근용 인증정보도 유출된 정황이 있습니다.",
+      "occurred": "2026.12.24 비정상 접근 정황 확인",
+      "extent": "피해 규모 미공개",
+      "status": "confirmed",
+      "exposed": [
+        "이메일",
+        "사용자명",
+        "비밀번호",
+        "접근 인증정보(정황)"
+      ],
+      "published": "2026-12-27"
+    },
     {
       "id": "toss-2026-12",
       "org": "toss",
