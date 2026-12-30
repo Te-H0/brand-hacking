@@ -1,12 +1,59 @@
 {
-  "updatedAt": "2026-12-30T14:02:51+09:00",
-  "checkedAt": "2026-12-30T14:02:51+09:00",
+  "updatedAt": "2026-12-30T18:01:36+09:00",
+  "checkedAt": "2026-12-30T18:01:36+09:00",
   "items": [
+    {
+      "id": "f695c0262f24b8053e38",
+      "title": "바이트댄스 AI 에이전트, 보안 패치 반년째 미배포...해킹 공격 포착",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1neTZ0clNITV85ZjZSZkhRSmhvUmFJLTZEeVRnZXpoUFMzbDh5RVpCa2VhT3pXeHFtNFNiRHN0d1k0QngtU1lBa1QtUG5NYm0xYThra3lyc0RvakVNSVRsREZJaTdnem1xa2c?oc=5",
+      "topic": "tech",
+      "published": "2026-12-30T17:00:15+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "취약점"
+      ],
+      "country": null
+    },
+    {
+      "id": "26c0d8e6a5d023c66a7c",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T16:34:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": "NZ"
+    },
+    {
+      "id": "79ecab3d0849fa25d6c1",
+      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T16:30:41+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
     {
       "id": "51da7becde0a9d06ee12",
       "title": "대만 디지털 업무 총괄 기관, 해킹 피해 13일간 은폐 '논란'",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kWUVabnllaldfTUt0M21HcHY3T29TTDFNSE1QbU1MTlhGLWdLeEpTMG4xbEtOWFRVVEVWdmd1NHBnRkxqV1FVMGxJT0dlc3RxMllraE1UV3NwOHPSAWBBVV95cUxNN0ptOUJwcjZGYnNRMHlldkxCdXVLZ3YteWJuVTBHUTA3ZVJyUjI2ZWpZVEwwNzlJVWtzQUljSmplV1Z5aU5UdUFMbFhOcVloRWtyX05VaUNKM25NR2p4akQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03Sm05QnByNkZic1EweWV2TEJ1dUtndi15Ym5VMEdRMDdlUnJSMjZlallUTDA3OUlVa3NBSWNKamVXVnlpTlR1QUxsWE5xWWhFa3JfTlVpQ0ozbk1HanhqRNIBYEFVX3lxTE03Sm05QnByNkZic1EweWV2TEJ1dUtndi15Ym5VMEdRMDdlUnJSMjZlallUTDA3OUlVa3NBSWNKamVXVnlpTlR1QUxsWE5xWWhFa3JfTlVpQ0ozbk1HanhqRA?oc=5",
       "topic": "incident",
       "published": "2026-12-30T12:58:27+09:00",
       "suspected": false,
@@ -34,6 +81,21 @@
       "country": null
     },
     {
+      "id": "455c6d908a48652c26f7",
+      "title": "노란우산, 정보 유출 추가 확인…주민번호·건강 정보 등 포함(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01M0dkNkRsbW1JSTdweEExcWlsdDllUk1YUDJ5V3B2M29WNVVwSFZQYV9TM0dLdjl2UmpkNTVCdTZlNWRmVW1zcnpqb2g4Q0Z4TGlkX3hpdzRBT2fSAWBBVV95cUxOWlc1WGxNaEF5M1oyeWJiTm10b2ktRXBYQzNJUk01bk1ISklvVmY3dmJSWExfb0lLQ3lXWlhYT3U3ekVaNHpSb1BuV2ZZRVlrM2ZCZzlDa01BYW1tbEEtZGY?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T12:25:43+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
       "id": "cd7b892ef7589659fed6",
       "title": "네이버·카카오 등 '정보유출·서비스 장애 면책' 약관 고친다",
       "source": "연합뉴스",
@@ -49,6 +111,21 @@
         "보안 정책"
       ],
       "country": "KR"
+    },
+    {
+      "id": "47beaeb35403160b5095",
+      "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pX3lrME9yMGRiSzR5MWVxMS15RlFRbl9fMEp5eFViRV83aHBGcjg2QWVDTVNCOThEaEVxY2RVNXJ0dFU5cjBnTE00NHB6SU4zam00TG5wX09BcDhXcTZpM2lfY3RTQ1MzdlJV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T11:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
+      ],
+      "country": null
     },
     {
       "id": "f1c1afa2bb4cbcae3f52",
@@ -161,6 +238,21 @@
       ],
       "extentLabel": "37곳",
       "country": "UZ"
+    },
+    {
+      "id": "705f551191b6dbae397e",
+      "title": "경찰, 원주시청 도시계획과 압수수색…개인정보 유출 수사",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyQVRrbWllaG5OdXptNkdTbEVSOTFCcXdRanlHTWkzcjFCNTRJOEhmekNNN0FUZDgxNmhRU0YwMEIxYXk5LVpybGlCaXpKMDhRUzc5NjBTR1ducTTSAWBBVV95cUxNSmQzUE9CdnRlaU5VaUh6MGg5Z2pJQ2dFdHlIWXAtcW5HdVVfUFRLa0hsRnN1eHpEQjhBRURMMU05a0xGMzJCa3JaZ2JqZnN3a2o0YTJQZDJ5dXhWdzFoVDY?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T15:53:57+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
     },
     {
       "id": "907753bf1cf999530c7a",
@@ -491,21 +583,6 @@
         "개인정보 유출"
       ],
       "country": null
-    },
-    {
-      "id": "26c0d8e6a5d023c66a7c",
-      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T14:00:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "country": "NZ"
     },
     {
       "id": "fa9744cef3241e026eed",
@@ -1493,22 +1570,6 @@
       "country": "KR"
     },
     {
-      "id": "c6c365a419b62fe3694b",
-      "title": "해킹 확산에…증권업계도 '2단계 인증' 도입",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXVFFQU3NVZGppWTBBOXNfemtLaTZRT1hTckVIdEFzRWl4VjRwLXcxZ2xKazhUN0tVUEZsX05BdXAwTTdVcU1LSlB5X3RDdw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T09:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안",
-        "보안 정책"
-      ],
-      "country": null
-    },
-    {
       "id": "7a3e43281bdbb7b27de1",
       "title": "MS, 양자내성암호 전환 2027년 말로 2년 앞당겨…\"AI가 암호 위협 키워\"",
       "source": "디지털데일리",
@@ -1822,20 +1883,6 @@
       "tags": [
         "취약점",
         "보안 업데이트"
-      ]
-    },
-    {
-      "id": "180a5f78f098de800f63",
-      "title": "수이, 양자컴퓨터 위협 선제 대응…메인넷에 양자내성암호 도입",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SV1pkRnNKNVNtLTZoNWpSVjUzaWZFVmRVSVpyVE9ISWJSUDlxNzBERG8wdUNVbkVRT1l4N3VFSE5pS1VvdXNnZ0o1RE1wQQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-10T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술"
       ]
     },
     {
