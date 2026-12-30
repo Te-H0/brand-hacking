@@ -2,7 +2,7 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-29",
-  "updatedAt": "2026-12-30T08:06:09+09:00",
+  "updatedAt": "2026-12-30T10:57:37+09:00",
   "organizations": [
     {
       "id": "samyang-corp",
@@ -3737,6 +3737,36 @@
     }
   ],
   "incidents": [
+    {
+      "id": "webzen-mu-online-2026-12",
+      "org": "webzen",
+      "firstPublished": "2026-12-23",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210538"
+        },
+        {
+          "name": "웹젠 글로벌 뮤 온라인",
+          "url": "https://muonline.webzen.com/en/news/notices/announcement/35888/important-notice-of-a-personal-data-breach"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "웹젠은 글로벌 뮤 온라인 공식 홈페이지에서 외부 침입 정황을 알리고 이용자에게 비밀번호 변경을 권고했습니다. 12월 23일 최초 공지 당시에는 개인정보 유출 여부와 피해 범위가 확인되지 않았습니다."
+        }
+      ],
+      "type": "외부 비인가 접근",
+      "title": "웹젠, 글로벌 뮤 온라인 외부 침입 정황 공개 및 비밀번호 변경 권고",
+      "summary": "웹젠은 글로벌 뮤 온라인 공식 홈페이지에서 외부 침입 정황을 알리고 이용자에게 비밀번호 변경을 권고했습니다. 12월 23일 최초 공지 당시에는 개인정보 유출 여부와 피해 범위가 확인되지 않았습니다.",
+      "occurred": "2026년 12월 초",
+      "extent": "규모 미공개",
+      "status": "investigating",
+      "exposed": [],
+      "published": "2026-12-23"
+    },
     {
       "id": "samyang-corp-2026-12",
       "org": "samyang-corp",
