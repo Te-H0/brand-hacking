@@ -1,9 +1,20 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-29",
-  "updatedAt": "2026-12-30T14:03:35+09:00",
+  "reviewedOn": "2026-12-30",
+  "updatedAt": "2026-12-31T03:08:14+09:00",
   "organizations": [
+    {
+      "id": "domestic-carrier-vessel",
+      "name": "국내 선사(선사명 미공개)",
+      "country": "KR",
+      "category": "other",
+      "mark": "국내 ",
+      "aliases": [
+        "국내 선사(선사명 미공개)"
+      ],
+      "color": "blue"
+    },
     {
       "id": "hotseasoner",
       "name": "핫시즈너",
@@ -3748,6 +3759,32 @@
     }
   ],
   "incidents": [
+    {
+      "id": "domestic-carrier-vessel-2026-12",
+      "org": "domestic-carrier-vessel",
+      "firstPublished": "2026-12-30",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230131400051?section=local%2Fgyeongnam%2Findex"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "kind": "disclosed",
+          "text": "연합뉴스는 12월 30일 국내 선사 운반선 A호의 시스템에 해외 해커의 침입으로 의심되는 접속 기록이 남아 있다고 보도했습니다. 남해해양경찰청은 이날 선박에 올라 실제 침입 여부와 피해 범위를 조사했습니다."
+        }
+      ],
+      "type": "선박 시스템 비인가 접근 의심",
+      "title": "국내 선사 운반선에서 해외 해커 침입 의심 접속 기록 발견",
+      "summary": "연합뉴스는 12월 30일 국내 선사 운반선 A호의 시스템에 해외 해커의 침입으로 의심되는 접속 기록이 남아 있다고 보도했습니다. 남해해양경찰청은 이날 선박에 올라 실제 침입 여부와 피해 범위를 조사했습니다.",
+      "occurred": "미공개",
+      "extent": "규모 미공개",
+      "status": "investigating",
+      "exposed": [],
+      "published": "2026-12-30"
+    },
     {
       "id": "hotseasoner-2026-12",
       "org": "hotseasoner",
