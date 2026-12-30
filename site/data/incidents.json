@@ -2,8 +2,19 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-29",
-  "updatedAt": "2026-12-30T10:57:37+09:00",
+  "updatedAt": "2026-12-30T14:03:35+09:00",
   "organizations": [
+    {
+      "id": "hotseasoner",
+      "name": "핫시즈너",
+      "country": "KR",
+      "category": "service",
+      "mark": "핫시즈",
+      "aliases": [
+        "핫시즈너"
+      ],
+      "color": "blue"
+    },
     {
       "id": "samyang-corp",
       "name": "삼양사",
@@ -3737,6 +3748,50 @@
     }
   ],
   "incidents": [
+    {
+      "id": "hotseasoner-2026-12",
+      "org": "hotseasoner",
+      "firstPublished": "2026-12-24",
+      "sources": [
+        {
+          "name": "핫시즈너(동대문엽기떡볶이)",
+          "url": "https://www.yupdduk.com/sub/cs-info/yup-notice-detail?f_stype=&f_sval=&pidx=119&pnum=1&row=5"
+        },
+        {
+          "name": "보안뉴스",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148325"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029895"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "핫시즈너는 동대문엽기떡볶이 홈페이지에 웹 서버 취약점을 악용한 외부 침입으로 악성 파일이 실행됐다고 공지했습니다. 서버에 보관한 회원 개인정보의 실제 유출 여부와 범위는 공지 당시 조사 중이었습니다."
+        }
+      ],
+      "type": "웹 서버 침입 및 악성 파일 실행에 따른 개인정보 유출 가능성",
+      "title": "핫시즈너, 동대문엽기떡볶이 웹 서버 침입으로 회원 개인정보 유출 가능성 공지",
+      "summary": "핫시즈너는 동대문엽기떡볶이 홈페이지에 웹 서버 취약점을 악용한 외부 침입으로 악성 파일이 실행됐다고 공지했습니다. 서버에 보관한 회원 개인정보의 실제 유출 여부와 범위는 공지 당시 조사 중이었습니다.",
+      "occurred": "2026-12-10~12 웹 서버 비정상 접근 및 이상 파일 업로드 정황 확인, 12월 15일 한국인터넷진흥원 신고, 12월 23일 회원 개인정보 유출 가능성 확인",
+      "extent": "규모 미공개",
+      "status": "investigating",
+      "exposed": [
+        "성명",
+        "아이디",
+        "이메일",
+        "전화번호",
+        "주민등록번호",
+        "계좌번호",
+        "비밀번호",
+        "IP 주소",
+        "현금영수증 발행 정보"
+      ],
+      "published": "2026-12-24"
+    },
     {
       "id": "webzen-mu-online-2026-12",
       "org": "webzen",
