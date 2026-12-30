@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-30T10:56:52+09:00",
-  "checkedAt": "2026-12-30T10:56:52+09:00",
+  "updatedAt": "2026-12-30T14:02:51+09:00",
+  "checkedAt": "2026-12-30T14:02:51+09:00",
   "items": [
+    {
+      "id": "51da7becde0a9d06ee12",
+      "title": "대만 디지털 업무 총괄 기관, 해킹 피해 13일간 은폐 '논란'",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kWUVabnllaldfTUt0M21HcHY3T29TTDFNSE1QbU1MTlhGLWdLeEpTMG4xbEtOWFRVVEVWdmd1NHBnRkxqV1FVMGxJT0dlc3RxMllraE1UV3NwOHPSAWBBVV95cUxNN0ptOUJwcjZGYnNRMHlldkxCdXVLZ3YteWJuVTBHUTA3ZVJyUjI2ZWpZVEwwNzlJVWtzQUljSmplV1Z5aU5UdUFMbFhOcVloRWtyX05VaUNKM25NR2p4akQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T12:58:27+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "침해 사고"
+      ],
+      "country": "TW"
+    },
+    {
+      "id": "a95750abd98947939f67",
+      "title": "리테일테크 랜섬웨어 감염…운영 중단된 업무시스템 2곳 데이터베이스 암호화",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RYUJ5NGxJRFllSkdfaWNSU3ZPcWVzQnZ0VV9UT2lzQjlpVXNibnp3YXFIbWR1WldxbzFWMHNEQnd2ZmpQMkZUZ0JBVjZKanRTdnQ5Tll3VUY1SG1xUzFBNlVjY0owX1ZuWnVsdQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T12:41:31+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "랜섬웨어",
+        "서비스 장애"
+      ],
+      "country": null
+    },
+    {
+      "id": "cd7b892ef7589659fed6",
+      "title": "네이버·카카오 등 '정보유출·서비스 장애 면책' 약관 고친다",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RVFR6UzA3bmwwUjlmWFl0QmE2ZGNfaHd6aG1kLXp6MEg5N0VWME5LQmNPSS1YSmpCQUFOV1hHRDN6d2RJTVUzRUUwS3RyNXd2VmtuR29nVjFyaHPSAWBBVV95cUxOd1FTblNDUU1WMGFURUVZM3hodDVHNGFxelVrdXlvY1AzaFdQSUp5UFRWcnB6eTJzX25oOEVQLUlESmFpZ0Qtb25wZHBqVjNRLTl6V29FNXhwS2cxaFpjSmM?oc=5",
+      "topic": "tech",
+      "published": "2026-12-30T12:00:12+09:00",
+      "suspected": false,
+      "mentions": [
+        "kakao"
+      ],
+      "reviewed": true,
+      "tags": [
+        "보안 정책"
+      ],
+      "country": "KR"
+    },
     {
       "id": "f1c1afa2bb4cbcae3f52",
       "title": "[카드뉴스] \"이력서 본문도 안 열었는데 털렸다\"… 이수시스템 해킹으로 드러난 '파일명'의 함정",
@@ -113,6 +161,21 @@
       ],
       "extentLabel": "37곳",
       "country": "UZ"
+    },
+    {
+      "id": "907753bf1cf999530c7a",
+      "title": "해킹으로 고객 개인정보 유출한 아이네임즈, 이번엔 디도스로 서비스 장애",
+      "source": "바이라인네트워크",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TR2UxMVVfNVZMcHVualVyN2VpTDNnTmRYZlBSSWt6YkxDeHNLZFBDMlNtN0NDS0xVSWdRQ0lxRmt1bkkzWDNtcWxpRkV0Ulk?oc=5",
+      "topic": "tech",
+      "published": "2026-12-29T15:39:29+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "KR"
     },
     {
       "id": "d9c57baf8ff97d5d5bf7",
@@ -1773,36 +1836,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ]
-    },
-    {
-      "id": "88f96b95c1b0aef301c3",
-      "title": "과기정통부, '양자내성암호 전환' 통신·금융 등 5개분야 확대",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUbTBCbkNWOHVQT1pxQ19XRGlRS3ZpX29BUlR0eWxoQm9rWU5PTmNrR1ZwdTVIZTdtS3M1aEdrUzVKdnYxYXpQR1ZmeTNoM3V5M0s0YXp3NThOQQ?oc=5",
-      "topic": "tech",
-      "published": "2026-12-09T11:31:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "보안 정책"
-      ]
-    },
-    {
-      "id": "b7b67b94147076d14b81",
-      "title": "국민대 연구팀, 20년간 못 찾았던 국제 오픈소스 VPN 취약점 찾았다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RRktfcGV1VE1vdFBiSTFNMUNobXExYnRtVEIzcjZmZk9PUkpidXpfT25UdlFpRmg0Skc4U1JJYXRyR1laZldfVnJ3N3VpZWtjWmNTUktUSEwwVXV1T0RqZkJBY3lEcDRvVUQ4?oc=5",
-      "topic": "tech",
-      "published": "2026-12-09T11:13:42+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "오픈소스"
       ]
     },
     {
