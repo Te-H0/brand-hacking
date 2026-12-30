@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T03:07:13+09:00",
-  "checkedAt": "2026-12-31T03:07:13+09:00",
+  "updatedAt": "2026-12-31T05:00:21+09:00",
+  "checkedAt": "2026-12-31T05:00:21+09:00",
   "items": [
     {
       "id": "f95fc483137f3f4da2dc",
@@ -522,7 +522,9 @@
       "topic": "incident",
       "published": "2026-12-29T00:19:03+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "matrixcloud"
+      ],
       "reviewed": true,
       "tags": [
         "공급망"
