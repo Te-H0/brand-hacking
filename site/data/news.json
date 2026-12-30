@@ -1,7 +1,54 @@
 {
-  "updatedAt": "2026-12-30T21:04:32+09:00",
-  "checkedAt": "2026-12-30T21:04:32+09:00",
+  "updatedAt": "2026-12-31T03:07:13+09:00",
+  "checkedAt": "2026-12-31T03:07:13+09:00",
   "items": [
+    {
+      "id": "f95fc483137f3f4da2dc",
+      "title": "분석 글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OY0tMT1lqQzhiN3lhdXpjcmxDS1lzaERNVHBPaTRWdVpSVW0wQ0lUQXItNkE1enZVZ2hxRUlYMWtZNjd4NGpaM3pEMm1pdFVzeE03aHJFTmZoOTZZMmNjMjFGVGRVMmMybHlRSA?oc=5",
+      "topic": "tech",
+      "published": "2026-12-30T23:21:21+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": null
+    },
+    {
+      "id": "e982b5b95c9b22fffeec",
+      "title": "AI 에이전트 하나로 16시간 만에 국가 전체 스캔... 우즈베키스탄 37곳 뚫렸다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJZEFPMWtIM3dQZlVkX0pyZk1MU0hWWWJfRk5ycjBPLTFsSERaWjllcXZzMTkzRlJyaTVHNHlSaldJb3NGYmhId20xNXU2QVFndmprZmFkam5jc3ZJMEhMaXhtdUpLQzk3UzR3?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T21:29:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안"
+      ],
+      "extentLabel": "37곳",
+      "country": "UZ"
+    },
+    {
+      "id": "19d2fe5c28b8952d807a",
+      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZ2NzRzlETDE3d2tlR1otajA3UktmYXhMRnBLMnJ2MG9Jcjgtc1pyN0RGZkV6MDVWLU1QRUYzenN2Sl9jU0pScWh1cGhpN2ptcWFRVFNHUF9Jd215dWJmS2Q0V2R6Qkw3RlZB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T21:29:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "extentLabel": "739명",
+      "country": "JP"
+    },
     {
       "id": "75eb4d422665d06ab070",
       "title": "페이퍼컷 인쇄관리 서버서 취약점 연계 공격 확인…보안 결함 7건 긴급 수정",
@@ -32,22 +79,6 @@
         "서비스 장애"
       ],
       "country": "FR"
-    },
-    {
-      "id": "e982b5b95c9b22fffeec",
-      "title": "AI 에이전트 하나로 16시간 만에 국가 전체 스캔... 우즈베키스탄 37곳 뚫렸다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJZEFPMWtIM3dQZlVkX0pyZk1MU0hWWWJfRk5ycjBPLTFsSERaWjllcXZzMTkzRlJyaTVHNHlSaldJb3NGYmhId20xNXU2QVFndmprZmFkam5jc3ZJMEhMaXhtdUpLQzk3UzR3?oc=5",
-      "topic": "incident",
-      "published": "2026-12-30T18:15:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안"
-      ],
-      "extentLabel": "37곳",
-      "country": "UZ"
     },
     {
       "id": "f695c0262f24b8053e38",
@@ -694,22 +725,6 @@
         "보안 정책"
       ],
       "country": null
-    },
-    {
-      "id": "19d2fe5c28b8952d807a",
-      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZ2NzRzlETDE3d2tlR1otajA3UktmYXhMRnBLMnJ2MG9Jcjgtc1pyN0RGZkV6MDVWLU1QRUYzenN2Sl9jU0pScWh1cGhpN2ptcWFRVFNHUF9Jd215dWJmS2Q0V2R6Qkw3RlZB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T11:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "739명",
-      "country": "JP"
     },
     {
       "id": "457c3051af58ed9fdbac",
@@ -1864,21 +1879,6 @@
       "tags": [
         "보안 업데이트",
         "보안 권고"
-      ]
-    },
-    {
-      "id": "6b7d6a96ff443a772970",
-      "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZZ0lkcEpBX0loZkZpTTN2T0w3czRmRmdQdHZqRU12Y0VQUEl5bGg0ZmtWdExqdW93cjJYNE1uVHJMd3BtUGxtWnVoMmU3MUEzZFZfajRjR3pnR1BFSFlZVGF4Y3lTYmt5U3cxQw?oc=5",
-      "topic": "tech",
-      "published": "2026-12-10T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "보안 업데이트"
       ]
     },
     {
