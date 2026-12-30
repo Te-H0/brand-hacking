@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-30T08:03:13+09:00",
-  "checkedAt": "2026-12-30T08:03:13+09:00",
+  "updatedAt": "2026-12-30T10:56:52+09:00",
+  "checkedAt": "2026-12-30T10:56:52+09:00",
   "items": [
+    {
+      "id": "f1c1afa2bb4cbcae3f52",
+      "title": "[카드뉴스] \"이력서 본문도 안 열었는데 털렸다\"… 이수시스템 해킹으로 드러난 '파일명'의 함정",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WeUJ0Rkktdjk0LXU1MUMzSXlneHM0SVFKUUVNU3JaaXNFczQ3UzdxYW5rY2MzVUNONHlOcmJfR2VzVzZYZUl6VjBpU3BYWFFadlEyOS1KYklWMVF0c0FxZ25iVzFHZFJFY1Zn?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T09:34:10+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "b0b6a00c7bf421dcd0fc",
       "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
@@ -51,39 +66,6 @@
       "country": "KR"
     },
     {
-      "id": "8a4ac746706f8c7277b4",
-      "title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcG5ubzF6eXdGRFl3VU9qVlNaVHU2eW92MEFNSnlMVVhqQ2k4UmV2Z0ZzallZejRRZVRha1NCSGFKc0tDYW40VktQaWJMWEY5VGhNejcwZ00tcDDSAWBBVV95cUxPSVJhV3pjcXJoZDdGSkdEclduWGJ1TWxxVzhLaHk0Z2dIS041M05xc0lhdV9oMXBvS3NwWEY5cVdmM0pHQl9qR1ZrTzRQbDRsdE1vY0pkUW5JRjVKSGVDSlo?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T18:30:45+09:00",
-      "suspected": false,
-      "mentions": [
-        "moj-keta"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "1d97f1d00701fd476297",
-      "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PUWFqYWxNbFJEVVNjWWJnTEVHbVRiOG9LQ2xrQ2F0ZUFpUTkxcG4zdFlIeVFSX1pjZERveXduTlpwWDlXR1hiaHZfWFFrVjlkU3FuZjJEOHlWemhGRGhOY3hHV1JNLTRoNEpj?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T18:04:18+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "c9ac2b2df6c7f6223674",
       "title": "정부, 네이버·카카오·NHN 등 해킹 피해 클라우드 기업 현장점검 추진(종합2보)",
       "source": "뉴시스",
@@ -117,21 +99,6 @@
       "country": "KR"
     },
     {
-      "id": "cf507726adfbad5c0a2a",
-      "title": "포토그레이까지 해킹 공격…에이피알, 개인정보 유출 가능성",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYckg2dGFHMF9taXFBX0JLUVlwSUcwRUhBU2lLbEE0MGpnbGEyNXNYYy1nZ2hzd1o0MUY4UzM1TmRKcm5IUkhNcGk2U1BmN3JTYm5OeExYdllHby1QVXE4TFNtSGpMem8?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T17:12:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "e982b5b95c9b22fffeec",
       "title": "AI 에이전트 하나로 16시간 만에 국가 전체 스캔... 우즈베키스탄 37곳 뚫렸다",
       "source": "보안뉴스",
@@ -146,22 +113,6 @@
       ],
       "extentLabel": "37곳",
       "country": "UZ"
-    },
-    {
-      "id": "4233af0ffba4bdee0134",
-      "title": "에이피알, 4개 브랜드몰 개인정보 유출 가능성 통지",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15SmxtYWpHenEyV0ZhTWZYa3o3U2FtM0VldUV2R0dNcUwtSnppMFhTaG03OVRmZDRZb0RpNnIwRFd5ay1MSU82bGpFdHoxdw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T16:41:32+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "followup": "대응 안내",
-      "country": "KR"
     },
     {
       "id": "d9c57baf8ff97d5d5bf7",
@@ -204,6 +155,7 @@
       "published": "2026-12-29T14:46:42+09:00",
       "suspected": false,
       "mentions": [
+        "toss-securities",
         "toss"
       ],
       "reviewed": true,
@@ -212,22 +164,6 @@
       ],
       "followup": "유출 항목 공개",
       "relatedIncidentId": "toss-2026-12",
-      "country": "KR"
-    },
-    {
-      "id": "7b79d99ec621b07ddd27",
-      "title": "[단독] 콜센터 위탁업체 해킹…팔도·매일유업도 고객정보 유출 피해",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPOUVzektpNkhJQ2lobjBCNFAwX3V6N1A5dFh2SlJGUUk3S1FmS2ZRVTFOOU9DVi1FZ2ZmZk9DUnlydkZhcG5USmRqWExaQQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T14:44:33+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
       "country": "KR"
     },
     {
@@ -467,7 +403,7 @@
       "id": "a300adcbf3e48d3cf918",
       "title": "프랑스 AI 스타트업 미스트랄AI 해킹 피해…인증정보 탈취 당해",
       "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVhWNUxxdm1YdVpmVjF2bHBoQmF1YUNxTG1RNkZNZkZQTWJRTzl3bWZxREwxb0Z5WmRTckRuN1I1M0hRdDkzY01TQWhUWjRjZ0YxZmtpdGxBOFBmMUJiNkxXYmF5RXc2elNjaTd1WktodVlQMTdob1NHNFZVUmNBTDVtV01wLWZvUm44S2M0SjI0TDdhOUHSAZYBQVVfeXFMUEVYVjVMcXZtWHVaZlYxdmxwaEJhdWFDcUxtUTZGTWZGUE1iUU85d21mcURMMW9GeVpkU3JEbjdSNTNIUXQ5M2NNU0FoVFo0Y2dGMWZraXRsQThQZjFCYjZMV2JheUV3NnpTY2k3dVpLaHVZUDE3aG9TRzRWVVJjQUw1bVdNcC1mb1JuOEtjNEoyNEw3YTlB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWpFRmJubjZBRGZLSkp3TXpydHJ3dnF0cTdRNnhXVkJQWk5oanhqN2dPUnlvVklURks2MmFtcUFLZ25FTkk0VjhMb3FocjRSNXdtWHY3U18tV0JyNllvWE55OTZmUzVXeUVncERoM2pydEhlTFFNR3MwSzBvZHFYT1lR0gGWAUFVX3lxTFBFWFY1THF2bVh1WmZWMXZscGhCYXVhQ3FMbVE2Rk1mRlBNYlFPOXdtZnFETDFvRnlaZFNyRG43UjUzSFF0OTNjTVNBaFRaNGNnRjFma2l0bEE4UGYxQmI2TFdiYXlFdzZ6U2NpN3VaS2h1WVAxN2hvU0c0VlVSY0FMNW1XTXAtZm9SbjhLYzRKMjRMN2E5QQ?oc=5",
       "topic": "incident",
       "published": "2026-12-28T15:06:00+09:00",
       "suspected": false,
