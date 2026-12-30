@@ -2,8 +2,19 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-30",
-  "updatedAt": "2026-12-31T03:08:14+09:00",
+  "updatedAt": "2026-12-31T03:09:27+09:00",
   "organizations": [
+    {
+      "id": "matrixcloud",
+      "name": "매트릭스클라우드",
+      "country": "KR",
+      "category": "service",
+      "mark": "매트릭",
+      "aliases": [
+        "매트릭스클라우드"
+      ],
+      "color": "blue"
+    },
     {
       "id": "domestic-carrier-vessel",
       "name": "국내 선사(선사명 미공개)",
@@ -3759,6 +3770,40 @@
     }
   ],
   "incidents": [
+    {
+      "id": "matrixcloud-2026-12",
+      "org": "matrixcloud",
+      "firstPublished": "2026-12-28",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210573"
+        },
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029832"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "매트릭스클라우드는 12월 28일 홈페이지 공지에서 외부 공격자가 서버의 웹 프로그램 취약점을 악용해 음성콜백 녹음 파일명 목록을 탈취했다고 밝혔습니다. 회사는 일부 고객사의 전화 상담 이용자 정보가 유출됐다고 확인했습니다."
+        }
+      ],
+      "type": "웹 프로그램 취약점을 악용한 서버 침입 및 개인정보 유출",
+      "title": "매트릭스클라우드, 콜센터 녹음 파일명 목록 탈취로 일부 고객사 상담 이용자 개인정보 유출",
+      "summary": "매트릭스클라우드는 12월 28일 홈페이지 공지에서 외부 공격자가 서버의 웹 프로그램 취약점을 악용해 음성콜백 녹음 파일명 목록을 탈취했다고 밝혔습니다. 회사는 일부 고객사의 전화 상담 이용자 정보가 유출됐다고 확인했습니다.",
+      "occurred": "2026-12-25 오전 11시 36분경 파일명 목록 탈취, 12월 27일 데이터베이스 접근 기록 점검 중 전화번호 유출 확인",
+      "extent": "규모 미공개",
+      "status": "confirmed",
+      "exposed": [
+        "전화번호",
+        "통화 식별번호",
+        "통화 날짜"
+      ],
+      "published": "2026-12-28"
+    },
     {
       "id": "domestic-carrier-vessel-2026-12",
       "org": "domestic-carrier-vessel",
