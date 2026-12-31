@@ -2,8 +2,19 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-30",
-  "updatedAt": "2026-12-31T07:57:37+09:00",
+  "updatedAt": "2026-12-31T11:02:21+09:00",
   "organizations": [
+    {
+      "id": "savethechildren-pdep",
+      "name": "세이브더칠드런",
+      "country": "KR",
+      "category": "education",
+      "mark": "세이브",
+      "aliases": [
+        "세이브더칠드런"
+      ],
+      "color": "blue"
+    },
     {
       "id": "medistaff",
       "name": "메디스태프",
@@ -3781,6 +3792,32 @@
     }
   ],
   "incidents": [
+    {
+      "id": "savethechildren-pdep-2026-12",
+      "org": "savethechildren-pdep",
+      "firstPublished": "2026-12-04",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "세이브더칠드런은 12월 4일 부모 교육 사이트 ‘긍정적으로 아이키우기(PDEP)’의 일부 파일에 외부에서 무단으로 접근해 파일을 전송한 정황을 공개했습니다. 당시 개인정보 유출 가능성과 사고 경위, 피해 범위를 조사 중이라고 밝혔습니다."
+        }
+      ],
+      "type": "외부 무단 접근 및 파일 전송 정황",
+      "title": "세이브더칠드런, 부모 교육 사이트 외부 무단 접근과 개인정보 유출 가능성 공지",
+      "summary": "세이브더칠드런은 12월 4일 부모 교육 사이트 ‘긍정적으로 아이키우기(PDEP)’의 일부 파일에 외부에서 무단으로 접근해 파일을 전송한 정황을 공개했습니다. 당시 개인정보 유출 가능성과 사고 경위, 피해 범위를 조사 중이라고 밝혔습니다.",
+      "occurred": "2026-12-01 새벽 무단 접근 및 파일 전송 정황 인지",
+      "extent": "규모 미공개",
+      "status": "investigating",
+      "exposed": [],
+      "published": "2026-12-04"
+    },
     {
       "id": "medistaff-2026-12",
       "org": "medistaff",
