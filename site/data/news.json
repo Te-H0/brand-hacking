@@ -1,7 +1,103 @@
 {
-  "updatedAt": "2026-12-31T14:04:02+09:00",
-  "checkedAt": "2026-12-31T14:04:02+09:00",
+  "updatedAt": "2026-12-31T18:05:07+09:00",
+  "checkedAt": "2026-12-31T18:05:07+09:00",
   "items": [
+    {
+      "id": "cdf629a8d70ed00c5725",
+      "title": "KFC코리아, 전현직 임직원 개인정보 유출…급여·계좌번호 포함",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSXBtWmU0X1pvNnN5Nm9KRFJmZFdFQ1pXQnVlX0JOWW54ZVAwN2t3MGdWWG1KR1ZTempMZWdKSS0yRFJUNUhySlljQXlra1Qtb3J3M19ZS2k1c1nSAWBBVV95cUxNZTdkXzYzUFdFdU9PeGNEVDVIZ1d4VnppVDBqZEJvTU5tWEY3ZE53LUdrZG9EdzRWNVpXMzVfTmlsVU14d2NtNEh3YnczVkFDV1pPaG1FdDdUMUE3aWZvbXA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T17:51:20+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "22d5fca9cb7d1aa0546e",
+      "title": "스페인축구협회 해킹 피해…선수 등록 시스템 차질",
+      "source": "스포츠경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ubEZ6NVVENm53MTFRdlhFSXRnbjlUR05QZ2ZmWkVEd1dHM0pWRWVZeUJrUk82cEVUTXd3Y2NsVjhhNzBxN2stTXNwV3lSYjVEYnNpRjJ4Mk9HU0RZY3fSAWNBVV95cUxOWlB2YTJMUWN1S1FkcWJYZDIwN0RYZzlYalBsS1Vnbl84TFFhZ1pCcFRWRmR2cEJhV3VGNWdpYzdoZ0wxcmU2QTlTdGVhek9QSGlZbFllN2pyNXlUSTBwMTFQWEE?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T17:23:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "서비스 장애"
+      ],
+      "country": "ES"
+    },
+    {
+      "id": "8f38d72a869e0e592896",
+      "title": "소노인터내셔널, 고객 개인정보 유출…내부 시스템 설정 오류로 발생",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUSlFST1RDOXE3aFpYbVkwcUZQdHJYVmpueHMtQ0dNOHQyUEtlbVNtck84QWdrbWVwSmMwMjl2dU04N21kbGJxeDVRT2d4ZXVUWmx4RmhDaEFQdXNFeW9uQ1dFZXpLb00?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T16:48:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "d77a1cd13a9c7d9e1ed9",
+      "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFd3TXpPQ3NVTV9YUHBGNVNiTEFJbEF2dHBKWE9nVUI4Z2tjQkRkSGRzanVTQVlfek5BWFVESnZFUTRlM0FqVlZPT1hmR2wyWFlVUHlMMXJRWjJvRlAzd0psZHI1LXNaRGl2cA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T16:18:11+09:00",
+      "suspected": false,
+      "mentions": [
+        "lg-cns"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개",
+      "relatedIncidentId": "lg-cns-support-2026-12"
+    },
+    {
+      "id": "68a951e738c83e74d608",
+      "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T16:10:52+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "79ecab3d0849fa25d6c1",
+      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T16:06:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
     {
       "id": "ee4d1e5c8ab72cfc929f",
       "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
@@ -16,6 +112,24 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "7ae577db5bc7bb71e73d",
+      "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOOGZNOW05ZTBPS0E1SHFicU9CVFNqTWlvWkE5eDFpaWprUWFUbGNYcVk5Z2s2Si1IOXplQkVLUzh1WThPUlItRVR0Q1RMMEszZlE4cndFYWhsM29Fd2w1UXZTSHA3NW9WY09hdA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T09:05:50+09:00",
+      "suspected": false,
+      "mentions": [
+        "toss"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": null
     },
     {
       "id": "f95fc483137f3f4da2dc",
@@ -93,22 +207,6 @@
         "취약점"
       ],
       "country": null
-    },
-    {
-      "id": "79ecab3d0849fa25d6c1",
-      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
-      "topic": "incident",
-      "published": "2026-12-30T16:30:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "랜섬웨어"
-      ],
-      "country": "KR"
     },
     {
       "id": "d05957dea2c44539e845",
@@ -1397,72 +1495,6 @@
       "country": "KR"
     },
     {
-      "id": "806890cb6160d0c2ad3a",
-      "title": "이케아, 협력업체 해킹으로 고객 정보 유출…\"피해 규모 조사 중\"",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fcXdEdlhuVE1TajdrcEhjSVo3bkZ2U291cFM5OVd1TTJyaEQ5ZGs3SlkzZmtzbUFNbFpDaExwMllxUzlHdnNOYUdnU0REV3c0d2Nv?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T22:58:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "country": null
-    },
-    {
-      "id": "ec1293773732c1e34892",
-      "title": "벨기에 세무당국도 해킹 피해…60만 명 개인정보 유출",
-      "source": "SBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBseWxVcXFveWdlTTdWOFFaTUFJQlJXTTFLMGd1OEZ5cFgyOXlQNS1MQTdqYzYtY0QzaGxXa0RHdi1lbEx1YjJjYm5sWlhYejZnLVpaM3dkaGVuN29jOFFuVXJTcU1qWXZXVVE?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T20:49:04+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "60만 명",
-      "country": "BE"
-    },
-    {
-      "id": "c5726b99d63b0e2c80f9",
-      "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbTE1aGFQNTVZN3pQekVTc0lCOUh5VEVmVjFMeWZ2VEExUXNlQkFuWXhBWmw3UXNYSDdWS0pXQkQtQ1ZldkZGVmFqM1FLVWEwWVRIVldqdU9EczBaY0FPWWZNdHNDU20xVnNsbw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T19:51:11+09:00",
-      "suspected": false,
-      "mentions": [
-        "dlt-partners"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": null
-    },
-    {
-      "id": "a22f4584930cb9ae32ff",
-      "title": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03RkdqZUFuQTh5ZVBEdXlxSU5QaThXcXlpVDdNOElDelNHOHMzWXZnbTBpdncxZ1E0NzBIUXBtY1RRZkpVR3hqcXhVajVmX3lobzlFWG1Ib192NlpJWnlDaXlJVW9MNHhFanBNRQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T19:48:01+09:00",
-      "suspected": false,
-      "mentions": [
-        "babaground"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "6af7e74fac3c23d28a7a",
       "title": "“양자내성암호 지원 장비 납품하라”…금융권, 보안체계 전환 시동",
       "source": "이데일리",
@@ -1525,21 +1557,6 @@
       "country": null
     },
     {
-      "id": "d76ff2a09f601e4b6a03",
-      "title": "한경닷컴, 통합회원 시스템 해킹에 개인정보 털려",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13cE5GRk5VZFdmcVkzZkN4OC1lTWt2NjRfQTJDRmNIemRXV2ZRR0hLZHBhN1Q2bmk1dTBHMzZLbFdFYmZOSzVCOGQ5dzZBaUI1ZWZEcXdR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T14:15:24+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "1bde39006f96d00268a8",
       "title": "시트릭스, 넷스케일러·VDI에 양자내성암호 적용…단계적 전환 지원",
       "source": "데일리시큐",
@@ -1551,21 +1568,6 @@
       "reviewed": true,
       "tags": [
         "암호 기술"
-      ],
-      "country": null
-    },
-    {
-      "id": "b3a3be8c87d4213e1bd5",
-      "title": "유로스타도 해킹 피해…여행일정 등 고객정보 유출 가능성",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fLUZBLVFEVXZhZmVlS0RXWHUwaEdOQnJMMnFfY2lxYXhrLVN4cFhsWDdHUkdjbU9TaG0wWE1fT3p0WGk0dFI5RHhUUFBqcGh3Tzcw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-21T07:19:54+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
       ],
       "country": null
     },
