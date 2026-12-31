@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:57:06+09:00",
-  "checkedAt": "2026-12-31T20:57:06+09:00",
+  "updatedAt": "2026-12-31T23:59:36+09:00",
+  "checkedAt": "2026-12-31T23:59:36+09:00",
   "items": [
     {
       "id": "79ecab3d0849fa25d6c1",
@@ -46,8 +46,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
-      "followup": "조사 결과"
+      "followup": "조사 결과",
+      "country": "KR"
     },
     {
       "id": "b1326eee8a4e5cb6232f",
@@ -174,9 +174,9 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "KR",
       "followup": "대응 안내",
-      "relatedIncidentId": "moj-keta-2026-12"
+      "relatedIncidentId": "moj-keta-2026-12",
+      "country": "KR"
     },
     {
       "id": "7ae577db5bc7bb71e73d",
@@ -318,22 +318,6 @@
         "침해 사고"
       ],
       "country": "TW"
-    },
-    {
-      "id": "a95750abd98947939f67",
-      "title": "리테일테크 랜섬웨어 감염…운영 중단된 업무시스템 2곳 데이터베이스 암호화",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RYUJ5NGxJRFllSkdfaWNSU3ZPcWVzQnZ0VV9UT2lzQjlpVXNibnp3YXFIbWR1WldxbzFWMHNEQnd2ZmpQMkZUZ0JBVjZKanRTdnQ5Tll3VUY1SG1xUzFBNlVjY0owX1ZuWnVsdQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-30T12:41:31+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "랜섬웨어",
-        "서비스 장애"
-      ],
-      "country": null
     },
     {
       "id": "455c6d908a48652c26f7",
@@ -878,6 +862,21 @@
       ],
       "extentLabel": "739명",
       "country": "JP"
+    },
+    {
+      "id": "a8d1c45153a9f2284b98",
+      "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jU29HcDlwQk0zVDVCYWdnU21qR2FDRHZnel9Ea2o1bm4ta3dIc1VvSFMzWjVPLUJMRk9nMDNTMWxrRWJFbEUyamFVeVZGUFJmMXdPWkR3VnROM1lIak9LRjA4NlNwRTZEb3RwOVY5THVJT2c?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T07:59:31+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": null
     },
     {
       "id": "457c3051af58ed9fdbac",
