@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-31T23:59:36+09:00",
-  "checkedAt": "2026-12-31T23:59:36+09:00",
+  "updatedAt": "2027-01-01T08:41:25+09:00",
+  "checkedAt": "2027-01-01T08:41:25+09:00",
   "items": [
+    {
+      "id": "e89e66151661afb6818f",
+      "title": "경기도, 장애인기회소득 개인정보 유출…전 위탁기관 보안 긴급점검 지시",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydUR2UmN1dG9lWkNmdUtsQW5yTkhZbTBGdTNRUVV1NkpSYjBsZ3ZWYm13cWdIRktGdGRiQ3Fzd080Umc0S3lSeVhJSHRfZw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T22:03:26+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "79ecab3d0849fa25d6c1",
       "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
@@ -34,50 +49,19 @@
       "country": null
     },
     {
-      "id": "83ee955c478b129678a6",
-      "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+      "id": "26c0d8e6a5d023c66a7c",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
       "topic": "incident",
-      "published": "2026-12-31T18:37:30+09:00",
-      "suspected": false,
+      "published": "2026-12-31T18:48:00+09:00",
+      "suspected": true,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "개인정보 유출"
+        "공급망"
       ],
-      "followup": "조사 결과",
-      "country": "KR"
-    },
-    {
-      "id": "b1326eee8a4e5cb6232f",
-      "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWVhENHVaQ0RUWENQV0J0blBWM2I5Q3ZiVk1kOEp4VklMWnE5ajNWWHNOT1pEbHZyZkt6ZExrSEdCS0JHQ1VsMG9vTW44ZnZ0MkhfUThrNUdIaVXSAWBBVV95cUxNdEZZbmtua2FoYjk1NFQ4UmctQ2xIN1JZQkdJVVM2WC1CQklfaVQ5bjF3LW8yeEhweTFMenBBb1FxV1lzTlp5aGYydFNUQTRBVEJoOGQtdWxBX2tEX3haTHM?oc=5",
-      "topic": "incident",
-      "published": "2026-12-31T18:27:34+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "cdf629a8d70ed00c5725",
-      "title": "KFC코리아, 전현직 임직원 개인정보 유출…급여·계좌번호 포함",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSXBtWmU0X1pvNnN5Nm9KRFJmZFdFQ1pXQnVlX0JOWW54ZVAwN2t3MGdWWG1KR1ZTempMZWdKSS0yRFJUNUhySlljQXlra1Qtb3J3M19ZS2k1c1nSAWBBVV95cUxNZTdkXzYzUFdFdU9PeGNEVDVIZ1d4VnppVDBqZEJvTU5tWEY3ZE53LUdrZG9EdzRWNVpXMzVfTmlsVU14d2NtNEh3YnczVkFDV1pPaG1FdDdUMUE3aWZvbXA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-31T17:51:20+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
+      "country": "NZ"
     },
     {
       "id": "22d5fca9cb7d1aa0546e",
@@ -93,21 +77,6 @@
         "서비스 장애"
       ],
       "country": "ES"
-    },
-    {
-      "id": "8f38d72a869e0e592896",
-      "title": "소노인터내셔널, 고객 개인정보 유출…내부 시스템 설정 오류로 발생",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUSlFST1RDOXE3aFpYbVkwcUZQdHJYVmpueHMtQ0dNOHQyUEtlbVNtck84QWdrbWVwSmMwMjl2dU04N21kbGJxeDVRT2d4ZXVUWmx4RmhDaEFQdXNFeW9uQ1dFZXpLb00?oc=5",
-      "topic": "incident",
-      "published": "2026-12-31T16:48:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
     },
     {
       "id": "d77a1cd13a9c7d9e1ed9",
@@ -210,21 +179,6 @@
         "공급망"
       ],
       "country": null
-    },
-    {
-      "id": "26c0d8e6a5d023c66a7c",
-      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
-      "topic": "incident",
-      "published": "2026-12-30T21:29:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "country": "NZ"
     },
     {
       "id": "75eb4d422665d06ab070",
@@ -583,7 +537,7 @@
       "id": "f7e73f8867b6f7d7ac42",
       "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yajh5YTI3MXh1ZkU3OTlPLVMtZUdweWVKaDJIUjAzdm1tR3NWYWtkanlMSTNTVjRveEx4VURFbTNLNlZvVmVxV3hGcmgxVV9mbEJzM0xwcHR1VGfSAWBBVV95cUxPZGt1bk15RFJfWFhsMHEyLUtRelVNWXJIMl9TdDZzT3prY19YakhYbHdycmtGWUZwM3AxaWdqYlJuMU5NUTdlUENPZi1XdHpBVjAydkoxMnpISlRJdkJVbDA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ka3VuTXlEUl9YWGwwcTItS1F6VU1ZckgyX1N0NnNPemtjX1hqSFhsd3Jya0ZZRnAzcDFpZ2piUm4xTk1RN2VQQ09mLVd0ekFWMDJ2SjEyekhKVEl2QlVsMNIBYEFVX3lxTE9ka3VuTXlEUl9YWGwwcTItS1F6VU1ZckgyX1N0NnNPemtjX1hqSFhsd3Jya0ZZRnAzcDFpZ2piUm4xTk1RN2VQQ09mLVd0ekFWMDJ2SjEyekhKVEl2QlVsMA?oc=5",
       "topic": "incident",
       "published": "2026-12-29T11:59:40+09:00",
       "suspected": false,
@@ -1601,6 +1555,22 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "a3cd7c36f72f9ba19371",
+      "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yLWItMVBVMjRlYmF3Z2lhNXpZbE1zclMxRVNiNjRBUnRsZkF3RlRQZXVMcEh3aWJ0MnFXOWgwRVFRTF9OeEdnUXVadm5HTlp6QmY0eFZXVGFpSjZIRUxLMFJxVEItQTdBS0pTNQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-19T17:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점",
+        "랜섬웨어"
+      ],
+      "country": null
     },
     {
       "id": "7a3e43281bdbb7b27de1",
