@@ -1,7 +1,69 @@
 {
-  "updatedAt": "2026-12-31T18:05:07+09:00",
-  "checkedAt": "2026-12-31T18:05:07+09:00",
+  "updatedAt": "2026-12-31T20:57:06+09:00",
+  "checkedAt": "2026-12-31T20:57:06+09:00",
   "items": [
+    {
+      "id": "79ecab3d0849fa25d6c1",
+      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T18:48:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "47beaeb35403160b5095",
+      "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pX3lrME9yMGRiSzR5MWVxMS15RlFRbl9fMEp5eFViRV83aHBGcjg2QWVDTVNCOThEaEVxY2RVNXJ0dFU5cjBnTE00NHB6SU4zam00TG5wX09BcDhXcTZpM2lfY3RTQ1MzdlJV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T18:48:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
+      ],
+      "country": null
+    },
+    {
+      "id": "83ee955c478b129678a6",
+      "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T18:37:30+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
+    },
+    {
+      "id": "b1326eee8a4e5cb6232f",
+      "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWVhENHVaQ0RUWENQV0J0blBWM2I5Q3ZiVk1kOEp4VklMWnE5ajNWWHNOT1pEbHZyZkt6ZExrSEdCS0JHQ1VsMG9vTW44ZnZ0MkhfUThrNUdIaVXSAWBBVV95cUxNdEZZbmtua2FoYjk1NFQ4UmctQ2xIN1JZQkdJVVM2WC1CQklfaVQ5bjF3LW8yeEhweTFMenBBb1FxV1lzTlp5aGYydFNUQTRBVEJoOGQtdWxBX2tEX3haTHM?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T18:27:34+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "cdf629a8d70ed00c5725",
       "title": "KFC코리아, 전현직 임직원 개인정보 유출…급여·계좌번호 포함",
@@ -63,9 +125,9 @@
         "개인정보 유출",
         "공급망"
       ],
-      "country": "KR",
       "followup": "유출 항목 공개",
-      "relatedIncidentId": "lg-cns-support-2026-12"
+      "relatedIncidentId": "lg-cns-support-2026-12",
+      "country": "KR"
     },
     {
       "id": "68a951e738c83e74d608",
@@ -83,22 +145,6 @@
       "country": "KR"
     },
     {
-      "id": "79ecab3d0849fa25d6c1",
-      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
-      "topic": "incident",
-      "published": "2026-12-31T16:06:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "랜섬웨어"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "ee4d1e5c8ab72cfc929f",
       "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
       "source": "보안뉴스",
@@ -112,6 +158,25 @@
         "개인정보 유출"
       ],
       "country": "KR"
+    },
+    {
+      "id": "9f1bab2e75062c1212ea",
+      "title": "출입국 시스템 해킹으로 개인정보 39만8,000건 유출 추정…법무부, 320억 원 투입해 전면 재구축",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Z2pmMHB5MEJPSHFrekljS2ItTGFWN0JPRG5DX1ZDdU9SR1k1b2dsdE96VzJaM2ZORUpIektSWF9DWXk1eE41UVlaVWNqUW9JbFN1a3NPY3pYY0FjMGF6ckpZLUFxdzVXenk4eA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T09:10:08+09:00",
+      "suspected": true,
+      "mentions": [
+        "moj-keta"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR",
+      "followup": "대응 안내",
+      "relatedIncidentId": "moj-keta-2026-12"
     },
     {
       "id": "7ae577db5bc7bb71e73d",
@@ -289,7 +354,7 @@
       "id": "cd7b892ef7589659fed6",
       "title": "네이버·카카오 등 '정보유출·서비스 장애 면책' 약관 고친다",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53UVNuU0NRTVYwYVRFRVkzeGh0NUc0YXF6VWt1eW9jUDNoV1BJSnlQVFZycHp5MnNfbmg4RVAtSURKYWlnRC1vbnBkcGpWM1EtOXpXb0U1eHBLZzFoWmNKY9IBYEFVX3lxTE53UVNuU0NRTVYwYVRFRVkzeGh0NUc0YXF6VWt1eW9jUDNoV1BJSnlQVFZycHp5MnNfbmg4RVAtSURKYWlnRC1vbnBkcGpWM1EtOXpXb0U1eHBLZzFoWmNKYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RVFR6UzA3bmwwUjlmWFl0QmE2ZGNfaHd6aG1kLXp6MEg5N0VWME5LQmNPSS1YSmpCQUFOV1hHRDN6d2RJTVUzRUUwS3RyNXd2VmtuR29nVjFyaHPSAWBBVV95cUxOd1FTblNDUU1WMGFURUVZM3hodDVHNGFxelVrdXlvY1AzaFdQSUp5UFRWcnB6eTJzX25oOEVQLUlESmFpZ0Qtb25wZHBqVjNRLTl6V29FNXhwS2cxaFpjSmM?oc=5",
       "topic": "tech",
       "published": "2026-12-30T12:00:12+09:00",
       "suspected": false,
@@ -301,21 +366,6 @@
         "보안 정책"
       ],
       "country": "KR"
-    },
-    {
-      "id": "47beaeb35403160b5095",
-      "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pX3lrME9yMGRiSzR5MWVxMS15RlFRbl9fMEp5eFViRV83aHBGcjg2QWVDTVNCOThEaEVxY2RVNXJ0dFU5cjBnTE00NHB6SU4zam00TG5wX09BcDhXcTZpM2lfY3RTQ1MzdlJV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-30T11:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안"
-      ],
-      "country": null
     },
     {
       "id": "f1c1afa2bb4cbcae3f52",
@@ -662,22 +712,6 @@
         "암호 기술"
       ],
       "country": "KR"
-    },
-    {
-      "id": "98fb924e035db9d999b3",
-      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T18:56:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "AI 보안",
-        "공급망"
-      ],
-      "country": null
     },
     {
       "id": "8d919904eb1c38a9bb7f",
@@ -1089,6 +1123,22 @@
       "country": "JP"
     },
     {
+      "id": "98fb924e035db9d999b3",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+      "topic": "incident",
+      "published": "2026-12-25T14:30:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "공급망"
+      ],
+      "country": null
+    },
+    {
       "id": "fa7e08cb87715fad914a",
       "title": "국내 대학·기업 공격해 가상자산 갈취‥'클롭' 랜섬웨어 조직원 국내 송환",
       "source": "MBC 뉴스",
@@ -1393,22 +1443,6 @@
       "country": "KR"
     },
     {
-      "id": "18cb10dd248a3ae4ee3e",
-      "title": "수자원공사, 고객·직원 개인정보 유출...1만6천여 명 피해",
-      "source": "YTN 사이언스",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HRHBiVldrcWhMSlZTeDFKWjBRWVE0eHlBZ0hDaFBleEs3RlNybHU2YTNJTVhwdjFZSW9YTThZTENTSV9CQkJNTVFFLVNHRmt6NVhYdmZoQV9ZMHl5b052ZHdfYUtKRW9JZEJzWG5xQTdsM0NDMTVQNG9HQ05uU1E?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T16:02:43+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR",
-      "extentLabel": "1만6천여 명"
-    },
-    {
       "id": "fd07850e35df94c981a3",
       "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
       "source": "데일리시큐",
@@ -1423,23 +1457,6 @@
         "보안 업데이트"
       ],
       "country": null
-    },
-    {
-      "id": "9adbf35b7d95532f1702",
-      "title": "네슬레코리아, 사이버 공격으로 개인정보 유출…입사지원 정보도 포함",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13T2FWcUxuS1ZDMHRad19sZnJ4b05na09oVVFqbGw0Mjh5eno4d29PYXp0LW5MZEZGQm8tU1duT3ZReXdDUVhGRkV3QV9BekNfZmtoYXBVOHlRY3p2RXB2MzhZTncwdlU3QnN1NA?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T12:01:35+09:00",
-      "suspected": false,
-      "mentions": [
-        "nestle-korea"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
     },
     {
       "id": "81ee6c4c6d0589e12b92",
@@ -1475,23 +1492,6 @@
         "취약점"
       ],
       "followup": "피해 규모 정정",
-      "country": "KR"
-    },
-    {
-      "id": "c462f25f97bbebd2e529",
-      "title": "한수원 해킹…임직원 만 7천 명 개인정보 유출",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13ZVlpdE8wdG1pME92Z25RaU9feUhiZ0Zhc05acmlkN1ZwN09TNG1rSDV1Tm1pbXFlcmwzX0ZaN0NheW1RU2xFOC13UFpWdWlMTVluQzhlV1FJX1VyTm13X1JoX2FjbFN3RkwzTUtR?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T07:47:00+09:00",
-      "suspected": false,
-      "mentions": [
-        "khnp"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
       "country": "KR"
     },
     {
