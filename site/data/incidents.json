@@ -2,8 +2,19 @@
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
   "reviewedOn": "2026-12-30",
-  "updatedAt": "2026-12-31T11:02:21+09:00",
+  "updatedAt": "2026-12-31T20:57:53+09:00",
   "organizations": [
+    {
+      "id": "retailtech",
+      "name": "리테일테크",
+      "country": "KR",
+      "category": "service",
+      "mark": "리테일",
+      "aliases": [
+        "리테일테크"
+      ],
+      "color": "blue"
+    },
     {
       "id": "savethechildren-pdep",
       "name": "세이브더칠드런",
@@ -3792,6 +3803,42 @@
     }
   ],
   "incidents": [
+    {
+      "id": "retailtech-2026-12",
+      "org": "retailtech",
+      "firstPublished": "2026-12-29",
+      "sources": [
+        {
+          "name": "내외경제TV",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029836"
+        },
+        {
+          "name": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210599"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "kind": "disclosed",
+          "text": "리테일테크는 12월 29일 안내문을 통해 유지보수 요청관리시스템과 내부 개발용 배송·B2B몰 관리시스템의 데이터베이스가 랜섬웨어로 암호화됐다고 밝혔습니다. 두 시스템 모두 운영 중단 상태였으며, 회사는 개인정보 훼손 가능성과 실제 외부 유출 여부를 조사하고 있습니다."
+        }
+      ],
+      "type": "랜섬웨어 감염 및 데이터베이스 암호화",
+      "title": "리테일테크, 운영 중단 상태인 업무시스템 2곳의 데이터베이스 랜섬웨어 감염",
+      "summary": "리테일테크는 12월 29일 안내문을 통해 유지보수 요청관리시스템과 내부 개발용 배송·B2B몰 관리시스템의 데이터베이스가 랜섬웨어로 암호화됐다고 밝혔습니다. 두 시스템 모두 운영 중단 상태였으며, 회사는 개인정보 훼손 가능성과 실제 외부 유출 여부를 조사하고 있습니다.",
+      "occurred": "2026-12-22 암호화 추정, 2026-12-23 오전 6시경 암호화 확인 및 당일 한국인터넷진흥원 신고",
+      "extent": "회사 안내문에 따르면 업무시스템 2곳의 데이터베이스가 암호화됐으며, 개인정보 피해 인원과 건수는 확인되지 않았습니다.",
+      "status": "confirmed",
+      "exposed": [
+        "이름",
+        "휴대전화번호",
+        "이메일 주소",
+        "주소"
+      ],
+      "extentLabel": "업무시스템 2곳",
+      "published": "2026-12-29"
+    },
     {
       "id": "savethechildren-pdep-2026-12",
       "org": "savethechildren-pdep",
