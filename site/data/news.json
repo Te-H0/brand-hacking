@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-31T05:00:21+09:00",
-  "checkedAt": "2026-12-31T07:56:53+09:00",
+  "updatedAt": "2026-12-31T11:01:28+09:00",
+  "checkedAt": "2026-12-31T11:01:28+09:00",
   "items": [
+    {
+      "id": "ee4d1e5c8ab72cfc929f",
+      "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtTXl4TzM1dXdpQ0hHbkVieEV2VDVaemYtWHY1QjA4R3BLTC1iQXJHSjNPNWUwVHE1MVBtdk42ZGtpZTNKcDRPRkhQdFlyc2prUjBrYmdScmo1emJkaWl0aGZHYkMzQWhweVNJ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T10:19:39+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "f95fc483137f3f4da2dc",
       "title": "분석 글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
@@ -387,7 +402,9 @@
       "topic": "incident",
       "published": "2026-12-29T15:06:55+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "medistaff"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -1549,21 +1566,6 @@
         "개인정보 유출"
       ],
       "country": null
-    },
-    {
-      "id": "9b47c5dbc828b77b95f2",
-      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94YXl4YUNXWFhFaW9CQnBseGZjSHlPNkU5QVQtZHZwQzVPdi1vZUN5a3Z3cGtrMDFNUGJ2T3RoX0k1eW5WVjNxUkZSM2tPTlVnQ3VJSU1tazg3aWhJejlocVJ3bkVqckpqZEE0?oc=5",
-      "topic": "incident",
-      "published": "2026-12-20T22:46:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "AU"
     },
     {
       "id": "77fb1735bbc963d89611",
