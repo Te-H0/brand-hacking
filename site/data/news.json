@@ -1,7 +1,57 @@
 {
-  "updatedAt": "2027-01-01T14:01:39+09:00",
-  "checkedAt": "2027-01-01T14:01:39+09:00",
+  "updatedAt": "2027-01-01T18:04:23+09:00",
+  "checkedAt": "2027-01-01T18:04:23+09:00",
   "items": [
+    {
+      "id": "d0171ed63fd67803a150",
+      "title": "서울대 구글 메일도 뚫렸다... 유지보수 업체 침해로 전체 사용자 목록 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSbnpyUGhibzJkWllwQ0hMbnFOTVg1N1gxME9KX25XNURzLVltTUNyRFFjM2dWUUZsUHpnX3BwNWlQOElZSmVadTQ2TzhaT1FlNEF0QlVXTGdIYVUyZl9GbG9IQl96SEtZemE0?oc=5",
+      "topic": "incident",
+      "published": "2027-01-01T14:41:34+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "KR",
+      "followup": "조사 결과"
+    },
+    {
+      "id": "a07b52a5cc53a14b6c2e",
+      "title": "이탈리아 증권사도 당했다... 삭소SIM, 외부 업체 침해로 고객 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EY2JpSEVFNTFFWG1WeFQzZ1hObVZCLVNwam1pSmd4aFB3c1psaHRaNGxvSmVnQ3RDR1pUcE9RTkVfTW94d29OdVhMOFIxSjB2b3JoY3ZSUHNGTTRVSVBYNmE0U3BmMzZXQTBN?oc=5",
+      "topic": "incident",
+      "published": "2027-01-01T13:54:12+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": "IT"
+    },
+    {
+      "id": "32f411c401d4fb96a5f3",
+      "title": "미 NIST, 양자내성암호 전환 일정 앞당겨…P-256·Ed25519는 2028년부터 신규 사용 불허",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ReGRfd1Z6VVN6MWFGdElKbTJINTdFMWlQQjc1Uy1Cb3J3NVhwUm5VNzNXMms2S29vYUpSMF9mYk1MM1JfNFNsT3dVWjQtTE9vb0dHdzE0clpmUTVTM0xwMjd4ZXJrdTY3SmdFdA?oc=5",
+      "topic": "tech",
+      "published": "2027-01-01T13:15:42+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "암호 기술",
+        "보안 정책"
+      ],
+      "country": "US",
+      "followup": "대응 안내"
+    },
     {
       "id": "3353e00937c5f956f506",
       "title": "[단독] 서울대 이메일 이용자 개인정보 유출…대학가 잇단 해킹 '비상'",
@@ -1443,36 +1493,6 @@
       "country": "KR"
     },
     {
-      "id": "b42d82e8b24a41e3e2a1",
-      "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1INmdFeXpZMzd3LS1pQ0RoSmFtdHVpSGhOcXZTd3JGQ0tVUUZIN1ZTQ1R3SUpOUENfcFpLYThoSFlJa0gzNi1lM0ZZMERPR1VZZmthZGlyNklFdFhKcmVzbm0yRzIxb21TTW53?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T10:32:54+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "JP"
-    },
-    {
-      "id": "a8ca7b561a88bde5480f",
-      "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmJiRFdPNWRsUHY5SDF3eU8wNlltQlZTWXJRZGhOU1lLMGp3UWJZc2ctZlN2enE0Nk00SUdNRjJ0enFrZnpXOW5JQTJDY0E2VjlsVW0tVnk3cnpUTXdqUWtyT09ocnozdTVV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T10:28:29+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "ES"
-    },
-    {
       "id": "fd07850e35df94c981a3",
       "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
       "source": "데일리시큐",
@@ -1637,9 +1657,9 @@
       "id": "7a3e43281bdbb7b27de1",
       "title": "MS, 양자내성암호 전환 2027년 말로 2년 앞당겨…\"AI가 암호 위협 키워\"",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oNG1HMmRNdW9tNi1VNXFWczNGYXU3SVh6VFowSENzUnBMcmw3WWdpa0lLR2VEdmNfUkxhTVhZTTRpRVJaaXdxZmh1ampLZ2pVSnY4cTItOTJBRVZiaUs1SWZrWi0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rQjJhb3FkUDU1RjNGT3dXNjVqX3FJQXFzMjdTdUFsT1hkTU9SSnZoNldBMWpvd1Ytak10X3lnOXpyMk9iTjU1aFBoNjJ2VjlLdFFwZkx4VDJBdkVLZlFFdVl3?oc=5",
       "topic": "tech",
-      "published": "2026-12-19T07:12:21+09:00",
+      "published": "2026-12-19T17:00:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
@@ -1855,21 +1875,6 @@
         "서비스 장애"
       ],
       "country": null
-    },
-    {
-      "id": "0ac90139e636d9324484",
-      "title": "정부 \"고위험시스템부터 양자내성암호로\"…금융·결제 우선 권고",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OTEpOR0J3ZzlEd2c0MDRhUVd4WkZINzZycjVRNEdiemQwQV92MG9Wek1jOVp4X2lKdGxwU2FGM1p4dGh0a2V5dWpuaHJBWjlDcEE?oc=5",
-      "topic": "tech",
-      "published": "2026-12-13T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "암호 기술",
-        "보안 정책"
-      ]
     },
     {
       "id": "e0fba9883bf43af81c95",
