@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T10:59:45+09:00",
-  "checkedAt": "2027-01-01T10:59:45+09:00",
+  "updatedAt": "2027-01-01T14:01:39+09:00",
+  "checkedAt": "2027-01-01T14:01:39+09:00",
   "items": [
     {
       "id": "3353e00937c5f956f506",
@@ -61,8 +61,8 @@
         "AI 보안",
         "서비스 장애"
       ],
-      "country": "US",
-      "followup": "대응 안내"
+      "followup": "대응 안내",
+      "country": "US"
     },
     {
       "id": "e89e66151661afb6818f",
@@ -80,20 +80,19 @@
       "country": "KR"
     },
     {
-      "id": "79ecab3d0849fa25d6c1",
-      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+      "id": "a0dd030a3d0c7c9af576",
+      "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
       "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Z3F2bXQzdXJfVWg0OVQ2S3RLcHhXWjlFZkNlNE9lNGY1OWxub1dCQ3VfNUFaRWhTYVcySHp1Y3VSekZEb0hucVh6MXJxN1o5SGN5QllYZDA4UGZXd2tabHFwVXppSzZGdF9B?oc=5",
       "topic": "incident",
       "published": "2026-12-31T18:48:00+09:00",
       "suspected": false,
       "mentions": [],
       "reviewed": true,
       "tags": [
-        "개인정보 유출",
-        "랜섬웨어"
+        "침해 사고"
       ],
-      "country": "KR"
+      "country": "US"
     },
     {
       "id": "47beaeb35403160b5095",
@@ -304,6 +303,37 @@
         "취약점"
       ],
       "country": null
+    },
+    {
+      "id": "313ec8d308554a7be59d",
+      "title": "볼보자동차코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tSWhnZ2JpUTdIYzdqcVhiZWQtaDlHdG9oOE5JTmZvaHNyOW5OOFNEUkhoaFVnYmtnMnRfbUVDeGp6Nk9EOHoyYm9TdDA1UFJadHFtak9qMS1LWi03YnZ0V2g1VHhDMHI3QklnRA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T17:00:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "79ecab3d0849fa25d6c1",
+      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T16:30:41+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR"
     },
     {
       "id": "d05957dea2c44539e845",
@@ -597,25 +627,10 @@
       "country": "KR"
     },
     {
-      "id": "a0dd030a3d0c7c9af576",
-      "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Z3F2bXQzdXJfVWg0OVQ2S3RLcHhXWjlFZkNlNE9lNGY1OWxub1dCQ3VfNUFaRWhTYVcySHp1Y3VSekZEb0hucVh6MXJxN1o5SGN5QllYZDA4UGZXd2tabHFwVXppSzZGdF9B?oc=5",
-      "topic": "incident",
-      "published": "2026-12-29T13:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "침해 사고"
-      ],
-      "country": "US"
-    },
-    {
       "id": "f7e73f8867b6f7d7ac42",
       "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ka3VuTXlEUl9YWGwwcTItS1F6VU1ZckgyX1N0NnNPemtjX1hqSFhsd3Jya0ZZRnAzcDFpZ2piUm4xTk1RN2VQQ09mLVd0ekFWMDJ2SjEyekhKVEl2QlVsMNIBYEFVX3lxTE9ka3VuTXlEUl9YWGwwcTItS1F6VU1ZckgyX1N0NnNPemtjX1hqSFhsd3Jya0ZZRnAzcDFpZ2piUm4xTk1RN2VQQ09mLVd0ekFWMDJ2SjEyekhKVEl2QlVsMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yajh5YTI3MXh1ZkU3OTlPLVMtZUdweWVKaDJIUjAzdm1tR3NWYWtkanlMSTNTVjRveEx4VURFbTNLNlZvVmVxV3hGcmgxVV9mbEJzM0xwcHR1VGfSAWBBVV95cUxPZGt1bk15RFJfWFhsMHEyLUtRelVNWXJIMl9TdDZzT3prY19YakhYbHdycmtGWUZwM3AxaWdqYlJuMU5NUTdlUENPZi1XdHpBVjAydkoxMnpISlRJdkJVbDA?oc=5",
       "topic": "incident",
       "published": "2026-12-29T11:59:40+09:00",
       "suspected": false,
@@ -661,6 +676,23 @@
       "tags": [
         "개인정보 유출",
         "공급망"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "515adef00b17fca349a5",
+      "title": "연세대, 31일 미래캠퍼스도 해킹 피해 공식 확인…주민등록번호·학적정보 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2ekYzQ211RjA2UkIxTm1BV0YyUUh6OGxJM0FlZS1wZDBBR3VlalVJZFI0Y0htYW12QTdELVVOdHNmM25qV0dOT2RjeUs5ZHBQczRnLVpYVzhQMDl6UHY4bmtvMGtBSG5iXzlHTA?oc=5",
+      "topic": "incident",
+      "published": "2026-12-29T04:00:00+09:00",
+      "suspected": false,
+      "mentions": [
+        "yonsei-univ"
+      ],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
       ],
       "country": "KR"
     },
@@ -928,6 +960,22 @@
         "공급망"
       ],
       "country": "KR"
+    },
+    {
+      "id": "84e0dabde56e60b9df26",
+      "title": "[단독] 주요 온라인 숙박 예약 플랫폼 연계 관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성, 피해 범위 조사중",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfU0lqQ3VHRDR1cGpJZnRtQmZDa2ZEZUpEVENqemxSWWhQaFhONmF6UmFma3JDTEg1RlBFY3RIZ05YeHhReVFyczFHNmFyUzBGWU0xMmkxazByOS1TVGVUelpydklUcTBWVHotLQ?oc=5",
+      "topic": "incident",
+      "published": "2026-12-27T20:26:45+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "공급망"
+      ],
+      "country": null
     },
     {
       "id": "870c3482f38b963c4cda",
@@ -1425,39 +1473,6 @@
       "country": "ES"
     },
     {
-      "id": "05e5fa3fca6005c36548",
-      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeGVTQkNscDZUUTNYdzRFOGJWTEZxVllQcEllM1plejJabHNILVdRNkZ1RzQyR0RhLUlodHZsVVF4MjBaSGxnMzByWjlmbnJPdjRUdzFoR2IxeUJSUTdhOFFkY0xfQWxQdTl0Xw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T01:31:22+09:00",
-      "suspected": false,
-      "mentions": [
-        "ekyss-mypool"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "계정 보안"
-      ],
-      "country": null
-    },
-    {
-      "id": "7a8583b6f31dd84981d1",
-      "title": "[속보] 글로벌 PEF 아디안 해킹 피해…\"韓소재 정보주체도 영향 가능성\"",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRXYyY2RBR29nSlBURTNCa2FSajVlaXJXcG5WbVc3bnZSdmNfTWd0Smp3S2dKVEpDSVRHNnExY2RzMDhoN09UZUxTdEJoYnJLbnZmVXpTLW9sZw?oc=5",
-      "topic": "incident",
-      "published": "2026-12-22T17:00:25+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "fd07850e35df94c981a3",
       "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
       "source": "데일리시큐",
@@ -1617,22 +1632,6 @@
         "개인정보 유출"
       ],
       "country": "KR"
-    },
-    {
-      "id": "a3cd7c36f72f9ba19371",
-      "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yLWItMVBVMjRlYmF3Z2lhNXpZbE1zclMxRVNiNjRBUnRsZkF3RlRQZXVMcEh3aWJ0MnFXOWgwRVFRTF9OeEdnUXVadm5HTlp6QmY0eFZXVGFpSjZIRUxLMFJxVEItQTdBS0pTNQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-19T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "랜섬웨어"
-      ],
-      "country": null
     },
     {
       "id": "7a3e43281bdbb7b27de1",
