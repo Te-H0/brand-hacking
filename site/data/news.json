@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2027-01-02T04:58:22+09:00",
-  "checkedAt": "2027-01-02T04:58:22+09:00",
+  "updatedAt": "2027-01-02T08:01:50+09:00",
+  "checkedAt": "2027-01-02T08:01:50+09:00",
   "items": [
+    {
+      "id": "79ecab3d0849fa25d6c1",
+      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
+      "topic": "incident",
+      "published": "2027-01-01T14:44:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "랜섬웨어"
+      ],
+      "country": "KR"
+    },
     {
       "id": "a07b52a5cc53a14b6c2e",
       "title": "이탈리아 증권사도 당했다... 삭소SIM, 외부 업체 침해로 고객 정보 유출",
@@ -194,21 +210,6 @@
       "country": "KR"
     },
     {
-      "id": "68a951e738c83e74d608",
-      "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-31T16:10:52+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
       "id": "ee4d1e5c8ab72cfc929f",
       "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
       "source": "보안뉴스",
@@ -334,22 +335,6 @@
       "reviewed": true,
       "tags": [
         "개인정보 유출"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "79ecab3d0849fa25d6c1",
-      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
-      "topic": "incident",
-      "published": "2026-12-30T16:30:41+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "랜섬웨어"
       ],
       "country": "KR"
     },
