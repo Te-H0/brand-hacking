@@ -1,7 +1,69 @@
 {
-  "updatedAt": "2027-01-01T08:41:25+09:00",
-  "checkedAt": "2027-01-01T08:41:25+09:00",
+  "updatedAt": "2027-01-01T10:59:45+09:00",
+  "checkedAt": "2027-01-01T10:59:45+09:00",
   "items": [
+    {
+      "id": "3353e00937c5f956f506",
+      "title": "[단독] 서울대 이메일 이용자 개인정보 유출…대학가 잇단 해킹 '비상'",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZjlybW42cUtEdF8zOFZXLS0tNV9iVXhpcG41S09kQTRsMDdIZ3RjeGwxSWpwS1p1QmxWUnB5YzZjSUhQZ3lXWWF0YjJXbFB1S3hwLTNCNTlzdw?oc=5",
+      "topic": "incident",
+      "published": "2027-01-01T10:33:59+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "561765c401b97df56273",
+      "title": "VMware vCenter 취약점 실제 해킹에 악용…가상화 관리 서버 장악 위험",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TemktNG5DdDNwa19jbFZ1dVZiMkVDSlpIU2cyRDdZdWNMS3ZDRlNMczdhMkF0dGczNHZjemRwTUVaZFAtX0RTX1FZeVNYVjNnaXh1andiLTZrYXd0cUtXQTlRd2RCYXNIcUxmUw?oc=5",
+      "topic": "tech",
+      "published": "2027-01-01T09:30:05+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": null
+    },
+    {
+      "id": "634dd9992a8f9e6fb6e7",
+      "title": "트렐릭스 보안관제 장비 치명적 취약점 3건 실제 악용…인증 없이 장비 통제권 탈취",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJS0U4WEYxdE1GSUt2dDMxVkF4OU9HWmRidzFHY295NUlaR1dVVkdZT1R4M1RzYWxtSndUZTM2TEhfMUJFbFJFc3ZSekVNcm4zbVFrMGh2Uk5SenphSzdSVWJRNElQU3lraDNoWg?oc=5",
+      "topic": "tech",
+      "published": "2027-01-01T09:25:49+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "취약점"
+      ],
+      "country": null
+    },
+    {
+      "id": "a4ef15d7199f38088188",
+      "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kMHpHVng5Vm91eWJaOHdTZlhWdFI0VjM5WE9GZ2JfMWJPOHI0OTdXOVpkcW5kR2J2dGh2Nm13ODdKTDNXYTJJTnRMS0JXUQ?oc=5",
+      "topic": "incident",
+      "published": "2027-01-01T09:17:25+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "AI 보안",
+        "서비스 장애"
+      ],
+      "country": "US",
+      "followup": "대응 안내"
+    },
     {
       "id": "e89e66151661afb6818f",
       "title": "경기도, 장애인기회소득 개인정보 유출…전 위탁기관 보안 긴급점검 지시",
@@ -62,6 +124,22 @@
         "공급망"
       ],
       "country": "NZ"
+    },
+    {
+      "id": "19d2fe5c28b8952d807a",
+      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZ2NzRzlETDE3d2tlR1otajA3UktmYXhMRnBLMnJ2MG9Jcjgtc1pyN0RGZkV6MDVWLU1QRUYzenN2Sl9jU0pScWh1cGhpN2ptcWFRVFNHUF9Jd215dWJmS2Q0V2R6Qkw3RlZB?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T18:48:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "extentLabel": "739명",
+      "country": "JP"
     },
     {
       "id": "22d5fca9cb7d1aa0546e",
@@ -800,22 +878,6 @@
         "보안 정책"
       ],
       "country": null
-    },
-    {
-      "id": "19d2fe5c28b8952d807a",
-      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZ2NzRzlETDE3d2tlR1otajA3UktmYXhMRnBLMnJ2MG9Jcjgtc1pyN0RGZkV6MDVWLU1QRUYzenN2Sl9jU0pScWh1cGhpN2ptcWFRVFNHUF9Jd215dWJmS2Q0V2R6Qkw3RlZB?oc=5",
-      "topic": "incident",
-      "published": "2026-12-28T11:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "739명",
-      "country": "JP"
     },
     {
       "id": "a8d1c45153a9f2284b98",
@@ -1808,36 +1870,6 @@
       "tags": [
         "암호 기술",
         "보안 정책"
-      ]
-    },
-    {
-      "id": "fb3bfc3786824926ba55",
-      "title": "‘실업급여망 마비’ 美, 보안 비상... 트럼프 “연방 보안 전면 점검”",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GaG1YVUxZek44Z3AwTGg1SkV4WDlrcDVwMXVjRWRudl9VelhmQ0laRVZ3MnFkaGxPVVo0NDdzQUhpV3BtZU9mSTlCODFiS1k5OUJTdmRaMjhiREM4cGpxQ0dZSEFlMU1lOWxz?oc=5",
-      "topic": "tech",
-      "published": "2026-12-12T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "보안 정책"
-      ],
-      "followup": "대응 안내"
-    },
-    {
-      "id": "467a47df97393109f96f",
-      "title": "마이크로소프트 웹서버 취약점 2건 긴급 보안 업데이트 배포",
-      "source": "바이라인네트워크",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44UVJNemUxVkVydUtnUGhpXzlwelBmVmVLeWVqZE5WcFBoVW01eWl5X0tWeVcwUGg5NzF6c2htOWhkcmxXa2lVbWdlSFBQYUE?oc=5",
-      "topic": "tech",
-      "published": "2026-12-11T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "취약점",
-        "보안 업데이트"
       ]
     },
     {
