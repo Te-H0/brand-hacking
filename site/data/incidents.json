@@ -1,9 +1,20 @@
 {
   "calendarStartedOn": "2026-06-01",
   "trackingStartedOn": "2026-06-01",
-  "reviewedOn": "2026-12-31",
-  "updatedAt": "2027-01-01T00:02:15+09:00",
+  "reviewedOn": "2027-01-01",
+  "updatedAt": "2027-01-02T00:08:45+09:00",
   "organizations": [
+    {
+      "id": "snu",
+      "name": "서울대학교",
+      "country": "KR",
+      "category": "education",
+      "mark": "서울대",
+      "aliases": [
+        "서울대"
+      ],
+      "color": "blue"
+    },
     {
       "id": "sono-international",
       "name": "소노인터내셔널",
@@ -3836,6 +3847,41 @@
     }
   ],
   "incidents": [
+    {
+      "id": "snu-mail-2027-01",
+      "org": "snu",
+      "firstPublished": "2027-01-01",
+      "published": "2027-01-01",
+      "status": "confirmed",
+      "type": "개인정보 유출",
+      "title": "서울대 구글 메일 전체 사용자 목록 유출",
+      "summary": "공격자가 유지보수 업체 에쓰비씨테크놀러지의 관리 연동 정보를 악용해 서울대 구글 워크스페이스에 접근했습니다.",
+      "occurred": "2026.12.31 구성원 통지",
+      "extent": "서울대 구글 메일 전체 사용자 목록 파일 유출, 피해 인원 미공개",
+      "extentLabel": "전체 사용자 목록",
+      "exposed": [
+        "이름",
+        "소속 학과·부서",
+        "이메일 주소"
+      ],
+      "timeline": [
+        {
+          "date": "2027-01-01",
+          "kind": "disclosed",
+          "text": "한국경제는 서울대의 전날 문자 통지를, 보안뉴스는 정보화본부 공지와 연동 권한 회수 조치를 보도했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "한국경제",
+          "url": "https://www.hankyung.com/article/202701014767i"
+        },
+        {
+          "name": "보안뉴스",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148385"
+        }
+      ]
+    },
     {
       "id": "sono-international-2026-12",
       "org": "sono-international",
