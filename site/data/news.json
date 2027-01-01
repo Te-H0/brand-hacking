@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2027-01-02T00:05:52+09:00",
-  "checkedAt": "2027-01-02T00:05:52+09:00",
+  "updatedAt": "2027-01-02T04:58:22+09:00",
+  "checkedAt": "2027-01-02T04:58:22+09:00",
   "items": [
-    {
-      "id": "d0171ed63fd67803a150",
-      "title": "서울대 구글 메일도 뚫렸다... 유지보수 업체 침해로 전체 사용자 목록 유출",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSbnpyUGhibzJkWllwQ0hMbnFOTVg1N1gxME9KX25XNURzLVltTUNyRFFjM2dWUUZsUHpnX3BwNWlQOElZSmVadTQ2TzhaT1FlNEF0QlVXTGdIYVUyZl9GbG9IQl96SEtZemE0?oc=5",
-      "topic": "incident",
-      "published": "2027-01-01T14:41:34+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
-      "followup": "조사 결과",
-      "country": "KR"
-    },
     {
       "id": "a07b52a5cc53a14b6c2e",
       "title": "이탈리아 증권사도 당했다... 삭소SIM, 외부 업체 침해로 고객 정보 유출",
@@ -51,21 +34,6 @@
       ],
       "followup": "대응 안내",
       "country": "US"
-    },
-    {
-      "id": "3353e00937c5f956f506",
-      "title": "[단독] 서울대 이메일 이용자 개인정보 유출…대학가 잇단 해킹 '비상'",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZjlybW42cUtEdF8zOFZXLS0tNV9iVXhpcG41S09kQTRsMDdIZ3RjeGwxSWpwS1p1QmxWUnB5YzZjSUhQZ3lXWWF0YjJXbFB1S3hwLTNCNTlzdw?oc=5",
-      "topic": "incident",
-      "published": "2027-01-01T10:33:59+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "country": "KR"
     },
     {
       "id": "561765c401b97df56273",
