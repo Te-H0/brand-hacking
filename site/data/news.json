@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2027-01-02T08:01:50+09:00",
-  "checkedAt": "2027-01-02T08:01:50+09:00",
+  "updatedAt": "2027-01-02T11:05:15+09:00",
+  "checkedAt": "2027-01-02T11:05:15+09:00",
   "items": [
+    {
+      "id": "4d84f5c2e80d42c1c362",
+      "title": "오픈SSH 10.7 보안 업데이트…서버 접속·자동 배포에 쓰는 기존 설정도 점검 대상",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41TWc4T0hRb2RlRVkzMjVkSHpMOWtjZU43dnpZcFJWT0pzSUFwd242WGViZklMRU03ak8tMndqMkhhd3J3S3lXNjdCRjQ1MkhfUEdoTEZFTnlUNkgxME5OV1JZWVdDeUROaGp3WA?oc=5",
+      "topic": "tech",
+      "published": "2027-01-02T10:35:41+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "보안 업데이트",
+        "오픈소스"
+      ],
+      "country": null
+    },
     {
       "id": "79ecab3d0849fa25d6c1",
       "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
@@ -50,6 +66,23 @@
       ],
       "followup": "대응 안내",
       "country": "US"
+    },
+    {
+      "id": "9585405bf6dd0e14959f",
+      "title": "[단독] 웅진 해킹, 임직원 계정 비밀번호도 유출…31일 추가 확인 공식 공지",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMzF0WmFFRHg4Z0xGa1Nsb1E1YXpFSE5XWHRLUzB2SDVNMGtNc2xONzVyT1JQeWh0SDFOWWlyX3lNc1hKWVNubTBUcG40Rm50VXVkVHBBaU1Kdl9kVFJnbXBDR2d6TkhxQXgzRA?oc=5",
+      "topic": "incident",
+      "published": "2027-01-01T13:02:20+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR",
+      "followup": "유출 항목 공개"
     },
     {
       "id": "561765c401b97df56273",
@@ -190,6 +223,22 @@
       "country": "ES"
     },
     {
+      "id": "3667dbac809f444aef0e",
+      "title": "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFN1lKQlY5NlNTUG9RODJGcHNFcE1vMHpQR0d3VDVEYVBkdnFPdXFnOE1IaWpaaEpqVXR6X2RBTVRUbXYzMC1vXzV1Nkpqbnd3NE1penZtSHlqUHVzVDU2ODV2U1JDMl9sOFd0cw?oc=5",
+      "topic": "incident",
+      "published": "2026-12-31T16:27:54+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망",
+        "서비스 장애"
+      ],
+      "country": "KR"
+    },
+    {
       "id": "d77a1cd13a9c7d9e1ed9",
       "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
       "source": "데일리시큐",
@@ -217,7 +266,9 @@
       "topic": "incident",
       "published": "2026-12-31T10:19:39+09:00",
       "suspected": false,
-      "mentions": [],
+      "mentions": [
+        "kgsteel"
+      ],
       "reviewed": true,
       "tags": [
         "개인정보 유출"
@@ -1813,21 +1864,6 @@
         "보안 업데이트",
         "보안 권고"
       ]
-    },
-    {
-      "id": "07fe457fd9fd835f7629",
-      "title": "MS 클라우드 '애저' 글로벌 장애…서울·부산 리전에도 경고",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcjlpMlBfVzRaejJOdkd1YnhZVm12MjJyQzdjdTJMbHRJU241aGhDSzZ4ZTE1aUc5Z2phWS1Kanh3LTY3S1VFRU5iWmxCc0FOQVVyODZrV0RGaERxQ0ZCcA?oc=5",
-      "topic": "tech",
-      "published": "2026-12-14T08:58:19+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": null
     },
     {
       "id": "e0fba9883bf43af81c95",
