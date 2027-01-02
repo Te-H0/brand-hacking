@@ -1,7 +1,69 @@
 {
-  "updatedAt": "2027-01-02T13:58:22+09:00",
-  "checkedAt": "2027-01-02T13:58:22+09:00",
+  "updatedAt": "2027-01-02T17:56:20+09:00",
+  "checkedAt": "2027-01-02T17:56:20+09:00",
   "items": [
+    {
+      "id": "269d29a706dc40a13a08",
+      "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LVlRXRlN2LVRoTGpRcWE5bVVKSk5qT0ZOeEJIeENqSW9lWjgwZ1FyT0s1Z1hQSHFvMkRQdFNvYUJPcld3MmxNM1BydnJkOUtkY0NGeUtvUjhnWnduRGt0TEdvMlA1V2xqanJVZg?oc=5",
+      "topic": "incident",
+      "published": "2027-01-02T17:01:31+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "697dd5eaa86117c48347",
+      "title": "리투아니아 전자정부 포털 해킹... 전체 인구 수준의 290만명·법인 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXS1J6RGozWTJmbTF6eVNNUGRkZC1CUVFCaEJ1RWVxRkJYY1NiVXBOS2dTbEFJcm5UcWxyQ2JZVWswLU5GX2hMZnVHYTZkTXFTWjVJTUpTaXhXTUZvSWN6MUtqS21DaGVaTXAw?oc=5",
+      "topic": "incident",
+      "published": "2027-01-02T16:37:22+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "LT",
+      "extentLabel": "290만명"
+    },
+    {
+      "id": "14bd60f51d3f6f6587ee",
+      "title": "시흥산업진흥원 개인정보 유출…그룹웨어 이메일 해킹",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTU1WWHdQempwQUVqRnJ4MTJka2UtYWZqSjEwUUN3bkVvVlQySGZCQllwX1dXb013dXpYSWY2ZkhfNW5JSHVxU2RiUDdzSi1Xd2ltbVdWMHZFaUHSAWBBVV95cUxQc3FXWC16WTVnR0E2Q3BLd2M0aUJZT3JJa0tteTZzUWN3LVZ4a1c5cUtJdUJNTS1FLXc2a2M5YTBHbUlBZEIzaGlwMFFyS0FKTVktWko4a0VJd3AtRXNtVDc?oc=5",
+      "topic": "incident",
+      "published": "2027-01-02T15:34:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
+    {
+      "id": "06feb45b3880be5ff30a",
+      "title": "메가존소프트, 이용 내역서 발송 시스템 해킹으로 고객사 정산 담당자 정보 유출",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvM1VmamR4RjhFS00xWW85c2tZaGc2VU5fa0s5NmpINmZTYzZZQm96UjlucHg3bEF5NUpIMWZ6QVd2YUpENmtuZDQ2NnRieEdBbWhPQWswZzhRc1FWQXA5dmdFTTNnNVpJVlNz?oc=5",
+      "topic": "incident",
+      "published": "2027-01-02T13:10:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "a2a5d4be4bfb14645fba",
       "title": "비단, 외부 불법 접근으로 개인정보 유출 가능성... ‘인증 토큰·거래 정보’ 포함",
@@ -1445,71 +1507,6 @@
         "개인정보 유출"
       ],
       "extentLabel": "1만6천명",
-      "country": "KR"
-    },
-    {
-      "id": "7b473c53cd16089c3667",
-      "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NOHhEemFJdzRUR1NyelpZUGg1SEpPak91ZUxFX2FzZ0w4V1BJUTlsSjFJZUZRY0ZnMDFiRlQxdEhfdzRKQ3pXSUZzT21qV0JDakRRZF8yblBPTFnSAWBBVV95cUxPTG1oMXdJMlNvYnpSSTFQZ2drbm9rUUdOcl91cUZVWUxnUHBreWtFblVvN01ZSW1FWHozdnVpcnZuS2pRU3FRazRuWDQ3Z3loeEd4OURrVEhXd0pEVjdXUkQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T18:52:16+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "3만5천명",
-      "country": "FR"
-    },
-    {
-      "id": "7067bead5a016424a0d5",
-      "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DVm1KNUF2X3pMdnNKZlI0ckZibEJINC1fM053N0FTYnlQUUgtdGRXejBDU0hXS3Rnd1loRndVek5ES0U5NU9xb3NrM3F3XzJKMEJxU2NhTzMxS2VsbllKTTlUOHd4aWJEVXpXWg?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T17:00:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "343건",
-      "country": "KR"
-    },
-    {
-      "id": "26478a69cf0fddaecf22",
-      "title": "[단독] KB국민銀, 해킹에 모바일 업무망 제한..진화하는 수법에 은행권 고민",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZV09JeW1DUHBFUkJnUF9ZVjBXaVhqSm1kVTFjMGxrWkJPOTB3R0lyckEwZHVoWVFMc3FzSEhXSGVrLW9VQWQ4YlVoT3RGSF82dld4b19nM2VPUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T16:59:44+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "서비스 장애"
-      ],
-      "country": "KR"
-    },
-    {
-      "id": "37af3013447f6efecdbf",
-      "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhV1NfYVlrNkc0b0NBdUFRUEtzZUI4N09jemVzWE13Undub2l2SU02ZlVYRGJnb01IMW9vbHVLWXgydGU3UzhnVmZhUjBjazFJZTRIVDdHNEdvc1dvb2pOQ2tYMGpRUmllNk1qUQ?oc=5",
-      "topic": "incident",
-      "published": "2026-12-23T11:30:41+09:00",
-      "suspected": false,
-      "mentions": [
-        "kyobo-scholar"
-      ],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출",
-        "공급망"
-      ],
       "country": "KR"
     },
     {
