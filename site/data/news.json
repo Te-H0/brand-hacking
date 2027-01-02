@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2027-01-02T17:56:20+09:00",
-  "checkedAt": "2027-01-02T17:56:20+09:00",
+  "updatedAt": "2027-01-02T21:05:52+09:00",
+  "checkedAt": "2027-01-02T21:05:52+09:00",
   "items": [
+    {
+      "id": "af4da2c1fb42f8354531",
+      "title": "의료 플랫폼 모비닥 해킹…의료진 면허번호·휴대전화번호 유출",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUEE0T2JGemtEWEZla0xmQ1lNbXhtNTFWN0VqM0lDN2xDSWlCaDRYeXBRR191SWdtSkpEYWRrRGVCRk81UWZsNG1NU0lTZjNLV3hGekhlOWhvSXFpaFo2bE9YalR1SkpzMEhvRw?oc=5",
+      "topic": "incident",
+      "published": "2027-01-02T18:20:44+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출"
+      ],
+      "country": "KR"
+    },
     {
       "id": "269d29a706dc40a13a08",
       "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
@@ -30,8 +45,8 @@
       "tags": [
         "개인정보 유출"
       ],
-      "country": "LT",
-      "extentLabel": "290만명"
+      "extentLabel": "290만명",
+      "country": "LT"
     },
     {
       "id": "14bd60f51d3f6f6587ee",
@@ -238,21 +253,6 @@
         "침해 사고"
       ],
       "country": "US"
-    },
-    {
-      "id": "47beaeb35403160b5095",
-      "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pX3lrME9yMGRiSzR5MWVxMS15RlFRbl9fMEp5eFViRV83aHBGcjg2QWVDTVNCOThEaEVxY2RVNXJ0dFU5cjBnTE00NHB6SU4zam00TG5wX09BcDhXcTZpM2lfY3RTQ1MzdlJV?oc=5",
-      "topic": "incident",
-      "published": "2026-12-31T18:48:00+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "계정 보안"
-      ],
-      "country": null
     },
     {
       "id": "19d2fe5c28b8952d807a",
@@ -529,6 +529,21 @@
         "보안 정책"
       ],
       "country": "KR"
+    },
+    {
+      "id": "47beaeb35403160b5095",
+      "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pX3lrME9yMGRiSzR5MWVxMS15RlFRbl9fMEp5eFViRV83aHBGcjg2QWVDTVNCOThEaEVxY2RVNXJ0dFU5cjBnTE00NHB6SU4zam00TG5wX09BcDhXcTZpM2lfY3RTQ1MzdlJV?oc=5",
+      "topic": "incident",
+      "published": "2026-12-30T11:00:00+09:00",
+      "suspected": false,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "계정 보안"
+      ],
+      "country": null
     },
     {
       "id": "f1c1afa2bb4cbcae3f52",
@@ -1491,22 +1506,6 @@
         "계정 보안"
       ],
       "extentLabel": "694명",
-      "country": "KR"
-    },
-    {
-      "id": "26febbdfa6e6b73ecb4c",
-      "title": "'1만6천명 개인정보 유출' 델인터내셔널에 과징금 6억3천만원",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qUjMwLWRONXJ4MHp3S0p3cFRDZlpSVXRaSnFRcEI2R04wV0d1bU9PUVk0aVRHdjdxTlpyZnJqTURvYXF1dThZcVZoT0hLVGdVOVhLOTNBWHdfU0HSAWBBVV95cUxORFNLTmpmclBuOWswNklETFZITlJiVUJBM2h5Qk1CSURCNUcyOEJPWmdjaHNIVzd1bWRqdzhsQmQ1QmxnVGNzck1fcXdydnJ0ZUNINEhldkY5TW1FR2JaZWM?oc=5",
-      "topic": "incident",
-      "published": "2026-12-24T10:00:03+09:00",
-      "suspected": false,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "개인정보 유출"
-      ],
-      "extentLabel": "1만6천명",
       "country": "KR"
     },
     {
