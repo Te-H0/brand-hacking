@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2027-01-02T11:05:15+09:00",
-  "checkedAt": "2027-01-02T11:05:15+09:00",
+  "updatedAt": "2027-01-02T13:58:22+09:00",
+  "checkedAt": "2027-01-02T13:58:22+09:00",
   "items": [
+    {
+      "id": "a2a5d4be4bfb14645fba",
+      "title": "비단, 외부 불법 접근으로 개인정보 유출 가능성... ‘인증 토큰·거래 정보’ 포함",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hWlQ5S3l0SERabVZsLUFzT1p4WDczMnBiZVJOTzg3bkM1UjdCYnJaZkZHRlc3TTQzdDF5b0J1dDNvaDFrSW1jZG81bHJ1eWZ4elotRGVtN2FvMFU2X0gxTk9PRGw5VGVfVDQw?oc=5",
+      "topic": "incident",
+      "published": "2027-01-02T11:05:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "개인정보 유출",
+        "계정 보안"
+      ],
+      "country": "KR"
+    },
     {
       "id": "4d84f5c2e80d42c1c362",
       "title": "오픈SSH 10.7 보안 업데이트…서버 접속·자동 배포에 쓰는 기존 설정도 점검 대상",
@@ -81,8 +97,8 @@
         "개인정보 유출",
         "계정 보안"
       ],
-      "country": "KR",
-      "followup": "유출 항목 공개"
+      "followup": "유출 항목 공개",
+      "country": "KR"
     },
     {
       "id": "561765c401b97df56273",
@@ -175,21 +191,6 @@
         "계정 보안"
       ],
       "country": null
-    },
-    {
-      "id": "26c0d8e6a5d023c66a7c",
-      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
-      "source": "보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
-      "topic": "incident",
-      "published": "2026-12-31T18:48:00+09:00",
-      "suspected": true,
-      "mentions": [],
-      "reviewed": true,
-      "tags": [
-        "공급망"
-      ],
-      "country": "NZ"
     },
     {
       "id": "19d2fe5c28b8952d807a",
@@ -911,6 +912,21 @@
         "개인정보 유출"
       ],
       "country": null
+    },
+    {
+      "id": "26c0d8e6a5d023c66a7c",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+      "source": "보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
+      "topic": "incident",
+      "published": "2026-12-28T14:00:00+09:00",
+      "suspected": true,
+      "mentions": [],
+      "reviewed": true,
+      "tags": [
+        "공급망"
+      ],
+      "country": "NZ"
     },
     {
       "id": "fa9744cef3241e026eed",
